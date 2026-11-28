@@ -1,1 +1,2 @@
 item,what,session,status,blocker,date
+townhall-wave0,bundles verified OK by BOSS (git bundle verify x4) 2026-11-28; formal auditor session + owner decisions (key_hash rotate, election tag) still open,BOSS tick,PENDING,owner decisions + auditor,2026-11-28
