@@ -22,3 +22,4 @@ live versions and rollback ids,"live-version cells marked unverified (townhall f
 "live-version-read","Read live /version.json for all sites on 28 Nov: 5 games/console/home/bingo/housie confirmed; luckydraw and townhall apex, projexa, dpdp, startup have no version.json: add one (needs versioning build + audit)","boss","OPEN","none","2026-11-28"
 "townhall-subdomains","voter-list/attendance/meetings/elections.townhall-records.com do not answer: DNS and Pages projects to create after repo split","boss","OPEN","Wave 1+","2026-11-28"
 "lalkitabhorary-site","lalkitabhorary.com does not answer: site not live","boss","OPEN","none","2026-11-28"
+luckydraw-version,https://github.com/FChecklist/corporate-luckydraw/pull/8,AWAITING-AUDIT
