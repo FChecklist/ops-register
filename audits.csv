@@ -29,3 +29,4 @@ corporate-luckydraw,PR8 head afec4b3 (footer version + KNOWLEDGE; repo main 1.4.
 luckydraw.corporatetambola.com,PR9 head 37b7518 (1.5.3 reconcile) round 1,independent session (name unverified),FAIL,2026-11-28,C:\ct\marketing-ledger\boss\AUDIT-luckydraw-pr9-2026-11-28.md
 luckydraw.corporatetambola.com,PR9 head e86d2c9 (1.5.3 reconcile) round 2,independent session (name unverified),PASS,2026-11-28,C:\ct\marketing-ledger\boss\AUDIT-luckydraw-pr9-2026-11-28.md
 housie.corporatetambola.com,PR44 head ac8f624 (1.13.0 claim time option) round 1,independent session (name unverified),PASS,2026-11-28,C:\ct\marketing-ledger\boss\AUDIT-housie-pr44-2026-11-28.md
+bingo.corporatetambola.com,PR14 head c155c5e (1.6.0 winnerCap),independent session audit-bingo-14,PASS,2026-11-28,C:\ct\marketing-ledger\boss\AUDIT-bingo-pr14-2026-11-28.md
