@@ -1,0 +1,31 @@
+# Work plan: 28 Nov 2026 19:00 IST to 2 Dec 2026 12:00 IST (about 89 hours), 20 segments
+Owner order: work non-stop, never ask, skip any blocker and do the rest, evaluate machines every 30 minutes. Source of truth for status: this repo (products.csv, pending.csv). Prompt: BOSS-PROMPT.md. 30-minute task: `p1-eight-hour-push-tick`. Hourly: `boss-hourly-full-review`.
+
+## Machines (decide every 30 minutes, free RAM first)
+| Machine | Role | Notes |
+|---|---|---|
+| M1 boss laptop (this one) | control, sessions, light audits, deploys with wrangler/gh | free RAM ~700 MB; one session at a time beyond the boss; internet is the weak point |
+| M2 partner laptop (ssh raaja@100.75.23.44 via cable/Tailscale) | builds, tests, smoke runs, one heavy job at a time | did not answer ssh on 28 Nov; retry each tick; if internet is down on M2, share M1's connection (Windows Internet Sharing on the cable adapter) |
+| M3 OnePlus phone (adb ONTK95DII7RCFEBY) | mobile/browser checks, SMS, `adb shell am kill-all` to free RAM | via cable; adb reverse proxy to M1 internet if needed |
+Rule: heavy build/test -> M2 when it answers, else M1 light version or queue it. If M1 internet drops: laptop task NetWatch15 reconnects Wi-Fi every 15 min on its own (log C:\ct\automation\net-watch.log); sessions retry every 5 min and continue with offline work (docs, code, tests that need no network).
+
+## Every 30 minutes (the tick) check
+1 sessions (restart failed/stale, close finished); 2 RAM and reachability of 3 machines, assign next job; 3 `git pull` ops-register, read pending.csv; 4 results of builders -> start a DIFFERENT auditor; audit PASS -> merge + deploy session; 5 live version reads of deployed sites vs register; 6 update register, memory, this plan; 7 one-line report per segment (faults first, % done).
+
+## Work order (priority; skip blockers, continue down the list)
+Day 1 (28 Nov evening to 29 Nov):
+1. Lucky Draw 1.5.3 live (done, deployment c505c281, rollback 11928906). Register update.
+2. Housie + Bingo gap builds from plans/games-gap/CHANGE-DOCUMENT.md: Housie first (claim-window option, 3-ticket strip, messages), then Bingo (more cards, employee-ID join, winners cap, approval lapse). Each: builder PR -> different auditor -> deploy -> live read -> register.
+3. Daily marketing activities: keep 30-min check; ramp senders (~10/day each), check bounces/replies, daily leads, videos, blogs; tina@ Google send adapter; lisa@/jia@ mailboxes (skip if blocked).
+4. Townhall Wave 1 (shared contracts, quorum/proxy base: TR-4 TR-5 VL-2 VL-3 AT-1..3) in repos voter-list/attendance/meeting/election; repo split steps 3-9 of CHANGE-DOC section 4 (private first, secret scan, LICENSE, then public); rotate payment key_hash before public.
+Day 2 (30 Nov):
+5. Townhall Wave 2 (valid-meeting/election core), 1,000,000-case Pareto smoke run (script on M2).
+6. Language layer Phase 1a-1c (shared module, dropdown, IP default) on home, console, bingo, housie, luckydraw behind flag.
+7. Register: SEO/AEO/GEO checklist ticks per site/page; add version.json to townhall-records, projexa, dpdp, startup sites.
+Day 3 (1 Dec):
+8. Townhall Wave 3, tickets in chosen language (Phase 2), Spanish/French/German texts.
+9. Segments 3-15 status pass: DPDP Veridian (dpdp site, Supabase to Cloudflare), Lal Kitab/Jyotish engine, Rajat Sir startup, Lucifer, Veda Advisors (details unknown: skip), Partner Circle, Moneypenny chat/credits, IT Services, Razorpay/PayPal, API Hub, Infrastructure registry: read live versions, fill register, pick the top open item each, build/audit/deploy where possible. PROJEXA last.
+Day 4 until 2 Dec 12:00 IST: finish open audits and deploys, final live version reads for every row, update register and memory, write final report (done / not done / blockers) in this repo as FINAL-2dec.md.
+
+## Always
+Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; version + notes + date every change; Cloudflare only; money items parked as OWNER-ACT in pending.csv; never print secrets.

@@ -41,3 +41,7 @@ Short. Faults first. Table per group (A products, B platform, C marketing, D com
 
 ## 6. If memory is lost
 Read this file, `ops-register`, the SEGMENTS file and the memory index. Never start from zero and never repeat finished work.
+
+## 7. Run plan v1.2 (28 Nov 2026)
+Follow `PLAN-to-2dec-1200ist.md` in this repo until 2 Dec 2026 12:00 IST. Work non-stop and never ask the owner; if blocked, log it in pending.csv and continue down the list. Internet: the boss laptop has a Windows task `NetWatch15` (script net-watch.ps1, log C:\ctutomation
+et-watch.log) that checks the internet and reconnects Wi-Fi every 15 minutes by itself; sessions retry network failures every 5 minutes. M2 and M3 are attached by cable: if they lose internet, share the boss laptop's connection. Every 30 minutes (task p1-eight-hour-push-tick) re-decide which machine does what.
