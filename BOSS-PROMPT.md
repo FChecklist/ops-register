@@ -48,3 +48,9 @@ et-watch.log) that checks the internet and reconnects Wi-Fi every 15 minutes by 
 
 ## 8. Machine addresses (verified 28 Nov 2026 19:06 IST)
 M2 partner laptop: use the CABLE address `ssh -i C:\Users\Dell\.ssh\id_ed25519_boss raaja@192.168.50.2` (boss Ethernet is 192.168.50.1). The Tailscale address 100.75.23.44 is offline; do not rely on it. M2 had ~2.9 GB free RAM but no internet of its own: share the boss laptop's connection to it. M3 OnePlus: adb over USB works (ONTK95DII7RCFEBY).
+
+## 9. Internet sharing and watchdogs (set up 28 Nov 2026 19:15 IST; scripts in `automation/`)
+- Boss laptop: task `NetWatch15` (every 15 min, log C:\ct\automation\net-watch.log) reconnects Wi-Fi by itself. Task `BossShare` (every 15 min + at logon) keeps `boss-proxy.py` (HTTP/HTTPS proxy on 127.0.0.1:3128) and an `ssh -R 3128` tunnel to the partner laptop and `adb reverse tcp:3128` to the phone alive.
+- Partner laptop: SYSTEM task `NetWatch15` every 15 min (script C:\dev\net-watch-partner.ps1, log C:\dev\net-watch.log). Machine env HTTP_PROXY/HTTPS_PROXY = http://127.0.0.1:3128 (the boss tunnel; NO_PROXY for the cable addresses) and git schannelCheckRevoke=false. If the tunnel is down, tools on the partner using the proxy env fail: run share-net.ps1 on the boss laptop (the BossShare task does this).
+- Phone: background loop /data/local/tmp/net-watch-phone.sh (started with setsid nohup; dies on phone reboot: restart with `adb shell "setsid nohup sh /data/local/tmp/net-watch-phone.sh </dev/null >/dev/null 2>&1 &"`), log /sdcard/net-watch.log; when Android says Wi-Fi is not VALIDATED it sets the global proxy to the boss laptop over USB and toggles Wi-Fi.
+- Every 30-min tick: read the three logs, report outages, restart what died.
