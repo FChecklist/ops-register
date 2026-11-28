@@ -19,3 +19,6 @@ api hub,"portal name, second product and deploy go-ahead wait on owner",owner,PE
 razorpay / payments,PayPal for international payments not evidenced; real money flow stays off,owner,PENDING,owner,2026-11-28
 moneypenny credits,"PR7 follow-ups (2+4 Medium, 3+3 Low) and PR7 deploy state unverified; Moneypenny Chat build not evidenced",unassigned,PENDING,live check,2026-11-28
 live versions and rollback ids,"live-version cells marked unverified (townhall family, projexa, dpdp, startup, partner circle, api hub, luckydraw rollback, moneypenny) need a live /version.json read when RAM allows",BOSS tick,PENDING,low free RAM on M1,2026-11-28
+"live-version-read","Read live /version.json for all sites on 28 Nov: 5 games/console/home/bingo/housie confirmed; luckydraw and townhall apex, projexa, dpdp, startup have no version.json: add one (needs versioning build + audit)","boss","OPEN","none","2026-11-28"
+"townhall-subdomains","voter-list/attendance/meetings/elections.townhall-records.com do not answer: DNS and Pages projects to create after repo split","boss","OPEN","Wave 1+","2026-11-28"
+"lalkitabhorary-site","lalkitabhorary.com does not answer: site not live","boss","OPEN","none","2026-11-28"
