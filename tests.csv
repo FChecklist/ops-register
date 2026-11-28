@@ -1,1 +1,12 @@
 item,kind,count,date,commit_sha,result,report_file
+housie.corporatetambola.com,"smoke (paper model, not play test)",100000000 synthetic cases walked of 8424953856000 possible,2026-11-28,n/a (no code touched),0 PASS cases; 51.5% weighted GAP; weights are assumptions,C:\ct\marketing-ledger\plans\games-gap\SMOKE-RESULTS.md
+bingo.corporatetambola.com,"smoke (paper model, not play test)",100000000 synthetic cases walked of 9016178688000 possible,2026-11-28,n/a (no code touched),0 PASS cases; 83.8% weighted GAP; weights are assumptions,C:\ct\marketing-ledger\plans\games-gap\SMOKE-RESULTS.md
+daily marketing activities,unit,99 pass 0 fail,2026-11-28,c8db87b (main after PR4),pass,C:\ct\marketing-ledger\boss\BUILD-dma-sender-0.4.0-2026-11-28.md
+daily marketing activities,unit,86 pass 0 fail,2026-11-28,19e612a,pass,C:\ct\marketing-ledger\boss\BUILD-dma-sender-2026-11-28.md
+daily marketing activities,unit + mutation (auditor),69 pass 0 fail; 2 mutations turned 10 and 2 tests red then reverted,2026-11-27,b4196c9,pass (audit verdict FAIL for other Medium findings),C:\ct\marketing-ledger\boss\AUDIT-dma-1-2026-11-27.md
+housie.corporatetambola.com,real (CI each-file),files=288 pass=4463 fail=3,2026-11-27,245337d,fail (round 4),C:\ct\marketing-ledger\boss\AUDIT-tambola-43-round4-2026-11-27.md
+housie.corporatetambola.com,real (CI each-file),"PASS, counts unverified",2026-11-27,69050c9,pass (round 5),C:\ct\marketing-ledger\boss\AUDIT-tambola-43-round5-2026-11-27.md
+moneypenny credits,real (CI npm test),"304/304 per builder, consistent with CI",2026-11-27,cd3218b,pass,C:\ct\marketing-ledger\boss\AUDIT-moneypenny-pr7-a1-2026-11-27.md
+moneypenny credits,unit + falsifiability (auditor),"323 tests, single-change mutations then restore",2026-11-20,ea2469c,pass,C:\ct\marketing-ledger\boss\AUDIT-gamepay-A-2026-11-20.md
+snakes (hidden game),"unit (auditor run, one file)",pay-via-console.test.ts 17 pass 0 fail; mutation gave 16 pass 1 fail,2026-11-27,4703850,pass,C:\ct\marketing-ledger\boss\AUDIT-snakes-20-2026-11-27.md
+bingo.corporatetambola.com,"real (builder re-run, read by auditor)","three previously red files 3/0 each round; full 163-file figures per audit r2, details unverified",2026-11-27,69299ed,pass (round 3),C:\ct\marketing-ledger\boss\AUDIT-bingo-13-round3-2026-11-27.md

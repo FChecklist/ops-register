@@ -1,1 +1,26 @@
 item,version,auditor_session,verdict,date,report_file
+bingo.corporatetambola.com,PR13 head d3bf671 (1.5.4) round 1,independent session (name unverified),FAIL,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-bingo-13-2026-11-27.md
+bingo.corporatetambola.com,PR13 head 69299ed round 2,independent session (name unverified),FAIL,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-bingo-13-round2-2026-11-27.md
+bingo.corporatetambola.com,PR13 head 69299ed round 3,independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-bingo-13-round3-2026-11-27.md
+console.corporatetambola.com,PR11 head 16b925e (0.4.1),independent session (name unverified),"FAIL (2 High, 3 Medium)",2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-console-11-2026-11-27.md
+daily marketing activities,PR1 head b4196c9 (0.2.0),independent session (name unverified),FAIL (Medium only),2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-dma-1-2026-11-27.md
+moneypenny credits / console / IT services,"per-game credit chain A: Moneypenny ea2469c, IT Services ba539e9",Auditor A,PASS (both repos),2026-11-20,C:\ct\marketing-ledger\boss\AUDIT-gamepay-A-2026-11-20.md
+moneypenny credits / console / IT services,"per-game credit chain B: console 1015205 FAIL, Moneypenny ea2469c PASS",Auditor B,FAIL for console (3 High); PASS Moneypenny,2026-11-20,C:\ct\marketing-ledger\boss\AUDIT-gamepay-B-2026-11-20.md
+home.corporatetambola.com,PR10 head 7aa99bd (2.2.1),independent session (name unverified),FAIL (High: CI red),2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-home-10-2026-11-27.md
+it services by rajat agarwal,merge 704dc75 (Pages b533b4c2),Auditor A,PASS,2026-11-20,C:\ct\marketing-ledger\boss\AUDIT-its-merge-704dc75-2026-11-20.md
+"luck by chance (hidden game, not in the 21)",PR19 head c12b63f (1.5.6),independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-luckbychance-19-2026-11-27.md
+moneypenny credits,PR7 head cd3218b (0.2.0) audit 1 of 2 correctness,independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-moneypenny-pr7-a1-2026-11-27.md
+moneypenny credits,PR7 head cd3218b (0.2.0) audit 2 of 2 security,independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-moneypenny-pr7-a2-2026-11-27.md
+hidden games ttt/snakes/luck,"SITE_HIDDEN switch PRs TTT 13, Snakes 21, Luck 20",independent session (name unverified),PASS x3,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-sitehidden-x3-2026-11-27.md
+hidden games ttt/snakes/luck,"SITE_HIDDEN on live code: TTT 14, Snakes 22, third see file",independent session (name unverified),PASS (with Mediums; third PR verdict see file),2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-sitehidden-live-x3-2026-11-27.md
+"snakes (hidden game, not in the 21)","PR20 head 942aa5b round 1 FAIL, head 4703850 round 2",independent session (name unverified),"round 1 FAIL, round 2 PASS",2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-snakes-20-2026-11-27.md
+housie.corporatetambola.com,PR43 head 10c4aed round 1,independent session (name unverified),"FAIL (H1, H2 CI red)",2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-tambola-43-2026-11-27.md
+housie.corporatetambola.com,PR43 head c3cb67f round 2,independent session (name unverified),FAIL (H3 migration),2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-tambola-43-round2-2026-11-27.md
+housie.corporatetambola.com,PR43 head 9a13ae1 round 3,independent session (name unverified),"FAIL (each-file red, secrets-list)",2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-tambola-43-round3-2026-11-27.md
+housie.corporatetambola.com,PR43 head 245337d round 4,independent session (name unverified),FAIL (3 files red),2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-tambola-43-round4-2026-11-27.md
+housie.corporatetambola.com,PR43 head 69050c9 round 5,independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-tambola-43-round5-2026-11-27.md
+townhall-records.com family,"22-step flow gap audit, read-only, no tests run",independent session (name unverified),no verdict (gap report),2026-11-28,C:\ct\marketing-ledger\boss\AUDIT-townhall-flow-2026-11-28.md
+"ttt (hidden game, not in the 21)",PR12 head d368075 (1.6.5) round 1,independent session (name unverified),FAIL,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-ttt-12-2026-11-27.md
+"ttt (hidden game, not in the 21)",PR12 head 8928039 round 2,independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-ttt-12-round2-2026-11-27.md
+"ttt (hidden game, not in the 21)",PR9 head 9bb3119 (1.6.4) angle 1,independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-ttt-9-a1-2026-11-27.md
+"ttt, snakes, luckydraw, luck versioning","versioning PRs x4 (TTT 11 a90e919, Snakes 19 5eb675c, Luckydraw 7 dc1a467, fourth see file)",independent session (name unverified),PASS (named PRs),2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-versioning-x4-2026-11-27.md

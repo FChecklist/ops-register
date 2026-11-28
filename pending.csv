@@ -1,2 +1,21 @@
 item,what,session,status,blocker,date
-townhall-wave0,bundles verified OK by BOSS (git bundle verify x4) 2026-11-28; formal auditor session + owner decisions (key_hash rotate, election tag) still open,BOSS tick,PENDING,owner decisions + auditor,2026-11-28
+townhall-wave0,"bundles verified OK by BOSS (git bundle verify x4) 2026-11-28; formal auditor session + owner decisions (key_hash rotate, election tag) still open",BOSS tick,PENDING,owner decisions + auditor,2026-11-28
+partner laptop M2,M2 unreachable by ssh since 28 Nov (3 ticks timeout); heavy builds and Wave 0 bundle copy wait on it,BOSS tick,PENDING,machine does not answer ssh; retry every 30 minutes,2026-11-28
+luckydraw.corporatetambola.com,repo located: FChecklist/corporate-luckydraw at C:\ct\luckydraw-ro (the old note said not found under C:\ct); deploy a versioned build; add game gap work,BOSS tick,PENDING,needs builder and a different auditor session,2026-11-28
+townhall-records.com,rotate payment key_hash in docs/payments/0013_townhall_site.sql before any repo goes public,owner/BOSS,PENDING,rotation of a key at the central payment ledger; gate line from Wave 0,2026-11-28
+games gap lists (housie and bingo),"two games gap lists need builds (C:\ct\marketing-ledger\plans\games-gap\CHANGE-DOCUMENT.md); smoke is paper-only, 0 PASS cases",unassigned,PENDING,no builder session,2026-11-28
+townhall waves 1-5,Townhall waves 1-5 not started (only Wave 0 split done),unassigned,PENDING,Wave 0 auditor and owner decisions,2026-11-28
+language system,language dropdown and IP-based language not started (SEGMENTS-20 item 19),unassigned,PENDING,not started,2026-11-28
+veda advisors,details unknown; owner has not given them (memory products-focus 2026-11-28); repo and site vedaadvisors.pages.dev to be verified,BOSS,PENDING,owner details,2026-11-28
+daily marketing activities,"tina@ needs a Google send adapter (not implemented), so only tia can send; lisa and jia mailboxes unrecorded",unassigned,PENDING,adapter build; mailbox names,2026-11-28
+daily marketing activities,73206 of 75089 contacts still segment other; 350 segmented,unassigned,PENDING,data decision,2026-11-28
+console.corporatetambola.com,"reconcile live version: VERSION-MAP says 0.4.0 live, console CHANGELOG says 0.3.2 deployed and 0.4.0 not deployed; re-audit 0.4.1 fixes (59df455)",unassigned,PENDING,live HTTP read needed (not done here),2026-11-28
+home.corporatetambola.com,"PR10 2.2.1 audit FAIL: CI link test T02, og-image-3.png; fix and re-audit",unassigned,PENDING,builder and auditor,2026-11-28
+housie.corporatetambola.com,PAY_VIA_CONSOLE flag still off; turn on together with console pay switch only after verification; migration 0034 not applied by hand,BOSS,PENDING,verification,2026-11-28
+bingo.corporatetambola.com,PAY_VIA_CONSOLE flag off; repo has no GitHub Actions so each-file CI is local only,BOSS,PENDING,verification,2026-11-28
+townhall wave 0,copy 4 bundles to second machine; auditor to verify tags and secret scan; owner decision on old C:\ct\voter-list archive,BOSS tick,PENDING,M2 ssh; auditor,2026-11-28
+seo aeo geo,"checklist for 7 sites: 0 of 98 boxes ticked, baseline only; projexa robots and sitemap 404; llms.txt 404 on home and startup; lalkitabhorary.com has no site; search-engine accounts must be made by the owner",unassigned,PENDING,"owner accounts (Search Console, Bing, X, Brave)",2026-11-28
+api hub,"portal name, second product and deploy go-ahead wait on owner",owner,PENDING,owner decision,2026-11-28
+razorpay / payments,PayPal for international payments not evidenced; real money flow stays off,owner,PENDING,owner,2026-11-28
+moneypenny credits,"PR7 follow-ups (2+4 Medium, 3+3 Low) and PR7 deploy state unverified; Moneypenny Chat build not evidenced",unassigned,PENDING,live check,2026-11-28
+live versions and rollback ids,"live-version cells marked unverified (townhall family, projexa, dpdp, startup, partner circle, api hub, luckydraw rollback, moneypenny) need a live /version.json read when RAM allows",BOSS tick,PENDING,low free RAM on M1,2026-11-28
