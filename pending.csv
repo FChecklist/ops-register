@@ -33,3 +33,4 @@ townhall-home-hero,"PR https://github.com/FChecklist/townhall-records/pull/6 (v0
 housie 1.13.0 PR 44,"AUDIT: PASS posted by audit-housie-44 (head ac8f624); PR mergeState UNSTABLE: check CI before merge; deploy needs rollback id recorded",BOSS tick 28 Nov ~22:00 IST,PENDING,CI green + merge + deploy,2026-11-28
 bingo PR 14,audit-bingo-14 session running (builder build-bingo-gaps is different session); no AUDIT comment yet,BOSS tick,DOING,auditor result,2026-11-28
 M1 RAM,boss laptop free RAM only ~31 MB at tick: no new sessions started; close apps,BOSS tick,OPEN,RAM,2026-11-28
+dpdp-firms-hero,"PR https://github.com/FChecklist/compliance-tracker/pull/2221 (dpdp home v0.1.0, base dpdp/home-message-2026-11-25); preview C:\ct\marketing-ledger\boss\PREVIEW-dpdp-firms-hero-2026-11-28.html",dpdp-firms-hero builder,AWAITING-AUDIT,different session audits; never deploy,2026-11-28
