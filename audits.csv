@@ -25,3 +25,4 @@ townhall-records.com family,"22-step flow gap audit, read-only, no tests run",in
 "ttt (hidden game, not in the 21)",PR9 head 9bb3119 (1.6.4) angle 1,independent session (name unverified),PASS,2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-ttt-9-a1-2026-11-27.md
 "ttt, snakes, luckydraw, luck versioning","versioning PRs x4 (TTT 11 a90e919, Snakes 19 5eb675c, Luckydraw 7 dc1a467, fourth see file)",independent session (name unverified),PASS (named PRs),2026-11-27,C:\ct\marketing-ledger\boss\AUDIT-versioning-x4-2026-11-27.md
 townhall-wave0,Wave 0 backups tags secret scan,audit-wave0,PASS,2026-11-28,C:\ct\marketing-ledger\boss\AUDIT-wave0-2026-11-28.md
+corporate-luckydraw,PR8 head afec4b3 (footer version + KNOWLEDGE; repo main 1.4.0 NOT deployable: live is 1.5.3 on p1/owner-rules-v1-1),independent session (name unverified),PASS (PR) / NOT READY (deploy main),2026-11-28,C:\ct\marketing-ledger\boss\AUDIT-luckydraw-pr8-2026-11-28.md
