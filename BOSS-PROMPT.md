@@ -45,3 +45,6 @@ Read this file, `ops-register`, the SEGMENTS file and the memory index. Never st
 ## 7. Run plan v1.2 (28 Nov 2026)
 Follow `PLAN-to-2dec-1200ist.md` in this repo until 2 Dec 2026 12:00 IST. Work non-stop and never ask the owner; if blocked, log it in pending.csv and continue down the list. Internet: the boss laptop has a Windows task `NetWatch15` (script net-watch.ps1, log C:\ctutomation
 et-watch.log) that checks the internet and reconnects Wi-Fi every 15 minutes by itself; sessions retry network failures every 5 minutes. M2 and M3 are attached by cable: if they lose internet, share the boss laptop's connection. Every 30 minutes (task p1-eight-hour-push-tick) re-decide which machine does what.
+
+## 8. Machine addresses (verified 28 Nov 2026 19:06 IST)
+M2 partner laptop: use the CABLE address `ssh -i C:\Users\Dell\.ssh\id_ed25519_boss raaja@192.168.50.2` (boss Ethernet is 192.168.50.1). The Tailscale address 100.75.23.44 is offline; do not rely on it. M2 had ~2.9 GB free RAM but no internet of its own: share the boss laptop's connection to it. M3 OnePlus: adb over USB works (ONTK95DII7RCFEBY).

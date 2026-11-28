@@ -5,7 +5,7 @@ Owner order: work non-stop, never ask, skip any blocker and do the rest, evaluat
 | Machine | Role | Notes |
 |---|---|---|
 | M1 boss laptop (this one) | control, sessions, light audits, deploys with wrangler/gh | free RAM ~700 MB; one session at a time beyond the boss; internet is the weak point |
-| M2 partner laptop (ssh raaja@100.75.23.44 via cable/Tailscale) | builds, tests, smoke runs, one heavy job at a time | did not answer ssh on 28 Nov; retry each tick; if internet is down on M2, share M1's connection (Windows Internet Sharing on the cable adapter) |
+| M2 partner laptop (ssh raaja@192.168.50.2 over cable (Tailscale 100.75.23.44 offline)) | builds, tests, smoke runs, one heavy job at a time | did not answer ssh on 28 Nov; retry each tick; if internet is down on M2, share M1's connection (Windows Internet Sharing on the cable adapter) |
 | M3 OnePlus phone (adb ONTK95DII7RCFEBY) | mobile/browser checks, SMS, `adb shell am kill-all` to free RAM | via cable; adb reverse proxy to M1 internet if needed |
 Rule: heavy build/test -> M2 when it answers, else M1 light version or queue it. If M1 internet drops: laptop task NetWatch15 reconnects Wi-Fi every 15 min on its own (log C:\ct\automation\net-watch.log); sessions retry every 5 min and continue with offline work (docs, code, tests that need no network).
 
