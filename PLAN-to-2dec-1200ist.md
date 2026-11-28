@@ -29,3 +29,8 @@ Day 4 until 2 Dec 12:00 IST: finish open audits and deploys, final live version 
 
 ## Always
 Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; version + notes + date every change; Cloudflare only; money items parked as OWNER-ACT in pending.csv; never print secrets.
+
+## Tick 29 Nov 05:10 IST (BOSS)
+- M1 free RAM 106 MB (CRITICAL), M2 2.2 GB free and idle (0 claude jobs, STATUS.txt path missing), phone reachable (kill-all done), proxy 301 OK.
+- Watchdog logs stale: M1 last 28 Nov 21:32, M2 last 28 Nov 17:41, phone log path not read (adb path mangled by Git Bash).
+- 8 PM/BOSS review sessions left idle; no builder PR waiting for audit seen. Usage: 5h 1%, weekly 13%.
