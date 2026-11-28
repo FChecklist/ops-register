@@ -1,6 +1,6 @@
 ﻿item,what,session,status,blocker,date
 townhall-wave0,"bundles verified OK by BOSS (git bundle verify x4) 2026-11-28; formal auditor session + owner decisions (key_hash rotate, election tag) still open",BOSS tick,PENDING,owner decisions + auditor,2026-11-28
-partner laptop M2,M2 unreachable by ssh since 28 Nov (3 ticks timeout); heavy builds and Wave 0 bundle copy wait on it,BOSS tick,PENDING,machine does not answer ssh; retry every 30 minutes,2026-11-28
+partner laptop M2,M2 unreachable by ssh since 28 Nov (4 ticks timeout, last 28 Nov 19:05 IST; phone M3 OK via adb); heavy builds and Wave 0 bundle copy wait on it,BOSS tick,PENDING,machine does not answer ssh; retry every 30 minutes,2026-11-28
 luckydraw.corporatetambola.com,repo located: FChecklist/corporate-luckydraw at C:\ct\luckydraw-ro (the old note said not found under C:\ct); deploy a versioned build; add game gap work,BOSS tick,PENDING,needs builder and a different auditor session,2026-11-28
 townhall-records.com,rotate payment key_hash in docs/payments/0013_townhall_site.sql before any repo goes public,owner/BOSS,PENDING,rotation of a key at the central payment ledger; gate line from Wave 0,2026-11-28
 games gap lists (housie and bingo),"two games gap lists need builds (C:\ct\marketing-ledger\plans\games-gap\CHANGE-DOCUMENT.md); smoke is paper-only, 0 PASS cases",unassigned,PENDING,no builder session,2026-11-28
