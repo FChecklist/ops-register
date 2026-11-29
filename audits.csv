@@ -55,3 +55,4 @@ console neutral example e-mails and test faults,PR13 head 57f7c0f,independent he
 attendance KNOWLEDGE notes,PR4 head 75f5ce4 (round 2),independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr4-2026-11-29.md
 voter-list snapshot version 3,PR12 head 35b15c0,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-voter-list-pr12-2026-11-29.md
 attendance history import,PR5 head 6148a3c,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr5-2026-11-29.md
+attendance skeleton and vendored files,PR6 head 7e39b06,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr6-2026-11-29.md
