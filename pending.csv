@@ -93,3 +93,4 @@ AT-1 attendance split,"A5 merged (attendance 0411ab5); next A6 sign-in and roles
 console release 0.4.2,"PR14 merged (2915e0a), not deployed. Release needs version 0.4.2, KNOWLEDGE entry, VERSION-MAP row, rollback id. Live repo history still holds the old address",BOSS tick,OPEN,none,2026-11-29
 games sitemaps,"housie, bingo, luckydraw sitemap.xml 404 on 29 Nov 20:45; home and console 200",BOSS tick,OPEN,needs builder + auditor per repo,2026-11-29
 partner laptop M2,"idle (0 claude jobs). Its clock is on a US time zone (showed 09:13 at 20:43 IST), so its net-watch log is current; earlier stalled-watchdog faults were a misread",BOSS tick,OPEN,none,2026-11-29
+attendance before live use: entry must set waitUntil and cf-connecting-ip; raise MAIL_DAILY_CAP before a large meeting (hall of 100 needs 240; a paid mail increase needs owner yes); key rotation; organizer hand-over and erase route; real D1 and mail provider untried,BOSS,open,later slices,2026-11-29
