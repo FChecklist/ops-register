@@ -40,3 +40,4 @@ console.corporatetambola.com,0.4.1,independent session,PASS (round 2; round 1 FA
 home.corporatetambola.com,2.2.1,independent session,PASS (round 2; round 1 FAIL),2026-11-27,boss/AUDIT-home-10-2026-11-27.md
 voter-list 0.7.0 eligibility snapshot,PR10 head 0ddbee6,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-voter-list-pr10-2026-11-29.md
 townhall-records rule packs 0.7.0,PR8 head b8777db,independent headless session on partner laptop,FAIL,2026-11-29,"typed readings dropped legal conditions (e.g. unless bylaws say otherwise; 48 hours became 0 days); 4137 entries compared, 0 text mismatches. Fix running."
+townhall-records rule packs 0.7.0,PR8 head 0f4e6be (round 3),independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-townhall-rulepacks-pr8-2026-11-29.md
