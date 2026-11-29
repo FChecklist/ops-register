@@ -57,3 +57,7 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 
 ## Tick 29 Nov 23:45 IST
 - Attendance split 10 of 16 merged (0.13.0); voter-list slow-upload fix running on M2; next A9. No deploy. 5h usage 77%: no new job started.
+
+## Tick 30 Nov 04:45 IST
+- M1 1.5 GB, M2 1.2 GB (1 job, BOSS all-report session: elections Wave 2), phone ok. No new session, no deploy.
+- Marketing send ramp held: high tina bounce rate (bad addresses) and tia bounces not read.
