@@ -40,3 +40,8 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - Watchdog: M1 net-watch.log has no entry after 28 Nov 21:32 (8 h+ silent: task may have stopped; earlier outage 20:50-21:18 recovered). Partner/phone logs not re-read this tick.
 - 20 sessions listed, only e-mail morning run active; no builder PR waiting for audit. Biggest idle gap: no builder for Housie/Bingo gap builds; Townhall Wave 0 auditor missing. Usage: 5h 0%, weekly 13%.
 - Versioning check: no new product change since last tick found (nothing to verify).
+
+## Tick 29 Nov 09:25 IST (BOSS, light tick, M1 slow: shell commands timing out)
+- M2 reachable over cable; M1 + M2 watchdog logs both silent since 28 Nov 21:32 / 21:41 (tasks look stopped, 12 h): FAULT, restart NetWatch15 on both. Phone online (adb). Proxy check (cloudflare via 127.0.0.1:3128) timed out: internet/proxy suspect.
+- 20 sessions, none building; no builder PR waiting for audit. Usage 5h 3%, weekly 13%. Next builder to start (one at a time, M2 first): Housie gap build.
+- Versioning: no new product change since last tick.
