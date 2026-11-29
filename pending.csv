@@ -106,3 +106,4 @@ tick 30 Nov 00:45 IST,"M1 free 1.4 GB; net down 00:01, recovered on mobile hotsp
 "attendance pages have no Terms page: write terms or link to Voter List terms (owner choice); not tried in a real browser, real Turnstile or Cloudflare Pages",BOSS,open,owner choice before live,2026-11-30
 attendance KNOWLEDGE file,"Closes the two earlier rows: KNOWLEDGE.md is in FChecklist/attendance (checked 30 Nov 01:45 IST, states 0.14.0)",BOSS tick,DONE,none,2026-11-30
 tick 30 Nov 01:45 IST,"M1 free 1.3 GB; net down 01:01, back in 27 s; M2 1.7 GB, 1 job (BOSS all-report session, attendance A10 Hindi); phone ok 3.1 GB; proxy 301; usage 5h 30% weekly 30%; 5 game/home/console versions unchanged; no deploy; townhall-records.com version.json 0.3.0; VERSION-MAP attendance set to 0.14.0",BOSS tick,INFO,none,2026-11-30
+OWNER-ACT attendance Hindi: 97 new lines need a native Hindi reader (docs/HINDI-NEW.md in attendance repo),BOSS,open,native reader,2026-11-30
