@@ -45,3 +45,8 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - M2 reachable over cable; M1 + M2 watchdog logs both silent since 28 Nov 21:32 / 21:41 (tasks look stopped, 12 h): FAULT, restart NetWatch15 on both. Phone online (adb). Proxy check (cloudflare via 127.0.0.1:3128) timed out: internet/proxy suspect.
 - 20 sessions, none building; no builder PR waiting for audit. Usage 5h 3%, weekly 13%. Next builder to start (one at a time, M2 first): Housie gap build.
 - Versioning: no new product change since last tick.
+
+## Tick 29 Nov 12:45 IST
+- M1 free 1.9 GB, net ok (11:01 outage, back in 15 s); GitHub API from M1 timed out once. M2 free ~1.4 GB, 1 job (TR-4 audit round 3, owned by BOSS all-report session). Phone ok. Usage 5h 23%, weekly 15%.
+- Live version.json read matches register: home 2.2.1, console 0.4.1, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.0, dpdp 0.1.0, startup 1.1.0.
+- Open: townhall-records PR 8 (head 0f4e6be) not merged until audit PASS; console CHANGELOG/rollback-id fault; LinkedIn morning sent 0.
