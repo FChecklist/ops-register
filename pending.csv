@@ -80,3 +80,4 @@ console-privacy-baseline,"PR13 audit PASS, CI pass, merged c4f0cdb; no version b
 console public repo owner address,functions/_lib/report-core.ts:47 and its test still hold the owner personal mail address as fallback notice address in a public repo; move to a runtime setting,unassigned,FIX-NEEDED,none,2026-11-29
 attendance KNOWLEDGE file,PR4 attendance (docs only) opened; audit job audit-att-know running on partner; merge on PASS,BOSS tick,AWAITING-AUDIT,none,2026-11-29
 tick 29 Nov 17:05 IST,"M1 free 1.1-1.9 GB; net down 13:01 recovered; GitHub from M1 times out often; M2 free 1.6 GB, 1 audit job; phone ok; proxy 301; usage 5h 27% week 19%; 8 live sites answer with recorded versions; BOSS all-report session asked to start AT-1 slice V1",BOSS tick,INFO,none,2026-11-29
+versioning FAIL attendance,"KNOWLEDGE.md merged (attendance PR4); closes the missing notes fail; no version change, no deploy",BOSS tick,DONE,none,2026-11-29
