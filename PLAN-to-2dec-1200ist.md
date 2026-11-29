@@ -50,3 +50,7 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - M1 free 1.9 GB, net ok (11:01 outage, back in 15 s); GitHub API from M1 timed out once. M2 free ~1.4 GB, 1 job (TR-4 audit round 3, owned by BOSS all-report session). Phone ok. Usage 5h 23%, weekly 15%.
 - Live version.json read matches register: home 2.2.1, console 0.4.1, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.0, dpdp 0.1.0, startup 1.1.0.
 - Open: townhall-records PR 8 (head 0f4e6be) not merged until audit PASS; console CHANGELOG/rollback-id fault; LinkedIn morning sent 0.
+
+## Tick 29 Nov 22:20 IST
+- A7 merged; A8 = attendance PR 12 (0.13.0), failed audit once, fix on M2 (owned by BOSS all-report session: do not duplicate). 8 live version reads match register. No deploy.
+- Console 0.4.2: mailbox forwarding recorded 23 Nov (not re-tested); still needs version bump, audit, deploy; check OWNER_NOTICE_EMAIL in Pages project first.
