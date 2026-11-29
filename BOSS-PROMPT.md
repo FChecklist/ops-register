@@ -54,3 +54,6 @@ M2 partner laptop: use the CABLE address `ssh -i C:\Users\Dell\.ssh\id_ed25519_b
 - Partner laptop: SYSTEM task `NetWatch15` every 15 min (script C:\dev\net-watch-partner.ps1, log C:\dev\net-watch.log). Machine env HTTP_PROXY/HTTPS_PROXY = http://127.0.0.1:3128 (the boss tunnel; NO_PROXY for the cable addresses) and git schannelCheckRevoke=false. If the tunnel is down, tools on the partner using the proxy env fail: run share-net.ps1 on the boss laptop (the BossShare task does this).
 - Phone: background loop /data/local/tmp/net-watch-phone.sh (started with setsid nohup; dies on phone reboot: restart with `adb shell "setsid nohup sh /data/local/tmp/net-watch-phone.sh </dev/null >/dev/null 2>&1 &"`), log /sdcard/net-watch.log; when Android says Wi-Fi is not VALIDATED it sets the global proxy to the boss laptop over USB and toggles Wi-Fi.
 - Every 30-min tick: read the three logs, report outages, restart what died.
+
+## 10. Low-RAM rules (owner, 29 Nov 2026)
+M1 is control only: close browsers, Teams, Outlook, chat apps and finished sessions; archive them. Builds, tests and audits run on M2 as headless `claude -p` (code sent as a git bundle; M2 has no gh login). Internet check (NetWatch15 on M1) is every 60 minutes; PM review task is hourly; the duplicate BOSS hourly review task is off.
