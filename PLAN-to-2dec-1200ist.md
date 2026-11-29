@@ -54,3 +54,6 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 ## Tick 29 Nov 22:20 IST
 - A7 merged; A8 = attendance PR 12 (0.13.0), failed audit once, fix on M2 (owned by BOSS all-report session: do not duplicate). 8 live version reads match register. No deploy.
 - Console 0.4.2: mailbox forwarding recorded 23 Nov (not re-tested); still needs version bump, audit, deploy; check OWNER_NOTICE_EMAIL in Pages project first.
+
+## Tick 29 Nov 23:45 IST
+- Attendance split 10 of 16 merged (0.13.0); voter-list slow-upload fix running on M2; next A9. No deploy. 5h usage 77%: no new job started.
