@@ -46,3 +46,4 @@ voter-list proxy register 0.8.0,PR11 head d8e83a3 (round 2),independent headless
 voter-list 0.8.0 proxy register,PR11 head d8e83a3 (round 2),independent session,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-voter-list-pr11-2026-11-29.md
 attendance quorum library 0.5.0,PR1 head bf8a970,independent headless session on partner laptop,FAIL,2026-11-29,proxies of a non-voting holder dropped; proxies of another meeting could count; person floor rule unstated
 attendance quorum library 0.5.0,PR1 head 5caca90 (round 2),independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr1-2026-11-29.md
+attendance proxy check-in 0.6.0,PR2 head 9212862,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr2-2026-11-29.md
