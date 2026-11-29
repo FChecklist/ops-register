@@ -49,3 +49,5 @@ attendance quorum library 0.5.0,PR1 head 5caca90 (round 2),independent headless 
 attendance proxy check-in 0.6.0,PR2 head 9212862,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr2-2026-11-29.md
 attendance quorum record 0.6.1,PR3 head 89b26d8,independent headless session on partner laptop,FAIL,2026-11-29,a normal check-in sequence (remote then in person adding a proxy) was newly refused
 attendance quorum record 0.6.1,PR3 head 4ea9994 (round 2),independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr3-2026-11-29.md
+luckydraw docs for 1.5.3,PR10 head b0fbeab,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-version-fixes-luckydraw-console-2026-11-29.md
+console default branch reconcile with live 0.4.1,PR12 head 67b004e,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-version-fixes-luckydraw-console-2026-11-29.md
