@@ -59,3 +59,4 @@ attendance skeleton and vendored files,PR6 head 7e39b06,independent headless ses
 attendance sheet reader,PR7 head 3b5b266,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr7-2026-11-29.md
 attendance database layout,PR8 rounds 1-3 FAIL; round 4 head 49f4ecc,independent headless sessions on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr8-2026-11-29.md
 attendance snapshot intake,PR9 head d1b46ae,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr9-2026-11-29.md
+console.corporatetambola.com,"PR14 head aee7fe2 (failure-notice fallback address)","BOSS tick session 29 Nov 20:45 (not the builder)",PASS,2026-11-29,"https://github.com/FChecklist/corporate-console/pull/14#issuecomment-7257905279"
