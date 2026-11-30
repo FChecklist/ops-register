@@ -115,3 +115,7 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - Register: 18 stale pending rows closed (PRs already merged or closed).
 - Started on M2: startup 1.1.3 (canonical, sitemap and robots name www, which 301s to startup). Next tick: fetch C:\dev\rs113-out.bundle, push, PR, different auditor, deploy from a fresh worktree.
 - Marketing sending stays held (bad addresses, tia bounces unread). No deploy.
+
+## Tick 1 Dec 01:40 IST
+- M1 1.5 GB, M2 1.5 GB, phone 3.0 GB; proxy 301. 5h usage 2%, week 49%. 8 live version reads match.
+- LIVE: startup 1.1.3 (rajatsir-site PR4, audit PASS, deploy 92863d81, rollback 1d3e1a8f). No other change; no builder PR waiting. Marketing sending stays held.
