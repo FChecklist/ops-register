@@ -195,4 +195,4 @@ startup.rajatsir.com,"version file fault (not deployed, empty date, 32 days) fix
 townhall-records,empty release date fixed by 0.3.3,unassigned,DONE,none,2026-12-01
 rajatsir-site tests,test/ledgerc.test.js at most every 30 minutes fails near a month boundary (date dependent),unassigned,OPEN,none,2026-12-01
 townhall-records tests,apps/api/test/transparency.test.ts who-verified-the-ID failed once and passed on rerun (flaky),unassigned,OPEN,none,2026-12-01
-startup.rajatsir.com,"1.1.3 canonical/sitemap origin fix building on partner laptop (task BOSS_rs113, C:\devuild-rs113, out C:\devs113-out.bundle); then PR, different auditor, deploy",BOSS tick,IN PROGRESS,none,2026-12-01
+startup.rajatsir.com,"1.1.3 canonical/sitemap origin fix building on partner laptop (task BOSS_rs113, C:/dev/build-rs113, out C:/dev/rs113-out.bundle); then PR, different auditor, deploy",BOSS tick,IN PROGRESS,none,2026-12-01
