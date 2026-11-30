@@ -91,3 +91,8 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - M1 0.9 GB, M2 1.2 GB (1 job, BOSS all-report session), phone 3.0 GB; proxy 301; watchdogs current.
 - DEPLOYED: Townhall Records home 0.3.1 (Pages townhall-site 8276ca6b, rollback 82701076); live checks pass.
 - corporate-home PR 12 (2.4.1, llms.txt) open, audit with BOSS all-report session: not duplicated. DPDP PR 2219 still needs a builder.
+
+## Tick 30 Nov 21:45 IST
+- M1 1.4 GB, M2 1.2 GB (no claude.exe; full mutation check for the BOSS all-report session reported running), phone 3.0 GB; proxy 301; watchdogs current (M1 hourly OK, phone OK). 5h usage 6%, weekly 48%.
+- Live: home 2.2.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.1. No PR changed since 20:45; no new session, no deploy.
+- Open: corporate-home PR 12 (2.4.1) no audit comment yet (owned by BOSS all-report session).
