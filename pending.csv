@@ -186,3 +186,4 @@ townhall-records,"remaining present-tense product lines (meta description, cards
 corporate-home PR13,docs-only release notes fix: merge after CI check passes and a clean audit verdict (two audit runs failed only because the checker could not read the register / CI),unassigned,OPEN,none,2026-11-30
 startup.rajatsir.com,"canonical tags and sitemap point to www.rajatsir.com, which redirects (301) to startup.rajatsir.com; decide one address and set SITE.origin to match (SEO)",unassigned,OPEN,none,2026-11-30
 rajatsir-site PR2,"llms.txt 1.1.1 built and pushed; needs audit PASS, then build with the live Turnstile site key and deploy",unassigned,OPEN,none,2026-11-30
+corporate-home PR13,"merged: release notes now match what is live; docs only, nothing to deploy",unassigned,DONE,none,2026-11-30
