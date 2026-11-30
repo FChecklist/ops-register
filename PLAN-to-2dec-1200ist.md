@@ -96,3 +96,10 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - M1 1.4 GB, M2 1.2 GB (no claude.exe; full mutation check for the BOSS all-report session reported running), phone 3.0 GB; proxy 301; watchdogs current (M1 hourly OK, phone OK). 5h usage 6%, weekly 48%.
 - Live: home 2.2.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.1. No PR changed since 20:45; no new session, no deploy.
 - Open: corporate-home PR 12 (2.4.1) no audit comment yet (owned by BOSS all-report session).
+
+## Tick 30 Nov 22:40 IST
+- M1 1.6 GB, M2 1.9 GB (0 claude jobs, idle), phone 3.1 GB; proxy 301; three watchdogs current. 5h usage 6%, week 48%.
+- Live reads match: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.1, dpdp 0.2.0, startup 1.1.0. No PR changed except corporate-home 12 (merged, live).
+- Versioning FAIL: corporate-home 2.4.1 CHANGELOG still says not deployed (docs/KNOWLEDGE.md has the 2.4.1 entry); missing VERSION-MAP row added (bf80b1e9).
+- Home robots.txt blocks AI training crawlers only, on purpose; search crawlers are allowed. Not a fault.
+- llms.txt missing: townhall-records.com, startup.rajatsir.com.
