@@ -86,3 +86,8 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 ## Tick 30 Nov 17:45 IST
 - townhall-records PR 11 (signin version file) AUDIT PASS, merged. voter-list PR 28 (election screens) failed audit, fix running on M2 (BOSS all-report session). No deploy.
 - Marketing: LinkedIn 100 sent today; tina@ 98 sent, 21 bounced; tia@ 59 sent.
+
+## Tick 30 Nov 20:50 IST
+- M1 0.9 GB, M2 1.2 GB (1 job, BOSS all-report session), phone 3.0 GB; proxy 301; watchdogs current.
+- DEPLOYED: Townhall Records home 0.3.1 (Pages townhall-site 8276ca6b, rollback 82701076); live checks pass.
+- corporate-home PR 12 (2.4.1, llms.txt) open, audit with BOSS all-report session: not duplicated. DPDP PR 2219 still needs a builder.
