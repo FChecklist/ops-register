@@ -187,3 +187,7 @@ corporate-home PR13,docs-only release notes fix: merge after CI check passes and
 startup.rajatsir.com,"canonical tags and sitemap point to www.rajatsir.com, which redirects (301) to startup.rajatsir.com; decide one address and set SITE.origin to match (SEO)",unassigned,OPEN,none,2026-11-30
 rajatsir-site PR2,"llms.txt 1.1.1 built and pushed; needs audit PASS, then build with the live Turnstile site key and deploy",unassigned,OPEN,none,2026-11-30
 corporate-home PR13,"merged: release notes now match what is live; docs only, nothing to deploy",unassigned,DONE,none,2026-11-30
+startup.rajatsir.com incident,"30 Nov about 23:12 IST: first 1.1.1 deploy (237a3afa) ran from a leftover folder without the server code; call booking and other API routes did not answer for about a minute; fixed by redeploy 57f28318. Never roll back to 237a3afa. Rule: deploy only from a freshly created worktree and check functions, wrangler.toml and commit first",unassigned,DONE,none,2026-11-30
+startup.rajatsir.com,"live version.json 1.1.1 still says status not deployed, release date empty, and notes say next 32 days (code shows 31): fix in a patch release",unassigned,OPEN,none,2026-11-30
+startup.rajatsir.com,the 29 Nov build (c5f57a30) had the Turnstile TEST key; no visible form used it. 1.1.1 is built with the real widget key. Add VITE_TURNSTILE_SITEKEY to a build check,unassigned,OPEN,none,2026-11-30
+register correction,"startup.rajatsir.com 1.1.0 deployment was c5f57a30 (commit 790620a), not f53bac43",unassigned,DONE,none,2026-11-30
