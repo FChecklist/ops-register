@@ -103,3 +103,8 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - Versioning FAIL: corporate-home 2.4.1 CHANGELOG still says not deployed (docs/KNOWLEDGE.md has the 2.4.1 entry); missing VERSION-MAP row added (bf80b1e9).
 - Home robots.txt blocks AI training crawlers only, on purpose; search crawlers are allowed. Not a fault.
 - llms.txt missing: townhall-records.com, startup.rajatsir.com.
+
+## Tick 30 Nov 23:45 IST
+- M1 1.5 GB, M2 1.7 GB (no node or claude job), phone 3.0 GB; proxy 301; three watchdogs current; GitHub from M1 timed out for part of the tick. 5h usage 13%, weekly 49%.
+- Live: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.2, dpdp 0.2.0, startup 1.1.1.
+- Versioning FAIL: startup 1.1.1 and townhall home 0.3.2 version files (status/release date). Sent to the BOSS all-report session as patch releases; VERSION-MAP rows added. No deploy, no new session.
