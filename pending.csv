@@ -156,3 +156,5 @@ voter-list,MT-13 follow-up: page-wide guard so a second click cannot post twice 
 voter-list,MT-13 follow-up: guard fast meeting and list switching; focus the Yes button when a confirmation opens,unassigned,OPEN,none,2026-11-30
 voter-list,"MT-13 not on the screens yet: withdraw or resend notice, postpone, cancel, adjourn, resume, interests, secret ballot, points of order, follow-ups, notice-board record, agenda edit, public page, calendar file, Hindi",unassigned,OPEN,none,2026-11-30
 voter-list,MT-13: try the screens in a real browser on a phone (not yet done),unassigned,OPEN,none,2026-11-30
+tick 30 Nov 16:40 IST,"M1 free 1.5 GB; M2 1.5 GB, 1 claude job; phone 3.1 GB; proxy 301; three watchdogs current, no new outage. usage 5h 25%, week 45%. 8 live versions match register. voter-list 0.22.0 merged: version.json, CHANGELOG, KNOWLEDGE.md present; VERSION-MAP rows 0.21.0 and 0.22.0 added. No deploy, no new session.",BOSS tick,INFO,none,2026-11-30
+marketing-ledger,"local main holds unpushed commit c2a0cd6c (575 files changed, about 76000 lines deleted): never push it; push only from a temporary copy of origin/main",unassigned,OPEN,none,2026-11-30
