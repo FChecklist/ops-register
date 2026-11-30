@@ -75,3 +75,10 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - Live: home 2.2.1, console 0.4.2, townhall-records.com 0.3.0, housie/bingo/luckydraw answer. Merged, not deployed: home 2.4.0, signoff 0.6.1, voter-list 0.18.1 (all audit PASS).
 - VERSION-MAP rows were missing for these and DPDP 0.2.0: added. No deploy, no new job.
 - FAULTS: LinkedIn 109 messages in 3 days, 0 real opens (link likely blocked/unrated); tina@ bounce 17-25% a day.
+
+## Tick 30 Nov 13:45 IST
+- M1 1.2 GB, M2 1.5 GB (1 job, BOSS all-report session: signer web page + fix), phone 3.0 GB; proxy 301; three watchdogs current. 5h usage 28%, weekly 42%. No new session, no deploy.
+- Live: home 2.2.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.0, dpdp 0.2.0.
+- Voter List 0.19.0 version files ok; VERSION-MAP row was missing, added.
+- Home 2.4.0 (switch off) is clean on top of the live commit (only PR 11 + PR 10 merge); left to ship with language phase 1b.
+- lalkitabhorary.com and lucifertech.in do not answer (lucifertech.com is the right Lucifer address and answers).
