@@ -95,3 +95,5 @@ voter-list PR25,b732f67,independent headless session on partner laptop,FAIL,2026
 voter-list PR25,a55287c,independent headless session on partner laptop,PASS,2026-11-30,marketing-ledger boss/AUDIT-voter-list-pr25-2026-11-30-r2.md
 voter-list PR26,10cd038,independent headless session on partner laptop,PASS,2026-11-30,marketing-ledger boss/AUDIT-voter-list-pr26-2026-11-30.md
 townhall-records PR10,a8cf1bc,independent headless session on partner laptop,PASS,2026-11-30,marketing-ledger boss/AUDIT-townhall-records-pr10-2026-11-30.md
+voter-list PR27,93da6d3,independent headless session on partner laptop,FAIL,2026-11-30,marketing-ledger boss/AUDIT-voter-list-pr27-2026-11-30.md
+voter-list PR27,8fa9bac,independent headless session on partner laptop,PASS,2026-11-30,marketing-ledger boss/AUDIT-voter-list-pr27-2026-11-30-r2.md
