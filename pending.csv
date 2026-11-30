@@ -152,7 +152,7 @@ townhall-records,"signin not built: D1 store, HTTP routes, key-set address, real
 tick 30 Nov 15:40 IST,"M1 free 878 MB; M2 1.5 GB, 1 claude job; phone 3.1 GB; proxy 301; three watchdogs current, no outage since 11:01. usage 5h 16%, week 44%. voter-list 0.21.0 and townhall signin 0.1.0 merged with AUDIT PASS, not deployed. No deploy, no new session.",BOSS tick,INFO,none,2026-11-30
 versioning FAIL signin 0.1.0,"townhall-records PR10 changed no version.json; fixed by PR11 merge 2e99649 (AUDIT PASS)",BOSS all-report session,DONE,none,2026-11-30
 lalkitabhorary DNS,"Correction: A record 127.0.0.1 is a known placeholder (products.csv); site simply not built or pointed yet, not a new DNS fault",boss,INFO,none,2026-11-30
-voter-list,MT-13 follow-up: page-wide guard so a second click cannot post twice while a request is running,BOSS all-report,IN PROGRESS,none,2026-12-01
+voter-list,MT-13 follow-up: page-wide guard so a second click cannot post twice while a request is running,BOSS all-report,DONE,none,2026-12-01
 voter-list,MT-13 follow-up: guard fast meeting and list switching; focus the Yes button when a confirmation opens,unassigned,OPEN,none,2026-11-30
 voter-list,"MT-13 not on the screens yet: withdraw or resend notice, postpone, cancel, adjourn, resume, interests, secret ballot, points of order, follow-ups, notice-board record, agenda edit, public page, calendar file, Hindi",unassigned,OPEN,none,2026-11-30
 voter-list,MT-13: try the screens in a real browser on a phone (not yet done),unassigned,OPEN,none,2026-11-30
