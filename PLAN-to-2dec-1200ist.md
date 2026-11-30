@@ -82,3 +82,7 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - Voter List 0.19.0 version files ok; VERSION-MAP row was missing, added.
 - Home 2.4.0 (switch off) is clean on top of the live commit (only PR 11 + PR 10 merge); left to ship with language phase 1b.
 - lalkitabhorary.com and lucifertech.in do not answer (lucifertech.com is the right Lucifer address and answers).
+
+## Tick 30 Nov 17:45 IST
+- townhall-records PR 11 (signin version file) AUDIT PASS, merged. voter-list PR 28 (election screens) failed audit, fix running on M2 (BOSS all-report session). No deploy.
+- Marketing: LinkedIn 100 sent today; tina@ 98 sent, 21 bounced; tia@ 59 sent.
