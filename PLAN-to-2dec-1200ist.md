@@ -108,3 +108,10 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - M1 1.5 GB, M2 1.7 GB (no node or claude job), phone 3.0 GB; proxy 301; three watchdogs current; GitHub from M1 timed out for part of the tick. 5h usage 13%, weekly 49%.
 - Live: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.2, dpdp 0.2.0, startup 1.1.1.
 - Versioning FAIL: startup 1.1.1 and townhall home 0.3.2 version files (status/release date). Sent to the BOSS all-report session as patch releases; VERSION-MAP rows added. No deploy, no new session.
+
+## Tick 1 Dec 00:40 IST
+- M1 1.5 GB, M2 1.5 GB, phone 3.0 GB; proxy 301; watchdogs M1 and phone current (M2 log time is US Central). 5h usage reset (0 to 14%), week 49%.
+- Live reads match register: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.2. llms.txt 200 on townhall-records.com and startup.rajatsir.com.
+- Register: 18 stale pending rows closed (PRs already merged or closed).
+- Started on M2: startup 1.1.3 (canonical, sitemap and robots name www, which 301s to startup). Next tick: fetch C:\dev\rs113-out.bundle, push, PR, different auditor, deploy from a fresh worktree.
+- Marketing sending stays held (bad addresses, tia bounces unread). No deploy.
