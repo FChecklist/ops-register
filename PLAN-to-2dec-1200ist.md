@@ -69,3 +69,9 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 
 ## Audit result 30 Nov 08:05 IST: compliance-tracker PR 2219 (DPDP home) AUDIT: FAIL
 - Live dpdp home carries the unmerged head text, not main: released outside main, without a passed audit. Do NOT deploy dpdp-app from main or from this head until main is merged into the head and re-audited; check whether Identify/Classify/Prove app screens (PR 2207) are on the live site.
+
+## Tick 30 Nov 12:50 IST
+- M1 1.5 GB, M2 1.4 GB (1 job, BOSS all-report session), phone 3.0 GB; proxy 301; M1, M2, phone watchdogs current (M2 clock is US Central, its log is not stale).
+- Live: home 2.2.1, console 0.4.2, townhall-records.com 0.3.0, housie/bingo/luckydraw answer. Merged, not deployed: home 2.4.0, signoff 0.6.1, voter-list 0.18.1 (all audit PASS).
+- VERSION-MAP rows were missing for these and DPDP 0.2.0: added. No deploy, no new job.
+- FAULTS: LinkedIn 109 messages in 3 days, 0 real opens (link likely blocked/unrated); tina@ bounce 17-25% a day.
