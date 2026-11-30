@@ -166,7 +166,7 @@ tick 30 Nov 18:45 IST,"M1 free 1.5 GB; M2 1.6 GB, 1 claude job (voter-list minut
 voter-list,"MT-7 follow-up: approval should require the signing number in force now (a rule raised after FINAL is not rechecked), or the docs must say so",unassigned,OPEN,none,2026-11-30
 voter-list,MT-7 follow-up: a recipient left claimed after a cut-off send is never retried; regulator filing tracker and reminders not built; approving meeting chosen by id,unassigned,OPEN,none,2026-11-30
 voter-list,voter-list: apply migration 0030 before or with any deploy (together with 0021 to 0029),unassigned,OPEN,none,2026-11-30
-attendance,"attendance: before any deploy, pause the 20-second refresh when the tab is hidden and use a count-only poll (a long list could use up the daily database read allowance)",unassigned,OPEN,none,2026-11-30
+attendance,"attendance: before any deploy, pause the 20-second refresh when the tab is hidden and use a count-only poll (a long list could use up the daily database read allowance)",BOSS all-report,IN PROGRESS,none,2026-12-01
 attendance,attendance: apply migration 0003 before the code on any deploy; fix the line-ending-sensitive test; empty window body silently resets both values,unassigned,OPEN,none,2026-11-30
 attendance,"attendance AT-4: try in a real browser and phone; Hindi lines not read by a native reader; window bounds (24h before, 48h after) chosen by the builder",unassigned,OPEN,none,2026-11-30
 townhall-records,"home page 0.3.1: deploy needs a preview check of /health, /privacy, an unknown path and headers; record the rollback id first",unassigned,OPEN,none,2026-11-30
