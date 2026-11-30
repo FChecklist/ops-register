@@ -180,3 +180,6 @@ veridian-aios.com dpdp (correction),"The 2219 row is stale: PR 2222 replaced 221
 home.corporatetambola.com,"home: robots.txt blocks AI crawlers, so llms.txt is not read by them: decide whether to allow them",unassigned,OPEN,none,2026-11-30
 home.corporatetambola.com,home CI: break-it job exceeds its 60 minute limit and is cancelled; raise the limit or split the job,unassigned,OPEN,none,2026-11-30
 home.corporatetambola.com,home: language picker is live but switched off; switching on needs the next phase and an audit,unassigned,OPEN,none,2026-11-30
+townhall-records,home page 0.3.2 is live but its version.json release date is empty; fill it in the next patch release,unassigned,OPEN,none,2026-11-30
+townhall-records,deploy of site/ is not written in the repo: wrangler pages deploy site --project-name townhall-site --branch main (no git integration); add to DEPLOY-NOTES,unassigned,OPEN,none,2026-11-30
+townhall-records,"remaining present-tense product lines (meta description, cards, steps) could get a when-open qualifier; apps/api version files still 0.3.0",unassigned,OPEN,none,2026-11-30
