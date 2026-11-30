@@ -66,3 +66,6 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - M1 1.2 GB, M2 1.4 GB (1 job, BOSS all-report session: meeting postpone/adjourn), phone 3.0 GB ok; proxy 301; M1 net drop 03:01 only since last log, recovered.
 - 8 live version reads: home 2.2.1, console 0.4.2, housie 1.13.0 and the others answer. voter-list 0.16.0 version files ok; VERSION-MAP row added.
 - Started audit 1 of 2 on DPDP home PR compliance-tracker#2219 (no audit before; static). No deploy. 5h usage 33%, weekly 36%.
+
+## Audit result 30 Nov 08:05 IST: compliance-tracker PR 2219 (DPDP home) AUDIT: FAIL
+- Live dpdp home carries the unmerged head text, not main: released outside main, without a passed audit. Do NOT deploy dpdp-app from main or from this head until main is merged into the head and re-audited; check whether Identify/Classify/Prove app screens (PR 2207) are on the live site.
