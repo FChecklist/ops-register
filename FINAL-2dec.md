@@ -2,6 +2,9 @@
 
 **Status of this file: DRAFT, written 1 Dec, last updated about 21:45 IST. It will be updated before 2 Dec 12:00 IST.**
 
+## Overall
+About **38%** of work items in `pending.csv` are marked done (82 of 213, information-only rows left out). This counts list rows, not effort, and some open rows may be out of date. It is not a percent for any product.
+
 ## Faults and blocks first
 | # | What | Needs |
 |---|---|---|
@@ -22,6 +25,32 @@
 | dpdp.veridian-aios.com (India) | 0.2.0 live, nothing left unshipped, CA/CS page exists | Search checklist |
 | startup.rajatsir.com | Eastern-market 1.3.0 live | Booking form takes Indian numbers only; Bangladesh payment; local languages |
 | projects.projexa-ai.com (UAE) | 0.2.0 live with UAE example | robots and sitemap |
+
+## By segment
+| # | Segment | State | Done in this period | Not done |
+|---|---|---|---|---|
+| 1 | Corporate Games | Live | home 2.4.1, console 0.4.2, lucky draw 1.5.3, Bingo 1.6.1 (US pages), Housie 1.15.0 (India, up to 3 tickets) | Lucky Draw sign-in, creating games from home or console, pay-through-console switch off |
+| 2 | Townhall Records | US HOA site live | Site 0.4.0 and voter-list 0.26.1 released 1 Dec; attendance 0.19.0 and sign-in 0.1.2 merged | Public opening, other three apps, signed-in test, phone-browser trial |
+| 3 | DPDP Veridian | Live 0.2.0 | New home message released 30 Nov after two audits | Search-engine checklist |
+| 4 | PROJEXA | Live | 0.2.0 with UAE example, released 1 Dec | robots and sitemap missing (404) |
+| 5 | Lal Kitab and Jyotish | Not live | No release recorded | lalkitabhorary.com |
+| 6 | Rajat Sir | Live | 1.2.0 and 1.3.0 (eastern markets) released 1 Dec | Bangladesh numbers and payment, local languages, booking limits, owner view of bookings |
+| 7 | Lucifer | No change recorded | none | not reviewed |
+| 8 | Veda Advisors | Skipped | none | Details not known |
+| 9 | Partner Circle | No change recorded | none | not reviewed |
+| 10 | Moneypenny Chat | Not evidenced | none | No chat code found in the register |
+| 11 | Moneypenny Credits | Open follow-ups | none recorded | PR7 follow-ups, deploy state unverified |
+| 12 | IT Services | No change recorded | none | not reviewed |
+| 13 | Razorpay and PayPal | Money flow off | none | PayPal |
+| 14 | API Hub | Waiting | none | Name, second product, deploy go |
+| 15 | Infrastructure registry | Kept | Registers updated; stale rows closed 1 Dec | Some live versions and rollback ids unverified |
+| 16 | Daily marketing | Running | Daily ad, e-mail and LinkedIn runs logged; sender releases 0.2.1 to 0.4.0 | SMS blocked; e-mail bounces about 17 to 26 percent |
+| 17 | Inbox | No change recorded | none | not reviewed |
+| 18 | Outreach | Partly running | LinkedIn and e-mail runs | SMS |
+| 19 | Global web and country rules | Built, switched off | Language layer on home merged and live but off | Other sites, texts in other languages |
+| 20 | Governance | Running | Builder and auditor kept separate; verdicts and registers recorded | none noted |
+
+"No change recorded" and "not reviewed" mean the registers show no release in this period; the product itself was not checked.
 
 ## Evidence
 `releases.csv`, `audits.csv`, `pending.csv` in this repo; audit texts in marketing-ledger `boss/`.
