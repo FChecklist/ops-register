@@ -156,3 +156,5 @@ corporate-bingo,1.6.2,first independent agent,PASS,2026-12-02,PR comment
 corporate-bingo,1.6.2,second independent agent,PASS,2026-12-02,PR comment
 housie,1.16.0,first independent agent (re-audit),PASS,2026-12-02,corporate-tambola PR47 comment (earlier head failed both)
 housie,1.16.0,second independent agent (re-audit),PASS,2026-12-02,corporate-tambola PR47 comment (earlier head failed both)
+bingo 1.7.0,1.7.0,independent security re-audit,PASS,2026-12-02,corporate-bingo PR17 comment (head 92ed63e)
+bingo 1.7.0,1.7.0,independent journey re-audit,PASS,2026-12-02,corporate-bingo PR17 comment (head 92ed63e)

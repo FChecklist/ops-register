@@ -9,7 +9,7 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P2 | Lucky Draw free path via console | Live (1.5.4), not Proven; owner test asked |
 | P3 | Console public key on games | Lucky Draw done; Housie, Bingo with P4, P5 |
 | P4 | Housie via console (1.16.0) | Live, checked by GET; not Proven (no browser journey) |
-| P5 | Bingo via console | Not started |
+| P5 | Bingo via console | LIVE 1.7.0 (no invitations); owner sign-in test pending |
 | P6 | Home and game sites lead to console, remove "Coming soon" | Not started (home PR15 must link to console) |
 | P7 | Console payment screen | Not started; owner test and yes before any switch |
 | P8 | PROJEXA private pages noindex (0.2.2) | Live, checked |
@@ -22,3 +22,4 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 
 
 DONE 2 Dec: key-limit fix live (Lucky Draw 1.5.5, Bingo 1.6.2); Housie 1.16.0 live. NEXT: P5 Bingo via console, P6 home links, P10, P11.
+DONE 2 Dec: Bingo 1.7.0 live via console (rollback f917c841). NEXT: P6 home and game sites lead to console, records, final report.
