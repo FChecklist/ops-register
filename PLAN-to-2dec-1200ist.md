@@ -135,3 +135,9 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - 8 live reads match register: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.3.
 - attendance PR 18 (0.19.0): first audit FAIL (window change from another device not picked up), fixed, second audit running; tests green. Version files present; VERSION-MAP row due at merge. No deploy, no new job.
 - Search gaps closed: game sites block listing on purpose. Marketing sending stays held.
+
+## Tick 1 Dec 06:45 IST
+- M1 0.97 GB, M2 1.05 GB (1 job: townhall ledger test fix, owned by BOSS all-report session; bun test running), phone 2.9 GB; proxy 301; watchdogs current, no outage. 5h usage 7%, week 51%.
+- 8 live reads match: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.3.
+- Versioning PASS: attendance 0.19.0 and signin 0.1.1 have version file, changelog and VERSION-MAP row (release date blank, not deployed).
+- No new builder PR waiting for audit; old open PRs (corporate repos, 'Mark 139', 20-25 Nov drafts) are not part of this plan's queue. No deploy, no new job.
