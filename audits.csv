@@ -129,3 +129,4 @@ townhall-records PR17,4969068,independent headless session on partner laptop,PAS
 voter-list PR32,4247ba3,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-voter-list-pr32-2026-12-01.md
 townhall-records PR18,106d72d,independent headless session on partner laptop,FAIL,2026-12-01,marketing-ledger boss/AUDIT-townhall-records-pr18-2026-12-01.md
 townhall-records PR18,ed78b56,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-townhall-records-pr18-2026-12-01.md
+startup.rajatsir.com PR7,16d4ff3ee2b25aa11973edb721dea2cbe28ce86b,independent headless session on partner laptop,PASS,2026-12-01,https://github.com/FChecklist/rajatsir-site/pull/7
