@@ -139,9 +139,9 @@ signoff follow-ups,maxAttempts not validated (NaN gives unlimited guesses; calle
 MT-8 follow-ups,Before deploy: apply migration 0027; nodejs_compat flag needs a Pages build check and scrypt CPU check. No signer page (mailed link opens nothing). Asking signers while a motion is open can leave the meeting unable to close: refuse it. Legal validity: verify with a local lawyer,unassigned,OPEN,none,2026-11-30
 signer page follow-ups,"Apply migration 0028 before deploy; page English only; token stays in tab storage after signing; per-meeting view limit can be used up by one link holder; not tried on a real phone, mail client or Pages",unassigned,OPEN,none,2026-11-30
 tick 30 Nov 14:45 IST,"M1 free 1.0 GB; M2 1.5 GB with 1 claude job (elections EL-7, owned by BOSS all-report session); phone 3.1 GB; proxy 301; three watchdogs current, no outage since 11:01. 8 live versions match register. voter-list 0.20.0 versioning PASS (VERSION-MAP row added). usage 5h 0%, week 42%. No deploy, no new session.",BOSS tick,INFO,lalkitabhorary.com down; voter-list 0.18.1-0.20.0 not deployed (database changes),2026-11-30
-voter-list,voter-list EL-7: say in docs/ELECTIONS.md that a signer link alone shows full totals before declaration,unassigned,OPEN,none,2026-11-30
-voter-list,voter-list EL-7: say in docs that distinct persons means distinct e-mail IDs,unassigned,OPEN,none,2026-11-30
-voter-list,voter-list EL-7: friendly message when a rule is set at the same moment as DECLARE,unassigned,OPEN,none,2026-11-30
+voter-list,voter-list EL-7: say in docs/ELECTIONS.md that a signer link alone shows full totals before declaration,BOSS all-report,DONE,"none: PR32 merged c3e8e77 after PASS, 0.26.1, not deployed",2026-12-01
+voter-list,voter-list EL-7: say in docs that distinct persons means distinct e-mail IDs,BOSS all-report,DONE,"none: PR32 merged c3e8e77 after PASS, 0.26.1, not deployed",2026-12-01
+voter-list,voter-list EL-7: friendly message when a rule is set at the same moment as DECLARE,BOSS all-report,DONE,"none: PR32 merged c3e8e77 after PASS, 0.26.1, not deployed",2026-12-01
 voter-list,"voter-list EL-7 not built: remove rule, fresh link per signer, second channel for code, reminders, public status line, signers from officials, Hindi, Organizer screens",unassigned,OPEN,none,2026-11-30
 voter-list,voter-list: apply migrations 0021 to 0029 before any deploy; try signing cost on real Workers plan,unassigned,OPEN,none,2026-11-30
 townhall-records,signin: refuse a non-number clock in the token check before the package is wired in,BOSS all-report,DONE,none,2026-12-01
@@ -212,3 +212,5 @@ tick 1 Dec 10:00 IST correction,The 09:55 tick wrongly queued a games sitemap bu
 OWNER-ACT SMS 1 Dec,SMS run blocked: Motorola phone not connected (adb shows only the OnePlus). Connect the Motorola by cable to the boss laptop with USB debugging on,BOSS tick,OPEN,owner: connect phone,2026-12-01
 townhall-records,pdf.test.ts does not scan host or officer names in the PDF (no such people in its scenario),unassigned,OPEN,none,2026-12-01
 tick 1 Dec 11:45 IST,"M1 free 1.3 GB, M2 1.3 GB with 1 build (voter-list 0.26.1), phone 2.9 GB; boss internet down 11:02 to 11:05, recovered; signin 0.1.2 version-map row verified; no new merge since 11:30",BOSS tick,INFO,none,2026-12-01
+
+voter-list,"DECLARE shows a bare conflict code if a signing rule is saved at that moment (result is not declared; typing DECLARE again works); signer-link doc could also name roll size, fingerprints and flat numbers",unassigned,OPEN,none,2026-12-01
