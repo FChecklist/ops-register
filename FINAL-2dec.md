@@ -14,12 +14,11 @@ About **38%** of work items in `pending.csv` are marked done (68 of 177, informa
 | 4 | lalkitabhorary.com does not answer | Site not built or pointed |
 | 5 | Payment key in a Townhall file must be changed before that repo is made public | Key change |
 | 6 | PayPal for international payments not shown to work; real money flow stays off | Money decision |
-| 7 | Home CI change (corporate-home PR14) not merged | Fix of one intermittent check in progress |
 
 ## By segment
 | # | Segment | State | Done in this period | Not done |
 |---|---|---|---|---|
-| 1 | Corporate Games | Live | Live versions read 1 Dec: home 2.4.1, console 0.4.2, lucky draw 1.5.3; releases: housie 1.13.0, bingo 1.6.0 | Pay-through-console switch off; remaining game gap list; PR14 |
+| 1 | Corporate Games | Live | Live versions read 1 Dec: home 2.4.1, console 0.4.2, lucky draw 1.5.3; releases: housie 1.13.0, bingo 1.6.0; home CI repaired and merged 1 Dec | Pay-through-console switch off; remaining game gap list |
 | 2 | Townhall Records | Home page live (0.3.3); products not live | voter-list up to 0.26.0, attendance up to 0.19.0, sign-in package 0.1.1, merged after audit | Deploys, subdomains, later waves, phone-browser trial |
 | 3 | DPDP Veridian | Live 0.2.0 | New home message released 30 Nov after two audits | Search-engine checklist |
 | 4 | PROJEXA | Least priority | No release recorded | robots and sitemap missing (404) |
