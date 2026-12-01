@@ -1,9 +1,9 @@
 # Final report, 20 segments (order of 28 Nov to 2 Dec 12:00 IST)
 
-**Status of this file: DRAFT, written 1 Dec, last updated about 12:15 IST. It will be updated before 2 Dec 12:00 IST.**
+**Status of this file: DRAFT, written 1 Dec, last updated about 12:55 IST. It will be updated before 2 Dec 12:00 IST.**
 
 ## Overall
-About **42%** of work items in `pending.csv` are marked done (76 of 179, information-only rows left out). This counts list rows, not effort, and some open rows may be out of date. It is not a percent for any product.
+About **44%** of work items in `pending.csv` are marked done (79 of 180, information-only rows left out). This counts list rows, not effort, and some open rows may be out of date. It is not a percent for any product.
 
 ## Faults and blocks first
 | # | What | Needs |
@@ -19,7 +19,7 @@ About **42%** of work items in `pending.csv` are marked done (76 of 179, informa
 | # | Segment | State | Done in this period | Not done |
 |---|---|---|---|---|
 | 1 | Corporate Games | Live | Live versions read 1 Dec: home 2.4.1, console 0.4.2, lucky draw 1.5.3; releases: housie 1.13.0, bingo 1.6.0; home CI repaired and merged 1 Dec | Pay-through-console switch off; remaining game gap list |
-| 2 | Townhall Records | Home page live (0.3.3); products not live | voter-list up to 0.26.1, attendance up to 0.19.0, sign-in package 0.1.2, merged after audit | Deploys, subdomains, later waves, phone-browser trial |
+| 2 | Townhall Records | Home page live (0.3.3; 0.3.4 merged, not deployed); products not live | voter-list up to 0.26.1, attendance up to 0.19.0, sign-in package 0.1.2, merged after audit | Deploys, subdomains, later waves, phone-browser trial |
 | 3 | DPDP Veridian | Live 0.2.0 | New home message released 30 Nov after two audits | Search-engine checklist |
 | 4 | PROJEXA | Least priority | No release recorded | robots and sitemap missing (404) |
 | 5 | Lal Kitab and Jyotish | Not live | No release recorded | lalkitabhorary.com |
