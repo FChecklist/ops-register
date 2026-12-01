@@ -151,3 +151,9 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - M1 1.4 GB, M2 1.2 GB (1 claude job), phone 2.9 GB; proxy 301; watchdogs current, no outage. 5h usage 17%, week 52%.
 - Live reads match: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.3. Townhall website row corrected from 0.3.1 (rollback id for 0.3.3 not recorded).
 - voter-list PR31 (0.26.0): first audit FAIL, fixed, second audit with the BOSS all-report session; not merged. No new job, no deploy.
+
+## Tick 1 Dec 10:40 IST
+- M1 1.0 GB, M2 0.96 GB (1 claude job: audit of home PR14), phone 2.9 GB; proxy 301; three watchdogs current, no outage. 5h usage 0%, week 53%.
+- Live reads: home.corporatetambola.com 2.4.1 (apex redirects), console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.3.
+- home PR14: AUDIT PASS is for a865c40; head is now 1bd090f (test-only commit), so NOT merged until a verdict names the new head. Owned by BOSS all-report session.
+- Versioning PASS: voter-list 0.26.0 in VERSION-MAP, merged not deployed (migration 0031 first). Townhall 0.3.3 rollback id 7ec81b81 copied into websites.csv. No new session, no deploy.
