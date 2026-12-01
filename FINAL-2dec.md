@@ -1,6 +1,6 @@
 # Final report, 20 segments (order of 28 Nov to 2 Dec 12:00 IST)
 
-**Status of this file: DRAFT, written 1 Dec, last updated about 20:50 IST. It will be updated before 2 Dec 12:00 IST.**
+**Status of this file: DRAFT, written 1 Dec, last updated about 21:45 IST. It will be updated before 2 Dec 12:00 IST.**
 
 ## Faults and blocks first
 | # | What | Needs |
@@ -18,9 +18,9 @@
 | Domain | State | Not done |
 |---|---|---|
 | hoa.townhall-records.com (USA) | New US site 0.4.0 live; voter-list 0.26.1 live, invite-only; old addresses forward | Other three apps not open to the public |
-| home.corporatetambola.com | Bingo US pages 1.6.1 live; Housie India 1.15.0 in fix and re-audit | Lucky Draw sign-in |
+| home.corporatetambola.com | Bingo US pages 1.6.1 live; Housie India 1.15.0 live | Lucky Draw sign-in |
 | dpdp.veridian-aios.com (India) | 0.2.0 live, nothing left unshipped, CA/CS page exists | Search checklist |
-| startup.rajatsir.com | 1.2.0 live; eastern-market 1.3.0 in build | Bangladesh payment, local languages |
+| startup.rajatsir.com | Eastern-market 1.3.0 live | Booking form takes Indian numbers only; Bangladesh payment; local languages |
 | projects.projexa-ai.com (UAE) | 0.2.0 live with UAE example | robots and sitemap |
 
 ## Evidence
