@@ -134,3 +134,4 @@ corporate-tambola PR45,5a01f31,independent headless session on partner laptop,FA
 corporate-tambola PR45,e506a751c7de00666a89200e1ef12072fb8b241b,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-corporate-tambola-pr45-2026-12-01.md
 townhall-site,0.4.0,independent agent,PASS,2026-12-01,townhall-records PR19 comment
 projexa,0.2.0,independent agent,PASS,2026-12-01,projexa PR503 comment
+corporate-home,2.5.0,independent agent,FAIL,2026-12-01,corporate-home PR15 comment

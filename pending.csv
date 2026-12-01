@@ -244,3 +244,6 @@ townhall-records repo is public,payment key_hash in docs/payments/0013 is alread
 projexa PR501,superseded by PR503 (same commit merged); close or let auto-close,BOSS all-report,OPEN,none,2026-12-01
 projexa test timing,"AttendanceSheetClient roster-rate test timed out once at 5s in CI, passed on re-run",BOSS all-report,OPEN,none,2026-12-01
 corporate-games-bar,home 2.5.0 changes gamesbar.js (Lucky Draw link); the shared source in corporate-games-bar needs the same change,BOSS all-report,OPEN,none,2026-12-01
+lucky draw not usable by a new visitor,"Live: no sign-in or create path (site.js CONSOLE_ONLY, console handoff off, demo off). Coming soon stays; PR15 not merged. Fix: switch on console bridge (CONSOLE_PUBKEYS, runbook needs signed-in test) or reopen own-site login (reverses 20 Nov rule)",BOSS all-report,OPEN,owner choice + sign-in codes,2026-12-01
+home/console to games bridge is off,"No game has CONSOLE_PUBKEYS; creating a game via home or console fails for Housie, Bingo, Lucky Draw; Bingo also lacks the console adapter code; home Try-a-free-game goes to console which ignores ?demo",BOSS all-report,OPEN,runbook GO_LIVE steps with owner e-mail codes,2026-12-01
+tambola.corporatetambola.com,Name does not exist in DNS,BOSS all-report,OPEN,none,2026-12-01
