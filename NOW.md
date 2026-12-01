@@ -1,0 +1,20 @@
+# Now (read this first on every 30-minute tick)
+
+Owner, 2 Dec 2026 early hours: "keep working as per the plan and complete everything. update your 30 minute scheduler".
+Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Update this file after every step.
+
+| Point | What | State |
+|---|---|---|
+| P1 | Console accepts game and demo links | Live (console 0.4.3), not Proven |
+| P2 | Lucky Draw free path via console | Live (1.5.4), not Proven; owner test asked |
+| P3 | Console public key on games | Lucky Draw done; Housie, Bingo with P4, P5 |
+| P4 | Housie via console | Building (background agent) |
+| P5 | Bingo via console | Not started |
+| P6 | Home and game sites lead to console, remove "Coming soon" | Not started (home PR15 must link to console) |
+| P7 | Console payment screen | Not started; owner test and yes before any switch |
+| P8 | PROJEXA private pages noindex (PR505) | Audited by two; waiting last optional test, then merge |
+| P9 | DPDP address (0.2.1) | Live, checked; monitors need fixing |
+| P10 | Voter list US wording and US$ | Not started |
+| P11 | Meetings, elections, attendance live + DNS | Not started |
+| P12 | Startup accepts Bangladesh numbers (1.3.1) | Live, checked; no real booking made |
+| P13 | PROJEXA identity, privacy, terms | Waits on owner |
