@@ -169,3 +169,9 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - Live reads match: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.3. lucifertech.com 200; lalkitabhorary.com no answer.
 - PR18 merge verified on GitHub (ac1edc8). No new open PR since 30 Nov in the product repos except compliance-tracker 2219. Versioning: nothing new to check.
 - Job sent to BOSS all-report session: Housie plain claim and tie messages (games gap list priority 1). No deploy.
+
+## Tick 1 Dec 20:45 IST
+- M1 0.93 GB, M2 about 2 GB (1 claude job + bun install, owned by BOSS all-report), phone 2.8 GB; proxy 301; three watchdogs current, no outage. 5h usage 0%, week 61%.
+- Live: home 2.4.1, console 0.4.2, housie 1.14.0, bingo 1.6.1, luckydraw 1.5.3, townhall 0.4.0, voter-list 0.26.1, DPDP veridian-aios.com 0.2.0, startup 1.2.0, projexa 0.2.0. lucifertech.com 200; lalkitabhorary.com no answer.
+- Open: corporate-tambola PR46 1.15.0 (each-file tests pending, no audit verdict yet); corporate-home PR15 2.5.0 held (audit FAIL). Both with BOSS all-report. No new job, no deploy.
+- Versioning FAIL fixed: Bingo 1.6.1 missing from websites.csv and VERSION-MAP; added (rollback 63be8735).
