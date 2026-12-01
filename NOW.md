@@ -19,4 +19,5 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P12 | Startup accepts Bangladesh numbers (1.3.1) | Live, checked; no real booking made |
 | P13 | PROJEXA identity, privacy, terms | Waits on owner |
 
-URGENT (2 Dec): live helper/console key limits in Lucky Draw (and helper key in Bingo): security fix being built; needs two audits then deploy.
+
+DONE 2 Dec: key-limit fix live (Lucky Draw 1.5.5, Bingo 1.6.2). Housie PR47 fixes in CI, then two fresh audits.

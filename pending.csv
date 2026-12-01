@@ -269,3 +269,5 @@ dpdp stale apex wording,"Comments, OPERATIONS.md telemetry curl and drafts still
 startup form and docs,Some Indian landlines with leading 0 accepted as Bangladesh; +880 plus 0 rejected; payment form Indian-only; DEPLOY-RUNBOOK line 8 old rollback id,BOSS all-report,OPEN,none,2026-12-01
 projexa noindex gaps,/api/email/[token] and /api/shared/mom/[token]/pdf send no X-Robots-Tag,BOSS all-report,OPEN,none,2026-12-02
 lucky draw and bingo helper/console key limits,"Live: key limits too wide (found by independent audit, local tests only). Fix in build; two audits, deploy, revoke old keys if needed",BOSS all-report,OPEN,none,2026-12-02
+luckydraw one-game keys,A key tied to one game still works account-wide in Lucky Draw; port Housie scopedKeyMayCall,BOSS all-report,OPEN,none,2026-12-02
+bingo test gate,corporate-bingo has no CI; full suite not run to the end; PAY_VIA_CONSOLE not set so payment-off rule dormant,BOSS all-report,OPEN,none,2026-12-02
