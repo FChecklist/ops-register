@@ -12,7 +12,7 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P5 | Bingo via console | Not started |
 | P6 | Home and game sites lead to console, remove "Coming soon" | Not started (home PR15 must link to console) |
 | P7 | Console payment screen | Not started; owner test and yes before any switch |
-| P8 | PROJEXA private pages noindex (PR505) | Audited by two; waiting last optional test, then merge |
+| P8 | PROJEXA private pages noindex (0.2.2) | Live, checked |
 | P9 | DPDP address (0.2.1) | Live, checked; monitors need fixing |
 | P10 | Voter list US wording and US$ | Not started |
 | P11 | Meetings, elections, attendance live + DNS | Not started |
