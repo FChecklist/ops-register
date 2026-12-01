@@ -9,7 +9,28 @@ The first review covered three of the five repositories (townhall-records, voter
 
 townhall-records `apps/` holds the earlier combined Meetings and Elections product: screens for setup, check-in, voting online and on paper, result, report and verification, built and tested locally by 27 Oct. Its own status file says: not deployed, never run on the real Cloudflare runtime, real phones untested, payments in test mode, paper ticks typed by an officer, Hindi unread by a native reader, not lawyer-reviewed. It uses flat number and passcode, not e-mail ID, and is one combined product, not four independent ones. Its tests were part of the 824 passing on 1 Dec.
 
-The recommendation below to keep the app inside voter-list is withdrawn until the earlier product has been walked through (queued on the partner laptop).
+The recommendation below to keep the app inside voter-list is withdrawn; see the walk-through section that follows.
+
+## Walk-through of the earlier app, 1 Dec evening (townhall-records ac1edc8, test mode, local, made-up people)
+Typecheck clean; 824 tests pass, 0 fail. Independent headless run on the partner laptop; screenshots there.
+
+| Item | Result |
+|---|---|
+| Voter list alone | Worked (typed by hand; PDF upload not tried) |
+| Attendance alone | Worked |
+| Meeting alone | Worked |
+| Election alone | Worked (secret ballot, count, result) |
+| Online / without paper | Worked |
+| With paper | Worked in the election, ticks typed by an officer |
+| No internet | Failed: only a message; nothing can proceed |
+| Proper sign-in | Failed: e-mail code (no mail service connected) or flat number plus officer code |
+| Signatures | Partly: record digitally signed; officer signatures only on printed lines |
+
+Faults seen: stray "null" in the paper ballot area; closed meeting still says "starts in 13 days" if started early; public page 65 entries vs verify 64; meeting time shown in the browser's time zone; zero-vote question shows "Did not pass"; agenda form turns into "Edit point 1"; one-tap link needs a reload on an open sign-in page; the paper-issued list is lost on reload.
+Not tried: PDF upload, two-phone check-in, real payment, real phones and cameras, postpone/cancel, privacy forms, e-mailed report.
+US note: the app's own prices are USD 5 and USD 15, not the new website's suggested prices, and it is still worded with "flat".
+
+**Recommendation now:** keep this app (townhall-records `apps/`) for Meetings and Elections, because it can be finished on screen and the voter-list line's elections cannot. This replaces the earlier recommendation.
 
 ## Result (four-product line): the rule is not met yet
 
@@ -54,7 +75,7 @@ The recommendation below to keep the app inside voter-list is withdrawn until th
 10. Working without internet, if wanted.
 
 ## Owner decisions
-- Which Meetings and Elections application stays. Recommended: the one inside voter-list.
+- Which Meetings and Elections application stays. Recommended (after the walk-through): the earlier app in townhall-records `apps/`.
 - What "offline" means: people in a room with the organizer's device online, or no internet at all.
 - Price of Voter List and Attendance (money decision).
 
