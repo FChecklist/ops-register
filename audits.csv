@@ -135,3 +135,4 @@ corporate-tambola PR45,e506a751c7de00666a89200e1ef12072fb8b241b,independent head
 townhall-site,0.4.0,independent agent,PASS,2026-12-01,townhall-records PR19 comment
 projexa,0.2.0,independent agent,PASS,2026-12-01,projexa PR503 comment
 corporate-home,2.5.0,independent agent,FAIL,2026-12-01,corporate-home PR15 comment
+corporate-bingo,1.6.1,independent agents,FAIL then PASS,2026-12-01,corporate-bingo PR15 comment
