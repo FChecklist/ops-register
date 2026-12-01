@@ -266,3 +266,4 @@ tick 1 Dec 23:45 IST,"M1 989 MB; M2 2.1 GB, no claude job seen; phone 2.8 GB; pr
 dpdp live monitors,dpdp-live-smoke fails 14 of 127 checks and site-health fails since before PR2223: they expect the apex; fix probes,BOSS all-report,OPEN,none,2026-12-01
 compliance-tracker PR2219,"Still open, names apex as main address; content already on main via PR2222; close, do not merge",BOSS all-report,OPEN,none,2026-12-01
 dpdp stale apex wording,"Comments, OPERATIONS.md telemetry curl and drafts still use the apex; /api/ missing from guard notes",BOSS all-report,OPEN,none,2026-12-01
+startup form and docs,Some Indian landlines with leading 0 accepted as Bangladesh; +880 plus 0 rejected; payment form Indian-only; DEPLOY-RUNBOOK line 8 old rollback id,BOSS all-report,OPEN,none,2026-12-01
