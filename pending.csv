@@ -268,3 +268,4 @@ compliance-tracker PR2219,"Still open, names apex as main address; content alrea
 dpdp stale apex wording,"Comments, OPERATIONS.md telemetry curl and drafts still use the apex; /api/ missing from guard notes",BOSS all-report,OPEN,none,2026-12-01
 startup form and docs,Some Indian landlines with leading 0 accepted as Bangladesh; +880 plus 0 rejected; payment form Indian-only; DEPLOY-RUNBOOK line 8 old rollback id,BOSS all-report,OPEN,none,2026-12-01
 projexa noindex gaps,/api/email/[token] and /api/shared/mom/[token]/pdf send no X-Robots-Tag,BOSS all-report,OPEN,none,2026-12-02
+lucky draw and bingo helper/console key limits,"Live: key limits too wide (found by independent audit, local tests only). Fix in build; two audits, deploy, revoke old keys if needed",BOSS all-report,OPEN,none,2026-12-02

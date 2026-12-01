@@ -8,7 +8,7 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P1 | Console accepts game and demo links | Live (console 0.4.3), not Proven |
 | P2 | Lucky Draw free path via console | Live (1.5.4), not Proven; owner test asked |
 | P3 | Console public key on games | Lucky Draw done; Housie, Bingo with P4, P5 |
-| P4 | Housie via console | Building (background agent) |
+| P4 | Housie via console (PR47) | Failed two audits; builder fixing |
 | P5 | Bingo via console | Not started |
 | P6 | Home and game sites lead to console, remove "Coming soon" | Not started (home PR15 must link to console) |
 | P7 | Console payment screen | Not started; owner test and yes before any switch |
@@ -18,3 +18,5 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P11 | Meetings, elections, attendance live + DNS | Not started |
 | P12 | Startup accepts Bangladesh numbers (1.3.1) | Live, checked; no real booking made |
 | P13 | PROJEXA identity, privacy, terms | Waits on owner |
+
+URGENT (2 Dec): live helper/console key limits in Lucky Draw (and helper key in Bingo): security fix being built; needs two audits then deploy.
