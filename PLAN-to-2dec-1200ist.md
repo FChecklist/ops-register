@@ -141,3 +141,8 @@ Builder != auditor; no deploy without AUDIT: PASS and recorded rollback id; vers
 - 8 live reads match: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.3.
 - Versioning PASS: attendance 0.19.0 and signin 0.1.1 have version file, changelog and VERSION-MAP row (release date blank, not deployed).
 - No new builder PR waiting for audit; old open PRs (corporate repos, 'Mark 139', 20-25 Nov drafts) are not part of this plan's queue. No deploy, no new job.
+
+## Tick 1 Dec 07:40 IST
+- M1 1.2 GB, M2 1.24 GB (1 claude job, BOSS all-report session: voter-list minutes signature check), phone 2.9 GB; proxy 301; watchdogs M1 and phone current, no outage (M2 log last line 30 Nov 19:56 US Central). 5h usage 13%, week 52%.
+- 8 live reads match: home 2.4.1, console 0.4.2, housie 1.13.0, bingo 1.6.0, luckydraw 1.5.3, townhall 0.3.3, dpdp 0.2.0, startup 1.1.3. lucifertech.com 200; lalkitabhorary.com no answer.
+- townhall-records PR16 (test only, no release): AUDIT FAIL twice, PASS on head 9ff4de5, then merged. Versioning PASS. No deploy, no new job. Marketing sending stays held.
