@@ -124,3 +124,5 @@ voter-list PR31,f69b9a2,independent headless session on partner laptop,PASS,2026
 rajatsir-site PR6,f7d13c8,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-rajatsir-site-pr6-2026-12-01.md
 corporate-home PR14,fd09154,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-home-pr14-2026-12-01.md
 corporate-home PR14,1bd090f,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-home-pr14-2026-12-01.md
+townhall-records PR17,7bb10f6,independent headless session on partner laptop,FAIL,2026-12-01,marketing-ledger boss/AUDIT-townhall-records-pr17-2026-12-01.md
+townhall-records PR17,4969068,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-townhall-records-pr17-2026-12-01.md
