@@ -263,3 +263,6 @@ console 0.4.3 follow-ups,Home free-game links carry demo=tambola only; not-liste
 lucky draw console proof,"Owner signs in at console, creates a free draw, publishes, joins and draws; until then Live, not Proven",owner,OPEN,owner e-mail code,2026-12-01
 versioning FAIL townhall,"Live version.json is wrong: voter-list 0.26.1 says not deployed yet (releasedAt empty); townhall-site 0.4.0 notes say not deployed. Fix the release stamp with the next release of each, with audit",,FIX-NEEDED,none,2026-12-01
 tick 1 Dec 23:45 IST,"M1 989 MB; M2 2.1 GB, no claude job seen; phone 2.8 GB; proxy 301; no outage in M1 or phone logs (M2 log last line 11:56 its own clock). Usage 5h 33%, week 66%. 8 live versions read and match. VERSION-MAP rows added for console 0.4.3 and lucky draw 1.5.4. BOSS all-report session owns the open work; no new job started",,INFO,none,2026-12-01
+dpdp live monitors,dpdp-live-smoke fails 14 of 127 checks and site-health fails since before PR2223: they expect the apex; fix probes,BOSS all-report,OPEN,none,2026-12-01
+compliance-tracker PR2219,"Still open, names apex as main address; content already on main via PR2222; close, do not merge",BOSS all-report,OPEN,none,2026-12-01
+dpdp stale apex wording,"Comments, OPERATIONS.md telemetry curl and drafts still use the apex; /api/ missing from guard notes",BOSS all-report,OPEN,none,2026-12-01
