@@ -202,3 +202,4 @@ tick 1 Dec 03:45 IST,"M1 free 1.4 GB; M2 1.5 GB (audit rs5a); phone 3.0 GB; prox
 tick 1 Dec 04:45 IST,"M1 1.0 GB, M2 1.7 GB, phone ok; 8 live reads match; voter-list 0.25.0 versioning PASS, audit comment posted just after merge; next step (attendance refresh) sent to BOSS all-report session; no deploy",BOSS tick,INFO,none,2026-12-01
 attendance,attendance: a quiet poll still scans the list once; removing that needs a stored count and a migration; not tried in a real browser,unassigned,OPEN,none,2026-12-01
 attendance,"attendance: two newer files inside one 20-second poll can swap people while the count stays equal, leaving old rows on screen (older behaviour too)",unassigned,OPEN,none,2026-12-01
+townhall-records,"apps/api/test/ledger.test.ts fails since 1 Dec on main: harness clock fixed at 1 Nov 2026 while the webhook event uses the real date; fix the test (found by signin audit)",unassigned,OPEN,none,2026-12-01
