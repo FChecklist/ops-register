@@ -8,7 +8,7 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P1 | Console accepts game and demo links | Live (console 0.4.3), not Proven |
 | P2 | Lucky Draw free path via console | Live (1.5.4), not Proven; owner test asked |
 | P3 | Console public key on games | Lucky Draw done; Housie, Bingo with P4, P5 |
-| P4 | Housie via console (PR47) | Failed two audits; builder fixing |
+| P4 | Housie via console (1.16.0) | Live, checked by GET; not Proven (no browser journey) |
 | P5 | Bingo via console | Not started |
 | P6 | Home and game sites lead to console, remove "Coming soon" | Not started (home PR15 must link to console) |
 | P7 | Console payment screen | Not started; owner test and yes before any switch |
@@ -20,4 +20,5 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P13 | PROJEXA identity, privacy, terms | Waits on owner |
 
 
-DONE 2 Dec: key-limit fix live (Lucky Draw 1.5.5, Bingo 1.6.2). Housie PR47 fixes in CI, then two fresh audits.
+
+DONE 2 Dec: key-limit fix live (Lucky Draw 1.5.5, Bingo 1.6.2); Housie 1.16.0 live. NEXT: P5 Bingo via console, P6 home links, P10, P11.
