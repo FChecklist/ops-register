@@ -4,7 +4,14 @@ Owner's rule (1 Dec): four independent products (Voter List, Attendance, Meeting
 
 Method: code read only, from each repository's default branch. Nothing was run, and live sites were not rechecked.
 
-## Result: the rule is not met yet
+## Correction, 1 Dec evening: five repositories, and an earlier full product
+The first review covered three of the five repositories (townhall-records, voter-list, attendance). `meeting` and `election` exist but hold only a README (initial commit, 28 Nov): the code was never moved into them.
+
+townhall-records `apps/` holds the earlier combined Meetings and Elections product: screens for setup, check-in, voting online and on paper, result, report and verification, built and tested locally by 27 Oct. Its own status file says: not deployed, never run on the real Cloudflare runtime, real phones untested, payments in test mode, paper ticks typed by an officer, Hindi unread by a native reader, not lawyer-reviewed. It uses flat number and passcode, not e-mail ID, and is one combined product, not four independent ones. Its tests were part of the 824 passing on 1 Dec.
+
+The recommendation below to keep the app inside voter-list is withdrawn until the earlier product has been walked through (queued on the partner laptop).
+
+## Result (four-product line): the rule is not met yet
 
 | Start with | Add Voter List | Add Attendance | Add Meetings | Add Elections |
 |---|---|---|---|---|
