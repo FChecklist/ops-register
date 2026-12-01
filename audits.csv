@@ -142,3 +142,5 @@ projexa,0.2.1,independent agent,PASS,2026-12-01,projexa PR504 comment
 housie,1.15.0,independent second auditor (tick agent),PASS,2026-12-01,"corporate-tambola PR46 comment (second audit, after deploy)"
 corporate-console,0.4.3,auditor A (security),PASS,2026-12-01,corporate-console PR17 comments
 corporate-console,0.4.3,auditor B (journey),PASS,2026-12-01,corporate-console PR17 comments
+corporate-luckydraw,1.5.4,auditor A (security and money),PASS,2026-12-01,corporate-luckydraw PR12 and PR13 comments
+corporate-luckydraw,1.5.4,auditor B (journey and deploy),PASS,2026-12-01,corporate-luckydraw PR12 and PR13 comments
