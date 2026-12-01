@@ -211,3 +211,4 @@ tick 1 Dec 09:55 IST,"M1 free 0.9 GB; M2 1.5 GB, 0 claude jobs; phone 3.0 GB; pr
 tick 1 Dec 10:00 IST correction,The 09:55 tick wrongly queued a games sitemap build. Not a fault: the three game sites are private (robots Disallow all). No builder was started. Next M2 job: startup.rajatsir.com failing tests,BOSS tick,INFO,none,2026-12-01
 OWNER-ACT SMS 1 Dec,SMS run blocked: Motorola phone not connected (adb shows only the OnePlus). Connect the Motorola by cable to the boss laptop with USB debugging on,BOSS tick,OPEN,owner: connect phone,2026-12-01
 townhall-records,pdf.test.ts does not scan host or officer names in the PDF (no such people in its scenario),unassigned,OPEN,none,2026-12-01
+tick 1 Dec 11:45 IST,"M1 free 1.3 GB, M2 1.3 GB with 1 build (voter-list 0.26.1), phone 2.9 GB; boss internet down 11:02 to 11:05, recovered; signin 0.1.2 version-map row verified; no new merge since 11:30",BOSS tick,INFO,none,2026-12-01
