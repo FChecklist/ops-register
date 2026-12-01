@@ -136,3 +136,4 @@ townhall-site,0.4.0,independent agent,PASS,2026-12-01,townhall-records PR19 comm
 projexa,0.2.0,independent agent,PASS,2026-12-01,projexa PR503 comment
 corporate-home,2.5.0,independent agent,FAIL,2026-12-01,corporate-home PR15 comment
 corporate-bingo,1.6.1,independent agents,FAIL then PASS,2026-12-01,corporate-bingo PR15 comment
+housie,1.15.0,independent agent,PASS,2026-12-01,corporate-tambola PR46 comment

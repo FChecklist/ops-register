@@ -249,3 +249,7 @@ home/console to games bridge is off,"No game has CONSOLE_PUBKEYS; creating a gam
 tambola.corporatetambola.com,Name does not exist in DNS,BOSS all-report,OPEN,none,2026-12-01
 voter-list live version.json,"Live 0.26.1 /version.json says releasedAtIST not deployed yet and commit ffcda23 (deployed c3e8e77). Fix in next release. PROJEXA 0.2.0 version.json commit = see git history.",BOSS tick,OPEN,none,2026-12-01
 bingo US follow-ups,Game console and AI helper still show rupees and Diwali examples; brochure.pdf not rebuilt; partner page rupees only; footer says version 1.4.0; times in IST; real US-dollar payment never tested,BOSS all-report,OPEN,none,2026-12-01
+housie older games ticket reset,Games made before the prize planner: pressing a ticket number while the count is unread opens the old screen at 1 ticket; saving sends 1 (same as before this release). Pass the chosen number through,BOSS all-report,OPEN,none,2026-12-01
+console shared pack,pack/zc-flow.js was changed in corporate-tambola; copy the same change to corporate-console or re-vendoring undoes it,BOSS all-report,OPEN,none,2026-12-01
+housie small items,"AI manual brand text, KNOWLEDGE-MAP names ticketsKnown which is not in code, first Save after a late read only redraws",BOSS all-report,OPEN,none,2026-12-01
+free test account date,owner-test-free test fails since 1 Dec 00:00 UTC because the account end date passed; owner decision on a new date,BOSS all-report,OPEN,none,2026-12-01
