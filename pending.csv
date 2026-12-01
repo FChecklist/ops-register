@@ -144,7 +144,7 @@ voter-list,voter-list EL-7: say in docs that distinct persons means distinct e-m
 voter-list,voter-list EL-7: friendly message when a rule is set at the same moment as DECLARE,unassigned,OPEN,none,2026-11-30
 voter-list,"voter-list EL-7 not built: remove rule, fresh link per signer, second channel for code, reminders, public status line, signers from officials, Hindi, Organizer screens",unassigned,OPEN,none,2026-11-30
 voter-list,voter-list: apply migrations 0021 to 0029 before any deploy; try signing cost on real Workers plan,unassigned,OPEN,none,2026-11-30
-townhall-records,signin: refuse a non-number clock in the token check before the package is wired in,BOSS all-report,IN PROGRESS,none,2026-12-01
+townhall-records,signin: refuse a non-number clock in the token check before the package is wired in,BOSS all-report,DONE,none,2026-12-01
 townhall-records,signin: send code mail in the background (timing can show known IDs); correct code comment and CHANGELOG,unassigned,OPEN,none,2026-11-30
 townhall-records,signin docs: session survives revoke if issuer clock is ahead; send-error may carry the code into logs,unassigned,OPEN,none,2026-11-30
 townhall-records,signin open decision: hand-off of the sign-in between the five products (options in docs/SIGNIN.md),unassigned,OPEN,none,2026-11-30
@@ -203,3 +203,5 @@ tick 1 Dec 04:45 IST,"M1 1.0 GB, M2 1.7 GB, phone ok; 8 live reads match; voter-
 attendance,attendance: a quiet poll still scans the list once; removing that needs a stored count and a migration; not tried in a real browser,unassigned,OPEN,none,2026-12-01
 attendance,"attendance: two newer files inside one 20-second poll can swap people while the count stays equal, leaving old rows on screen (older behaviour too)",unassigned,OPEN,none,2026-12-01
 townhall-records,"apps/api/test/ledger.test.ts fails since 1 Dec on main: harness clock fixed at 1 Nov 2026 while the webhook event uses the real date; fix the test (found by signin audit)",unassigned,OPEN,none,2026-12-01
+townhall-records,signin: changelog says 53 of 58 snapshot tests fail without the fix; the audit measured 33 (correct the line),unassigned,OPEN,none,2026-12-01
+townhall-records,signin: a store whose hit() returns a non-number disables rate limiting; check it is a finite number before any real store; also bun.lock still says signin 0.1.0,unassigned,OPEN,none,2026-12-01

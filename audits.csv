@@ -114,3 +114,5 @@ rajatsir-site PR5,7fe2077,independent headless session on partner laptop,PASS,20
 voter-list PR30,f8b64ab,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-voter-list-pr30-2026-12-01.md
 attendance PR18,a5f98fb,independent headless session on partner laptop,FAIL,2026-12-01,marketing-ledger boss/AUDIT-attendance-pr18-2026-12-01.md
 attendance PR18,3dfcc86,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-attendance-pr18-2026-12-01.md
+townhall-records PR15,ea9a383,independent headless session on partner laptop,FAIL,2026-12-01,marketing-ledger boss/AUDIT-townhall-records-pr15-2026-12-01.md
+townhall-records PR15,fa6a141,independent headless session on partner laptop,PASS,2026-12-01,marketing-ledger boss/AUDIT-townhall-records-pr15-2026-12-01.md
