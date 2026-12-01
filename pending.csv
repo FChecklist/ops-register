@@ -241,3 +241,6 @@ townhall app prices and wording,"App code still charges old prices (Rs 499/1499,
 townhall apps open to public,"Voter-list app 0.26.1 is invite-only; public opening needs sign-up, payment (US cards unconfirmed), and a signed-in walk on live with owner's code",BOSS all-report,OPEN,none,2026-12-01
 townhall version files,site/version.json notes still say not deployed; apps/api version.json stays 0.3.0,BOSS all-report,OPEN,none,2026-12-01
 townhall-records repo is public,payment key_hash in docs/payments/0013 is already visible in a public repo; rotate the key at the ledger,BOSS all-report,OPEN,none,2026-12-01
+projexa PR501,superseded by PR503 (same commit merged); close or let auto-close,BOSS all-report,OPEN,none,2026-12-01
+projexa test timing,"AttendanceSheetClient roster-rate test timed out once at 5s in CI, passed on re-run",BOSS all-report,OPEN,none,2026-12-01
+corporate-games-bar,home 2.5.0 changes gamesbar.js (Lucky Draw link); the shared source in corporate-games-bar needs the same change,BOSS all-report,OPEN,none,2026-12-01
