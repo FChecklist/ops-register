@@ -1,0 +1,21 @@
+address_or_item,kind,repo,live_version,live_date,version_source,history_notes_location,notes_and_ids
+console.corporatetambola.com,site,corporate-console,0.4.3,2026-12-01,https://console.corporatetambola.com/version.json,repo CHANGELOG.md + marketing-ledger/plans/VERSION-MAP.md,"Console: sign-in code, create/run games; header still says Lucky Draw coming soon (fault open)"
+housie.corporatetambola.com,product Games,corporate-tambola,1.16.0,2026-12-02,/version.json,CHANGELOG.md,"Console path (free up to 10), PR47 e198c0d, rollback e871ec9d"
+bingo.corporatetambola.com,product Games,corporate-bingo,1.7.0,2026-12-02,/version.json,CHANGELOG.md,"Console path, role invitations not offered, PR17 7f47f53, rollback f917c841"
+luckydraw.corporatetambola.com,product Games,corporate-luckydraw,1.5.5,2026-12-02,/version.json,CHANGELOG.md,"Helper key limited, console path, PR14 681d54d, rollback f8272f42"
+home.corporatetambola.com,site Games,corporate-home,2.5.0,2026-12-02,/version.json,CHANGELOG.md,"All games link to console, Lucky Draw Coming soon removed, PR16 41bb29a, rollback ba25a9eb"
+hoa.townhall-records.com (townhall-site),site Townhall,townhall-records,0.4.0,2026-12-01,/version.json (notes wrongly say not deployed),site/CHANGELOG,"US HOA site, 12 pages; rollback bbff5cd6"
+voterlist.townhall-records.com,product Townhall,voter-list,0.26.1,2026-12-01,/version.json (releasedAt empty: fix),CHANGELOG.md,Invite-only; PR33 0.27.0 in fix loop; rollback 56add392
+voter-list.townhall-records.com,product Townhall,voter-list,NOT LIVE (no DNS),,,,Create DNS/CNAME
+attendance.townhall-records.com,product Townhall,attendance,NOT LIVE (no DNS),,,repo 0.19.0 undeployed,
+meetings.townhall-records.com,product Townhall,meeting (empty),NOT LIVE (no DNS),,,,
+elections.townhall-records.com,product Townhall,election (empty),NOT LIVE (no DNS),,,,
+dpdp.veridian-aios.com,product Veridian,compliance-tracker / veridian-dpdp,0.2.1,2026-12-02,/version.json,CHANGELOG in compliance-tracker dpdp app,PR2223 f06af89; deploy 84a4c821; rollback 765b85ee; 0.2.2 fixes queued
+projects.projexa-ai.com,product Projexa,projexa,0.2.2,2026-12-02,/version.json,CHANGELOG.md,PR505 1b22298; rollback dpl_HyMGZ5JnjpQBGATGmTWqewm1EkNG; 0.2.3 fixes queued
+startup.rajatsir.com,product RajatSir,rajatsir-site,1.3.1,2026-12-02,/version.json,docs/CHANGELOG.md,"PR9 a5c2ca7; rollback 199eed0b; price mismatch Rs 1972 vs 19,999 open"
+moneypenny (credits),platform,moneypenny,UNCHECKED here: see STATE-PLATFORM,,,repo CHANGELOG,live health not ok; payment connection off
+moneypenny-chat,platform,moneypenny-chat,UNCHECKED here: see STATE-PLATFORM,,,repo CHANGELOG,not embedded on live pages
+api-hub (veridian-api-hub.pages.dev),platform,api-hub,UNCHECKED here: see STATE-PLATFORM,,,repo,9 products Testing
+partner-circle,platform,partner-circle,NOT DEPLOYED,,,,
+tic-tac-toe / snakes / luck-by-chance,hidden games,"corporate-tic-tac-toe, corporate-snakes-and-ladders, corporate-luck-by-chance",hidden (SITE_HIDDEN),,,CHANGELOG each,release decision open
+PAGES,every webpage of each site,,see state/STATE-ALL-PAGES-2026-12-02.md and pages.csv,,,,Per-page version = the site version above; the inventory lists every page with status

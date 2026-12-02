@@ -61,3 +61,6 @@ M1 is control only: close browsers, Teams, Outlook, chat apps and finished sessi
 
 ## 9. No-forgetting rules (added 2 Dec 2026)
 Read NO-FORGETTING-RULES.md at every start and after every context reset. Never claim 'not built/unknown' before searching memory, ops-register, marketing-ledger, the product repo and the live site.
+
+## 10. GATES (2 Dec 2026)
+First action of every session: read GATES.md and answer GATE 0 YES/NO. Records: GATE R after every change. Versions: VERSIONS.csv. Branch master only.

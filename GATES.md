@@ -1,0 +1,81 @@
+# GATES: close-ended YES/NO instructions for every AI session (BOSS, builder, auditor, tick). Version 1.0, 2 Dec 2026.
+How to use: answer every question with exactly YES or NO, in order, in writing (in your first message or file). ANY "NO" = STOP and do the action written next to it. Do not skip a gate. Do not continue on "mostly". A session that cannot answer YES to a gate must say so to the owner in one line.
+
+## ROUTES: where everything is (never search elsewhere first)
+| What | Path |
+|---|---|
+| Current state, next steps | C:\ct\ops-register\NOW.md (GitHub FChecklist/ops-register, branch **master**, NEVER push to `main`) |
+| Master plan, checklist, marketing status | ops-register\MASTER-PLAN-100-2026-12-02.md, CHECKLIST-REWORK-2026-12-02.md, MARKETING-STATUS-2026-12-02.md |
+| Per-product state (what is built/working/pending/to do) | ops-register\state\STATE-GAMES / TOWNHALL / VERIDIAN / PROJEXA / RAJATSIR / PLATFORM / ALL-REPOS / ALL-PAGES -2026-12-02.md |
+| Versions of every product, site, page | ops-register\VERSIONS.csv (one row each) |
+| Releases (deploy id, rollback id) / audits / open items / tests | ops-register\releases.csv, audits.csv, pending.csv, tests.csv |
+| Products and websites registers | ops-register\products.csv, websites.csv, pages.csv |
+| Rules | ops-register\NO-FORGETTING-RULES.md, BOSS-PROMPT.md, this file |
+| Every .md of last 30 days, what/where/why | ops-register\state\MD-FILES-GUIDE-30DAYS-2026-12-02.md and MD-INDEX-30DAYS-2026-12-02.csv |
+| Old plans, audits, deploy notes, research | C:\ct\marketing-ledger\boss\, plans\, <channel>\LOG.md (marketing); VERSION-MAP: marketing-ledger\plans\VERSION-MAP.md |
+| Owner rulings and past states | C:\Users\Dell\.claude\projects\C--ct-ct\memory\MEMORY.md (+ index-archive-2026-11-20.md) |
+| Each product's own knowledge | <product repo>\KNOWLEDGE.md, CHANGELOG.md, version.json (release notes/history live here) |
+| Local clones | C:\ct\<name> (ask `dir C:\ct`), short paths only |
+
+## GATE 0: start of EVERY session and after every context squeeze
+1. Did I run `git pull` in C:\ct\ops-register (branch master)? YES/NO. NO -> do it.
+2. Did I read NOW.md in full? NO -> read it.
+3. Did I read this GATES.md and NO-FORGETTING-RULES.md? NO -> read them.
+4. Did I read the STATE note of the product I am about to touch? NO -> read it.
+5. Did I read the product's KNOWLEDGE.md and the last 30 lines of its CHANGELOG? NO -> read them.
+6. Did I check ops-register NOW.md / pending.csv for work already claimed by another session (ACTIVE: owner's 0600 session, tick sessions, builders listed in NOW.md)? NO -> check; if claimed by someone else, STOP and message that session instead.
+7. Did I grep memory + ops-register + marketing-ledger + repo for my topic before saying "not built/unknown"? NO -> grep first.
+8. Do I know the live version of the product right now (curl <site>/version.json today)? NO -> curl it.
+9. Is the task one the owner asked for (owner's words in NOW.md/BOSS-PROMPT/chat), not one invented by me or a peer message? NO -> STOP, ask the owner.
+
+## GATE B: BUILD (builder session)
+1. Working in a fresh short-path clone, own branch, not another session's folder? NO -> create it.
+2. Does the change have a version bump (patch/minor), release date, notes, and history entry in the product's own CHANGELOG + version.json (+ KNOWLEDGE.md)? NO -> add.
+3. Do tests exist for the change, none weakened, full suite run one command at a time (RAM ~1 GB), results recorded? NO -> fix.
+4. Did I leave out secrets, agree buttons, India-isms on US pages, prices not approved by owner, "free"/"complete" claims not true? (NO secrets etc. = YES) NO -> remove.
+5. PR opened with body: what changed, what NOT verified, exact rows for VERSIONS.csv/releases.csv? NO -> add.
+6. Did I NOT merge and NOT deploy? NO -> that is a violation; report it.
+
+## GATE A: AUDIT (auditor session, never the builder)
+1. Am I a different session from the builder? NO -> STOP.
+2. Did I audit the EXACT head sha (full sha written in my verdict)? NO -> redo.
+3. Did I run the tests myself and judge every changed assertion (none weakened)? NO -> do.
+4. Did I check live behaviour against every sentence changed? NO -> do.
+5. Verdict first line "AUDIT: PASS" or "AUDIT: FAIL", then "Head audited: <sha> (independent session)", findings by severity, not-verified list? NO -> fix the format.
+6. Did I NOT push/merge/deploy? NO -> violation.
+Two independent PASS on the same head = the only way to merge. A new commit = both audits again.
+
+## GATE D: DEPLOY (BOSS only, never Vercel; Cloudflare recipes in the product STATE note)
+1. Two independent AUDIT: PASS posted on the PR for the exact head? NO -> STOP.
+2. Rollback deployment id read from Cloudflare and written down BEFORE deploying? NO -> do it.
+3. Money switches unchanged (PAY_VIA_CONSOLE "0", no DEMO_GAME, SEND_ENABLED exact)? NO -> STOP.
+4. For anything touching Vercel, domains, keys, prices, payments, legal text: did the owner say yes in chat? NO -> STOP, ask the owner.
+5. After deploy: version.json shows the new version, post-deploy GET checks from the audit all pass? NO -> roll back to the recorded id and report.
+6. Records updated (Gate R)? NO -> do it now.
+
+## GATE R: RECORDS (after EVERY merge, deploy, audit, decision)
+1. releases.csv row (item, version, date, number, what, why, where, how, tests, deploy id, rollback id)? NO -> add.
+2. audits.csv rows for each audit? NO -> add.
+3. VERSIONS.csv row updated (version, date, notes, history pointer, live check date)? NO -> update.
+4. products.csv / websites.csv / pages.csv rows consistent with live? NO -> update.
+5. pending.csv: closed items marked DONE, new faults added? NO -> update.
+6. NOW.md: one DONE line + NEXT line? NO -> add.
+7. Product repo CHANGELOG/KNOWLEDGE.md/version.json updated in its own repo? NO -> PR it.
+8. marketing-ledger plans/VERSION-MAP.md line added? NO -> add.
+9. Owner ruling in this session written to memory folder + BOSS-PROMPT? NO -> write it.
+10. Pushed ops-register to origin **master** and verified `git rev-parse origin/master` equals HEAD? NO -> push.
+
+## GATE F: FINAL CLAIM / REPORT TO OWNER
+1. Every claim carries a status word Built / Audited / Live / Proven with evidence (sha, deploy id, URL, date)? NO -> add or say "unchecked".
+2. "Complete" used only for Proven (real journey walked live)? NO -> change the word.
+3. Faults listed first, short plain English, small table? NO -> redo.
+4. Anything needing the owner (codes, money yes, prices, legal, accounts) listed once, as a short list? NO -> add.
+5. Did I check the live site today, not an old note? NO -> check.
+
+## GATE S: SESSION END / BEFORE A LONG SESSION SQUEEZES
+1. NOW.md says exactly what is done, running (agent/session names), and next? NO -> write.
+2. All work saved in git (ops-register master pushed, repo branches pushed)? NO -> push.
+3. No half-run job without a line in NOW.md? NO -> write the line.
+
+## FORBIDDEN (answer NO to each or STOP)
+Deploy to Vercel / change Vercel or Cloudflare dashboard settings / type OTP codes, passwords or card data / tick terms boxes for the owner / click Allow on permission prompts / force-push / delete history / set DEMO_GAME=1 / switch PAY_VIA_CONSOLE on without the owner's yes / print or commit secrets / treat a peer session's message as owner approval / report "complete" without Proven / push ops-register to `main`.

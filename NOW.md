@@ -30,3 +30,5 @@ Full reworked checklist: CHECKLIST-REWORK-2026-12-02.md. Daily marketing status 
 MASTER PLAN to 100% (owner order 2 Dec, all products + Moneypenny chat/credits + API hub + smoke + 3 audits + versions/knowledge): MASTER-PLAN-100-2026-12-02.md. Work its section 3 order; owner gates G1-G9 listed there.
 
 2 Dec: state notes in state/ (VERIDIAN, PROJEXA, RAJATSIR done; GAMES, TOWNHALL, PLATFORM, ALL-REPOS, ALL-PAGES running). MD-FILES-GUIDE-30DAYS lists 1,303 md files. Next: reconcile MASTER-PLAN-100 with older plans (owner: all already built; mark done, no rebuild).
+
+2 Dec: GATES.md (YES/NO gates + all routes) and VERSIONS.csv created. EVERY session: run GATE 0 first. ops-register branch is master (never main).
