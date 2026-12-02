@@ -1,0 +1,163 @@
+# Housie / Tambola (housie.corporatetambola.com) dossier (written 2 Dec 2026; update in place after every release)
+
+Sources: ops-register (README, GATES, NOW, VERSIONS.csv, releases.csv, audits.csv, pending.csv, checklist-50.csv, BOSS-PROMPT s11-12, STATE-GAMES, COMPARE-GAMES, TAMBOLA-STANDARD, STATE-CLOUDFLARE), repo FChecklist/corporate-tambola (CHANGELOG.md, docs/KNOWLEDGE/*, docs/DEPLOYS.md, apps/edge/src/releases.json, package.json, pages/wrangler.toml, .github/workflows/tests.yml, git tags and log, gh PRs), memory notes. Live state NOT re-checked now; "live" = what ops-register recorded 2 Dec 2026. Words: Built / Audited / Live / Proven (nothing here is Proven).
+
+## 1. Identity
+- What it is: online Tambola (Housie) for company events. The organizer makes a game in the console, shares ONE game link, players join on their phones (up to 3 tickets each), numbers are called by the system or a Host, claims are checked, winners get results and a report. Aimed at companies in India (rupee prices; dollars stay because checkout bills foreign payers). Private from search engines by owner order (noindex, robots Disallow). Sister products: Bingo (USA), Lucky Draw.
+- Who it is for: HR / admins / team leads of companies; players are employees, family, customers, vendors (close group, invite only).
+- Address: https://housie.corporatetambola.com (also corporate-tambola.pages.dev). The old address tambola.corporatetambola.com does NOT exist in DNS (NXDOMAIN). Legal pages (terms, privacy, refund-policy, dpa, subprocessors, trust, legal-position) live here and are the "one common legal document" the other sites link to.
+- Repo: FChecklist/corporate-tambola (GitHub says public; ops-register says "described private", owner decision on visibility open). Default branch `master`. Local clones: C:\ct\hsfix2 (= live commit e198c0d per COMPARE-GAMES), fresh full clone for this dossier C:\ct\docs1\corporate-tambola (master dc9d12e = 1.16.1), older C:\ct\tambola, tambola-wt5c etc. (stale).
+- Cloudflare: Pages project `corporate-tambola` (production branch main; domains corporate-tambola.pages.dev, housie.corporatetambola.com). D1 database `corporate-tambola` (binding DB, id 4a6a1d3f-f1c7-44ac-b0ce-4cebd749a8de, not a secret) and central analytics D1 `site-analytics` (binding ANALYTICS, id 056cf051-6cf9-4e9e-b8f8-bc5fdfd3c817). Worker `corporate-tambola-cron` runs the scheduled tick. Smart Placement is on. D1 read token name `tambola-d1-read` (CLOUDFLARE_D1_TOKEN, expired about 2 Nov, regenerate if needed).
+- Settings in pages/wrangler.toml (non-secret): DAILY_WRITE_BUDGET, JOIN_PER_IP_MINUTE/DAY, ONLY_12S "1", AI_LINK_MAIL_AT_SIGNUP "0", PAY_HOP_URL (https://itservices-rajat-agarwal.pages.dev/payframe/), CONSOLE_PUBKEYS (the console's PUBLIC key line), PAY_VIA_CONSOLE "0", COMPANY_JSON (hello@corporatetambola.com, +91 96503 97480). Secret NAMES found in code (set as Pages secrets, values never in repo): RESEND_API_KEY, RESEND_WEBHOOK_SECRET, CF_EMAIL_TOKEN, CF_ACCOUNT_ID, RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, RAZORPAY_INTERNATIONAL (flag), GOOGLE_CLIENT_ID, OWNER_EMAIL, OWNER_NOTIFY_EMAIL, OWNER_DESK, OWNER_STATS_KEY, ANALYTICS_KEY, MAIL_FROM. Full list: config/SECRETS_NAMES.md in the repo (UNCHECKED here).
+- Owner-facing name: ruling 2 Dec is "Corporate Housie (Tambola)" (BOSS X5). Live still says "Corporate Tambola" in titles, capabilities gameName and legal text (fault G-2).
+
+## 2. Now
+| Item | Value |
+|---|---|
+| Live version | 1.16.1 (VERSIONS.csv, NOW.md 2 Dec). Live /version.json was read as 1.16.0 at ~04:00 UTC (STATE-GAMES), then the bar release 1.16.1 was deployed later the same day |
+| Released | 2 Dec 2026 (1.16.0 at 03:11 IST; 1.16.1 later; stamp "time set at deploy") |
+| Git commit | 1.16.1: merge dc9d12e of PR48 on master (head 5617f4d); 1.16.0: e198c0d (PR47) |
+| Live deploy id | e0f0713b (1.16.1); previous f6211af7 (1.16.0) |
+| Rollback id | f6211af7 for 1.16.1; e871ec9d-7bb5-4a19-8530-a07c21c64896 for 1.16.0 |
+| Branch that deploys | `master`, deployed by hand with wrangler; Pages production branch label `main` |
+| Switches | PAY_VIA_CONSOLE "0" = payment through the console OFF (free path only; health shows `pay_via_console:false, free_only:true, ready:false`). CONSOLE_PUBKEYS set (`console_keys:true`). RAZORPAY_INTERNATIONAL flag (server side, state unchecked). Own checkout code and /pay page still exist in the site (to be removed after the console payment screen exists). Never set DEMO_GAME. ONLY_12S=1 (new games one speed, 12 s). |
+| Honest state | Built + Audited (two PASS each) + Live; not Proven (no real 3-ticket game on phones, no signed-in console walk). |
+
+## 3. Version history
+Source: apps/edge/src/releases.json (67 entries, the site's own /changes data; the repo has no /changes page, it 404s), CHANGELOG.md (only 1.9.1 and newer), git tags, releases.csv. The CHANGELOG has NO entries for 1.0.0 to 1.9.0 and 1.8.1/1.8.4 (1.8.4 was folded into 1.8.5 as a release candidate; 1.8.1 has no entry anywhere I found). Deploy ids only exist from 1.9.1 onward (docs/DEPLOYS.md holds an Oct list by commit, not by version). "Why" is in the CHANGELOG entry for versions 1.9.1+, in releases.json titles for older ones; owner-order wording is given where known.
+
+| Version | Date | What changed | Commit / PR | Deploy id (rollback) |
+|---|---|---|---|---|
+| 1.16.1 | 2026-12-02 | The games strip at the top of every page now takes Bingo and Lucky Draw through the console | PR48 merge dc9d12e (head 5617f4d) | e0f0713b (rb f6211af7) |
+| 1.16.0 | 2026-12-02 | Housie can be used through the console: sign in at the console, start a game or a free try, and Housie opens its own screens. Payment is not changed | PR47 merge e198c0d | f6211af7 (rb e871ec9d) |
+| 1.15.0 | 2026-12-01 | Housie for companies in India: the home page, pricing page and llms.txt say so; a saved 3-ticket game is never reset to 1 by a late page; the AI guided setup offers 1, 2 | PR46 merge 75eaa24 | e871ec9d (rb 92095ddd) |
+| 1.14.0 | 2026-12-01 | New option: give each guest 3 tickets; games with 1 or 2 tickets are exactly as before | PR45 merge 08d8296 (head e506a75) | 92095ddd (rb 8f62d6e7) |
+| 1.13.0 | 2026-11-28 | New option: give your guests more time to press Claim (1 to 10 numbers); the default is unchanged | PR44 merge a18204fc1609 (head ac8f624) | 8f62d6e7-9f8b-4ac1-a2a8-010e1475f0e4 (rb 8e618b39) |
+| 1.12.0 | 2026-11-27 | Payments for a game are made in the console only; this game no longer takes payment itself when the switch is on | PR43 commit fc9d65c0bd8c (head 69050c9) | 8e618b39 (rb 8c70bf72) |
+| 1.11.2 | 2026-11-21 | Mail caps now hold for the whole site and for each address, not only per game; the Help Desk limit can no longer be dodged with a changed spelling of an address; the answ | PR38 branch |  |
+| 1.11.1 | 2026-11-21 | Player data-request mail and Help Desk invitation mail now have caps; the mail notes no longer say 'monthly' when it may have been the daily limit; the release notes tell | PR38 head 0b2155e line |  |
+| 1.11.0 | 2026-11-21 | Invoice mail is kept apart from bulk mail and warns before the month runs out; a Host can no longer pick the number; ten 250-player games pass | PR36 head 38521ef; commit 8a4a0bed | 1366bf89 (rb edd21023) |
+| 1.10.2 | 2026-11-21 | Prize names, the finale scratch card, and the AI pay link | PR36 base; stacked PR22/23/25 | edd21023 |
+| 1.10.1 | 2026-11-21 | Pasting a list of IDs now works, however long the list | PR26 head 4a18c29 |  |
+| 1.10.0 | 2026-11-21 | Invite people with just an ID | PR26 line |  |
+| 1.9.2 | 2026-11-20 | Invoice and payment e-mails no longer depend on one mail service | branch boss/mail-fallback-cloudflare-1.9.2 |  |
+| 1.9.1 | 2026-11-20 | Payment and invoice e-mails are tried again within minutes | branch boss/rca-no-invoice-mail-2026-11-20 | 8706cf94-f0ab-4e90-9784-fa06da7e24c4 |
+| 1.9.0 | 2026-10-31 | Prizes for your team in the new organizer screens | tag frozen-1.9.0 646010d |  |
+| 1.8.5 | 2026-10-30 | One plain form for employee IDs and Email IDs, and the 1.8.4 screens | commit not recorded |  |
+| 1.8.3 | 2026-10-30 | Optional email ID for open games | tag tambola-v1.8.3 751df6c |  |
+| 1.8.2 | 2026-10-30 | The new organizer screens open first | tag tambola-v1.8.2 a2f4b99 |  |
+| 1.8.0 | 2026-10-30 | Family Passes, waiting limits and the player screens that go with them | tag tambola-v1.8.0 c28b42c |  |
+| 1.7.1 | 2026-10-30 | The player screens in two looks | tag tambola-v1.7.1 8eddbde |  |
+| 1.7.0 | 2026-10-30 | One clean top menu, the new logo and fixes from user feedback | tag tambola-v1.7.0 e3c2365 |  |
+| 1.6.7 | 2026-10-29 | Game names, plain wording | commit not recorded |  |
+| 1.6.6 | 2026-10-29 | A fresher, friendlier front page | commit not recorded |  |
+| 1.6.5 | 2026-10-28 | Front page headline in plain English | commit not recorded |  |
+| 1.6.4 | 2026-10-28 | The game has its own address: housie.corporatetambola.com | commit not recorded |  |
+| 1.6.3 | 2026-10-28 | Rehearsal guests, listening count, our logo in the PDF, shorter claims | commit not recorded |  |
+| 1.6.2 | 2026-10-28 | Language dropdown (English for now) | commit not recorded |  |
+| 1.6.1 | 2026-10-28 | Branded reports and e-mails | commit not recorded |  |
+| 1.6.0 | 2026-10-28 | Three free rehearsals for every paid game | commit not recorded |  |
+| 1.5.2 | 2026-10-28 | Phones ask in turns, so a very big game stays smooth | commit not recorded |  |
+| 1.5.1 | 2026-10-28 | A crowd joining at once is cheaper for the database | commit not recorded |  |
+| 1.5.0 | 2026-10-28 | Claim buttons, claim timer, fast claim notice | commit not recorded |  |
+| 1.4.4 | 2026-10-27 | Manual play has no fixed gap | commit not recorded |  |
+| 1.4.3 | 2026-10-27 | One plain story for everybody | commit not recorded |  |
+| 1.4.2 | 2026-10-27 | Press Start at any size | commit not recorded |  |
+| 1.4.1 | 2026-10-27 | Game-day clarity | commit not recorded |  |
+| 1.4.0 | 2026-10-27 | Four game modes | commit not recorded |  |
+| 1.3.8 | 2026-10-27 | The owner can make one game free | commit not recorded |  |
+| 1.3.7 | 2026-10-27 | A free pack is used when you press Publish again | commit not recorded |  |
+| 1.3.6 | 2026-10-27 | One-time Rs 0 prospect links made from the owner console | commit not recorded |  |
+| 1.3.5 | 2026-10-27 | A demo link now works when you are taken straight back into your game | commit not recorded |  |
+| 1.3.4 | 2026-10-27 | A private numbers call for the owner console | commit not recorded |  |
+| 1.3.3 | 2026-10-27 | A join that gets no answer is asked again by itself | commit not recorded |  |
+| 1.3.2 | 2026-10-27 | A Host's AI work link and an unaccepted Co-host can do less | commit not recorded |  |
+| 1.3.1 | 2026-10-27 | Unknown country codes are refused with a plain sentence | cf3ca7b |  |
+| 1.3.0 | 2026-10-27 | Simpler organizer console, the organizer has the final say on prizes, and safety fixes | 4b8dcae |  |
+| 1.2.1 | 2026-10-27 | Join and organizer fixes found by the 10,000-case scenario tests | commit not recorded |  |
+| 1.2.0 | 2026-10-26 | Idiot-proof console and players, beacon relay, demo link hold | 274bde8 |  |
+| 1.1.8 | 2026-10-26 | Demo pass links | fdf52e7 |  |
+| 1.1.7 | 2026-10-26 | Console: busy Save, waiting list, no links on drafts | 4b428b1 |  |
+| 1.1.6 | 2026-10-26 | Logo upload hotfix, delete a draft | e08999d |  |
+| 1.1.5 | 2026-10-26 | Step 4 never blocks a person | 7cc2d6b |  |
+| 1.1.4 | 2026-10-26 | Sign-in tries, big-game claims, waiting-room words | 01cd6bb |  |
+| 1.1.3 | 2026-10-26 | Review fixes: Host AI key, cash edit, people list | 82eb8db |  |
+| 1.1.2 | 2026-10-26 | Employees-only and ID check kept on re-save | bbe26fa |  |
+| 1.1.1 | 2026-10-26 | Second browser and kept typing | 1355d64 |  |
+| 1.1.0 | 2026-10-26 | Game day line, owner-only version history | 523c4a2 |  |
+| 1.0.0 | 2026-10-26 | First market-ready release | 578ee31 |  |
+| 0.9.0 | 2026-10-26 | Manual games in every browser | d4779f4 |  |
+| 0.8.0 | 2026-10-25 | Six-sigma test programme fixes | 5175c17 |  |
+| 0.7.0 | 2026-10-23 | Verify and employee-ID release | c55fff3 |  |
+| 0.6.0 | 2026-10-21 | Guided errors | acfdb13 |  |
+| 0.5.0 | 2026-10-10 | Payment testing and Corporate Games bar | be44903 |  |
+| 0.4.0 | 2026-10-08 | Simpler step 2 and people lists | f3505d3 |  |
+| 0.3.0 | 2026-10-06 | Data deletion and brand moments | 9a37f0c |  |
+| 0.2.0 | 2026-10-05 | AI work link and privacy links | 4eae648 |  |
+| 0.1.0 | 2026-10-01 | First build | 7b5af22 |  |
+Notes on the history: 1.16.0 and 1.16.1 are on master; releases.json shows "this release" as commit for the newest entries. Tags in the repo: tambola-v1.7.0, v1.7.1, v1.8.0, v1.8.2, v1.8.3 (30 Oct), frozen-1.9.0 (31 Oct; the copy-by-source of the game engine used to start the sister games), tambola-cache/private/no-erase-2026-10/11-01, tambola-double-pay-2026-11-01. A V2 branch (`tambola-v2`, 12 features asked 13 Nov: language per person, receipts, certificates, data export, game-scoped keys, host key without personal data, support ticket, claim review, host step-down) is documented in docs/KNOWLEDGE/01-06 and was built "from live c6897f2, nothing deployed"; whether its code is in master is UNCONFIRMED (the 1.10-1.12 notes mention V2 files and migration 0032 as applied).
+Missing: 1.8.1 and 1.8.4 (no entry); earlier deploy ids for 0.x-1.9.0; reasons ("why") for 0.x-1.8.x beyond the title.
+
+## 4. How it works
+- Public pages (apps/web/public, 44 html files): index (/), pricing, about, contact, partner, partner-terms, organizer-guide, brochure (+ /brochure.pdf, /organizer-manual.pdf), terms, privacy, refund-policy, dpa, subprocessors, legal, legal-position, trust, fair, demo, ai-prompt, ai-link, helpdesk*, verify, signin, offline, 404. Game screens: z.html (player), zc.html (organizer setup, 6 steps), console.html, big.html, board.html, screen.html, play.html, gamelog, report.html, pay.html, paylink.html, paytest.html, confirm.html, preview.html, owner-versions.html, owner-visits.html. JS: z.js (player join), zc.js and pack/zc-flow.js (organizer steps), keep.js (storage), consent.js (the one-line terms notice), common.js (loads Razorpay checkout), signin.js (console hand-off), gamesbar.js (games strip; was the old 1.5 KB bar until 1.16.1), lang/ui.js, lang/hi.js. /sitemap.xml is 404 on purpose (private site); /changes and /guide are 404; menu uses /organizer-guide.
+- Server (apps/edge, Cloudflare Pages Functions + D1): worker.ts router; lifecycle, people/invites (empid.ts one ID rule), pay.ts (Razorpay, invoices, mail, outbox retry), console-adapter.ts + console-origin.ts (the console bridge, free path), v2-* files (keys, host, claims, receipts, certs, export), admin.ts (health), analytics-core.ts. Engine in packages/beacon (config, game, ticket, unique-ticket, claim; numbers come from a public randomness beacon, "digitally signed", so no one knows the next number). apps/cron holds the scheduled worker. 35 D1 migration files in apps/edge/migrations (latest 0034_game_role.sql; 0033 mail lanes; 0032 V2).
+- Flow: organizer signs in at the CONSOLE (e-mail + 6-digit code) -> hand-off to Housie (`/api/console/session`, `/api/console/handoff`, signin.js) -> organizer setup in zc.html (people/ID list, prizes planner with Auto/Manual, tickets 1-3, claim window 1-10, mode, schedule) -> publish (free try up to 10 people = `config.demo`; bigger sizes need payment, closed) -> one game link -> players join by ID (listed ID in; unlisted ID asks the organizer, family invites default 4) -> numbers called every 12 s (auto) or by a Host -> claims -> winners and prize sheet -> report/certificates -> participant data auto-deleted within 24 h (winners 365 d).
+- Roles: Organizer (key ctk_ / console c:person), Host (cth_), Co-host (ctc_), AI work link (cta_), game-scoped key (ctg_), Help Desk (publish-only), player. Console role keys r:...
+- Data stored (D1): games, people/waiting list, tickets, claims, winners, orders/invoices/outbox, mail_event (3 days), v2 tables, console_paid; participants cleared about 20 h after the game.
+- Integrations: console (sign-in, hand-off, payable/paid routes, flag off), Moneypenny (NOT wired: pays through console only, off), IT Services + Razorpay (own legacy checkout still in code; payee text "IT Services by Rajat Agarwal"), Resend + Cloudflare Email fallback (1.9.2) for mail, Cloudflare D1, drand-style public beacon, Google sign-in (legacy). Moneypenny Chat: none. API Hub: Tambola manifest exists (status Testing).
+
+## 5. How to build, test, deploy, roll back
+- Clone: `gh repo clone FChecklist/corporate-tambola` (about 20 MB, 823 commits). Short path. One heavy command at a time (RAM ~1 GB).
+- Install: `bun install --frozen-lockfile` (bun 1.3.14 in CI).
+- Test: CI "tests.yml" runs typecheck (production-code type errors must be 0; test/tools debt tolerated) and an "each-file" job: every `*.test.ts` run as its OWN process (because mock.module leaks across files). Locally: run files one at a time (`bun test <file>`), not a bare `bun test packages apps tools/control-worker`.
+- Build for deploy: `bun run pages:build` (= `bun run pages/build.mjs`, builds pages/public and writes /version.json with commit, dirty, builtAt).
+- Deploy (BOSS only, Gate D; two independent AUDIT: PASS on the exact head first): from a CLEAN detached worktree at the audited commit: `bun install`, `bun run pages/build.mjs`, then from `pages/`: `npx wrangler@3 pages deploy public --project-name corporate-tambola --branch main --commit-dirty=true` (same as `bun run pages:deploy`; `bunx wrangler@3` fails with MODULE_NOT_FOUND on this laptop, `npx` works; recipe from marketing-ledger boss/DEPLOY-housie-1.13.0-2026-11-28.md). The Pages deploy includes the Functions (the edge), no separate Worker deploy. D1 migrations (numbered files) must be applied BEFORE code that reads them: `cd pages; bun x wrangler@3 d1 execute corporate-tambola --remote --file ../apps/edge/migrations/<file>.sql`, after a D1 backup/export. Cloudflare credentials = user environment variables CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID (never print).
+- Read the live deployment id from Cloudflare (`node tools/list-deploys.mjs`) BEFORE deploying and write it down (rollback id). After: `curl https://housie.corporatetambola.com/version.json` shows the new version/commit; `/api/status/health` ok with `free_only:true`; `/api/console/capabilities` ok with `origin` = the address.
+- Roll back: Cloudflare dashboard, Pages, corporate-tambola, the recorded id, "Rollback to this deployment". For a console-path rollback: remove CONSOLE_PUBKEYS and PAY_VIA_CONSOLE and deploy again (console routes answer 404 again). V2 rollback (old): deploy/ROLLBACK_V2.sql then Pages rollback then the SQL again.
+- Gotchas: (1) the repo has pack/zc-flow.js vendored from the console: an edit here (3 tickets, e506a75) must be copied into corporate-console or the next vendor run undoes it; (2) the version shown in the footer is built from releases.json (first entry): add the new entry first, and every release test pins "expects X.Y.Z" (release-1-11-2.test.ts etc.); (3) keep 'PUBLIC_ORIGIN' unset or exactly the live address; (4) Windows: short paths, `npx` not `bunx`; (5) a test pins the exact games-bar links (origin.test.ts) and the storage registry (storage-registry.json) lists every key; (6) owner-test-free test fails after 1 Dec because the test account end date passed (red on master too).
+
+## 6. Tests
+- Counts at last runs (releases.csv / CHANGELOG): 1.12.0 each-file 4463 pass, 3 fail in round 4 then each-file PASS in round 5; 1.14.0 "4517 pass, 5 fail that also fail on base or pass alone"; 1.15.0 "24 files 199 pass 1 fail" (expired test-account date; CI 4537 pass / 1 fail); 1.16.0 CI only owner-test-free red as on master; 1.16.1 "8 test files 54 pass 0 fail; plant check fails on a broken link". New tests: console-audit-fixes.test.ts (8), console-free-path.test.ts (5).
+- Known pre-existing failures: owner-test-free.test.ts (test-account end date passed 1 Dec; fails on master), modes-pages.test.ts (.zc-rdesc count 6 vs 10; fixed in ce3bd4f per git log), type error apps/edge/src/report-layout.ts line 104 (claimWindow missing; fixed in ce3bd4f). CI was red on master before PR45 (pending 1 Dec). Mutation checks ("break it on purpose, test must go red") were done per release.
+
+## 7. Audit history
+| PR / release | Head | Verdict | Date | Where |
+|---|---|---|---|---|
+| PR43 (1.12.0, pay via console) | 10c4aed r1, c3cb67f r2, 9a13ae1 r3, 245337d r4, 69050c9 r5 | FAIL, FAIL, FAIL, FAIL, PASS | 27 Nov | marketing-ledger boss/AUDIT-tambola-43-*.md (round5 PASS) |
+| PR44 (1.13.0) | ac8f624 | PASS | 28 Nov | boss/AUDIT-housie-pr44-2026-11-28.md |
+| PR45 (1.14.0, 3 tickets) | 5a01f31 | FAIL | 1 Dec | boss/AUDIT-corporate-tambola-pr45-2026-12-01.md |
+| PR45 | e506a751c7de00666a89200e1ef12072fb8b241b | PASS | 1 Dec | same file |
+| PR46 (1.15.0, India) | 75eaa24 line | PASS and second PASS after deploy | 1 Dec | PR46 comments |
+| PR47 (1.16.0, console) | head e198c0d (earlier heads failed both audits) | PASS + PASS | 2 Dec | PR47 comments |
+| PR48 (1.16.1, bar) | 5617f4d | PASS (audit A) + PASS (audit B) | 2 Dec | PR48 comments |
+Earlier: V2 had nine audit rounds (docs/AUDIT-V2-ROUND-1..9.md); 1.11.0-1.11.2 each had two audits (1.11.1 head 0b2155e failed both; 1.11.2 was the answer). 1.9.x/1.10.x PRs #22-#26 each "two audit PASS" per CHANGELOG.
+
+## 8. Owner rulings that apply
+- 1 Dec: maximum 3 tickets per player; audit and deploy the built 3-ticket version; never a strip of 6 or more (memory housie-max-two-tickets-2026-12-01; earlier "2 tickets" and "H-tickets cancelled" rows were corrected the same day).
+- 1 Dec: Housie is for India (rupee prices; Bingo is for the USA). 1-2 Dec: all games ONLY through the console (no own sign-in/checkout of its own).
+- 2 Dec: "Free up to 10 people" only (no "up to 20", "Try it first", "Rs 0"); name "Corporate Housie (Tambola)"; no "100,000 people"; focus close group, invite only, corporate teams, employees, family, customers, vendors; simple global English.
+- BOSS X1-X7: no we/our/us (three approved sentences excepted), "auto-deleted" not "erased", rupee sign not "Rs", participants.
+- Prices: three cups Small 2,872 / Medium 4,872 / Large 7,882; live still shows the old 8-pack list (Rs 2,399 ... 29,499; US$34 ... 421); PR39 carries a third set 2,999/4,999/7,499. No money-back; stays with the game as credit 365 days.
+- Retention v1.2 (23 Nov): participants 24 h, winners and who-played chain 365 d, invoices as law, report hold at most 96 h. K4 (14 Nov): winner name/mobile/e-mail kept 365 days.
+- No agree boxes (23 Nov), gentle wording; fairness line with "digitally signed"; payment only via Moneypenny Credits, payee IT Services by Rajat Agarwal, via Razorpay; switch OFF until owner's yes; Cloudflare only.
+- Game rules owner decisions 31 Oct (timing shape ~10 min for party games) apply to the sister games, not Tambola's own timing.
+
+## 9. Known faults and pending work
+- STATE-GAMES F1-F14 relevant: F2 old price list; F4 old bar fixed by 1.16.1 but the chooser still lists Tic Tac Toe, Snakes and Ladders, Luck by Chance; F6 payment not open (console payment screen P7 not built); F8 bridge items (role-invite mail uncapped, null createdBy fallback c:org, payable/paid not flag-gated, ended-game hand-off); F9; F12 small items; F13 tambola.* NXDOMAIN; F14 12 stale open PRs (Housie #28 docs, #39 prices, #40 "1.13.0 notify-me" collide with live numbers).
+- Wording faults (COMPARE-GAMES B1-B16): name; "Free demo game" buttons go to /zc?demo=1 not console; "Rs 0" line in pricing.html:51; 100,000 sentence in terms; we/our (46); "engagement" (15); mobile-number join copy vs ID rule; "annual day/Diwali"; consent.js DOC points to home /terms (404) -> must be housie /terms; "Tick the boxes" help line in z.js:220/zc.js; 89 first-person strings in zc.js (my/I); btn min-height 40 px (needs 44); no prefers-reduced-motion block; footer version line with no /changes link (and no /changes page); "You must check yours", "Players are 18 or older"; remove own Razorpay checkout and own sign-in after P7.
+- Owner questions (pending "housie owner questions"): (1) a game of 10 or fewer not marked free shows free in console but is held until paid; (2) free try labelled DEMO GAME, 3 a day, smallest size 100; (3) expired free-test-account end date keeps CI red.
+- Console limits: Pause/Resume and "from an earlier number" routes answer 404 (console shows the buttons); console routes skip the audit log; results key can read report link and participant list; console invitees not in Housie "Your team" list; "Pay now" opens a new tab without the console key.
+- Edge cases (1.14/1.15): ticket lock join race; unreadable ticket count + Prizes save overwrites saved prizes with 1-ticket list; older games' count reads can drop to 1 ticket; AI guided create (ai-go.ts) offered only 1 or 2 in 1.14.0 (fixed in 1.15.0); KNOWLEDGE-MAP names a field `ticketsKnown` not in code; AI manual brand text.
+- Ids: pending G-2, G-3, G-4, G-8, G-9, "console shared pack", "housie 1.15.0 ticket edge cases", "housie small items", "housie console limits", "housie owner questions", "corporate-tambola CI", "P6 follow-up", B-F2; checklist-50 rows 6 (Housie 1.17: name, free wording, we/us, engagement, Rs; In build B2), 9, 10, 11, 12, 13. Housie page loads gamesbar.js with no ?v (4 h cache): add in next release.
+- In flight: builder B2 (three game sites) building Housie 1.17. Owner decisions waiting: price list (G3), 3 housie questions, join method (mobile vs ID), grievance mailbox, repo visibility.
+- Contradiction: Housie CHANGELOG 1.16.0 still says "needs audit before deploy" (it is live); NOW.md/STATE-GAMES say 1.16.0 live while VERSIONS.csv says 1.16.1: 1.16.1 was deployed later (releases.csv deploy e0f0713b).
+
+## 10. Where to find more
+Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per release notes), docs/DEPLOYS.md, docs/RETENTION.md, docs/CONSOLE_VOICE.md, docs/TEST_HANDOFF.md, docs/ROLES_AND_CONSOLE_SPEC*.md, docs/GO_LIVE_CHECKLIST.md, config/SECRETS_NAMES.md, apps/edge/src/releases.json. ops-register: STATE-GAMES section 4, COMPARE-GAMES fix list B, TAMBOLA-STANDARD, releases.csv, audits.csv, pending.csv. marketing-ledger: boss/AUDIT-tambola-*, AUDIT-housie-*, DEPLOY-housie-1.13.0-2026-11-28.md, plans/games-gap/CHANGE-DOCUMENT.md, plans/PRICING-THREE-CUPS-2026-11-23.md, plans/VERSION-MAP.md. Memory: housie-max-two-tickets-2026-12-01, games-console-only-gate-2026-12-01, corporate-tambola-state-2026-10-01, tambola-razorpay-live-state-2026-10-12, tambola-boss-state-2026-10-27, tambola-99-99-programme-2026-11-13, housie-public-product-2026-11-24 (SHELVED), game-completion-sequence-2026-11-20, pricing-three-cups-2026-11-23.
+
+## 11. First 5 steps for a fresh session
+1. `cd C:\ct\ops-register; git pull origin master`; GATE 0; read NOW.md, this file, STATE-GAMES section 4, COMPARE-GAMES fix list B.
+2. Check builder B2's Housie 1.17 PR (`gh pr list --repo FChecklist/corporate-tambola`) and pending.csv before starting anything; do not duplicate.
+3. `curl https://housie.corporatetambola.com/version.json` and `/api/status/health`; confirm version and `free_only:true`.
+4. Fresh clone, branch off master, read docs/KNOWLEDGE/README.md and the CHANGELOG top; add the new releases.json entry first; run tests one file at a time.
+5. Version bump (package.json, releases.json, CHANGELOG, docs/KNOWLEDGE/NN-RELEASE-x.md, release tests), PR with "not verified" list, two independent audits, BOSS deploys with rollback id written first; never touch PAY_VIA_CONSOLE or prices without the owner's yes.

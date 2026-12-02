@@ -1,0 +1,88 @@
+# Moneypenny, the credits wallet (worker "moneypenny", moneypenny.corporatetambola.com) dossier (written 2 Dec 2026; update in place after every release)
+
+Plain English. Status words: Built, Audited, Live, Proven. "unchecked" means I did not look at it live today. The chat side is in moneypenny-chat.md.
+
+## 1. Identity
+
+- Name: Moneypenny. The one common Credits wallet and ledger for all products and websites (owner, 26 Nov: one chat engine and one wallet for everything, by API). 100 credits = US$1.
+- Registry code: MNP.
+- Repo: FChecklist/moneypenny (branch master, 46 commits, no tags). Local clones: C:\ct\moneypenny and C:\ct\docs3\moneypenny.
+- Hosting: Cloudflare Worker named "moneypenny" with a SQLite Durable Object called MoneypennyDO. Custom domain: moneypenny.corporatetambola.com. Vercel is locked; not used.
+- Secret NAME: MNP_MASTER_SECRET (value never written; set in the Worker settings; where else it is kept: unchecked). Plain variable: MNP_STATUS_OPTIONAL=1.
+- Cloudflare token for deploys: location: C:\ct\ct\.env.local variable CLOUDFLARE_API_TOKEN.
+
+## 2. Now (2 Dec 2026)
+
+- Live code: version 0.1.0 (Built, Audited, Live). Live /health says ok:false because the payment rail is not set and there is no FX (exchange) rate. So Moneypenny runs but cannot sell credits yet.
+- Current live deploy 5d8ac727-536d-4174-9fa3-52fe6dd96b06 (this one added MNP_MASTER_SECRET). Previous deploy, the rollback: 8f26e747-dfa9-4251-928f-5fa17f1701e5.
+- 0.2.0 (27 Nov): Built and Audited (PR7 merged, merge 3f09172, code cd3218b), NOT deployed. I did not confirm which version number the live worker reports (unchecked).
+- Money switch is OFF by owner decision. Nothing real is paid through Moneypenny yet. Proven live journey: no.
+- Open pull requests (from the state notes; I could not re-list them by API because the network call timed out): #3 payee, #6 Mark 139, #2 draft, #1 draft. Unmerged branches: claude/game-pay-chain-085185 (ea2469c), cloud/payee-*, local/payee-f10-f13, feat/price-block-fx, p1/mark-139.
+
+## 3. Version history
+
+| Version | Date | What | Commit | Deploy |
+|---|---|---|---|---|
+| 0.1.0 | 19 Nov live (first build 17 Nov, ec68fd0; audit rounds 1 to 19; wallet module 19 and 20 Nov) | Hash-chained credits ledger, signed API, five key types, wallet | 65b86c8 | 5d8ac727 live now (rollback 8f26e747) |
+| 0.2.0 | 27 Nov | Real exchange-rate sources (Exchange Rate API with fawaz fallback), rate max age 24 hours (was 72), INR orders refused while the rate is a stub, quote answers carry source and attribution; migration 0005 | cd3218b, PR7 merge 3f09172 | not deployed |
+
+Rows in version-history-part3.csv. No git tags exist.
+
+## 4. How it works
+
+- A Cloudflare Worker with a SQLite Durable Object (MoneypennyDO) keeps a hash-chained ledger: each entry includes the previous entry's hash, so any change shows as a broken chain.
+- 100 credits equal one US dollar. Rupee prices are converted with a rate that carries a 5 percent margin and is locked for 120 minutes for the buyer.
+- The API is signed with HMAC. Headers: x-mnp-key, x-mnp-timestamp, x-mnp-nonce, x-mnp-signature; money-moving calls also need an Idempotency-Key. Five key types exist. Contract: contract/v1/openapi.json and API.md in the repo.
+- Three money layers (owner, 27 Nov): all pay through Moneypenny credits; the payee and the gateway behind it are swappable. Payments go only through IT Services (the payee) and Razorpay (the gateway).
+- Game pay chain: a game console asks Moneypenny to spend credits. Branch claude/game-pay-chain-085185 holds that work and is unmerged. Audit gamepay-A passed; gamepay-B: the console side failed and the Moneypenny side passed.
+- A common chat (see moneypenny-chat.md) is meant to sit on every site and use this wallet.
+
+## 5. How to build, test, deploy, roll back
+
+- Tests: node --test "test/*.test.js" (the builder reported 304 passing at 0.2.0, 259 at the first build; current count unchecked).
+- Deploy: wrangler deploy from the repo (needs the Cloudflare token location above and the MNP_MASTER_SECRET secret set in the Worker). Preview first; write down the current deployment id first.
+- Rollback: Cloudflare dashboard, Workers, moneypenny, Deployments, roll back to the previous id (8f26e747 today). Data: Durable Object storage has no time travel I could confirm (unchecked); take an export before any schema change.
+- Never deploy with the money switch on without the owner's go (gate G2).
+
+## 6. Tests
+
+- Unit tests as above. STATE.md in the repo records audit rounds: 1 to 15 FAIL, 16 and 17 PASS on ccd4f24, then 18 and 19 on the "Worker loading fix".
+- Live checks: /health answers but with ok:false (see section 2). No end-to-end paid journey has been run on live.
+
+## 7. Audit history
+
+- Rounds 1 to 19 of the first build (above). PR7 (0.2.0): two PASS comments on 27 Nov (a1 and a2).
+- gamepay-A PASS; gamepay-B split (console FAIL, Moneypenny PASS).
+- Full rows in audits.csv.
+
+## 8. Owner rulings that apply
+
+- One wallet and one chat for all products and sites (26 Nov).
+- Money three layers, permanent (27 Nov): everything is paid in Moneypenny credits; payee and gateway can be changed without touching products.
+- Payments only through IT Services and Razorpay: one payee, one gateway, in all texts.
+- Central payment ledger rules (1 Nov): one ledger for all games and consoles; secrets pattern; site codes; D1 token. IT Services site codes: TAM BNG TTT SNL LBC LDR DPD COA ITS.
+- Gentle wording, no tick-boxes anywhere (23 Nov).
+- Registry code MNP (12 Nov).
+
+## 9. Known faults and pending work
+
+- Faults M1 to M7 are listed in STATE-PLATFORM-2026-12-02.md; I did not restate them here.
+- /health ok:false: no rail and no FX rate.
+- 0.2.0 not deployed; payee work (PR #3), Mark 139 (PR #6) and the two draft PRs are open.
+- Pending lines 20 and 291 in pending.csv.
+- Docs: KNOWLEDGE.md (FX), OWNER-DECISIONS.md, RULES.md, API.md, STATE.md, contract/.
+
+## 10. Where to find more
+
+- Repo: README.md, API.md, RULES.md, OWNER-DECISIONS.md, KNOWLEDGE.md, STATE.md, CHANGELOG.md, contract/v1/openapi.json.
+- ops-register: state/STATE-PLATFORM-2026-12-02.md, releases.csv, audits.csv, pending.csv.
+- Memory notes: moneypenny-common-chat-and-wallet-2026-11-26, money-three-layers-permanent-2026-11-27, central-payment-ledger-rules-2026-11-01, payments-only-itservices-razorpay-2026-10-29.
+- Other dossier files: moneypenny-chat.md, platform-cloudflare-domains.md.
+
+## 11. First 5 steps for a fresh session
+
+1. Read GATES.md and NOW.md, then STATE-PLATFORM (faults M1 to M7).
+2. Open https://moneypenny.corporatetambola.com/health and note what it says.
+3. Decide with the owner what to do about the rail and the FX rate before any deploy of 0.2.0.
+4. Work only on a branch; run the tests one command at a time (the machine has little memory).
+5. After any release, update this file and add rows in releases.csv and VERSIONS.csv.
