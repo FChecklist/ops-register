@@ -5,7 +5,7 @@ bingo.corporatetambola.com,product Games,corporate-bingo,1.7.1,2026-12-02,/versi
 luckydraw.corporatetambola.com,product Games,corporate-luckydraw,1.5.6,2026-12-02,/version.json,CHANGELOG.md,"Helper key limited, console path, PR14 681d54d, rollback f8272f42 | Bar v5 to console; deploy aba9eb1f, rollback 9e527f20 (PR15 9ac226b)"
 home.corporatetambola.com,site Games,corporate-home,2.5.0,2026-12-02,/version.json,CHANGELOG.md,"All games link to console, Lucky Draw Coming soon removed, PR16 41bb29a, rollback ba25a9eb"
 hoa.townhall-records.com (townhall-site),site Townhall,townhall-records,0.4.0,2026-12-01,/version.json (notes wrongly say not deployed),site/CHANGELOG,"US HOA site, 12 pages; rollback bbff5cd6"
-voterlist.townhall-records.com,product Townhall,voter-list,0.26.1,2026-12-01,/version.json (releasedAt empty: fix),CHANGELOG.md,Invite-only; PR33 0.27.0 in fix loop; rollback 56add392
+voterlist.townhall-records.com,product Townhall,voter-list,0.27.0,2026-12-02,/version.json (releasedAt empty: fix),CHANGELOG.md,"Invite-only; PR33 0.27.0 in fix loop; rollback 56add392 | 0.27.0 US wording/dates + migration 0032 live; deploy 6206b7f9, rollback 6321127e, D1 bookmark 00000008-...-19b58c87; live D1 has 0 lists; version.json releasedAt still null"
 voter-list.townhall-records.com,product Townhall,voter-list,NOT LIVE (no DNS),,,,Create DNS/CNAME
 attendance.townhall-records.com,product Townhall,attendance,NOT LIVE (no DNS),,,repo 0.19.0 undeployed,
 meetings.townhall-records.com,product Townhall,meeting (empty),NOT LIVE (no DNS),,,,
