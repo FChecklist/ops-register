@@ -172,3 +172,5 @@ voter-list 0.27.0 PR33 audit B round 2,0.27.0,independent US-visitor audit (head
 voter-list 0.27.0 PR33 audit A round 2,0.27.0,independent data/migration audit (head 9d21d64),PASS,2026-12-02,voter-list PR33 comment; must repeat on round-3 head
 voter-list 0.27.0 PR33 audit B round 3,0.27.0,independent US-visitor audit (head a075132),PASS,2026-12-02,voter-list PR33 comment; L1 numeric-offset lists still show UTC/ISO
 voter-list 0.27.0 PR33 audit A round 3,0.27.0,independent data/migration audit (head a075132),PASS,2026-12-02,voter-list PR33 comment (two audits PASS on a075132)
+AUDIT-RS-2dec-r2,rajatsir-site PR10 head 82939dc8b51b7cc522c36fa1470885e1874937e4,A: PASS (low/medium findings); B: FAIL (version.json note false address claim; Terms link under button claim untrue; privacy seats + Resend),independent sessions,2026-12-02
+AUDIT-IT-2dec,itservices-site PR5 head e888d0de2b7d43a1c6a0c7c77bde713554f79ebc,A: PASS (low: build.py LF->CRLF; note: address on 10 IT Services pages = owner decision on X8 vs Razorpay),independent session,2026-12-02
