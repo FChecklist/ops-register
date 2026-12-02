@@ -7,6 +7,7 @@ Games and company site
 - housie.md: Housie / Tambola (housie.corporatetambola.com).
 - bingo.md: Bingo (bingo.corporatetambola.com).
 - luckydraw.md: Lucky Draw (luckydraw.corporatetambola.com).
+- games-bar-and-hidden-games.md: games bar versions v1-v6, plus Tic Tac Toe, Snakes and Ladders, Luck by Chance (hidden games).
 - console.md: Console (console.corporatetambola.com), the one sign-in and control place for the games.
 
 Townhall
