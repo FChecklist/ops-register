@@ -1,0 +1,24 @@
+# ops-register: START HERE (one page). Branch: master.
+
+THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept current. Everything else is SNAPSHOT (dated, read-only, never edit) or ARCHIVE. No new .md may be created unless it gets a row in this table in the same commit. One topic = one file.
+
+| File | Class | Purpose (read when) |
+|---|---|---|
+| README.md | CANONICAL | this index |
+| GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
+| NOW.md | CANONICAL | live state, what is running, next |
+| BOSS-PROMPT.md | CANONICAL | role, owner rulings |
+| VERSIONS.csv | CANONICAL | version of every product/site/page |
+| releases.csv, audits.csv, pending.csv, tests.csv, products.csv, websites.csv, pages.csv | CANONICAL (data) | the registers (append rows, no new files) |
+| MASTER-PLAN-100-2026-12-02.md | CANONICAL | the plan to 100% (reconcile with state/COMPARE-* fix lists) |
+| NO-FORGETTING-RULES.md | CANONICAL | why and how not to forget |
+| state/TAMBOLA-STANDARD-2026-12-02.md | CANONICAL | 99 YES/NO rules for words, flow, console, UI/UX, terms, English, chat, credits |
+| state/STATE-*-2026-12-02.md (GAMES, TOWNHALL, VERIDIAN, PROJEXA, RAJATSIR, PLATFORM, CLOUDFLARE, ALL-REPOS, ALL-PAGES) | SNAPSHOT 2 Dec | what was built/working/pending per product at that date; refresh by NEW dated file only when the state changes materially |
+| state/COMPARE-*-2026-12-02.md | SNAPSHOT | product vs standard + fix lists for builders |
+| state/MD-FILES-GUIDE-30DAYS-*, MD-INDEX-30DAYS-*.csv | SNAPSHOT | what the 1,303 older .md files are |
+| CHECKLIST-REWORK-2026-12-02.md, MARKETING-STATUS-2026-12-02.md | SNAPSHOT | earlier status tables, superseded by NOW.md + STATE |
+| PLAN-points-2026-12-01.md, PLAN-end-to-end-2026-12-01.md, PLAN-to-2dec-1200ist.md, TOWNHALL-FLOW-REVIEW-2026-12-01.md, MASTER-REGISTER-README.md | ARCHIVE (kept, do not follow) | older plans, folded into MASTER-PLAN-100 |
+| FINAL-2dec.md | CANONICAL until 2 Dec 12:00 IST, then SNAPSHOT | final report |
+
+Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
+Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
