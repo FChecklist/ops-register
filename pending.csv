@@ -305,3 +305,13 @@ vercel still answering,"veridian-compliance-ai, veridian-ai-os, projexa-smoky ve
 knowledge files,"Only 6 of 57 repos have KNOWLEDGE.md in root; 10 no description, 9 no README: add per version rule",BOSS,OPEN,builder,2026-12-02
 tambola standard gaps,"Game still named ""Corporate Tambola"" in title/capabilities/page titles (rule: ""Corporate Housie (Tambola)""); free offer wording (""Try a free game with 10 people"", ""Free demo game"", ""Rs 0"", console ""up to 20""); ""100,000 people"" in Housie Terms, console /games, Lucky Draw Terms; console agree box (signin.js 22,61); old 8-pack prices; /mpc/widget.js 404 (chat on no page); Housie front page 7 ""we"" lines; 139 mark on none of 5 sites (TAMBOLA-STANDARD)",BOSS,OPEN,builder / owner,2026-12-02
 owner rule contradictions,"TAMBOLA-STANDARD section 0b lists 7 places where owner rules contradict (we/our, erased vs deleted, invite, Rs vs rupee sign): ask owner once",BOSS,OPEN,builder / owner,2026-12-02
+RS-1,"Rajat Sir: price mismatch 1,972 vs 19,999 on pricing/terms/legal-position/llms.txt",none,open,owner price answer,2026-12-02
+RS-2,"Rajat Sir: no payment path for 1,972 (IT Services pay link first)",none,open,IT Services allow-list + owner yes,2026-12-02
+RS-3,Rajat Sir: no booking confirmation or owner alert e-mail,none,open,,2026-12-02
+RS-4,"Rajat Sir: remove tick-box text (terms 13, privacy, legal-position 7)",none,open,owner G8,2026-12-02
+RS-5,Rajat Sir: booking data retention line + deletion job,none,open,owner picks days,2026-12-02
+RS-6,Rajat Sir: refund promise vs IT Services no-refund page,none,open,owner wording,2026-12-02
+RS-7,"Rajat Sir: home wording Rs->rupee sign, we/us, focussed, WhatsApp text",none,open,,2026-12-02
+RS-8,"Rajat Sir: remove direct Razorpay fallback, allow-list startup.rajatsir.com, no USD price for Bangladesh",none,open,,2026-12-02
+RS-9,Rajat Sir: Moneypenny chat not on site,none,open,owner/BOSS picks chat build,2026-12-02
+RS-10,"Rajat Sir: footer 44px links, version, 139 mark, grievance@ mailbox, address on every page",none,open,,2026-12-02
