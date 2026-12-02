@@ -64,3 +64,5 @@ Read NO-FORGETTING-RULES.md at every start and after every context reset. Never 
 
 ## 10. GATES (2 Dec 2026)
 First action of every session: read GATES.md and answer GATE 0 YES/NO. Records: GATE R after every change. Versions: VERSIONS.csv. Branch master only.
+
+OWNER RULING 2 Dec 2026 (verbatim): "Try it first: up to 20 people, no prizes, no payment - we dont have this; we have Free up to 10 people." Game names: "Corporate Housie (Tambola)". Focus: close group, invite only, corporate teams, employees, family, customers, vendors; no 100,000 claim; simple global English.
