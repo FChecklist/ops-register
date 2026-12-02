@@ -10,11 +10,11 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 | P3 | Console public key on games | Lucky Draw done; Housie, Bingo with P4, P5 |
 | P4 | Housie via console (1.16.0) | Live, checked by GET; not Proven (no browser journey) |
 | P5 | Bingo via console | LIVE 1.7.0 (no invitations); owner sign-in test pending |
-| P6 | Home links to console, Lucky Draw Coming soon removed | Home 2.5.0 LIVE (rollback ba25a9eb); game sites own bars still to align |
+| P6 | Home and game sites lead to console | Home 2.5.0 LIVE; game-site bars: builder running |
 | P7 | Console payment screen | Not started; owner test and yes before any switch |
 | P8 | PROJEXA private pages noindex (0.2.2) | Live, checked |
 | P9 | DPDP address (0.2.1) | Live, checked; monitors need fixing |
-| P10 | Voter list US wording and US$ | Not started |
+| P10 | Voter list US wording and US$ | PR33 built; audit B FAILED; builder fixing |
 | P11 | Meetings, elections, attendance live + DNS | Not started |
 | P12 | Startup accepts Bangladesh numbers (1.3.1) | Live, checked; no real booking made |
 | P13 | PROJEXA identity, privacy, terms | Waits on owner |
@@ -24,3 +24,5 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 DONE 2 Dec: key-limit fix live (Lucky Draw 1.5.5, Bingo 1.6.2); Housie 1.16.0 live. NEXT: P5 Bingo via console, P6 home links, P10, P11.
 DONE 2 Dec: Bingo 1.7.0 live via console (rollback f917c841). NEXT: P6 home and game sites lead to console, records, final report.
 DONE 2 Dec: Home 2.5.0 live (P6 home part). NEXT: games-bar source, P10, P11, records, final report.
+
+Full reworked checklist: CHECKLIST-REWORK-2026-12-02.md. Daily marketing status in the same file's sibling MARKETING-STATUS-2026-12-02.md.
