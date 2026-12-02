@@ -16,8 +16,8 @@ Sources: ops-register (README, GATES, NOW, VERSIONS.csv, releases.csv, audits.cs
 | Live version | 0.4.3 (VERSIONS.csv; STATE-GAMES read live /version.json 2 Dec) |
 | Released | 1 Dec 2026 23:15 IST (stamp commit) |
 | Git commit live | 9d3cd20d2ec3 (on branch release-stamp-0.4.3, the release-stamp commit). Repo default branch is 134fc5e (merge of PR #17, same 0.4.3 code without the stamp commit) |
-| Live deploy id | 6888f90a-789f-43d2-a3cf-e530e1373b11 |
-| Rollback id | cf852866-8a3a-4cb6-9d3e-ccc65829759c (0.4.2) |
+| Live deploy id | e32143c3-76cd-4d15-b6ee-a42bfe7c9197 (0.4.5, 2 Dec 2026) |
+| Rollback id | 6888f90a-789f-43d2-a3cf-e530e1373b11 (0.4.3) |
 | Branch that deploys | None automatically; BOSS deploys a built `dist` by wrangler direct upload (see 5) |
 | Switches | PAY_VIA_MONEYPENNY: not set = OFF, so `/pay` answers 503 `{"error":"not_open"}` "Paying for games is not open yet" (by design; owner must say yes). Hidden games: `hiddenGames` = tictactoe, snakesladders, luckbychance in config/games.json (not offered, but still reachable if an old game exists). Each game: PAY_VIA_CONSOLE "0" and CONSOLE_PUBKEYS set (health says console_keys:true). TEST_MODE: not set in live (demo logins only on a test copy). |
 | Honest state | Built + Audited (PR17 two PASS 1 Dec) + Live; not Proven. Sign-in, create, billing screens "unchecked" (need e-mail code and a browser). Repo docs still say "0.4.3 not deployed; live stays 0.4.2" (stale; live is 0.4.3). |
@@ -114,3 +114,6 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/RELEASE_RECIPE.md, docs/GO_LIVE_RUNB
 3. `curl https://console.corporatetambola.com/version.json` and `/auth/pubkey` to confirm live version/commit; compare with section 2.
 4. Fresh clone at a short path; read docs/KNOWLEDGE.md and CHANGELOG top; run `bun test --isolate tests` (one heavy command, with the heavy lock).
 5. Any change: version bump (package.json, releases.json userNote, CHANGELOG, KNOWLEDGE), PR, two independent audits, BOSS deploys per RELEASE_RECIPE with the rollback id written first; never touch the payment switch without the owner's yes.
+
+## 12. 0.4.5 live (2 Dec)
+Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-console-complete-882589) with the release recipe. Live checks by GET: version.json 0.4.5; /, changes, pay-link, games/, llms.txt, sitemap, /api/me all 200; no address words; no Rs or erase words; mark on pages. Not Proven by a browser journey (no sign-in walk). Open: pending CONSOLE-0.4.6.
