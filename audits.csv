@@ -160,3 +160,4 @@ bingo 1.7.0,1.7.0,independent security re-audit,PASS,2026-12-02,corporate-bingo 
 bingo 1.7.0,1.7.0,independent journey re-audit,PASS,2026-12-02,corporate-bingo PR17 comment (head 92ed63e)
 home 2.5.0,2.5.0,independent truth and safety audit,PASS,2026-12-02,corporate-home PR16 comment (head 2af5c10)
 home 2.5.0,2.5.0,independent journey and build audit,PASS,2026-12-02,corporate-home PR16 comment (head 2af5c10)
+voter-list 0.27.0 PR33 audit B,0.27.0,independent US-visitor audit (round 2),FAIL,2026-12-02,voter-list PR33 comment (head 4faaa03)

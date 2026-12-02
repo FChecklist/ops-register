@@ -326,3 +326,4 @@ VP-8,VERIDIAN dpdp: Rs -> rupee sign; address and personal Gmail on pricing/cont
 VP-9,"Both: footer version line, 139 mark, language dropdown; dpdp health route (/api/status/health 404, monitors red)",none,open,,2026-12-02
 VP-10,Both: Moneypenny chat tag + credits payment route (/mpc/widget.js 404),none,open,owner picks chat build + India/UAE payment path,2026-12-02
 VP-11,Full lists: 22 VERIDIAN + 20 PROJEXA fixes in state/COMPARE-VERIDIAN-PROJEXA-2026-12-02.md (24/38/22/15 and 21/41/23/14),none,open,,2026-12-02
+VL-1,voter-list PR33 round-2 fixes: sign.js deadline format; ISO date-times in election/results/attendance; UTC e-mail lines; lists.ts India default; Cancelled->Canceled; neighbour/flat/wrongly; test scanner reads inside ${}; release notes + 0032 header,none,open,waiting audit A then builder,2026-12-02
