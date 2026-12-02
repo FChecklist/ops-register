@@ -1,0 +1,58 @@
+host,kind,cloudflare_project,repo,http_today,version_json_today,mark139_form_today,latest_deploy_id_cloudflare_read,live_deploy_id_recorded,rollback_id_recorded,status,checked_on,notes
+moneypenny.corporatetambola.com,custom domain,Cloudflare Worker moneypenny,moneypenny,401,no version.json (HTTP 401),n/a,n/a,unchecked,unchecked,HTTP 401,2026-12-02,"401 on / and /mpc/widget.js (signed headers required); /health = ok:false, rail.ok false (GET 2 Dec)"
+projexa-ai.com,custom domain,Vercel (DNS not in Cloudflare account),projexa,200,0.2.2,none,n/a,unchecked,unchecked,LIVE,2026-12-02,Vercel; BOSS never deploys; builders make PRs only
+projects.projexa-ai.com,custom domain,Vercel project projexa,projexa,200,0.2.2,none,n/a,unchecked,dpl_HyMGZ5JnjpQBGATGmTWqewm1EkNG (rollback),LIVE,2026-12-02,Vercel; BOSS never deploys; builders make PRs only
+bingo.corporatetambola.com,custom domain,corporate-bingo,corporate-bingo,200,1.7.1,none,003dc1b8 (2026-12-01),5917239a,003dc1b8,LIVE,2026-12-02,
+corporate-bingo.pages.dev,pages.dev,corporate-bingo,corporate-bingo,200,1.7.1,none,003dc1b8 (2026-12-01),5917239a,003dc1b8,LIVE,2026-12-02,
+console.corporatetambola.com,custom domain,corporate-console,corporate-console,200,0.4.5,Devanagari,6888f90a (2026-12-01),e32143c3,6888f90a,LIVE,2026-12-02,
+corporate-console.pages.dev,pages.dev,corporate-console,corporate-console,200,0.4.5,Devanagari,6888f90a (2026-12-01),e32143c3,6888f90a,LIVE,2026-12-02,
+corporate-games.pages.dev,pages.dev,corporate-games,corporate-games-site / Corporate-Games,200,no version.json (HTML served),Devanagari,69086f62 (2026-11-03),unchecked,unchecked,LIVE,2026-12-02,
+games.corporatetambola.com,custom domain,corporate-games,corporate-games-site / Corporate-Games,200,no version.json (HTML served),Devanagari,69086f62 (2026-11-03),unchecked,unchecked,LIVE,2026-12-02,old Corporate Games hub; GET redirects to home.corporatetambola.com
+corporate-luck-by-chance.pages.dev,pages.dev,corporate-luck-by-chance,corporate-luck-by-chance,200,1.5.6,none,dfd7b7c3 (2026-11-27),unchecked,unchecked,LIVE,2026-12-02,hidden game: Coming-soon placeholder by design (SITE_HIDDEN)
+luck.corporatetambola.com,custom domain,corporate-luck-by-chance,corporate-luck-by-chance,200,1.5.6,none,dfd7b7c3 (2026-11-27),unchecked,unchecked,LIVE,2026-12-02,hidden game: Coming-soon placeholder by design (SITE_HIDDEN)
+corporate-luckydraw.pages.dev,pages.dev,corporate-luckydraw,corporate-luckydraw,200,1.5.6,none,9e527f20 (2026-12-01),aba9eb1f,9e527f20,LIVE,2026-12-02,
+luckydraw.corporatetambola.com,custom domain,corporate-luckydraw,corporate-luckydraw,200,1.5.6,none,9e527f20 (2026-12-01),aba9eb1f,9e527f20,LIVE,2026-12-02,
+corporate-snakes-and-ladders.pages.dev,pages.dev,corporate-snakes-and-ladders,corporate-snakes-and-ladders,200,1.3.1,none,c41b23d7 (2026-11-27),unchecked,unchecked,LIVE,2026-12-02,hidden game: Coming-soon placeholder by design (SITE_HIDDEN)
+snakes.corporatetambola.com,custom domain,corporate-snakes-and-ladders,corporate-snakes-and-ladders,200,1.3.1,none,c41b23d7 (2026-11-27),unchecked,unchecked,LIVE,2026-12-02,hidden game: Coming-soon placeholder by design (SITE_HIDDEN)
+corporate-tambola.pages.dev,pages.dev,corporate-tambola,corporate-tambola,200,1.16.1,none,f6211af7 (2026-12-01),e0f0713b,f6211af7,LIVE,2026-12-02,
+housie.corporatetambola.com,custom domain,corporate-tambola,corporate-tambola,200,1.16.1,none,f6211af7 (2026-12-01),e0f0713b,f6211af7,LIVE,2026-12-02,
+corporate-tic-tac-toe.pages.dev,pages.dev,corporate-tic-tac-toe,corporate-tic-tac-toe,200,1.3.2,none,e6a326c6 (2026-11-27),unchecked,unchecked,LIVE,2026-12-02,hidden game: Coming-soon placeholder by design (SITE_HIDDEN)
+tictactoe.corporatetambola.com,custom domain,corporate-tic-tac-toe,corporate-tic-tac-toe,200,1.3.2,none,e6a326c6 (2026-11-27),unchecked,unchecked,LIVE,2026-12-02,hidden game: Coming-soon placeholder by design (SITE_HIDDEN)
+corporatetambola-home.pages.dev,pages.dev,corporatetambola-home,corporate-home,200,2.6.1,Devanagari,1953cc6f (2026-12-02),fea375b2,1953cc6f,LIVE,2026-12-02,
+corporatetambola.com,custom domain,corporatetambola-home,corporate-home,200,2.6.1,Devanagari,1953cc6f (2026-12-02),fea375b2,1953cc6f,LIVE,2026-12-02,
+home.corporatetambola.com,custom domain,corporatetambola-home,corporate-home,200,2.6.1,Devanagari,1953cc6f (2026-12-02),fea375b2,1953cc6f,LIVE,2026-12-02,
+www.corporatetambola.com,custom domain,corporatetambola-home,corporate-home,200,2.6.1,Devanagari,1953cc6f (2026-12-02),fea375b2,1953cc6f,LIVE,2026-12-02,
+dailymarketingactivities.pages.dev,pages.dev,dailymarketingactivities,daily-marketing-activities,302,no version.json (HTTP 302),n/a,d94d0c39 (2026-11-28),unchecked,unchecked,redirect (HTTP 302),2026-12-02,
+growth-partner-6q9.pages.dev,pages.dev,growth-partner,unchecked (no repo named growth-partner),200,no version.json (HTML served),none,7bd6e58e (2026-11-09),unchecked,unchecked,LIVE,2026-12-02,stray/old project: keep-or-delete decision with owner (CL-PLATFORM-02)
+itservices-rajat-agarwal.pages.dev,pages.dev,itservices-rajat-agarwal,itservices-site,200,0.2.0,Devanagari,b533b4c2 (2026-11-20),ab4db358,51fa2067,LIVE,2026-12-02,
+lucifer-site.pages.dev,pages.dev,lucifer-site,lucifer-site,200,no version.json (HTML served),none,5473ea83 (2026-11-03),unchecked,unchecked,LIVE,2026-12-02,
+lucifertech.com,custom domain,lucifer-site,lucifer-site,200,no version.json (HTML served),none,5473ea83 (2026-11-03),unchecked,unchecked,LIVE,2026-12-02,
+www.lucifertech.com,custom domain,lucifer-site,lucifer-site,200,no version.json (HTML served),none,5473ea83 (2026-11-03),unchecked,unchecked,LIVE,2026-12-02,
+mom-app-ew7.pages.dev,pages.dev,mom-app,mom-app,200,no version.json (HTML served),none,58d59817 (2026-11-17),unchecked,unchecked,LIVE,2026-12-02,stray/old project: keep-or-delete decision with owner (CL-PLATFORM-02)
+attendance.townhall-records.com,custom domain,no DNS,attendance,ERR,no version.json (HTTP ERR),n/a,n/a,unchecked,unchecked,NOT LIVE (no answer),2026-12-02,
+elections.townhall-records.com,custom domain,no DNS,election (empty repo),ERR,no version.json (HTTP ERR),n/a,n/a,unchecked,unchecked,NOT LIVE (no answer),2026-12-02,
+meetings.townhall-records.com,custom domain,no DNS,meeting (empty repo),ERR,no version.json (HTTP ERR),n/a,n/a,unchecked,unchecked,NOT LIVE (no answer),2026-12-02,
+voter-list.townhall-records.com,custom domain,no DNS,voter-list,ERR,no version.json (HTTP ERR),n/a,n/a,unchecked,unchecked,NOT LIVE (no answer),2026-12-02,
+projexa-link-pages.pages.dev,pages.dev,projexa-link-pages,unchecked,404,no version.json (HTTP 404),n/a,fd630b71 (2026-09-27),unchecked,unchecked,HTTP 404 at root,2026-12-02,stray/old project: keep-or-delete decision with owner (CL-PLATFORM-02)
+projexa-static.pages.dev,pages.dev,projexa-static,unchecked,404,no version.json (HTTP 404),n/a,0b740063 (2026-10-05),unchecked,unchecked,HTTP 404 at root,2026-12-02,stray/old project: keep-or-delete decision with owner (CL-PLATFORM-02)
+proof-forge.pages.dev,pages.dev,proof-forge,proof-forge,200,version.json present without a version key,none,9f594b75 (2026-10-15),unchecked,unchecked,LIVE,2026-12-02,stray/old project: keep-or-delete decision with owner (CL-PLATFORM-02)
+rajat-agarwal-startup-coach.pages.dev,pages.dev,rajat-agarwal-startup-coach,rajatsir-site,200,1.4.0,Devanagari,c2464dde (2026-12-01),73b301de,c2464dde,LIVE,2026-12-02,
+startup.rajatsir.com,custom domain,rajat-agarwal-startup-coach,rajatsir-site,200,1.4.0,Devanagari,c2464dde (2026-12-01),73b301de,c2464dde,LIVE,2026-12-02,
+www.rajatsir.com,custom domain,rajat-agarwal-startup-coach,rajatsir-site,200,1.4.0,Devanagari,c2464dde (2026-12-01),73b301de,c2464dde,LIVE,2026-12-02,
+rajatsir.com,custom domain,rajat-agarwal-startup-coach (apex),rajatsir-site,200,1.4.0,Devanagari,n/a,unchecked,unchecked,LIVE,2026-12-02,
+review-demos-x7k2.pages.dev,pages.dev,review-demos-x7k2,unchecked,200,no version.json (HTML served),none,e30d4533 (2026-11-09),unchecked,unchecked,LIVE,2026-12-02,stray/old project: keep-or-delete decision with owner (CL-PLATFORM-02)
+shobhakamalsolutions.pages.dev,pages.dev,shobhakamalsolutions,unchecked (shobha-site local clone),200,0.2.0,Devanagari,b0616318 (2026-10-13),unchecked,unchecked,LIVE,2026-12-02,stray/old project: keep-or-delete decision with owner (CL-PLATFORM-02)
+hoa.townhall-records.com,custom domain,townhall-site,townhall-records (site/),200,0.4.0,Devanagari,55a0a135 (2026-12-01),55a0a135,bbff5cd6,LIVE,2026-12-02,
+townhall-records.com,custom domain,townhall-site,townhall-records (site/),200,0.4.0,Devanagari,55a0a135 (2026-12-01),55a0a135,bbff5cd6,LIVE,2026-12-02,
+townhall-site.pages.dev,pages.dev,townhall-site,townhall-records (site/),200,0.4.0,Devanagari,55a0a135 (2026-12-01),55a0a135,bbff5cd6,LIVE,2026-12-02,
+www.townhall-records.com,custom domain,townhall-site,townhall-records (site/),200,0.4.0,Devanagari,55a0a135 (2026-12-01),55a0a135,bbff5cd6,LIVE,2026-12-02,
+vedaadvisors.pages.dev,pages.dev,vedaadvisors,veda-advisors,200,no version.json (HTML served),none,f74d277b (2026-11-04),unchecked,unchecked,LIVE,2026-12-02,
+veridian-api-hub.pages.dev,pages.dev,veridian-api-hub,api-hub,200,no version.json (HTML served),none,41d01501 (2026-11-16),unchecked,unchecked,LIVE,2026-12-02,
+app.veridian-aios.com,custom domain,veridian-dpdp-app,compliance-tracker (dpdp-app/),200,0.2.2,Latin,84a4c821 (2026-12-01),8a0f420e,84a4c821,LIVE,2026-12-02,
+dpdp.veridian-aios.com,custom domain,veridian-dpdp-app,compliance-tracker (dpdp-app/),200,0.2.2,Latin,84a4c821 (2026-12-01),8a0f420e,84a4c821,LIVE,2026-12-02,
+veridian-aios.com,custom domain,veridian-dpdp-app,compliance-tracker (dpdp-app/),200,0.2.2,Latin,84a4c821 (2026-12-01),8a0f420e,84a4c821,LIVE,2026-12-02,
+veridian-dpdp-app.pages.dev,pages.dev,veridian-dpdp-app,compliance-tracker (dpdp-app/),200,0.2.2,Latin,84a4c821 (2026-12-01),8a0f420e,84a4c821,LIVE,2026-12-02,
+www.veridian-aios.com,custom domain,veridian-dpdp-app,compliance-tracker (dpdp-app/),200,0.2.2,Latin,84a4c821 (2026-12-01),8a0f420e,84a4c821,LIVE,2026-12-02,
+voter-list.pages.dev,pages.dev,voter-list,voter-list,200,0.27.0,none,6321127e (2026-12-01),6206b7f9,6321127e,LIVE,2026-12-02,
+voterlist.townhall-records.com,custom domain,voter-list,voter-list,200,0.27.0,none,6321127e (2026-12-01),6206b7f9,6321127e,LIVE,2026-12-02,
+lalkitabhorary.com,custom domain,"zone only, A 127.0.0.1",none,ERR,no version.json (HTTP ERR),n/a,n/a,unchecked,unchecked,NOT LIVE (no answer),2026-12-02,
