@@ -59,7 +59,7 @@ attendance skeleton and vendored files,PR6 head 7e39b06,independent headless ses
 attendance sheet reader,PR7 head 3b5b266,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr7-2026-11-29.md
 attendance database layout,PR8 rounds 1-3 FAIL; round 4 head 49f4ecc,independent headless sessions on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr8-2026-11-29.md
 attendance snapshot intake,PR9 head d1b46ae,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr9-2026-11-29.md
-console.corporatetambola.com,"PR14 head aee7fe2 (failure-notice fallback address)","BOSS tick session 29 Nov 20:45 (not the builder)",PASS,2026-11-29,"https://github.com/FChecklist/corporate-console/pull/14#issuecomment-7257905279"
+console.corporatetambola.com,PR14 head aee7fe2 (failure-notice fallback address),BOSS tick session 29 Nov 20:45 (not the builder),PASS,2026-11-29,https://github.com/FChecklist/corporate-console/pull/14#issuecomment-7257905279
 attendance PR 10 (A6),63fae41,independent headless session on partner laptop,PASS (round 6),2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr10-2026-11-29.md
 attendance PR 11 (A7),038d70d,independent headless session on partner laptop,PASS,2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr11-2026-11-29.md
 attendance PR 12 (A8),b2eaf56,independent headless session on partner laptop,PASS (round 3),2026-11-29,C:/ct/marketing-ledger/boss/AUDIT-attendance-pr12-2026-11-29.md
@@ -172,5 +172,5 @@ voter-list 0.27.0 PR33 audit B round 2,0.27.0,independent US-visitor audit (head
 voter-list 0.27.0 PR33 audit A round 2,0.27.0,independent data/migration audit (head 9d21d64),PASS,2026-12-02,voter-list PR33 comment; must repeat on round-3 head
 voter-list 0.27.0 PR33 audit B round 3,0.27.0,independent US-visitor audit (head a075132),PASS,2026-12-02,voter-list PR33 comment; L1 numeric-offset lists still show UTC/ISO
 voter-list 0.27.0 PR33 audit A round 3,0.27.0,independent data/migration audit (head a075132),PASS,2026-12-02,voter-list PR33 comment (two audits PASS on a075132)
-AUDIT-RS-2dec-r2,rajatsir-site PR10 head 82939dc8b51b7cc522c36fa1470885e1874937e4,A: PASS (low/medium findings); B: FAIL (version.json note false address claim; Terms link under button claim untrue; privacy seats + Resend),independent sessions,2026-12-02
-AUDIT-IT-2dec,itservices-site PR5 head e888d0de2b7d43a1c6a0c7c77bde713554f79ebc,A: PASS (low: build.py LF->CRLF; note: address on 10 IT Services pages = owner decision on X8 vs Razorpay),independent session,2026-12-02
+rajatsir-site PR10,1.4.0 head 82939dc8b51b7cc522c36fa1470885e1874937e4,A + B (independent sessions),A: PASS (low/medium findings); B: FAIL (version.json note false address claim; Terms-link-under-button claim untrue; privacy seats + Resend). Fixes sent to builder B3,2026-12-02,
+itservices-site PR5,head e888d0de2b7d43a1c6a0c7c77bde713554f79ebc,A (independent session),PASS (low: build.py LF->CRLF; owner decision: address on 10 IT Services pages vs rule X8 and Razorpay),2026-12-02,
