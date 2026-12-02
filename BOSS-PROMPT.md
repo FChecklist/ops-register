@@ -57,3 +57,7 @@ M2 partner laptop: use the CABLE address `ssh -i C:\Users\Dell\.ssh\id_ed25519_b
 
 ## 10. Low-RAM rules (owner, 29 Nov 2026)
 M1 is control only: close browsers, Teams, Outlook, chat apps and finished sessions; archive them. Builds, tests and audits run on M2 as headless `claude -p` (code sent as a git bundle; M2 has no gh login). Internet check (NetWatch15 on M1) is every 60 minutes; PM review task is hourly; the duplicate BOSS hourly review task is off.
+
+
+## 9. No-forgetting rules (added 2 Dec 2026)
+Read NO-FORGETTING-RULES.md at every start and after every context reset. Never claim 'not built/unknown' before searching memory, ops-register, marketing-ledger, the product repo and the live site.
