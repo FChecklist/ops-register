@@ -14,7 +14,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | NO-FORGETTING-RULES.md | CANONICAL | why and how not to forget |
 | state/TAMBOLA-STANDARD-2026-12-02.md | CANONICAL | 99 YES/NO rules for words, flow, console, UI/UX, terms, English, chat, credits |
 | state/STATE-*-2026-12-02.md (GAMES, TOWNHALL, VERIDIAN, PROJEXA, RAJATSIR, PLATFORM, CLOUDFLARE, ALL-REPOS, ALL-PAGES) | SNAPSHOT 2 Dec | what was built/working/pending per product at that date; refresh by NEW dated file only when the state changes materially |
-| state/COMPARE-*-2026-12-02.md (RAJATSIR done; GAMES, VERIDIAN-PROJEXA in progress) | SNAPSHOT | product vs standard + fix lists for builders |
+| state/COMPARE-*-2026-12-02.md (RAJATSIR, VERIDIAN-PROJEXA done; GAMES in progress) | SNAPSHOT | product vs standard + fix lists for builders |
 | state/MD-FILES-GUIDE-30DAYS-*, MD-INDEX-30DAYS-*.csv | SNAPSHOT | what the 1,303 older .md files are |
 | CHECKLIST-REWORK-2026-12-02.md, MARKETING-STATUS-2026-12-02.md | SNAPSHOT | earlier status tables, superseded by NOW.md + STATE |
 | PLAN-points-2026-12-01.md, PLAN-end-to-end-2026-12-01.md, PLAN-to-2dec-1200ist.md, TOWNHALL-FLOW-REVIEW-2026-12-01.md, MASTER-REGISTER-README.md | ARCHIVE (kept, do not follow) | older plans, folded into MASTER-PLAN-100 |

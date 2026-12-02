@@ -315,3 +315,14 @@ RS-7,"Rajat Sir: home wording Rs->rupee sign, we/us, focussed, WhatsApp text",no
 RS-8,"Rajat Sir: remove direct Razorpay fallback, allow-list startup.rajatsir.com, no USD price for Bangladesh",none,open,,2026-12-02
 RS-9,Rajat Sir: Moneypenny chat not on site,none,open,owner/BOSS picks chat build,2026-12-02
 RS-10,"Rajat Sir: footer 44px links, version, 139 mark, grievance@ mailbox, address on every page",none,open,,2026-12-02
+VP-1,"PROJEXA: publish Terms, Privacy, Refund, Pricing, Contact pages and name the seller (all redirect to /login now)",none,open,owner G5 identity,2026-12-02
+VP-2,VERIDIAN dpdp: remove public 'Test a payment (Rs 1)' link from footers,none,open,,2026-12-02
+VP-3,VERIDIAN dpdp: remove retired-game links (old pages.dev) from footers,none,open,,2026-12-02
+VP-4,VERIDIAN dpdp: remove 'I accept' box (SalesPartner.tsx) and 'I understand' box (not-applicable screen),none,open,owner G8,2026-12-02
+VP-5,PROJEXA: fix price conflict (USD 100/project/month vs AED 365 quarterly); remove 100% money back day 60,none,open,owner price + refund wording,2026-12-02
+VP-6,VERIDIAN dpdp: remove home claim 'uneditable record held by third party 10 years',none,open,,2026-12-02
+VP-7,"PROJEXA: remove over-claims and blunt lines (Free AI assistant does all work, 10x/5x/2x, We won't sweet-talk you, Paid not free)",none,open,,2026-12-02
+VP-8,VERIDIAN dpdp: Rs -> rupee sign; address and personal Gmail on pricing/contact/terms/disclaimer,none,open,owner call on address,2026-12-02
+VP-9,"Both: footer version line, 139 mark, language dropdown; dpdp health route (/api/status/health 404, monitors red)",none,open,,2026-12-02
+VP-10,Both: Moneypenny chat tag + credits payment route (/mpc/widget.js 404),none,open,owner picks chat build + India/UAE payment path,2026-12-02
+VP-11,Full lists: 22 VERIDIAN + 20 PROJEXA fixes in state/COMPARE-VERIDIAN-PROJEXA-2026-12-02.md (24/38/22/15 and 21/41/23/14),none,open,,2026-12-02
