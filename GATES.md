@@ -1,4 +1,4 @@
-# GATES: close-ended YES/NO instructions for every AI session (BOSS, builder, auditor, tick). Version 1.0, 2 Dec 2026.
+# GATES: close-ended YES/NO instructions for every AI session (BOSS, builder, auditor, tick). Version 1.1, 2 Dec 2026 (1.1 adds the 139 static-symbol point to Gate B, A, D).
 How to use: answer every question with exactly YES or NO, in order, in writing (in your first message or file). ANY "NO" = STOP and do the action written next to it. Do not skip a gate. Do not continue on "mostly". A session that cannot answer YES to a gate must say so to the owner in one line.
 
 ## ROUTES: where everything is (never search elsewhere first)
@@ -35,6 +35,7 @@ How to use: answer every question with exactly YES or NO, in order, in writing (
 4. Did I leave out secrets, agree buttons, India-isms on US pages, prices not approved by owner, "free"/"complete" claims not true? (NO secrets etc. = YES) NO -> remove.
 5. PR opened with body: what changed, what NOT verified, exact rows for VERSIONS.csv/releases.csv? NO -> add.
 6. Did I NOT merge and NOT deploy? NO -> that is a violation; report it.
+7. 139 RULE (owner, 2 Dec): is the mark १३९ (Devanagari only) the first element of body on EVERY page and at the top of EVERY e-mail template, marked lang="hi" translate="no" class="notranslate", in no translation/dictionary file, never Latin or any other script, with a committed test that requires it and fails on Latin/other script/dictionary entry (plant proven)? NO -> add or fix.
 
 ## GATE A: AUDIT (auditor session, never the builder)
 1. Am I a different session from the builder? NO -> STOP.
@@ -43,6 +44,7 @@ How to use: answer every question with exactly YES or NO, in order, in writing (
 4. Did I check live behaviour against every sentence changed? NO -> do.
 5. Verdict first line "AUDIT: PASS" or "AUDIT: FAIL", then "Head audited: <sha> (independent session)", findings by severity, not-verified list? NO -> fix the format.
 6. Did I NOT push/merge/deploy? NO -> violation.
+7. 139 RULE: did I check every changed page and e-mail template for the Devanagari १३९ mark (static, no Latin, no other script, not in any dictionary) and run the mark test with a plant? NO -> do.
 Two independent PASS on the same head = the only way to merge. A new commit = both audits again.
 
 ## GATE D: DEPLOY (BOSS only, never Vercel; Cloudflare recipes in the product STATE note)
@@ -50,7 +52,7 @@ Two independent PASS on the same head = the only way to merge. A new commit = bo
 2. Rollback deployment id read from Cloudflare and written down BEFORE deploying? NO -> do it.
 3. Money switches unchanged (PAY_VIA_CONSOLE "0", no DEMO_GAME, SEND_ENABLED exact)? NO -> STOP.
 4. For anything touching Vercel, domains, keys, prices, payments, legal text: did the owner say yes in chat? NO -> STOP, ask the owner.
-5. After deploy: version.json shows the new version, post-deploy GET checks from the audit all pass? NO -> roll back to the recorded id and report.
+5. After deploy: version.json shows the new version, post-deploy GET checks from the audit all pass, and the live page (and a real sent e-mail where the release touches e-mail) shows the Devanagari १३९ mark? NO -> roll back to the recorded id and report.
 6. Records updated (Gate R)? NO -> do it now.
 
 ## GATE R: RECORDS (after EVERY merge, deploy, audit, decision)
