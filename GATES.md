@@ -64,6 +64,7 @@ Two independent PASS on the same head = the only way to merge. A new commit = bo
 8. marketing-ledger plans/VERSION-MAP.md line added? NO -> add.
 9. Owner ruling in this session written to memory folder + BOSS-PROMPT? NO -> write it.
 10. Pushed ops-register to origin **master** and verified `git rev-parse origin/master` equals HEAD? NO -> push.
+11. dossier/<product>.md updated in place (section 2 Now, section 3 Version history, section 7 Audit history, section 9 pending) and a row added to version-history.csv for the new version? NO -> update.
 
 ## GATE F: FINAL CLAIM / REPORT TO OWNER
 1. Every claim carries a status word Built / Audited / Live / Proven with evidence (sha, deploy id, URL, date)? NO -> add or say "unchecked".

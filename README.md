@@ -10,6 +10,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
 | VERSIONS.csv | CANONICAL | version of every product/site/page |
 | releases.csv, audits.csv, pending.csv, tests.csv, products.csv, websites.csv, pages.csv | CANONICAL (data) | the registers (append rows, no new files) |
+| dossier/*.md (one file per product, INDEX.md lists them) | CANONICAL | the detailed notes of every product: identity, live version, full version history, how it works, build/deploy/rollback steps, tests, audits, rulings, faults, first 5 steps for a fresh session. Update in place after every release (GATE R item 11) |
+| version-history.csv | CANONICAL (data) | every version of every product: version, date, what changed, why, PR/commit, deploy id |
 | checklist-50.csv | CANONICAL (data) | THE 50-point checklist (owner's 22-item list expanded: games, dpdp, Townhall, Rajat Sir, Projexa, Moneypenny, Partner Circle, API hub, marketing, IT Services, platform); update the status column here, never in a new file |
 | MASTER-PLAN-100-2026-12-02.md | CANONICAL | the plan to 100% (reconcile with state/COMPARE-* fix lists) |
 | NO-FORGETTING-RULES.md | CANONICAL | why and how not to forget |
