@@ -1,23 +1,51 @@
-n,item,live_now,status,open_fixes (ids in pending.csv),needs_owner,next_action
-1,corporatetambola.com,redirects to home 2.5.0,Live,"G-2,G-3,G-4,G-7,G-8,G-10",wording rulings done (BOSS-PROMPT s12); prices ruled three cups,builder B1: home fixes
-2,www.corporatetambola.com,redirects to home 2.5.0,Live,same as 1,none,with 1
-3,home.corporatetambola.com,2.5.0,Live,"G-1 /terms 404,G-2,G-3,G-4,G-7,G-8,G-10",none,builder B1
-4,console.corporatetambola.com,0.4.3,Live,"G-5 agree box,G-6 header/coming soon,G-3,G-4",none,builder B1 -> 0.4.4
-5,housie.corporatetambola.com,1.16.1,Live,"G-1,G-2,G-3,G-4,G-8,G-10,B-F2 footer lists",none,builder B2
-6,bingo.corporatetambola.com,1.7.1,Live,"G-1 six legal pages,G-9 footer 1.4.0,B-F2,G-3,G-4",none,builder B2
-7,luckydraw.corporatetambola.com,1.5.6,Live,"G-3,G-4 trust/terms 100,000,footer lists",none,builder B2
-8,veridian-aios.com,redirects to dpdp 0.2.1,Live,as 9,none,with 9
-9,dpdp.veridian-aios.com,0.2.1,Live,"VP-2,VP-3,VP-4,VP-6,VP-8,VP-9 health route",address+Gmail on legal pages (owner call),builder B3 -> 0.2.2
-10,projexa-ai.com,redirects to projects 0.2.2 (Vercel),Live,as 11,none,with 11
-11,projects.projexa-ai.com,0.2.2 (Vercel),Live,"VP-1 legal pages,VP-5 price/refund,VP-7 over-claims",seller identity G5; price+refund wording; Vercel deploy needs owner,"builder B4 PR only, no Vercel deploy"
-12,rajatsir.com,redirects to startup 1.3.1,Live,as 13,none,with 13
-13,startup.rajatsir.com,1.3.1,Live,RS-1..RS-10,retention days; chat build,"builder B3b: price 1,972 then as per project, e-mails, tick-box text, wording"
-14,moneypenny credits,rail.ok false; code on unmerged PRs,"Built (not Live, not Proven)","G-10, STATE-PLATFORM",payment yes G2,"builder B5: fix rail, merge branches, payment OFF"
-15,moneypenny chats,"worker exists, on no site; /mpc/widget.js 404",Built (not Live),"RS-9,VP-10",pick chat build,builder B5 with 14
-16,api hub,veridian-api-hub.pages.dev; 9 products Testing,Built,STATE-PLATFORM,none,builder B5 registers products
-17,dailymarketingactivities.pages.dev,login page (302),Live (behind login),"MARKETING-STATUS (Instagram blocked, SMS stopped 27 Nov, mail bounce 22.7%)",owner sign-in for anything behind login,BOSS: check via owner sign-in only
-18,it services by rajat agarwal,itservices-rajat-agarwal pages project; allow-list lacks startup.rajatsir.com; refund page says no refund,Live,"RS-2,RS-6,RS-8",refund wording,builder B3b
-19,razorpay,games carry own Razorpay checkout; payment switch OFF everywhere,"Built, OFF","G-10, RS-8",payment yes G2,remove direct Razorpay fallbacks; keep OFF
-20,updation of ops register in github,"README, GATES, VERSIONS, releases, audits, pending current to voter-list 0.27.0",Live,none,none,after every merge (Gate R)
-21,updation of all knowledge in respective repo,only 6 of 57 repos had KNOWLEDGE.md; game repos and voter-list updated this window,Partly,list in state/STATE-ALL-REPOS,none,builders update KNOWLEDGE/CHANGELOG/version.json per PR; BOSS sweep of rest
-22,updation of plan of action with checklist,this file + MASTER-PLAN-100,Live,reconcile MASTER-PLAN-100 'several days',none,BOSS
+n,area,point,done_means_YES_when,status,pending_ids,owner_needed,next_action,owner_list_item
+1,Games,"Home: wording, /terms page, footer, 18+ lines, address","home has a working /terms, no street address, no we/our/us beyond 3 sentences, no 'erased', rupee sign",In build (B1),"G-1,G-2,G-3,G-7,G-8",none,"B1 PR then 2 audits, deploy home 2.6.0",1-3
+2,Games,"Home and cards: three cups prices, no old 8-pack, no festive banner, no Rs 2,399","every price shown is Small 2,872 / Medium 4,872 / Large 7,882 or 'Free up to 10 people'",In build (B1),G-10,none (ruled),B1,1-3
+3,Games,"Console 0.4.4: header, Lucky Draw live, links to console, hidden games gone, 10 people","header shows 3 live games; no 'Coming soon'; no 'up to 20'; no '100,000'",In build (B1),"G-6,G-3,G-4",none,B1,4
+4,Games,"Console sign-in: no agree box, kind billing line",no checkbox on sign-in; billing says unused amount stays as credit 365 days,In build (B1),G-5,none (ruled),B1,4
+5,Games,"Console journey Proven: sign-in code, create, set up, play, result","owner or BOSS walked it on live with evidence (sha, time)","Live, not Proven",,owner types sign-in code,after B1 deploy: walk with owner's code,4
+6,Games,"Housie 1.17: name, free wording, we/us, 'engagement', Rs",title/cards say Corporate Housie (Tambola); 'Free up to 10 people'; rupee sign; no we beyond 3 sentences,In build (B2),"G-2,G-3,G-4,G-8",none,B2,5
+7,Games,"Bingo 1.8: legal links, footer version, 44px buttons, reduced motion",six legal pages open; footer = live version; buttons >= 44 px,In build (B2),"G-1,G-9",none,B2,6
+8,Games,"Lucky Draw 1.6: remove 100,000 in terms/trust, footer lists, wording","no '100,000' anywhere; footer lists point to console",In build (B2),G-4,none,B2,7
+9,Games,"Game bars + footer lists identical on 3 sites, Lucky Draw on all, bars say Corporate Housie (Tambola)",canonical bar copy equal on all three; no old game-site links,Bars Live (v5/v2/v1); names+footers in build (B2),"B-F2,G-2",none,B2,5-7
+10,Games,"Hidden games (Tic Tac Toe, Snakes, Luck by Chance): stay hidden, not listed anywhere","no page, bar or card lists them; project placeholders documented","Built, hidden",G-6,none,B1/B2 remove listings; keep placeholders,other
+11,Games,"Smoke permutations: home -> console -> each game, phone width, signed-in, free path",table of path x device x result with evidence; all YES,Not started,,owner sign-in code,BOSS after deploys; one auditor session,1-7
+12,Games,Games payment path via Moneypenny credits + IT Services only; own Razorpay removed; switch OFF,no direct Razorpay in game code; PAY_VIA_CONSOLE stays 0 until owner yes,"Built, OFF",G-10,payment yes (G2),remove fallbacks in a later PR; keep OFF,"14,19"
+13,Games,Notify-me button (PR 40/11/5) decision,merge dark or close; push-notify spec followed,Built (dark PRs),,decide go-live,BOSS decides after wording PRs merge,other
+14,Veridian dpdp,Remove public 'Test a payment (Rs 1)' link and retired-game footer links,footers show only live links; no Rs 1 test link,Open,"VP-2,VP-3",none,builder B4 -> dpdp 0.2.2,"8,9"
+15,Veridian dpdp,"Remove 'I accept' / 'I understand' boxes; remove over-claim 'uneditable record, third party, 10 years'",no checkbox for consent; claim matches privacy notice,Open,"VP-4,VP-6",none (ruled),B4,9
+16,Veridian dpdp,"Rupee sign, address and Gmail on legal pages, health route, monitors green",no 'Rs'; /api/status/health 200; monitors pass,Open,"VP-8,VP-9",address and personal Gmail on legal pages,B4; ask owner only for the address,9
+17,Veridian dpdp,"Chat mounts and payment through Moneypenny, not own Razorpay in app",chat tag renders; no direct Razorpay code path live,"Built, chat renders nothing",VP-10,"chat build, payment yes",with Moneypenny items 36-39,9
+18,Veridian dpdp,"Journey Proven: firm Discover/Decide/Do, sign-in, one assessment",walked on live with evidence,"Live, not Proven",,owner sign-in,BOSS + owner,"8,9"
+19,Townhall,"voter-list 0.27.0 journey Proven (create list, upload, publish, sign, election)",walked on live with a test list; test list deleted after,"Live, not Proven","VL-2,VL-4",none,"BOSS test via runner key if allowed, else owner",other
+20,Townhall,voter-list.townhall-records.com address (hyphen) live,DNS record + Pages custom domain; 200,Not live (only voterlist. exists),,address choice (ledger has none),BOSS adds DNS + domain once owner confirms spelling,other
+21,Townhall,attendance.townhall-records.com product live,"Pages project, DNS, 200, version file",Not deployed,,none,builder: deploy attendance app + DNS,other
+22,Townhall,meetings.townhall-records.com product (repo empty),"code built, 2 audits, live",Not built (repo empty),,go order,"check marketing-ledger plans for spec, then build",other
+23,Townhall,elections.townhall-records.com product (repo empty),"code built, 2 audits, live",Not built (repo empty),,go order,as above,other
+24,Townhall,"hoa.townhall-records.com (0.4.0): US wording, links to the four products",wording per voter-list US rules; links valid,Live 0.4.0,,none,builder after products exist,other
+25,Townhall,Townhall payment key_hash in public repo + payment via Moneypenny,no key hash in public files; payment OFF,Open (security),,owner confirms rotation,BOSS removes and rotates (G6),19
+26,Rajat Sir (startup),"Price consistent: Rs 1,972 first discussion then 'as per project'; 19,999 removed","pricing, terms, legal-position, llms.txt agree",In build (B3),RS-1,none (ruled),B3,13
+27,Rajat Sir (startup),Booking confirmation e-mail to booker + alert to owner,both e-mails sent in test; behind existing send switch,In build (B3),RS-3,none,B3,13
+28,Rajat Sir (startup),Payment of first discussion via IT Services pay link,pay link works in test; allow-list includes startup.rajatsir.com,Open,"RS-2,RS-8",payment yes,B3 PR for allow-list; keep OFF,"13,18,19"
+29,Rajat Sir (startup),"Legal text: tick-box text removed, refund as credit, retention line, grievance mailbox",terms/privacy/legal-position agree with the booking flow,In build (B3),"RS-4,RS-5,RS-6",grievance@ mailbox,B3,13
+30,Rajat Sir (startup),"Footer 44px links, version, 139 mark, chat, full address removed",footer test passes; chat tag present once chat is chosen,In build (B3),"RS-9,RS-10",chat build,B3,13
+31,Projexa (projects),"Legal pages: Terms, Privacy, Refund, Pricing, Contact; seller named",pages open without login,Open,VP-1,seller identity (G5),builder B5 PR (no Vercel deploy by BOSS),"10,11"
+32,Projexa (projects),Price and refund: USD 100/project vs AED 365 conflict; 60-day promise,one price statement; refund wording approved,Open,VP-5,price + refund wording,"B5 draft, owner approves",11
+33,Projexa (projects),Over-claims and blunt lines removed; token routes X-Robots-Tag; /api/email/[token] 500,copy cleaned; bad token returns 4xx not 500,Open,VP-7,none,B5,11
+34,Projexa (projects),Payment route + Vercel reconcile (G7: apps answer 200 while notes say paused),owner decision recorded in DOMAIN_OWNERSHIP / ops-register,Blocked (owner),,"Vercel decision, payment yes",owner decides; BOSS never deploys Vercel,"10,11"
+35,Moneypenny chats,One chat build chosen and merged; /mpc/widget.js returns 200,owner pick recorded; merged; widget 200,"Built (unmerged PR, v0.4.6)",,pick chat build,"B6: merge, deploy worker",15
+36,Moneypenny chats,"Chat embedded once on each site with role rules (visitor, organizer)","tag present on home, console, 3 games, dpdp, projexa, startup; CSP allows it",Not embedded,"RS-9,VP-10",none after pick,B6 PRs per site,15
+37,Moneypenny credits,rail.ok true; game-payment and payee branches merged; payment OFF,health shows rail.ok true; switch still OFF,"Built, rail.ok false",G-10,none,B6,14
+38,Moneypenny credits,"Credits flow Proven in test mode (buy, spend, balance, invoice)",walked in test with evidence; real money only after owner yes,Not Proven,,payment yes (G2),after the rail fix,"14,19"
+39,Partner Circle,"Decide: build v3 and deploy, or park; record in products.csv","owner/BOSS decision recorded; if go, 2 audits + live",Not deployed (v3 review 14 Nov),,go/park,BOSS recommends park until games+Townhall done,other
+40,API hub,Register the 9 products (Testing -> Live where true) and one key flow,each product row has live version + owner; key issue test passes,Built; 9 products 'Testing',,none,B6,16
+41,API hub,API hub landing and docs correct; domain decided,page lists real products; address recorded,Live on pages.dev,,domain choice,BOSS after the products are registered,16
+42,Daily marketing activities,"Daily post, mail, LinkedIn and report all run for the day",each channel row has today's evidence in the ledger,"Partly (Instagram blocked, SMS off since 27 Nov, LinkedIn ~50/day)",,"Instagram appeal, SMS decision",BOSS daily; owner sign-in for items behind login,17
+43,Daily marketing activities,"Mail bounce rate under target (22.7% now), generic-first lists, no unsubscribe rule kept",bounce below 10% for 3 days,Open,,none,BOSS: check domain filter and list quality,17
+44,IT Services by Rajat Agarwal,Pay frame allow-list covers every site; refund page wording kind (credit 365 days),"allow-list has startup., dpdp., projects., all games; no 'no refund'",Open,"RS-2,RS-6,RS-8",refund wording (ruled: credit),B3 PR in IT Services repo,18
+45,IT Services by Rajat Agarwal,Single payee statement and receipt/invoice text per product,one payee named everywhere; invoice flow tested,Open,,payment yes,after the credits flow is proven,"18,19"
+46,Platform,"Cloudflare hygiene: stray projects (mom-app, review-demos, growth-partner, shobhakamalsolutions, projexa-static/link-pages, proof-forge), workers addresses",each project has an owner row or a delete decision,"Listed, undecided",,delete decisions,BOSS sends the short list to owner,other
+47,Other products not on the list,"Veda Advisors (vedaadvisors), Lucifer (lucifer-site), growth-partner, Jyotish/Lal Kitab: each has a products.csv row with live address, version and status",one row per product with status word; unknown ones marked 'unchecked',"Partly (listed in STATE-CLOUDFLARE, no product rows)",,none,BOSS adds rows from existing STATE notes; no new checks,other
+48,Platform,Vercel apps and domains reconcile; domain-drift check green,DOMAIN_OWNERSHIP.yaml equals live state,Open (G7),,owner decision,owner,"10,11"
+49,Platform,"Security: key rotation, key_hash in public repo, secrets not in repos",scan clean; rotation recorded,Open (G6),,owner yes to rotate,BOSS prepares list,19
+50,Platform,"Records: ops-register, KNOWLEDGE.md in every repo, VERSION-MAP, plan; 198 open PRs triaged; grievance mailboxes",every repo has KNOWLEDGE+CHANGELOG+version; PR list triaged; Gate R done after every release,Partly,,none,BOSS continuous; KNOWLEDGE sweep builder,20-22
