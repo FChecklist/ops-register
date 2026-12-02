@@ -180,3 +180,5 @@ dpdp-PR2224,0.2.2,independent re-audit A,PASS,2026-12-02,"PR2224 comment, head 5
 dpdp-PR2224,0.2.2,independent re-audit B,PASS,2026-12-02,"PR2224 comment, head 59071c29f3db7a3dbdec24217f74b664ac4b8fe5"
 rajatsir-site-PR10,1.4.0,independent delta audit (bank-literal fix),PASS,2026-12-02,"PR10 comment, head 5f9fe5d5bb633fd0961dff11baaad09f316c3d69; 278 pass 4 skip 0 fail; checkout.js unchanged"
 itservices-site-PR5,allow-list,independent audit B,PASS,2026-12-02,"PR5 comment, head b7130b7174fa71e02d39cbc353a8c864b9f8a2f9; one failing test privacy.test.js:101 fails on master too"
+corporate-home-PR17,2.6.0,independent audit A,FAIL,2026-12-02,"head 05e45357ee35ecd7d1c2507f75c84d5c1fc560eb: X8 test misses Krishna Vista/Sector 14/Gurugram; ""Building a game is free"" x5; player vs participant; gamesbar edited in copy; builder B5 fixing (2.6.1)"
+corporate-console-PR18,0.4.4,independent audit A,FAIL,2026-12-02,head d7abe4a98bcbb80446d2fe9a6ccd5038524e0312: X8 test misses 3 words; no general erase/we/Rs guard; address words in mutation files; builder B5 fixing (0.4.5)
