@@ -34,3 +34,4 @@ MASTER PLAN to 100% (owner order 2 Dec, all products + Moneypenny chat/credits +
 2 Dec: GATES.md (YES/NO gates + all routes) and VERSIONS.csv created. EVERY session: run GATE 0 first. ops-register branch is master (never main).
 2 Dec: STATE-GAMES, TOWNHALL, VERIDIAN, PROJEXA, RAJATSIR, PLATFORM written; ALL-REPOS and ALL-PAGES still running; faults added to pending.csv. Games ~85% release/20% commercial each; nothing Proven.
 2 Dec: STATE-ALL-REPOS (57 repos, 198 open PRs) and STATE-ALL-PAGES (67 addresses, 227 pages, 11 broken all on Bingo legal links) written; faults added to pending.csv.
+2 Dec: TAMBOLA-STANDARD written (99 YES/NO rules, 8 topics). Step 2 running: COMPARE-GAMES, COMPARE-VERIDIAN-PROJEXA, COMPARE-RAJATSIR.
