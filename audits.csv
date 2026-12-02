@@ -185,3 +185,7 @@ corporate-console-PR18,0.4.4,independent audit A,FAIL,2026-12-02,head d7abe4a98b
 townhall-records-PR20,0.3.2,independent audit A + B,PASS,2026-12-02,"PR20 comments, head bb34fa79fe61bf6c019af6d630a2cec7119d2d63; earlier 0.3.1 audit PASS at e472645"
 corporate-home-PR17,2.6.1,independent audit A + B,PASS,2026-12-02,"PR17 comments, head aad7922befa9be9bebfab0dc9eaaef8a445bd4eb"
 corporate-console-PR18,0.4.5,independent audit A + B,PASS,2026-12-02,"PR18 comments, head 3f7a9eff3bbad447b73619a405fe811feff9f4b9"
+itservices-site PR6,head 8af32ca4aaffb7bd3aa19bce4c859c6d654846bf,A (independent session),PASS (terms s9 vague; payframe no mark; owner Qs),2026-12-02,PR6 comment
+itservices-site PR6,head 8af32ca4aaffb7bd3aa19bce4c859c6d654846bf,B (independent session),PASS (mark look differed from home; test gaps),2026-12-02,PR6 comment
+itservices-site PR6,head 29d65ea0a20892251660ca62f26a9b574f4bcfe7,A2 (independent session),"PASS (low: mail mark not verbatim css, payframe no mark)",2026-12-02,PR6 comment 7345515004
+itservices-site PR6,head 29d65ea0a20892251660ca62f26a9b574f4bcfe7,B2 (independent session),"PASS (low: PR body 14 vs 15 tests, CI python vs python3)",2026-12-02,PR6 comment 7345538599

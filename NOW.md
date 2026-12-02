@@ -50,3 +50,4 @@ DONE 2 Dec: Console 0.4.5 LIVE (deploy e32143c3, rollback 6888f90a). Game sites 
 
 OWNER RULINGS 2 Dec (later): IT Services needs no address, say only India (pending IT-ADDR-FIX). The 139 mark is DEVANAGARI (१३९) on ALL sites (pending M139-ALL; games PRs 49/19/16 told to switch before release; dpdp, startup, itservices, hoa, voterlist, townhall, console need a release each).
 OWNER RULING 2 Dec (final): 139 only in Devanagari (१३९), never Latin or any other language, a STATIC SYMBOL (no translation/language switching), on ALL products, E-MAILS and web pages (M139-ALL).
+DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 51fa2067): India only, Devanagari 139 on 11 pages + both mails, privacy test clock fix; 4 audits PASS (2 per head); GET-checked 10 pages. NEXT: owner Qs IT-0.2.1; apply the 139 rule to the game PRs/others (M139-ALL).

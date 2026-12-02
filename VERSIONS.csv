@@ -19,3 +19,4 @@ api-hub (veridian-api-hub.pages.dev),platform,api-hub,UNCHECKED here: see STATE-
 partner-circle,platform,partner-circle,NOT DEPLOYED,,,,
 tic-tac-toe / snakes / luck-by-chance,hidden games,"corporate-tic-tac-toe, corporate-snakes-and-ladders, corporate-luck-by-chance",hidden (SITE_HIDDEN),,,CHANGELOG each,release decision open
 PAGES,every webpage of each site,,see state/STATE-ALL-PAGES-2026-12-02.md and pages.csv,,,,Per-page version = the site version above; the inventory lists every page with status
+itservices-rajat-agarwal.pages.dev,site,FChecklist/itservices-site,0.2.0,2026-12-02,static/version.json,CHANGELOG.md + releases.csv,"India only, Devanagari 139 mark on pages and e-mails, privacy test clock fix; deploy ab4db358, rollback 51fa2067; live checked 2026-12-02; not Proven (no browser/e-mail journey)"
