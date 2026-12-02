@@ -1,8 +1,8 @@
 address_or_item,kind,repo,live_version,live_date,version_source,history_notes_location,notes_and_ids
 console.corporatetambola.com,site,corporate-console,0.4.3,2026-12-01,https://console.corporatetambola.com/version.json,repo CHANGELOG.md + marketing-ledger/plans/VERSION-MAP.md,"Console: sign-in code, create/run games; header still says Lucky Draw coming soon (fault open)"
-housie.corporatetambola.com,product Games,corporate-tambola,1.16.0,2026-12-02,/version.json,CHANGELOG.md,"Console path (free up to 10), PR47 e198c0d, rollback e871ec9d"
-bingo.corporatetambola.com,product Games,corporate-bingo,1.7.0,2026-12-02,/version.json,CHANGELOG.md,"Console path, role invitations not offered, PR17 7f47f53, rollback f917c841"
-luckydraw.corporatetambola.com,product Games,corporate-luckydraw,1.5.5,2026-12-02,/version.json,CHANGELOG.md,"Helper key limited, console path, PR14 681d54d, rollback f8272f42"
+housie.corporatetambola.com,product Games,corporate-tambola,1.16.1,2026-12-02,/version.json,CHANGELOG.md,"Console path (free up to 10), PR47 e198c0d, rollback e871ec9d | Bar sends Bingo and Lucky Draw to console; deploy e0f0713b, rollback f6211af7 (PR48 dc9d12e)"
+bingo.corporatetambola.com,product Games,corporate-bingo,1.7.1,2026-12-02,/version.json,CHANGELOG.md,"Console path, role invitations not offered, PR17 7f47f53, rollback f917c841 | Bar sends Tambola and Lucky Draw to console; deploy 5917239a, rollback 003dc1b8 (PR18 3180bf5); footer still says 1.4.0"
+luckydraw.corporatetambola.com,product Games,corporate-luckydraw,1.5.6,2026-12-02,/version.json,CHANGELOG.md,"Helper key limited, console path, PR14 681d54d, rollback f8272f42 | Bar v5 to console; deploy aba9eb1f, rollback 9e527f20 (PR15 9ac226b)"
 home.corporatetambola.com,site Games,corporate-home,2.5.0,2026-12-02,/version.json,CHANGELOG.md,"All games link to console, Lucky Draw Coming soon removed, PR16 41bb29a, rollback ba25a9eb"
 hoa.townhall-records.com (townhall-site),site Townhall,townhall-records,0.4.0,2026-12-01,/version.json (notes wrongly say not deployed),site/CHANGELOG,"US HOA site, 12 pages; rollback bbff5cd6"
 voterlist.townhall-records.com,product Townhall,voter-list,0.26.1,2026-12-01,/version.json (releasedAt empty: fix),CHANGELOG.md,Invite-only; PR33 0.27.0 in fix loop; rollback 56add392

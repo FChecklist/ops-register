@@ -339,3 +339,4 @@ G-9,Bingo footer says 1.4.0 vs live 1.7.0; no /changes link; buttons 40px; no re
 G-10,"Games: old 8-pack prices, 'Rs' vs rupee sign, Moneypenny rail.ok false, chat on no page, own Razorpay checkout in games",none,open,,2026-12-02
 G-11,Full list + 9 owner questions in state/COMPARE-GAMES-2026-12-02.md (14 YES / 57 NO / 28 unchecked),none,open,,2026-12-02
 B-F2,Bingo footer "Lucky Draw: ask for it" -> console demo=luckydraw (site-shell.gen.ts:12, index.html:112); Housie footer/lists omit Lucky Draw,none,open,after bar deploy,2026-12-02
+P6-bars,Game-site bars to console: housie 1.16.1 bingo 1.7.1 luckydraw 1.5.6 DEPLOYED and checked (links 200); not Proven (no browser/phone check),BOSS,DONE-Live,phone view + signed-in landing unchecked,2026-12-02

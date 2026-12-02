@@ -37,3 +37,5 @@ MASTER PLAN to 100% (owner order 2 Dec, all products + Moneypenny chat/credits +
 2 Dec: TAMBOLA-STANDARD written (99 YES/NO rules, 8 topics). Step 2 running: COMPARE-GAMES, COMPARE-VERIDIAN-PROJEXA, COMPARE-RAJATSIR.
 
 2 Dec: README.md is the index of ops-register (CANONICAL vs SNAPSHOT vs ARCHIVE). STATE-CLOUDFLARE written (25 Pages projects, 3 Workers, 6 zones, DNS). Rule: no new .md without an index row.
+
+2 Dec: P6 bars LIVE: housie 1.16.1 (e0f0713b), bingo 1.7.1 (5917239a), luckydraw 1.5.6 (aba9eb1f). Two audits PASS each. Rollbacks f6211af7 / 003dc1b8 / 9e527f20. NEXT: voter-list PR33 round 2 (builder running), console 0.4.4, G-1..G-11 and RS/VP fixes after owner rulings (we/our, erased, Rs, prices). Housie page loads gamesbar.js with no ?v (4h cache): add in next release.
