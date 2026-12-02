@@ -26,3 +26,5 @@ DONE 2 Dec: Bingo 1.7.0 live via console (rollback f917c841). NEXT: P6 home and 
 DONE 2 Dec: Home 2.5.0 live (P6 home part). NEXT: games-bar source, P10, P11, records, final report.
 
 Full reworked checklist: CHECKLIST-REWORK-2026-12-02.md. Daily marketing status in the same file's sibling MARKETING-STATUS-2026-12-02.md.
+
+MASTER PLAN to 100% (owner order 2 Dec, all products + Moneypenny chat/credits + API hub + smoke + 3 audits + versions/knowledge): MASTER-PLAN-100-2026-12-02.md. Work its section 3 order; owner gates G1-G9 listed there.
