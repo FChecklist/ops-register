@@ -1,4 +1,4 @@
-# GATES: close-ended YES/NO instructions for every AI session (BOSS, builder, auditor, tick). Version 1.1, 2 Dec 2026 (1.1 adds the 139 static-symbol point to Gate B, A, D).
+# GATES: close-ended YES/NO instructions for every AI session (BOSS, builder, auditor, tick). Version 1.2, 2 Dec 2026 (1.2 adds Gate R 12: update the matching checklists\CL-*.csv point and add a REG-WORKLOG row; 1.1 added the 139 static-symbol point to Gate B, A, D).
 How to use: answer every question with exactly YES or NO, in order, in writing (in your first message or file). ANY "NO" = STOP and do the action written next to it. Do not skip a gate. Do not continue on "mostly". A session that cannot answer YES to a gate must say so to the owner in one line.
 
 ## ROUTES: where everything is (never search elsewhere first)
@@ -10,6 +10,7 @@ How to use: answer every question with exactly YES or NO, in order, in writing (
 | Versions of every product, site, page | ops-register\VERSIONS.csv (one row each) |
 | Releases (deploy id, rollback id) / audits / open items / tests | ops-register\releases.csv, audits.csv, pending.csv, tests.csv |
 | Products and websites registers | ops-register\products.csv, websites.csv, pages.csv |
+| Small numbered checklists (CL-*.csv), registers of repos, web pages, .md files, work log, pending by product, all versions | ops-register\checklists\INDEX.md (start there), DISCREPANCIES.md |
 | Rules | ops-register\NO-FORGETTING-RULES.md, BOSS-PROMPT.md, this file |
 | Every .md of last 30 days, what/where/why | ops-register\state\MD-FILES-GUIDE-30DAYS-2026-12-02.md and MD-INDEX-30DAYS-2026-12-02.csv |
 | Old plans, audits, deploy notes, research | C:\ct\marketing-ledger\boss\, plans\, <channel>\LOG.md (marketing); VERSION-MAP: marketing-ledger\plans\VERSION-MAP.md |
@@ -67,6 +68,7 @@ Two independent PASS on the same head = the only way to merge. A new commit = bo
 9. Owner ruling in this session written to memory folder + BOSS-PROMPT? NO -> write it.
 10. Pushed ops-register to origin **master** and verified `git rev-parse origin/master` equals HEAD? NO -> push.
 11. dossier/<product>.md updated in place (section 2 Now, section 3 Version history, section 7 Audit history, section 9 pending) and a row added to version-history.csv for the new version? NO -> update.
+12. Matching ops-register\checklists\CL-*.csv point updated (status word, version_now, release_date, pr_or_commit, test_file_and_count, audit_ref, last_updated) and one row added to checklists\REG-WORKLOG.csv (date, type, product, version, PR/commit/deploy id, who, result, path, follow-up)? NO -> do it now.
 
 ## GATE F: FINAL CLAIM / REPORT TO OWNER
 1. Every claim carries a status word Built / Audited / Live / Proven with evidence (sha, deploy id, URL, date)? NO -> add or say "unchecked".

@@ -1,7 +1,23 @@
 # Now (read this first on every 30-minute tick)
 
+## RESUME HERE (written 2 Dec 2026 about 18:30 IST by documentation builder D1; read this first)
+Checklists: checklists/INDEX.md (17 small numbered checklists, 210 points; none Proven). Registers and DISCREPANCIES.md are in the same folder. Next 10 actions, in order (owner only items marked OWNER):
+1. Game PRs 49 (Housie 1.17.0), 19 (Bingo 1.8.0), 16 (Lucky Draw 1.6.0): finish builds (PR49 address test must catch Gurugram/Gurgaon/Sector 14), two independent audits on ONE head each, post verdicts on the PR, merge, deploy, Gate R. All three carry the Devanagari 139 mark.
+2. voter-list release: Devanagari mark, fix releasedAt and CHANGELOG "not deployed" lines (DOC-1), time zone first (UAT-TZ); hoa release: DOC-2, India footer words.
+3. dpdp 0.2.3: Devanagari 139 (live shows Latin), Rs in 3 edge mails and Erase screens (VP-12), fix monitors 14 of 127 (DPDP-MON).
+4. PROJEXA 0.2.3 PR (BOSS never deploys Vercel): legal pages, X-Robots-Tag on token routes, 139 mark (OWNER: seller identity, price, refund wording).
+5. Home 2.6.2 and Console 0.4.6 wording (HOME-2.6.2, CONSOLE-0.4.6), then game card copy everywhere.
+6. Moneypenny: fix rail.ok (live /health ok:false), pick ONE chat build (OWNER), embed chat once per site; register products in API Hub.
+7. Townhall: DNS for the other product names (OWNER: address spelling), TH-AGREE tick box, where the Townhall app runs (OWNER), key_hash rotation (OWNER).
+8. OWNER-only list: sign-in codes for Proven walks, payment yes, Cloudflare sign-in to onboard rajatsir.com mail (RS-LIVE), Instagram appeal, SMS decision, new free-test end date, repo visibility, delete-or-keep for stray Cloudflare projects, Vercel reconcile.
+9. Marketing and mail: bounce 22.7% (target under 10%), LinkedIn 100 a day, SMS; read owner mailbox daily (INBOX-1 not yet answered).
+10. Records: Gate R after every step (CL-*.csv point + REG-WORKLOG row), refresh websites.csv/products.csv/pages.csv, KNOWLEDGE.md in repos, triage 201 open PRs.
+Status as of this note: itservices 0.2.0 LIVE (deploy ab4db358, rollback 51fa2067, checked by GET); builders B7a/B7b/B7c (PR49/PR19/PR16) are Built, in audit, nothing merged or live.
+
 Owner, 2 Dec 2026 early hours: "keep working as per the plan and complete everything. update your 30 minute scheduler".
 Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Update this file after every step.
+
+Note (D1, 2 Dec 18:30): the table below is the early-morning snapshot; the DONE lines further down and VERSIONS.csv are newer.
 
 | Point | What | State |
 |---|---|---|

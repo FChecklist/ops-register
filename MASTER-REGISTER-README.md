@@ -1,3 +1,5 @@
+> 2 Dec 2026: newer entry point is checklists/INDEX.md (small numbered checklists + registers of repos, pages, .md files, work log, pending, versions). This file is kept as the 28 Nov description of the CSV registers.
+
 # Master register (created 28 Nov 2026) — ONE place for version, audit, test, pending, per item
 
 Rule: before any work, grep this folder for the item. After any work, update its row the same hour. A session may not start work on an item whose row says IN PROGRESS by another session.

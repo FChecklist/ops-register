@@ -12,7 +12,11 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | releases.csv, audits.csv, pending.csv, tests.csv, products.csv, websites.csv, pages.csv | CANONICAL (data) | the registers (append rows, no new files) |
 | dossier/*.md (one file per product, INDEX.md lists them) | CANONICAL | the detailed notes of every product: identity, live version, full version history, how it works, build/deploy/rollback steps, tests, audits, rulings, faults, first 5 steps for a fresh session. Update in place after every release (GATE R item 11) |
 | version-history.csv | CANONICAL (data) | every version of every product: version, date, what changed, why, PR/commit, deploy id |
-| checklist-50.csv | CANONICAL (data) | THE 50-point checklist (owner's 22-item list expanded: games, dpdp, Townhall, Rajat Sir, Projexa, Moneypenny, Partner Circle, API hub, marketing, IT Services, platform); update the status column here, never in a new file |
+| checklist-50.csv | CANONICAL (data) | the owner's summary view of the 51 points (detail now in checklists/CL-*.csv; MAP-from-checklist-50.csv maps old to new); THE 50-point checklist (owner's 22-item list expanded: games, dpdp, Townhall, Rajat Sir, Projexa, Moneypenny, Partner Circle, API hub, marketing, IT Services, platform); update the status column here, never in a new file |
+| checklists/INDEX.md | CANONICAL | start here for the small numbered checklists (17 CL-*.csv, 210 points), their status words and the 5-step resume; the folder also holds MAP-from-checklist-50.csv, CHECKLIST-VERSIONS.csv and the registers below |
+| checklists/CL-*.csv | CANONICAL (data) | one small checklist per area (CL-HOME, CONSOLE, HOUSIE, BINGO, LUCKYDRAW, GAMES-COMMON, DPDP, RAJATSIR, ITSERVICES, TOWNHALL, PROJEXA, MONEYPENNY-PAYMENTS, MARKETING, APIHUB-OTHER, PLATFORM, RULES-WORDS, RULES-MONEY-PROCESS): update the point, never add a new file |
+| checklists/REG-REPOS, REG-WEBPAGES, REG-MDFILES, REG-WORKLOG, REG-PENDING-BY-PRODUCT, REG-VERSION-HISTORY-ALL (.csv) | CANONICAL (data) | registers of every repo, live page, .md file, piece of work, pending item and version; REG-WORKLOG gets a row after every merge/deploy/audit/decision |
+| checklists/DISCREPANCIES.md | CANONICAL | where records disagree and what to check (short table) |
 | MASTER-PLAN-100-2026-12-02.md | CANONICAL | the plan to 100% (reconcile with state/COMPARE-* fix lists) |
 | NO-FORGETTING-RULES.md | CANONICAL | why and how not to forget |
 | state/TAMBOLA-STANDARD-2026-12-02.md | CANONICAL | 99 YES/NO rules for words, flow, console, UI/UX, terms, English, chat, credits |
@@ -21,7 +25,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | state/MD-FILES-GUIDE-30DAYS-*, MD-INDEX-30DAYS-*.csv | SNAPSHOT | what the 1,303 older .md files are |
 | CHECKLIST-REWORK-2026-12-02.md, MARKETING-STATUS-2026-12-02.md | SNAPSHOT | earlier status tables, superseded by NOW.md + STATE |
 | PLAN-points-2026-12-01.md, PLAN-end-to-end-2026-12-01.md, PLAN-to-2dec-1200ist.md, TOWNHALL-FLOW-REVIEW-2026-12-01.md, MASTER-REGISTER-README.md | ARCHIVE (kept, do not follow) | older plans, folded into MASTER-PLAN-100 |
-| FINAL-2dec.md | CANONICAL until 2 Dec 12:00 IST, then SNAPSHOT | final report |
+| FINAL-2dec.md | SNAPSHOT (was CANONICAL until 2 Dec 12:00 IST) | final report |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
