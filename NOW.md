@@ -47,3 +47,5 @@ DONE 2 Dec: dpdp 0.2.2 LIVE (PR2224, deploy 8a0f420e, rollback 84a4c821): X8 Ind
 DONE 2 Dec: Rajat Sir 1.4.0 LIVE (PR10, deploy 73b301de, rollback c2464dde) and IT Services allow-list live (deploy 51fa2067, rollback b533b4c2). Booking mail OFF until owner signs in to Cloudflare; payment gate closed (POST /api/checkout 410). NEXT: audits on home 2.6.0, console 0.4.4, Townhall 0.3.1, game sites B2.
 DONE 2 Dec: Home 2.6.1 LIVE (deploy fea375b2, rollback 1953cc6f). Townhall app 0.3.2 merged (no live project). Console 0.4.5: audit A PASS, B running. Game sites B2 builder running.
 DONE 2 Dec: Console 0.4.5 LIVE (deploy e32143c3, rollback 6888f90a). Game sites B2 builder still running.
+
+OWNER RULINGS 2 Dec (later): IT Services needs no address, say only India (pending IT-ADDR-FIX). The 139 mark is DEVANAGARI (१३९) on ALL sites (pending M139-ALL; games PRs 49/19/16 told to switch before release; dpdp, startup, itservices, hoa, voterlist, townhall, console need a release each).
