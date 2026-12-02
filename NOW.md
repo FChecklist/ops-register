@@ -19,23 +19,23 @@ Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Up
 
 Note (D1, 2 Dec 18:30): the table below is the early-morning snapshot; the DONE lines further down and VERSIONS.csv are newer.
 
-| Point | What | State |
+| Point | What | State (updated 2 Dec 2026 by D2 from VERSIONS.csv, DONE lines and GET checks; history lines below kept) |
 |---|---|---|
-| P1 | Console accepts game and demo links | Live (console 0.4.3), not Proven |
-| P2 | Lucky Draw free path via console | Live (1.5.4), not Proven; owner test asked |
-| P3 | Console public key on games | Lucky Draw done; Housie, Bingo with P4, P5 |
-| P4 | Housie via console (1.16.0) | Live, checked by GET; not Proven (no browser journey) |
-| P5 | Bingo via console | LIVE 1.7.0 (no invitations); owner sign-in test pending |
-| P6 | Home and game sites lead to console | Home 2.5.0 LIVE; game-site bars: builder running |
+| P1 | Console accepts game and demo links | Live (console 0.4.5, deploy e32143c3, rollback 6888f90a), not Proven |
+| P2 | Lucky Draw free path via console | Live (1.5.6, deploy aba9eb1f, rollback 9e527f20), not Proven; owner test asked |
+| P3 | Console public key on games | Done on Lucky Draw, Housie, Bingo (live 1.5.6 / 1.16.1 / 1.7.1) |
+| P4 | Housie via console | Live 1.16.1 (deploy e0f0713b, rollback f6211af7), checked by GET; not Proven (no browser journey) |
+| P5 | Bingo via console | LIVE 1.7.1 (deploy 5917239a, rollback 003dc1b8; no invitations); owner sign-in test pending |
+| P6 | Home and game sites lead to console | LIVE: home 2.6.1 (deploy fea375b2, rollback 1953cc6f) and the three game bars |
 | P7 | Console payment screen | Not started; owner test and yes before any switch |
-| P8 | PROJEXA private pages noindex (0.2.2) | Live, checked |
-| P9 | DPDP address (0.2.1) | Live, checked; monitors need fixing |
-| P10 | Voter list US wording and US$ | PR33 built; audit B FAILED; builder fixing |
+| P8 | PROJEXA private pages noindex | Live 0.2.2, checked |
+| P9 | DPDP address | Live dpdp 0.2.2 (deploy 8a0f420e, rollback 84a4c821); India only; mark still Latin 139; monitors need fixing |
+| P10 | Voter list US wording and US$ | LIVE 0.27.0 (deploy 6206b7f9, rollback 6321127e); two audits PASS after 2 FAIL rounds; releasedAt null (DOC-1) |
 | P11 | Meetings, elections, attendance live + DNS | Not started |
-| P12 | Startup accepts Bangladesh numbers (1.3.1) | Live, checked; no real booking made |
+| P12 | Startup accepts Bangladesh numbers | Live startup 1.4.0 (deploy 73b301de, rollback c2464dde), checked; no real booking made |
 | P13 | PROJEXA identity, privacy, terms | Waits on owner |
-
-
+| P14 | IT Services India only, Devanagari mark | LIVE 0.2.0 (deploy ab4db358, rollback 51fa2067), checked by GET; not Proven |
+| P15 | Game PRs 49 / 19 / 16 (Housie 1.17.0, Bingo 1.8.0, Lucky Draw 1.6.0) | Built, open, not merged, not live; audit A on PR49 FAILED (address test), PR19/PR16 audit running (no verdict on GitHub) |
 
 DONE 2 Dec: key-limit fix live (Lucky Draw 1.5.5, Bingo 1.6.2); Housie 1.16.0 live. NEXT: P5 Bingo via console, P6 home links, P10, P11.
 DONE 2 Dec: Bingo 1.7.0 live via console (rollback f917c841). NEXT: P6 home and game sites lead to console, records, final report.

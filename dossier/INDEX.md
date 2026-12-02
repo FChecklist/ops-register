@@ -31,4 +31,8 @@ Platform and ways of working
 - platform-cloudflare-domains.md: Cloudflare account, 25 Pages projects, 3 workers, 6 zones, DNS, the domain map and DOMAIN_OWNERSHIP.yaml.
 - machines-and-routes.md: the three machines, the internet share, the routes table, the gates, ops-register and marketing-ledger layout.
 
-Not yet written (no file): API Hub (veridian-api-hub.pages.dev), Partner Circle 1.0.7 (not deployed), Lucifertech site (lucifertech.com), Rajat Sir older sites. They are mentioned in platform-cloudflare-domains.md and the state notes only.
+Also written (added 2 Dec by D2; the earlier line said "no file yet" and was wrong):
+- api-hub.md: API Hub (veridian-api-hub.pages.dev).
+- partner-circle.md: Partner Circle (1.0.x, not deployed).
+
+Not yet written (no file): Lucifertech site (lucifertech.com), Rajat Sir older sites. They are mentioned in platform-cloudflare-domains.md and the state notes only.
