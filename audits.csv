@@ -182,3 +182,4 @@ rajatsir-site-PR10,1.4.0,independent delta audit (bank-literal fix),PASS,2026-12
 itservices-site-PR5,allow-list,independent audit B,PASS,2026-12-02,"PR5 comment, head b7130b7174fa71e02d39cbc353a8c864b9f8a2f9; one failing test privacy.test.js:101 fails on master too"
 corporate-home-PR17,2.6.0,independent audit A,FAIL,2026-12-02,"head 05e45357ee35ecd7d1c2507f75c84d5c1fc560eb: X8 test misses Krishna Vista/Sector 14/Gurugram; ""Building a game is free"" x5; player vs participant; gamesbar edited in copy; builder B5 fixing (2.6.1)"
 corporate-console-PR18,0.4.4,independent audit A,FAIL,2026-12-02,head d7abe4a98bcbb80446d2fe9a6ccd5038524e0312: X8 test misses 3 words; no general erase/we/Rs guard; address words in mutation files; builder B5 fixing (0.4.5)
+townhall-records-PR20,0.3.2,independent audit A + B,PASS,2026-12-02,"PR20 comments, head bb34fa79fe61bf6c019af6d630a2cec7119d2d63; earlier 0.3.1 audit PASS at e472645"
