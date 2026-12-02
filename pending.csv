@@ -338,3 +338,4 @@ G-8,"Games: we/our/us (home 45, housie 46, bingo 11), 'erased' x16 home, 'engage
 G-9,Bingo footer says 1.4.0 vs live 1.7.0; no /changes link; buttons 40px; no reduced-motion,none,open,,2026-12-02
 G-10,"Games: old 8-pack prices, 'Rs' vs rupee sign, Moneypenny rail.ok false, chat on no page, own Razorpay checkout in games",none,open,,2026-12-02
 G-11,Full list + 9 owner questions in state/COMPARE-GAMES-2026-12-02.md (14 YES / 57 NO / 28 unchecked),none,open,,2026-12-02
+B-F2,Bingo footer "Lucky Draw: ask for it" -> console demo=luckydraw (site-shell.gen.ts:12, index.html:112); Housie footer/lists omit Lucky Draw,none,open,after bar deploy,2026-12-02
