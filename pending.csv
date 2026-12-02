@@ -326,7 +326,7 @@ VP-8,VERIDIAN dpdp: Rs -> rupee sign; address and personal Gmail on pricing/cont
 VP-9,"Both: footer version line, 139 mark, language dropdown; dpdp health route (/api/status/health 404, monitors red)",none,open,,2026-12-02
 VP-10,Both: Moneypenny chat tag + credits payment route (/mpc/widget.js 404),none,open,owner picks chat build + India/UAE payment path,2026-12-02
 VP-11,Full lists: 22 VERIDIAN + 20 PROJEXA fixes in state/COMPARE-VERIDIAN-PROJEXA-2026-12-02.md (24/38/22/15 and 21/41/23/14),none,open,,2026-12-02
-VL-1,voter-list PR33 round-2 fixes: sign.js deadline format; ISO date-times in election/results/attendance; UTC e-mail lines; lists.ts India default; Cancelled->Canceled; neighbour/flat/wrongly; test scanner reads inside ${}; release notes + 0032 header,none,open,waiting audit A then builder,2026-12-02
+VL-1,voter-list PR33 round-2 fixes: sign.js deadline format; ISO date-times in election/results/attendance; UTC e-mail lines; lists.ts India default; Cancelled->Canceled; neighbour/flat/wrongly; test scanner reads inside ${}; release notes + 0032 header,none,open,audit A PASS adds: PATCH bad tzName 500->400 (lists.ts ~97), US lists tz_name NULL backfill check; builder round 2 started,2026-12-02
 G-1,Games: home /terms is 404; consent line on all 3 games and all 6 Bingo legal pages point at it,none,open,,2026-12-02
 G-2,"Games: 'Corporate Housie (Tambola)' on 0 pages; rename in pages, capabilities gameName, console games.json, home, bars, llms.txt",none,open,,2026-12-02
 G-3,Games: replace 5 free-wording variants with 'Free up to 10 people' on all 5 sites; buttons to console,none,open,,2026-12-02
