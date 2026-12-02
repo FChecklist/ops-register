@@ -1,0 +1,23 @@
+n,item,live_now,status,open_fixes (ids in pending.csv),needs_owner,next_action
+1,corporatetambola.com,redirects to home 2.5.0,Live,"G-2,G-3,G-4,G-7,G-8,G-10",wording rulings done (BOSS-PROMPT s12); prices ruled three cups,builder B1: home fixes
+2,www.corporatetambola.com,redirects to home 2.5.0,Live,same as 1,none,with 1
+3,home.corporatetambola.com,2.5.0,Live,"G-1 /terms 404,G-2,G-3,G-4,G-7,G-8,G-10",none,builder B1
+4,console.corporatetambola.com,0.4.3,Live,"G-5 agree box,G-6 header/coming soon,G-3,G-4",none,builder B1 -> 0.4.4
+5,housie.corporatetambola.com,1.16.1,Live,"G-1,G-2,G-3,G-4,G-8,G-10,B-F2 footer lists",none,builder B2
+6,bingo.corporatetambola.com,1.7.1,Live,"G-1 six legal pages,G-9 footer 1.4.0,B-F2,G-3,G-4",none,builder B2
+7,luckydraw.corporatetambola.com,1.5.6,Live,"G-3,G-4 trust/terms 100,000,footer lists",none,builder B2
+8,veridian-aios.com,redirects to dpdp 0.2.1,Live,as 9,none,with 9
+9,dpdp.veridian-aios.com,0.2.1,Live,"VP-2,VP-3,VP-4,VP-6,VP-8,VP-9 health route",address+Gmail on legal pages (owner call),builder B3 -> 0.2.2
+10,projexa-ai.com,redirects to projects 0.2.2 (Vercel),Live,as 11,none,with 11
+11,projects.projexa-ai.com,0.2.2 (Vercel),Live,"VP-1 legal pages,VP-5 price/refund,VP-7 over-claims",seller identity G5; price+refund wording; Vercel deploy needs owner,"builder B4 PR only, no Vercel deploy"
+12,rajatsir.com,redirects to startup 1.3.1,Live,as 13,none,with 13
+13,startup.rajatsir.com,1.3.1,Live,RS-1..RS-10,retention days; chat build,"builder B3b: price 1,972 then as per project, e-mails, tick-box text, wording"
+14,moneypenny credits,rail.ok false; code on unmerged PRs,"Built (not Live, not Proven)","G-10, STATE-PLATFORM",payment yes G2,"builder B5: fix rail, merge branches, payment OFF"
+15,moneypenny chats,"worker exists, on no site; /mpc/widget.js 404",Built (not Live),"RS-9,VP-10",pick chat build,builder B5 with 14
+16,api hub,veridian-api-hub.pages.dev; 9 products Testing,Built,STATE-PLATFORM,none,builder B5 registers products
+17,dailymarketingactivities.pages.dev,login page (302),Live (behind login),"MARKETING-STATUS (Instagram blocked, SMS stopped 27 Nov, mail bounce 22.7%)",owner sign-in for anything behind login,BOSS: check via owner sign-in only
+18,it services by rajat agarwal,itservices-rajat-agarwal pages project; allow-list lacks startup.rajatsir.com; refund page says no refund,Live,"RS-2,RS-6,RS-8",refund wording,builder B3b
+19,razorpay,games carry own Razorpay checkout; payment switch OFF everywhere,"Built, OFF","G-10, RS-8",payment yes G2,remove direct Razorpay fallbacks; keep OFF
+20,updation of ops register in github,"README, GATES, VERSIONS, releases, audits, pending current to voter-list 0.27.0",Live,none,none,after every merge (Gate R)
+21,updation of all knowledge in respective repo,only 6 of 57 repos had KNOWLEDGE.md; game repos and voter-list updated this window,Partly,list in state/STATE-ALL-REPOS,none,builders update KNOWLEDGE/CHANGELOG/version.json per PR; BOSS sweep of rest
+22,updation of plan of action with checklist,this file + MASTER-PLAN-100,Live,reconcile MASTER-PLAN-100 'several days',none,BOSS

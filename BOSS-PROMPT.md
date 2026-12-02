@@ -80,3 +80,13 @@ Still open (check first, do not duplicate): (a) voter-list PR33 head 4faaa034981
 Owner-only decisions waiting: prices (three cups vs old 8-pack, Rs 2,399, festive banner), Rajat Sir price (1,972 vs 19,999), refund wording, booking-data retention days, Townhall voter-list address, PROJEXA seller identity (G5), Vercel reconcile (G7), tick-box / legal text (G8), payment yes (G2), key rotation (G6), full address and personal Gmail on legal pages, which chat build, India/UAE payment path, stray Cloudflare projects (mom-app etc., delete nothing without him).
 
 Rules that never change: two independent audits per deploy (comment "AUDIT: PASS|FAIL ... Head audited: <full sha>"); merge with --match-head-commit; deploy with wrangler recipe in NOW.md (never print secrets); after every merge/deploy/audit run Gate R (releases.csv, audits.csv, VERSIONS.csv, pending.csv, NOW.md, product CHANGELOG+KNOWLEDGE+version.json, VERSION-MAP, push to master and verify); one heavy test command at a time on this 1 GB laptop; commits end "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>".
+
+## 12. Wording rulings by BOSS, 2 Dec 2026 (owner standing order: BOSS decides; these settle TAMBOLA-STANDARD conflicts X1-X7; owner may overrule)
+X1 we/our/us: none in customer text except the three owner-approved sentences (footer ownership line, billing line, winners line); everything else third person or "the system".
+X2 erase: never "erase/erased"; say "auto-deleted" for timers, "deleted" for a person's action.
+X3 invite: allowed ("invite only" is the focus).
+X4 money: rupee sign for India, US$ for US, never "Rs".
+X5 name: "Corporate Housie (Tambola)" everywhere (title, capabilities, cards, bars, llms.txt).
+X6 free wording: only "Free up to 10 people".
+X7 word: "participants" (not seats/places).
+Prices: three cups Small 2,872 / Medium 4,872 / Large 7,882 (old 8-pack removed). Rajat Sir: first discussion Rs 1,972 (write with rupee sign), then "as per project"; old 19,999 programme removed. Payment switches stay OFF until the owner says yes. Vercel (PROJEXA) is never deployed by BOSS: builders make PRs only.

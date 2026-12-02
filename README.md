@@ -10,6 +10,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
 | VERSIONS.csv | CANONICAL | version of every product/site/page |
 | releases.csv, audits.csv, pending.csv, tests.csv, products.csv, websites.csv, pages.csv | CANONICAL (data) | the registers (append rows, no new files) |
+| checklist-22.csv | CANONICAL (data) | owner's 22-item list: live state, open fixes, owner need, next action per item (update status here) |
 | MASTER-PLAN-100-2026-12-02.md | CANONICAL | the plan to 100% (reconcile with state/COMPARE-* fix lists) |
 | NO-FORGETTING-RULES.md | CANONICAL | why and how not to forget |
 | state/TAMBOLA-STANDARD-2026-12-02.md | CANONICAL | 99 YES/NO rules for words, flow, console, UI/UX, terms, English, chat, credits |
