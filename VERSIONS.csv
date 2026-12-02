@@ -12,7 +12,7 @@ meetings.townhall-records.com,product Townhall,meeting (empty),NOT LIVE (no DNS)
 elections.townhall-records.com,product Townhall,election (empty),NOT LIVE (no DNS),,,,
 dpdp.veridian-aios.com,product Veridian,compliance-tracker / veridian-dpdp,0.2.2,2026-12-02,/version.json,CHANGELOG in compliance-tracker dpdp app,"PR2224 5d5b8f42e; deploy 8a0f420e; rollback 84a4c821; verified live 2 Dec (health 200, no address/Gmail, 139 mark)"
 projects.projexa-ai.com,product Projexa,projexa,0.2.2,2026-12-02,/version.json,CHANGELOG.md,PR505 1b22298; rollback dpl_HyMGZ5JnjpQBGATGmTWqewm1EkNG; 0.2.3 fixes queued
-startup.rajatsir.com,product RajatSir,rajatsir-site,1.3.1,2026-12-02,/version.json,docs/CHANGELOG.md,"PR9 a5c2ca7; rollback 199eed0b; price mismatch Rs 1972 vs 19,999 open"
+startup.rajatsir.com,product RajatSir,rajatsir-site,1.4.0,2026-12-02,/version.json,docs/CHANGELOG.md,"PR10 78fbf0a; deploy 73b301de; rollback c2464dde; live-checked 2 Dec (version 1.4.0, /api/checkout GET 404 POST 410, no address/bank words, 139 mark); BOOKING_MAIL_LIVE and PAYMENT_LIVE unset"
 moneypenny (credits),platform,moneypenny,UNCHECKED here: see STATE-PLATFORM,,,repo CHANGELOG,live health not ok; payment connection off
 moneypenny-chat,platform,moneypenny-chat,UNCHECKED here: see STATE-PLATFORM,,,repo CHANGELOG,not embedded on live pages
 api-hub (veridian-api-hub.pages.dev),platform,api-hub,UNCHECKED here: see STATE-PLATFORM,,,repo,9 products Testing

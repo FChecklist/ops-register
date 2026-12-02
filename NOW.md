@@ -44,3 +44,4 @@ MASTER PLAN to 100% (owner order 2 Dec, all products + Moneypenny chat/credits +
 
 2 Dec: checklist-50.csv is the single checklist (replaces checklist-22.csv). Builders B1 (home+console), B2 (3 game sites), B3 (Rajat Sir) running; B4 dpdp, B5 projexa, B6 Moneypenny+API hub next.
 DONE 2 Dec: dpdp 0.2.2 LIVE (PR2224, deploy 8a0f420e, rollback 84a4c821): X8 India-only legal pages, no Gmail, rupee sign, health 200. Checked by GET, not Proven. NEXT: Rajat Sir delta audit then merge, game sites (B2) audits, home 2.6.0/console 0.4.4/Townhall 0.3.1 audits.
+DONE 2 Dec: Rajat Sir 1.4.0 LIVE (PR10, deploy 73b301de, rollback c2464dde) and IT Services allow-list live (deploy 51fa2067, rollback b533b4c2). Booking mail OFF until owner signs in to Cloudflare; payment gate closed (POST /api/checkout 410). NEXT: audits on home 2.6.0, console 0.4.4, Townhall 0.3.1, game sites B2.

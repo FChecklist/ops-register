@@ -179,3 +179,4 @@ rajatsir-site PR10 re-audit,head ed1940582162322572a04f394fe47dec944b50c0,B (ind
 dpdp-PR2224,0.2.2,independent re-audit A,PASS,2026-12-02,"PR2224 comment, head 59071c29f3db7a3dbdec24217f74b664ac4b8fe5"
 dpdp-PR2224,0.2.2,independent re-audit B,PASS,2026-12-02,"PR2224 comment, head 59071c29f3db7a3dbdec24217f74b664ac4b8fe5"
 rajatsir-site-PR10,1.4.0,independent delta audit (bank-literal fix),PASS,2026-12-02,"PR10 comment, head 5f9fe5d5bb633fd0961dff11baaad09f316c3d69; 278 pass 4 skip 0 fail; checkout.js unchanged"
+itservices-site-PR5,allow-list,independent audit B,PASS,2026-12-02,"PR5 comment, head b7130b7174fa71e02d39cbc353a8c864b9f8a2f9; one failing test privacy.test.js:101 fails on master too"
