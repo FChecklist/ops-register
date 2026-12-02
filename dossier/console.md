@@ -1,0 +1,116 @@
+# Console (console.corporatetambola.com) dossier (written 2 Dec 2026; update in place after every release)
+
+Sources: ops-register (README, GATES, NOW, VERSIONS.csv, releases.csv, audits.csv, pending.csv, checklist-50.csv, BOSS-PROMPT s11-12, STATE-GAMES, COMPARE-GAMES, STATE-PLATFORM, STATE-CLOUDFLARE), repo FChecklist/corporate-console (CHANGELOG.md, docs/KNOWLEDGE.md, docs/RELEASE_RECIPE.md, docs/STATE.md, docs/GO_LIVE_RUNBOOK.md, releases.json, wrangler.toml, config/SECRETS_NAMES.md, git log, gh PR list), memory notes. Live state NOT re-checked now; "live" = ops-register record of 2 Dec 2026 ~09:30 IST. Words: Built / Audited / Live / Proven. Nothing here is Proven (needs the owner's e-mail sign-in code).
+
+## 1. Identity
+- What it is: the ONE door for all games. The organizer signs in here with an e-mail and a 6-digit code (no password), sees "My games", creates a game (Tambola/Housie, Bingo, Lucky Draw), manages billing and account. The console never runs a game itself: it opens each game's own organizer screens by a signed hand-off. Owner rule 1 Dec 2026: home, console, and the three game sites all use this same single gate.
+- Who it is for: the organizer / host of a company game (HR, admin, team lead).
+- Address: https://console.corporatetambola.com (alias corporate-console.pages.dev also works, `CONSOLE_ALT_ORIGINS`).
+- Repo: FChecklist/corporate-console (public on GitHub per gh api; default branch `claude/master-console-complete-882589`, an odd branch name: the real "main" for Cloudflare is only a label). Local clone for this dossier: C:\ct\docs1\corporate-console. Other clones: C:\ct\s1dec\cc (used by COMPARE-GAMES, "main 134fc5e = 0.4.3"), C:\ct\test-sites\console, C:\ct\test-sites\wt-console-rel, wt-console-hide.
+- Cloudflare: Pages project `corporate-console` (domains corporate-console.pages.dev, console.corporatetambola.com). D1 database `corporate-games-master-console` (binding DB; id in wrangler.toml, not a secret). A cron Worker `corporate-tambola-cron` exists on the account (STATE-CLOUDFLARE) and `apps/cron` in this repo holds a console cron (the repo mentions its own wrangler.toml; which Worker runs it is UNCHECKED). Settings variables (names): CONSOLE_ORIGIN, CONSOLE_ALT_ORIGINS, GAME_ORIGINS, MAIL_FROM, CONSOLE_KID, TABLE_PREFIX, MNP_URL, PAY_VIA_MONEYPENNY, TEST_MODE, HOME_ORIGIN. Secrets (NAMES ONLY, set with `wrangler pages secret put` in the console project): RESEND_API_KEY (sign-in mail), CONSOLE_SIGNING_KEY (Ed25519 private key; its public half is given to each game as CONSOLE_PUBKEYS), SESSION_PEPPER, MNP_KEY, MNP_SECRET, MNP_WEBHOOK_SECRET, optional OWNER_NOTICE_EMAIL. Where stored: Cloudflare Pages project secrets; local copies only in the owner's root .env.local (never print).
+- Owner-facing name: "Corporate Games console" (the games inside must read "Corporate Housie (Tambola)", Corporate Bingo, Corporate Lucky Draw). Console voice: speaks to the organizer as "you".
+
+## 2. Now
+| Item | Value |
+|---|---|
+| Live version | 0.4.3 (VERSIONS.csv; STATE-GAMES read live /version.json 2 Dec) |
+| Released | 1 Dec 2026 23:15 IST (stamp commit) |
+| Git commit live | 9d3cd20d2ec3 (on branch release-stamp-0.4.3, the release-stamp commit). Repo default branch is 134fc5e (merge of PR #17, same 0.4.3 code without the stamp commit) |
+| Live deploy id | 6888f90a-789f-43d2-a3cf-e530e1373b11 |
+| Rollback id | cf852866-8a3a-4cb6-9d3e-ccc65829759c (0.4.2) |
+| Branch that deploys | None automatically; BOSS deploys a built `dist` by wrangler direct upload (see 5) |
+| Switches | PAY_VIA_MONEYPENNY: not set = OFF, so `/pay` answers 503 `{"error":"not_open"}` "Paying for games is not open yet" (by design; owner must say yes). Hidden games: `hiddenGames` = tictactoe, snakesladders, luckbychance in config/games.json (not offered, but still reachable if an old game exists). Each game: PAY_VIA_CONSOLE "0" and CONSOLE_PUBKEYS set (health says console_keys:true). TEST_MODE: not set in live (demo logins only on a test copy). |
+| Honest state | Built + Audited (PR17 two PASS 1 Dec) + Live; not Proven. Sign-in, create, billing screens "unchecked" (need e-mail code and a browser). Repo docs still say "0.4.3 not deployed; live stays 0.4.2" (stale; live is 0.4.3). |
+
+## 3. Version history
+Every version found in CHANGELOG.md, releases.json (11 entries), git tags and releases.csv. Release times are stamped at deploy (releases.json).
+
+| Version | Date | What changed | Why | PR / commit | Deploy id (rollback) |
+|---|---|---|---|---|---|
+| (build before numbers) | 29 Oct - 1 Nov 2026 | Master console built to spec (sign-in, Home, My games, Create, Billing, Account, Player's view, light/dark); tags console-release-2026-10-31 (0508b1b), console-release-2026-11-01 (128e17b), console-private-2026-11-01 (2b151ce) | Owner: one door for all games | commits | rb 7489a57e-72a7-4a35-b7b5-3e4b824cf23c is the id before 0.1.0 |
+| 0.1.0 | 20 Nov 2026 | The first complete console and the PAY step for all six games, built dark (PAY_VIA_MONEYPENNY off); migration 0004_game_pay.sql | Pay chain per owner suite rules | PR #2 merge (smoke test 20 Nov: 748 cells, 12 faults fixed), audits PASS A+B on 3173ba7 | 706f8e60 (rb 7489a57e) |
+| 0.1.1 | 20 Nov 2026 | Bridge: a "marking" paid order stuck on a one-off error is finished by the next try after a 30 s lease; tests | Reliability | PR #4 (merged 20 Nov 19:49 UTC) | not deployed on its own |
+| 0.2.0 | 20 Nov 2026 | Sign-in mail fixes F-01..F-05 (settings carry live address, late code still works, test address told); pay note and payee page F-06..F-12 | Sign-in mail root cause found in smoke test | PR #2 line | not deployed on its own |
+| 0.2.1 | 20 Nov 2026 | Audit HIGH-A / X-1 fail closed: a game is told ONLY the size Moneypenny says was paid | Audit finding | commit 0c83eee4f383 line (PR2 per releases.csv) | 8ea281a4 (rb 706f8e60); audit PASS+PASS in AUDIT-QUEUE.md (no file) |
+| 0.2.2 | 21 Nov 2026 | Cookie banner (stores nothing before an answer), six-step banner, plain errors, SEO/AI-search files, /changes page, footer standard | Owner cookie and honesty rules | PR #6 (OPEN, never merged to default branch), branch claude/console-banners-seo-v0-2-2 (32e1603) | deploy id not recorded; live by 21 Nov per 0.3.0 note |
+| 0.3.0 | 21 Nov 2026 | Stricter cookie box (offline copy only after "remember"), steps banner "Step N of 6", examples and error lines in every box, double-press safe | Audit/owner rules | branch claude/console-0-3-0, PR #7 | not recorded (both audits FAIL on 25dca5c) |
+| 0.3.1 | 21 Nov 2026 | A cookie decline removes the saved copy of the pages on every page | Fix of two audit Mediums | PR #7 (7135fec) | not recorded; one audit PASS one FAIL (High + Medium) |
+| 0.3.2 | 22 Nov 2026 16:12 IST | One-time sign-in code survives a page reload; browsers without cookieStore (Firefox, older Safari) keep working | Fix of audit High + Medium | PR #7 (head b406fd0 build) | 6c51d98b (rollback not recorded) |
+| 0.4.0 | 22 Nov 2026 | `GET /api/me`: "who is signed in?" for Home and the games (CORS only for home and game origins, no e-mail in the answer) | Owner point 35 stay signed in | PR #8 (OPEN), branch claude/quirky-tesla-44pwvj | live inside a deployment before 0.4.1; id 5221e107 is the rollback of 0.4.1 (the version of 5221e107 is UNCONFIRMED, probably 0.4.0) |
+| 0.4.1 | 27 Nov 2026 | Create offers three games (Tambola, Bingo, Lucky Draw); other three hidden by one switch; public chooser /games/ and llms.txt/JSON-LD follow it | Boss decision 27 Nov | PR #11 head 16b925e, merged 27 Nov 12:11 UTC, commit 59df455 | 9398f062 (rb 5221e107). Audit round 1 FAIL (2 High, 3 Medium), round 2 PASS |
+| (reconcile) | 29 Nov 2026 | Default branch merged with live 0.4.1 (aebf9f8); PR #12 | Branch lagged live | PR #12 head 67b004e | n/a |
+| (docs/tests) | 29 Nov 2026 | Neutral example e-mails; two baseline test faults fixed; failure-notice fallback moved to brand mailbox grievance@ | Owner e-mail was in public code | PR #13 (c4f0cdb), PR #14 (2915e0a) | n/a |
+| 0.4.2 | 30 Nov 2026 (04:08 IST, 29 Nov 22:38 UTC stamp) | One runtime line: if a finished-game report cannot be sent, the notice goes to the brand mailbox, not a personal address | Privacy | PR #15 (589f7ce, merge f0e2fce), stamp 569537e; reconcile PR #16 (814a037) | cf852866 (rb 9398f062) |
+| 0.4.3 | 1 Dec 2026 (23:15 IST) | The console reads the address a person arrives with: `?demo=<game>` opens Create with that game's free button ready (also after sign-in); `?game=&eid=` opens My games with that game marked; `GET /auth/pubkey` gives the public key line for a game's CONSOLE_PUBKEYS | Plan step 1: games reached only through the console | PR #17 merge 134fc5e (commits 4c4fc90, 2654289); stamp 9d3cd20 | 6888f90a (rb cf852866) |
+| 0.4.4 (planned) | in build (B1) | Header shows 3 live games with console links, Lucky Draw no longer "coming soon", "up to 20" becomes 10, remove 100,000 and "Try it first", no agree box, "Rs" to rupee sign, billing line kind, local time | checklist-50 rows 3-4; pending G-5/G-6 | not opened yet | none |
+| 0.5.0 | not shipped | "Notify me" block on organizer Home, built dark | notify-me programme | PR #9 OPEN | none |
+
+Missing ranges: no deploy ids recorded for 0.2.2, 0.3.0, 0.3.1, 0.4.0; 0.1.1 and 0.2.0 shipped only inside later deployments. Open PRs #3 (docs), #5 (E2E part 1), #6, #7, #8, #9, #10 (Mark 139) are old lines.
+
+## 4. How it works
+- Screens (single-page app in public/screens, hash routes): sign-in (signin.js, e-mail then 6-digit code; also a link page /signin.html), Home (3 doors), My games (mygames.js), Create (create.js, "Start from an earlier game" createfrom.js), Billing (billing.js, "Copy link for finance", pay links valid 7 days), Control (control.js), Account (account.js: Sign out, Close my account), Player's screen view (playerview.js). Also /games/ (public chooser, indexable), /changes, /pay (closed), /pay-link.html (payee page), /owner-funnel, /manifest.webmanifest, /sw.js, /gamesbar.js, /404.html, /version.json, /robots.txt, /sitemap.xml (3 URLs), /llms.txt.
+- Server code (Cloudflare Pages Functions): functions/auth/[[path]].ts (sign-in code mail, session cookie `cbsess` HttpOnly Secure SameSite=Lax, /auth/me, /auth/assert, /auth/pubkey), functions/api/me.ts (CORS "who is signed in"), functions/pay/[[path]].ts (pay step, closed), functions/report (end-of-game PDF report and hold), functions/stats (funnel), functions/_lib (auth-core, me-core, pay-core, report-core, retention, purge, stats-core, tables).
+- Sign-in flow: person types e-mail, console mails a 6-digit code through Resend (RESEND_API_KEY); code is hashed with SESSION_PEPPER; on success the cookie `cbsess` is set. Failed mail keeps the code the person holds. Live: sign-in screen has a "tick this box to agree" box (violates owner rule 23 Nov, G-5).
+- Create/play flow: organizer chooses a game on Create; the console asks the chosen game for its capabilities and makes a signed hand-off (Ed25519, key CONSOLE_SIGNING_KEY) that opens that game's organizer screens (the game site's signin.js redeems `/api/console/handoff/redeem`). Each game accepts only keys made by the console (CONSOLE_PUBKEYS) and runs the game itself. Results: a report after the game ends (hold at most 96 hours; PDF).
+- Contract with the games: docs/CONTRACT_V1.md, docs/CONTROL_CONTRACT.md, docs/GAME_PAY_CONTRACT.md; one shared bridge module (packages/bridge) is copied byte for byte into every game; a shared game setup pack (packages/game-pack/zc-flow.js, edited copy lives in corporate-tambola: if re-vendored it undoes the 3-ticket edit, pending row "console shared pack").
+- Data stored (D1): sign-in tables (users hashed), orders (pay), report_hold/report_watch, funnel_hit; migrations 0001_console, 0002_report_hold, 0003_funnel_hit, 0004_game_pay. Participant data is NOT kept by the console (24 h rule).
+- Integrations: Moneypenny Credits (MNP_URL; calls ONLY Moneypenny for payment, never IT Services or Razorpay; not wired live because pay is off and Moneypenny /health shows rail.ok:false), IT Services via Moneypenny, Razorpay via IT Services, Resend for mail, the three games via bridge, Home via /api/me, Moneypenny Chat: none embedded.
+- Roles: organizer (c:person key), host/co-host/helper (role keys r:...), player view. Role invitations by e-mail: Bingo ships WITHOUT them (capabilities roles:false), Housie roles:true, Lucky Draw idInvite:true.
+
+## 5. How to build, test, deploy, roll back
+- Clone, short path, branch `claude/master-console-complete-882589` (default) or the release stamp branch. One heavy command at a time; use `node tools/heavy-run.mjs -- <command>` to take the heavy lock on the owner's laptop (C:/ct/HEAVY_JOB_PROTOCOL.md).
+- Test: `bun test --isolate tests` (always `--isolate`); falsify: `node tools/falsify-run.mjs` (breaks code on purpose; every case must go red). Typecheck: `npx tsc -p tsconfig.json`. Real browser: `node tools/browser-tests/mobile-360.mjs`, `decline-everywhere.mjs`. Tests that compare page paths must turn `\` into `/` on Windows.
+- Release recipe (docs/RELEASE_RECIPE.md): 1) apply D1 migrations if new; 2) vendoring only if game-core changed (`node tools/vendor-core.mjs <core clone> --expect 0.1.0`); 3) `node tools/deploy/stamp-release.mjs`; 4) commit releases.json LAST (message "Release stamp for the deploy"); 5) `node build.mjs --env live` (refuses if config/games.json and vendored core disagree); 6) `node tools/deploy/check-dist.mjs --deploy`; 7) `wrangler pages deploy dist --project-name corporate-console --branch main --commit-dirty=true`; 8) verify sign-in screen, /version.json, #/control and #/create/from; 9) roll back to the id read before deploying.
+- Before deploying, read the live deployment id from the Cloudflare Pages API and write it down (Gate D). Cloudflare credentials are user environment variables CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID (never print).
+- Roll back: Cloudflare dashboard, Pages, corporate-console, Deployments, id, Rollback. Current rollback target cf852866.
+- Gotchas: (1) a shared-pack edit must be copied back to the console or re-vendoring undoes it; (2) bridge fixes go in packages/bridge here, then re-vendor into each game and redeploy each game; (3) Windows: `\` in paths; dynamic import with a literal `?query` does not type-check; (4) new page with "Cookie choices" footer must load page-consent.js; anything that registers the service worker must go through offline.js; (5) ensure `OWNER_NOTICE_EMAIL` or the brand mailbox grievance@ forwards.
+
+## 6. Tests
+- Run: section 5. CI on pull requests (typecheck + tests).
+- Counts: 0.4.2 audit run "1452 pass 0 fail" (releases.csv); 0.4.3 "CI pass" (no number recorded). Test names include consent-order, accessibility, sitemap-content, step-next, forms-idiot-proof, me-api, hidden-games, release-0-x-y, signin-token-reload, consent-decline-everywhere, plain-errors. 15 real-browser tests passed on 0.4.2/0.4.3 (not rerun on later changes per STATE-PLATFORM).
+- Known failures: baseline failures (an accessibility path test with Windows `\`, one tsc error) were fixed in PR #13. Older note: "2 fail that also fail on base 9ae7f55 (stale local dist/; Games bar hash)" for the 20 Nov pay step.
+
+## 7. Audit history
+| Release / PR | Head | Verdict | Date | Report |
+|---|---|---|---|---|
+| Pay chain A (Moneypenny ea2469c, IT Services ba539e9) | | PASS (both) | 20 Nov | boss/AUDIT-gamepay-A-2026-11-20.md |
+| Pay chain B (console 1015205) | | FAIL (3 High) then fixed; PASS A+B on 3173ba7 | 20 Nov | boss/AUDIT-gamepay-B-2026-11-20.md |
+| 0.2.1 PR2 | 0c83eee | PASS + PASS (no file) | 20 Nov | AUDIT-QUEUE.md |
+| 0.3.0 | 25dca5c | both FAIL | 21 Nov | in CHANGELOG |
+| 0.3.1 | 7135fec | one PASS, one FAIL (High + Medium) | 21-22 Nov | in CHANGELOG |
+| 0.3.2 | | audit "pending" in repo docs; deployed 22 Nov | 22 Nov | none found |
+| 0.4.1 PR11 | 16b925e | FAIL (2 High, 3 Medium) then PASS round 2 | 27 Nov | boss/AUDIT-console-11-2026-11-27.md |
+| PR12 reconcile / luckydraw docs | 67b004e | PASS | 29 Nov | boss/AUDIT-version-fixes-luckydraw-console-2026-11-29.md |
+| PR13 | 57f7c0f | PASS | 29 Nov | boss/AUDIT-console-pr13-2026-11-29.md |
+| PR14 | aee7fe2 | PASS | 29 Nov | github PR14 comment |
+| PR15 (0.4.2) | 589f7ce | PASS | 30 Nov | boss/AUDIT-corporate-console-pr15-2026-11-30.md |
+| PR16 | 814a037 | PASS | 30 Nov | boss/AUDIT-corporate-console-pr16-2026-11-30.md |
+| PR17 (0.4.3) | | PASS + PASS | 1 Dec | corporate-console PR17 comments |
+
+## 8. Owner rulings that apply
+- 1 Dec 2026 (verbatim): "everything in games is only and only through console only ... home.corporatetambola.com -- console.corporatetambola.com, all three games ... the gate is same ... any issue ask me". Never propose a game's own login or checkout again.
+- 23 Nov: no checkbox or "I agree" anywhere; only a Terms link; gentle wording (console sign-in box must go, G-5).
+- 20 Nov: console speaks "you" (never I/my), simple English; invite by ID only; participants' details deleted within 24 h; retention v1.2 (23 Nov): winners and chain 365 days, invoices as law, report hold at most 96 h.
+- 2 Dec: "Free up to 10 people" only (console /games/ says "up to 20", wrong); no "100,000 people"; name "Corporate Housie (Tambola)"; money in rupee sign not "Rs"; no "No refunds" (say: stays with the game as credit for 365 days); "participants".
+- Prices: three cups 2,872 / 4,872 / 7,882; payment only through Moneypenny Credits, payee IT Services by Rajat Agarwal, Razorpay; switch OFF until owner's yes after a Rs 1 and US$ test.
+- Sign-in codes: the owner types them himself, never type them for him (BOSS-PROMPT s11).
+- Hidden games stay hidden; Cloudflare only; no Vercel.
+
+## 9. Known faults and pending work
+- G-5: agree box on sign-in and "No refunds." in billing.js:7. G-6: header says Lucky Draw "Coming soon, ask for it", Tambola/Bingo icons link to the game sites, /games/ buttons go to game sites. F5: /games/ says "up to 20 people" (config/games.json rehearsalMax 20 lines 39 and 82). W9: "100,000 people" in /games/ (caps.auto lines 25, 68, 230). prices.js:2 "Rs". billing.js "No refunds". consent.js "erased". Theme colour #0A2A66 vs brand blue #0B3D91 (owner call).
+- Payment screen (P7/A8) not built; waits for Moneypenny rail.ok:true and owner's yes.
+- 0.4.3 follow-ups: free-game links carry only demo=tambola; not-listed banner wording; hand-typed address skips the game-id check; no link from a game result back to the console; publish step mentions payment even for 10 people; never turn DEMO_GAME on.
+- Shared bridge faults to fix here then re-vendor in all games: role-invite mail has no cap/rate limit; null createdBy fallback c:org; payable/paid routes not flag-gated; hand-off of ended games; console invitees not in Housie "Your team" list; Pause/Resume not supported though console shows buttons; console routes skip audit log; results key can read report link and participant list. One-game key works account-wide in Lucky Draw (A5).
+- Ids: pending G-5, G-6, "console 0.4.4", "console 0.4.3 header", "console sign-in agree box", "console shared pack", "shared bridge fixes"; checklist-50 rows 3, 4 (in build, B1), 5 (Console journey Proven: needs owner's code), 11, 12.
+- In flight: builder B1 (home + console) preparing console 0.4.4. Owner decisions waiting: agree box (legal), prices, payment yes G2, theme colour, console indexable or noindex (G9), grievance mailbox.
+- Contradictions: repo CHANGELOG/KNOWLEDGE say "0.4.3 not deployed, live 0.4.2" but live is 0.4.3; KNOWLEDGE footer says live id cf852866; repo default branch lacks the stamp commit that live was built from (9d3cd20).
+
+## 10. Where to find more
+Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/RELEASE_RECIPE.md, docs/GO_LIVE_RUNBOOK.md, docs/CONTRACT_V1.md, docs/STATE.md, config/games.json, config/SECRETS_NAMES.md, releases.json. ops-register: state/STATE-GAMES section 3, COMPARE-GAMES fix list A1-A10, STATE-PLATFORM (console section, Moneypenny), releases/audits/pending/checklist-50. marketing-ledger: boss/AUDIT-console-*.md, plans/VERSION-MAP.md, handovers under C:\ct\test-sites\handover\2026-10-27\ (30-console-build, 100-console-spec, 102-master-console). Memory: games-console-only-gate-2026-12-01, console-voice-rule-2026-11-20, gentle-words-no-agree-rule-2026-11-23, id-invite-and-architecture-rules-2026-11-20, suite-rules-v1-2-invite-retention-2026-11-23, new-organizer-console-1-7-0-state-2026-10-30.
+
+## 11. First 5 steps for a fresh session
+1. `cd C:\ct\ops-register; git pull origin master`; read GATES, NOW, this file, STATE-GAMES section 3, COMPARE-GAMES fix list A.
+2. Check pending.csv and `gh pr list --repo FChecklist/corporate-console` for builder B1's 0.4.4 PR before starting; do not duplicate.
+3. `curl https://console.corporatetambola.com/version.json` and `/auth/pubkey` to confirm live version/commit; compare with section 2.
+4. Fresh clone at a short path; read docs/KNOWLEDGE.md and CHANGELOG top; run `bun test --isolate tests` (one heavy command, with the heavy lock).
+5. Any change: version bump (package.json, releases.json userNote, CHANGELOG, KNOWLEDGE), PR, two independent audits, BOSS deploys per RELEASE_RECIPE with the rollback id written first; never touch the payment switch without the owner's yes.
