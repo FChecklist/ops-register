@@ -17,8 +17,8 @@ Sources: ops-register (README, GATES, NOW, VERSIONS.csv, releases.csv, audits.cs
 | Live version | 2.5.0 (VERSIONS.csv, STATE-GAMES: live /version.json read 2 Dec ~04:00 UTC). Footer shows "v2.5.0" with no date (fault E10). |
 | Released | 2 Dec 2026 about 06:46 IST (01:16 UTC merge of PR16) |
 | Git commit | 41bb29acb9d2 = merge commit of PR #16 on `home-bar-qa` (STATE-GAMES) |
-| Live deploy id | 1953cc6f (STATE-GAMES, STATE-CLOUDFLARE, releases.csv) |
-| Rollback id | ba25a9eb-064f-43da-b83f-d29fe90e4cb5 (the 2.4.1 deployment) |
+| Live deploy id | fea375b2 (2.6.1, 2 Dec 2026) |
+| Rollback id | 1953cc6f-58e2-4754-9b23-cd14bbaa3475 (the 2.5.0 deployment) |
 | Branch that deploys | Deploys are done by hand with wrangler (direct upload), not by Git push. Source branch = `home-bar-qa`. The Pages production branch label is `main`. |
 | Switches | `LANG_ON` (Cloudflare Pages variable, language picker): NOT set = OFF (home 2.4.0). `HIDDEN_GAMES` in tools/visible-games.mjs = ttt, snakes, luck (the three hidden games are not shown). No payment switch exists on home. |
 | Honest state | Built + Audited (PR16 head 2af5c10, two PASS 2 Dec) + Live. Not Proven: no browser click-through of the console links by a person. |
@@ -124,3 +124,6 @@ From STATE-GAMES, COMPARE-GAMES, pending.csv, checklist-50.csv:
 3. `curl https://home.corporatetambola.com/version.json` to learn the live version and commit; compare with section 2.
 4. Clone fresh to a short path, check out `home-bar-qa`, read CHANGELOG top and docs/KNOWLEDGE.md, then `npm ci` and run ONE heavy command at a time.
 5. After any change follow Gate B (version bump in version.json, package.json, package-lock.json, CHANGELOG, KNOWLEDGE, tests), open a PR, never merge or deploy yourself; two audits by other sessions; BOSS deploys and runs Gate R.
+
+## 12. 2.6.1 live (2 Dec)
+Deployed from PR17 merge cc38da5 (branch home-bar-qa) with wrangler to corporatetambola-home. Live checks by GET: version.json 2.6.1; /, games, how-it-works, pricing, terms, privacy, contact, for-hr, llms.txt all 200; no address words; no Rs, erase, players; mark in every page body. Not Proven by a browser journey. Open: pending HOME-2.6.2 (wording of payment-not-open-yet, privacy notices list), M139-DIGITS, games bar source repo missing.
