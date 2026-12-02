@@ -49,3 +49,4 @@ DONE 2 Dec: Home 2.6.1 LIVE (deploy fea375b2, rollback 1953cc6f). Townhall app 0
 DONE 2 Dec: Console 0.4.5 LIVE (deploy e32143c3, rollback 6888f90a). Game sites B2 builder still running.
 
 OWNER RULINGS 2 Dec (later): IT Services needs no address, say only India (pending IT-ADDR-FIX). The 139 mark is DEVANAGARI (१३९) on ALL sites (pending M139-ALL; games PRs 49/19/16 told to switch before release; dpdp, startup, itservices, hoa, voterlist, townhall, console need a release each).
+OWNER RULING 2 Dec (final): 139 only in Devanagari (१३९), never Latin or any other language, a STATIC SYMBOL (no translation/language switching), on ALL products, E-MAILS and web pages (M139-ALL).
