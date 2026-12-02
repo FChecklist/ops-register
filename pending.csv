@@ -350,3 +350,7 @@ DOC-2,townhall-records CHANGELOG says 0.4.0 'not deployed' but it is live (deplo
 DOC-3,Moneypenny chat v1 LOG.md shows r1-r9 FAIL but checklist says two PASS on 0cec061 and dark deploy 20 Nov: order unclear; read both before relying; v2 date 24 vs 25 Nov,BOSS,OPEN,none,2026-12-02
 DOC-4,daily marketing: CHANGELOG 0.2.0 dated 28 Nov after 0.2.1 27 Nov; tina daily cap 99 (memory) vs 60 (2 Dec log): confirm which is live; deploy e4f9f273 unexplained,BOSS,OPEN,none,2026-12-02
 DOC-5,Unchecked per D3: Moneypenny open PRs/branches (GitHub timeouts), live worker version, ELECTIONS_ENABLED on live voter-list, key_hash rotation (G6), Partner Circle audit file,BOSS,OPEN,none,2026-12-02
+DOC-6,dpdp: merging dpdp-app/** to main DEPLOYS AUTOMATICALLY: read rollback id (live 0.2.1 deploy 84a4c821) before merging any dpdp PR; monitors red (old apex host and /api/health 404),BOSS,OPEN,none,2026-12-02
+DOC-7,Partner Circle: GitHub says 1.0.9 (public repo) but ops-register/local clone say 1.0.6-1.0.7; not deployed; no 2-PASS audit file for 1.0.7-1.0.9 recorded,BOSS,OPEN,none,2026-12-02
+DOC-8,IT Services: no numbered series on master (three conflicting numberings on side branches); live deploy b533b4c2 from branch deploy/mnp-credit-orders-2026-11-20 not master; privacy migrations 0011/0012 and webhook purge unchecked,BOSS,OPEN,none,2026-12-02
+DOC-9,API Hub: live build later than README commit; newest work on an unmerged branch; default branch is not the release branch,BOSS,OPEN,none,2026-12-02
