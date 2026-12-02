@@ -176,3 +176,5 @@ rajatsir-site PR10,1.4.0 head 82939dc8b51b7cc522c36fa1470885e1874937e4,A + B (in
 itservices-site PR5,head e888d0de2b7d43a1c6a0c7c77bde713554f79ebc,A (independent session),PASS (low: build.py LF->CRLF; owner decision: address on 10 IT Services pages vs rule X8 and Razorpay),2026-12-02,
 compliance-tracker PR2224 (dpdp 0.2.2),head f7f893512ff4941b4ac5e7e8b9a7a6168bde94d8,A + B (independent sessions),"BOTH FAIL: A: LegalShell.tsx COMPANY constant still holds full address + gmail (X8); B: notice clauses point to removed address, erasure words, 40px footer links, Rs in billing-mail.ts, bank transfer, unalterable history. Fix list sent to B4",2026-12-02,
 rajatsir-site PR10 re-audit,head ed1940582162322572a04f394fe47dec944b50c0,B (independent session),PASS (medium: ip_hash not in privacy table; retention job not scheduled). Re-audit A (code) still running,2026-12-02,
+dpdp-PR2224,0.2.2,independent re-audit A,PASS,2026-12-02,"PR2224 comment, head 59071c29f3db7a3dbdec24217f74b664ac4b8fe5"
+dpdp-PR2224,0.2.2,independent re-audit B,PASS,2026-12-02,"PR2224 comment, head 59071c29f3db7a3dbdec24217f74b664ac4b8fe5"
