@@ -169,3 +169,4 @@ housie 1.16.1 bar PR48 audit A,1.16.1,independent code-and-tests audit,PASS,2026
 bingo 1.7.1 bar PR18 audit A,1.7.1,independent code-and-tests audit,PASS,2026-12-02,corporate-bingo PR18 comment (head 17bbb2c)
 luckydraw 1.5.6 bar PR15 audit A,1.5.6,independent code-and-tests audit,PASS,2026-12-02,corporate-luckydraw PR15 comment (head 6042aad)
 voter-list 0.27.0 PR33 audit B round 2,0.27.0,independent US-visitor audit (head 9d21d64),FAIL,2026-12-02,voter-list PR33 comment (proxy ISO dates N-1, minutes dayText N-2)
+voter-list 0.27.0 PR33 audit A round 2,0.27.0,independent data/migration audit (head 9d21d64),PASS,2026-12-02,voter-list PR33 comment; must repeat on round-3 head
