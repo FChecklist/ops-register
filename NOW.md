@@ -8,7 +8,7 @@ Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.
 |---|---|---|
 | Housie PR49 1.17.0 | audits r4 | 7e75770 FAIL x2 (same single MEDIUM, verdicts on PR). Round 4 626dc61 pushed (stale >1,000 bullet removed); audits A+B queued on OnePlus (phone-queue3.sh, after Bingo) |
 | Lucky Draw PR16 1.6.0 | build r5 | 6b10cd1 FAIL x2 (pricing correct; MEDIUM: stale visits-dom test line 71, visible 'INR' header, 'We keep billing data' line). Verdicts on PR. Round 5 build + audits queued on OnePlus (phone-queue4.sh, after Housie r4 audits). 'Free up to 10 people' = approved demo wording, now stated in audit prompt |
-| Bingo PR19 1.8.0 | audits | babf53a pushed 3 Dec, report on PR; audits A+B queued on OnePlus (~/aud/phone-queue2.sh, after first queue) |
+| Bingo PR19 1.8.0 | audits | babf53a: audit A FAIL (13:33 IST); audit B running on OnePlus; then one fix round with both findings |
 | IT Services 0.2.1 (itservices-site PR7) | audits | fd35dbc: A FAIL, B PASS. Partner keeps dropping off network; findings to fetch, then fix round |
 | lucifertech.com 1.0.0 (lucifer-site PR2) | audits | 57129ca: A PASS, B FAIL. Partner keeps dropping off network; findings to fetch, then fix round |
 Tick 3 Dec ~11:40 IST: Housie r3 building on OnePlus (19 min in); IT 0.2.1 building on partner (14 files changed); no DONE yet; t99 phone load test stopped (stale since 9 Nov). Laptop RAM 1.5 GB free.
