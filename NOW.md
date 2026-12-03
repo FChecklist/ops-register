@@ -6,7 +6,7 @@ Machines: partner = builds (ssh -i C:\Users\Dell\.ssh\id_ed25519_boss raaja@192.
 Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.md on PR -> phone audits A+B -> post both verdicts on PR -> merge only on 2x PASS same head -> deploy + rollback id -> checklist-50 row + CL-*.csv + VERSIONS.csv + version-history.csv -> push master.
 | Item | Step | State |
 |---|---|---|
-| Housie PR49 1.17.0 | build r3 | 850f72e FAILED x2; it also wrongly replaced the price table. Correction round on OnePlus (~/aud/phone-queue.sh: housie then luckydraw build, then audits A+B each) with FINAL pricing rule (pending OWNER-RULING-3DEC) |
+| Housie PR49 1.17.0 | audits r3 | 7e75770 pushed 3 Dec ~12:15 IST, report on PR; price table identical to master (restored); audits A+B run on OnePlus after Lucky Draw build (phone-queue.sh) |
 | Lucky Draw PR16 1.6.0 | build r3 | 738f0a0 pushed 3 Dec (report on PR) but used wrong pricing/cap; correction round queued on OnePlus after Housie |
 | Bingo PR19 1.8.0 | audits | babf53a pushed 3 Dec, report on PR; audits A+B queued on OnePlus (~/aud/phone-queue2.sh, after first queue) |
 | IT Services 0.2.1 (branch it-0.2.1) | build | building on partner (BossIT021) |
