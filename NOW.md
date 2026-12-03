@@ -1,6 +1,8 @@
 # Now (read this first on every 30-minute tick)
 
 ## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+
+- 3 Dec late: voter-list UAT journey PASS (uat.voter-list.pages.dev). Live voter-link bug -> voter-list PR 34 (0.27.1). 139 mark PRs: voter-list 35, lucifer-site 3. OnePlus queue: att -> vlfix -> markls.
 Rule: never redo a step already marked done here, in checklist-50.csv `result`, or in pending.csv. COMPLETED only when Proven.
 Machines: partner = builds (ssh -i C:\Users\Dell\.ssh\id_ed25519_boss raaja@192.168.50.2; folder C:\work\g3; tasks BossG3 games, BossIT021 IT 0.2.1; proxy 3128 tunnel). OnePlus = audits (adb forward 18022->8022, adb reverse 3128; ssh -p 18022 u0_a307@127.0.0.1; folder ~/aud, script ~/aud/phone-audit.sh <name> <branch> <sha> runs auditor A then B; result ~/aud/<name>-A|B/AUDIT.md). This laptop = push, merge, deploy, records only (RAM ~0.5 GB free). Laptop work dir: session scratchpad g\ (bare repos + bundles).
 Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.md on PR -> phone audits A+B -> post both verdicts on PR -> merge only on 2x PASS same head -> deploy + rollback id -> checklist-50 row + CL-*.csv + VERSIONS.csv + version-history.csv -> push master.
