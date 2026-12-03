@@ -28,6 +28,7 @@ Source: apps/edge/src/releases.json (67 entries, the site's own /changes data; t
 
 | Version | Date | What changed | Commit / PR | Deploy id (rollback) |
 |---|---|---|---|---|
+| 1.17.0 | 2026-12-03 | Corporate Games standard wording, Devanagari 139 mark, New Delhi terms seat, price table unchanged with cups 100/250/500 + See all sizes, sizes to 10,000, zone labels with UTC offsets (4 fix rounds, final 2x AUDIT PASS) | PR49 626dc61, merge 67dd26c | b3240a0f (rollback e0f0713b) |
 | 1.16.1 | 2026-12-02 | The games strip at the top of every page now takes Bingo and Lucky Draw through the console | PR48 merge dc9d12e (head 5617f4d) | e0f0713b (rb f6211af7) |
 | 1.16.0 | 2026-12-02 | Housie can be used through the console: sign in at the console, start a game or a free try, and Housie opens its own screens. Payment is not changed | PR47 merge e198c0d | f6211af7 (rb e871ec9d) |
 | 1.15.0 | 2026-12-01 | Housie for companies in India: the home page, pricing page and llms.txt say so; a saved 3-ticket game is never reset to 1 by a late page; the AI guided setup offers 1, 2 | PR46 merge 75eaa24 | e871ec9d (rb 92095ddd) |
