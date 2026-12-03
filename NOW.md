@@ -6,7 +6,7 @@ Machines: partner = builds (ssh -i C:\Users\Dell\.ssh\id_ed25519_boss raaja@192.
 Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.md on PR -> phone audits A+B -> post both verdicts on PR -> merge only on 2x PASS same head -> deploy + rollback id -> checklist-50 row + CL-*.csv + VERSIONS.csv + version-history.csv -> push master.
 | Item | Step | State |
 |---|---|---|
-| Housie PR49 1.17.0 | audits r4 | 7e75770 FAIL x2 (same single MEDIUM, verdicts on PR). Round 4 626dc61 pushed (stale >1,000 bullet removed); audits A+B queued on OnePlus (phone-queue3.sh, after Bingo) |
+| Housie PR49 1.17.0 | DONE | 626dc61 2x PASS, merged 67dd26c, LIVE 3 Dec 14:15 IST deploy b3240a0f (rollback e0f0713b); checklist-50 row 6 COMPLETED |
 | Lucky Draw PR16 1.6.0 | build r5 | 6b10cd1 FAIL x2 (pricing correct; MEDIUM: stale visits-dom test line 71, visible 'INR' header, 'We keep billing data' line). Verdicts on PR. Round 5 build + audits queued on OnePlus (phone-queue4.sh, after Housie r4 audits). 'Free up to 10 people' = approved demo wording, now stated in audit prompt |
 | Bingo PR19 1.8.0 | build r2 | babf53a FAIL x2 (same MEDIUM: cups show no US$ for outside India; LOW: INR header, city names in zone picker). Verdicts on PR. Fix round + audits queued on OnePlus (phone-queue5.sh, after Lucky Draw r5) |
 | IT Services 0.2.1 (itservices-site PR7) | audits | fd35dbc: A FAIL, B PASS. Partner keeps dropping off network; findings to fetch, then fix round |
