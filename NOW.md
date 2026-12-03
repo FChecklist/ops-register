@@ -9,8 +9,8 @@ Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.
 | Housie PR49 1.17.0 | DONE | 626dc61 2x PASS, merged 67dd26c, LIVE 3 Dec 14:15 IST deploy b3240a0f (rollback e0f0713b); checklist-50 row 6 COMPLETED |
 | Lucky Draw PR16 1.6.0 | build r5 | 6b10cd1 FAIL x2 (pricing correct; MEDIUM: stale visits-dom test line 71, visible 'INR' header, 'We keep billing data' line). Verdicts on PR. Round 5 build + audits queued on OnePlus (phone-queue4.sh, after Housie r4 audits). 'Free up to 10 people' = approved demo wording, now stated in audit prompt |
 | Bingo PR19 1.8.0 | build r2 | babf53a FAIL x2 (same MEDIUM: cups show no US$ for outside India; LOW: INR header, city names in zone picker). Verdicts on PR. Fix round + audits queued on OnePlus (phone-queue5.sh, after Lucky Draw r5) |
-| IT Services 0.2.1 (itservices-site PR7) | audits r2 | fd35dbc A FAIL/B PASS (MEDIUM: 'We could not match' in paytest). Fix ebf1411 pushed (+ test scanning all functions/ string literals, plant proven); audits A+B running on partner (BossSiteAud2) |
-| lucifertech.com 1.0.0 (lucifer-site PR2) | audits r2 | 57129ca A PASS/B FAIL (MEDIUM: invented '10 business days' in privacy). Fix 7b4072a pushed (+ 2 LOWs, test scans every non-binary file, plant proven); audits A+B running on partner (BossSiteAud2) |
+| IT Services 0.2.1 (itservices-site PR7) | DONE | ebf1411 2x PASS, merged c54f910, LIVE 3 Dec deploy 9b738fe0 (rollback ab4db358) |
+| lucifertech.com 1.0.0 (lucifer-site PR2) | DONE | 7b4072a 2x PASS, merged 13636ca, LIVE 3 Dec deploy 08604a40 (rollback 5473ea83); checklist-50 row 52 COMPLETED |
 Tick 3 Dec ~11:40 IST: Housie r3 building on OnePlus (19 min in); IT 0.2.1 building on partner (14 files changed); no DONE yet; t99 phone load test stopped (stale since 9 Nov). Laptop RAM 1.5 GB free.
 
 ## RESUME HERE (written 2 Dec 2026 about 18:30 IST by documentation builder D1; read this first)

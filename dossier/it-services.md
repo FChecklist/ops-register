@@ -120,3 +120,6 @@ In flight: builder B3's PR #5 (RS-8). Nothing else.
 
 ## Update 2 Dec 2026 (0.2.0)
 - Live 0.2.0 (PR6 squash 48434c1, deploy ab4db358, rollback 51fa2067). India only, no address; Devanagari 139 mark first in body of 11 pages and first in both e-mails (receipt, ledger report), not on /payframe/; privacy test follows real clock; test/site-rules.test.js (15). Audits: 4 PASS (8af32ca A+B, 29d65ea A2+B2). Edge cache served old pages for a few minutes after deploy: always re-check with a ?cache-buster. Pending: IT-0.2.1 (owner Qs, old wording, CI python3).
+
+## Release 0.2.1 (3 Dec 2026)
+PR7 ebf1411 (merge c54f910): pay frame Devanagari 139 mark, Terms s9 New Delhi seat, owner wording rules, mail mark CSS, tests use python3. Audit r1 A FAIL ("We could not match" in functions/_paytest.js) fixed with a test scanning every string literal in functions/; r2 2x PASS. Deployed 9b738fe0 by `python build.py` + `npx wrangler@3 pages deploy dist --project-name itservices-rajat-agarwal --branch main` from the repo root (Functions included). Rollback: ab4db358.
