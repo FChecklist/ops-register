@@ -29,6 +29,7 @@ Every version in apps/edge/src/releases.json (14 releases). Date = release date 
 
 | Version | Date | What changed (plain) | Commit / PR | Live deploy id |
 |---|---|---|---|---|
+| 1.6.0 | 2026-12-03 | Corporate Games standard wording, no 100,000, footer to console, price table unchanged with cups 100/250/500 + See all sizes + US$ outside India, sizes to 10,000 (6 rounds, r6 2x PASS) | PR16 54d993d, merge d747ee4 | c28ac2bf (rollback aba9eb1f) |
 | 1.5.6 | 2026-12-02 | The games strip at the top of every page sends Bingo and Tambola through the console; Lucky Draw is no longer 'coming soon' | 9ac226b (PR15 merge; head 6042aad) | aba9eb1f (rb 9e527f20) |
 | 1.5.5 | 2026-12-02 | Tighter limits on helper and console keys; a console tab keeps its sign-in to itself | 681d54d (PR14 merge; head 83cda9f) | 9e527f20 (rb f8272f42) |
 | 1.5.4 | 2026-12-01 | Free path from the console in code: console sign-in and hand-off can be switched on without payment (not deployed) | 8163fa4 (PR12) + 16c2464 (PR13 settings, aa03a15) | f8272f42-0900-4fce-b3e3-c13560870713 |

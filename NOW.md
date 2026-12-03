@@ -7,7 +7,7 @@ Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.
 | Item | Step | State |
 |---|---|---|
 | Housie PR49 1.17.0 | DONE | 626dc61 2x PASS, merged 67dd26c, LIVE 3 Dec 14:15 IST deploy b3240a0f (rollback e0f0713b); checklist-50 row 6 COMPLETED |
-| Lucky Draw PR16 1.6.0 | audits r6 | r5 0b8e0e6 FAIL x2 (single MEDIUM: stale UC-60 test toBe(3)); fixed on laptop as r6 54d993d (toBe(8)), pushed, reports + verdicts on PR. Audits A+B queued on partner after Bingo (BossLDr6, r6aud-luckydraw-A/B) |
+| Lucky Draw PR16 1.6.0 | DONE | 54d993d 2x PASS, merged d747ee4, LIVE 3 Dec 15:40 IST deploy c28ac2bf (rollback aba9eb1f); checklist-50 row 8 COMPLETED |
 | Bingo PR19 1.8.0 | DONE | fde13e1 2x PASS, merged 1e7fb7e, LIVE 3 Dec 15:30 IST deploy 048de697 (rollback 5917239a); checklist-50 row 7 COMPLETED |
 | IT Services 0.2.1 (itservices-site PR7) | DONE | ebf1411 2x PASS, merged c54f910, LIVE 3 Dec deploy 9b738fe0 (rollback ab4db358) |
 | lucifertech.com 1.0.0 (lucifer-site PR2) | DONE | 7b4072a 2x PASS, merged 13636ca, LIVE 3 Dec deploy 08604a40 (rollback 5473ea83); checklist-50 row 52 COMPLETED |
