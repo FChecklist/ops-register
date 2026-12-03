@@ -1,6 +1,7 @@
 # Now (read this first on every 30-minute tick)
 
 ## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+- 4 Dec tick: att audit A PASS (head 29c6a44), B running on OnePlus. Partner: vlfix audits A/B (PR 34, built on laptop) then BossQ4 builds dpdp 0.2.3 + PROJEXA 0.2.3. OnePlus after att: markls (PR 3). Laptop RAM 0.7 GB: no heavy jobs here.
 
 - 3 Dec late: voter-list UAT journey PASS (uat.voter-list.pages.dev). Live voter-link bug -> voter-list PR 34 (0.27.1). 139 mark PRs: voter-list 35, lucifer-site 3. OnePlus queue: att -> vlfix -> markls.
 Rule: never redo a step already marked done here, in checklist-50.csv `result`, or in pending.csv. COMPLETED only when Proven.
