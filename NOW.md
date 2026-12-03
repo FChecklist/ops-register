@@ -14,6 +14,8 @@ Checklists: checklists/INDEX.md (17 small numbered checklists, 210 points; none 
 10. Records: Gate R after every step (CL-*.csv point + REG-WORKLOG row), refresh websites.csv/products.csv/pages.csv, KNOWLEDGE.md in repos, triage 201 open PRs.
 Status as of this note: itservices 0.2.0 LIVE (deploy ab4db358, rollback 51fa2067, checked by GET); builders B7a/B7b/B7c (PR49/PR19/PR16) are Built, in audit, nothing merged or live.
 
+DONE 3 Dec (BOSS, new session): handover read; 19 dormant 30-min sessions archived; owner rulings recorded (pending OWNER-RULING-3DEC); shobhakamalsolutions Pages project deleted; KEY-ROTATE-CF closed (owner: no rotation). Game PRs 49/16/19 each had 2 FAILs on current head -> fix round running on partner laptop (task BossG3, C:\work\g3, Sonnet 5.5 medium, via cable proxy 3128), applying three cups, 10,000 cap, New Delhi seat. NEXT: push each new head from this laptop, 2 fresh audits, merge, deploy.
+
 Owner, 2 Dec 2026 early hours: "keep working as per the plan and complete everything. update your 30 minute scheduler".
 Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Update this file after every step.
 
