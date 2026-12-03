@@ -28,6 +28,7 @@ Source: apps/edge/src/releases.json (17 entries), CHANGELOG.md (1.4.0 and newer)
 
 | Version | Date | What changed | Commit / PR | Deploy id (rollback) |
 |---|---|---|---|---|
+| 1.8.0 | 2026-12-03 | Corporate Games standard, price table unchanged with cups 100/250/500 + See all sizes, US$ on cups outside India, sizes to 10,000 (r1 FAIL x2, r2 2x PASS) | PR19 fde13e1, merge 1e7fb7e | 048de697 (rollback 5917239a) |
 | 1.7.1 | 2026-12-02 | The games strip at the top of every page now takes Tambola and Lucky Draw through the console | PR18 merge 3180bf5 (head 17bbb2c) | 5917239a (rb 003dc1b8) |
 | 1.7.0 | 2026-12-02 | Corporate Bingo opens through the console: sign in, see your games, open one, try a free game of up to 10 people | PR17 merge 7f47f53 (head 92ed63e) | 003dc1b8 (rb f917c841) |
 | 1.6.2 | 2026-12-02 | Tighter limits on the helper key, and nothing is payable while console payment is switched off | PR16 merge 9d0699d | f917c841 (rb fafc0b86-718e-4abc-aac1-766f238adb33) |
