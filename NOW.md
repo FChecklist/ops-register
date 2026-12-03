@@ -8,8 +8,8 @@ Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.
 |---|---|---|
 | Housie PR49 1.17.0 | build r3 | 850f72e FAILED x2; it also wrongly replaced the price table. Correction round on OnePlus (~/aud/phone-queue.sh: housie then luckydraw build, then audits A+B each) with FINAL pricing rule (pending OWNER-RULING-3DEC) |
 | Lucky Draw PR16 1.6.0 | build r3 | 738f0a0 pushed 3 Dec (report on PR) but used wrong pricing/cap; correction round queued on OnePlus after Housie |
-| Bingo PR19 1.8.0 | build | partner building with FINAL pricing rule (run.ps1 now Bingo only) |
-| IT Services 0.2.1 (branch it-0.2.1) | build | queued on partner after Bingo |
+| Bingo PR19 1.8.0 | audits | babf53a pushed 3 Dec, report on PR; audits A+B queued on OnePlus (~/aud/phone-queue2.sh, after first queue) |
+| IT Services 0.2.1 (branch it-0.2.1) | build | building on partner (BossIT021) |
 | lucifertech.com 1.0.0 (lucifer-site, branch lt-1.0.0) | build | queued on partner (BossLT100) after IT 0.2.1; checklist-50 row 52 |
 
 ## RESUME HERE (written 2 Dec 2026 about 18:30 IST by documentation builder D1; read this first)
