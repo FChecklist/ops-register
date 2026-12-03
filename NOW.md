@@ -10,6 +10,7 @@ Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.
 | Lucky Draw PR16 1.6.0 | build r3 | 738f0a0 pushed 3 Dec (report on PR) but used wrong pricing/cap; correction round queued on OnePlus after Housie |
 | Bingo PR19 1.8.0 | build | partner building with FINAL pricing rule (run.ps1 now Bingo only) |
 | IT Services 0.2.1 (branch it-0.2.1) | build | queued on partner after Bingo |
+| lucifertech.com 1.0.0 (lucifer-site, branch lt-1.0.0) | build | queued on partner (BossLT100) after IT 0.2.1; checklist-50 row 52 |
 
 ## RESUME HERE (written 2 Dec 2026 about 18:30 IST by documentation builder D1; read this first)
 Checklists: checklists/INDEX.md (17 small numbered checklists, 210 points; none Proven). Registers and DISCREPANCIES.md are in the same folder. Next 10 actions, in order (owner only items marked OWNER):
