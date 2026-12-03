@@ -9,7 +9,7 @@ Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.
 | Housie PR49 1.17.0 | DONE | 626dc61 2x PASS, merged 67dd26c, LIVE 3 Dec 14:15 IST deploy b3240a0f (rollback e0f0713b); checklist-50 row 6 COMPLETED |
 | Lucky Draw PR16 1.6.0 | DONE | 54d993d 2x PASS, merged d747ee4, LIVE 3 Dec 15:40 IST deploy c28ac2bf (rollback aba9eb1f); checklist-50 row 8 COMPLETED |
 | Home 2.6.2 (corporate-home PR18) | DONE | 289a0ed 2x PASS, merged c5002eb, LIVE 3 Dec deploy 75d54e7f (rollback fea375b2) |
-| Townhall sites (rows 53-58) | T0 console | owner yes 3 Dec; plan plans/TOWNHALL-SITES-PLAN-2026-12-03.md; flow: page -> Login console.townhall-records.com -> work -> pay in Moneypenny Credits via IT Services by Rajat Agarwal (Razorpay). Next: T0 console address |
+| Townhall sites (rows 53-58) | T1 home. | T0 done 3 Dec: console.townhall-records.com live on Pages project voter-list (200, version 0.27.0); sign-in walk still to prove (needs owner OK for a test account). Next: T1 home.townhall-records.com; plan plans/TOWNHALL-SITES-PLAN-2026-12-03.md |
 Phone note 3 Dec ~17:00 IST: OnePlus had frozen in the background (Termux sshd hung); fixed by bringing Termux to the front via adb (am start com.termux/.app.TermuxActivity). Stale queues 2-5 stopped (their Lucky Draw/Bingo work was redone on partner and is live). Phone idle and free for the next job.
 | Bingo PR19 1.8.0 | DONE | fde13e1 2x PASS, merged 1e7fb7e, LIVE 3 Dec 15:30 IST deploy 048de697 (rollback 5917239a); checklist-50 row 7 COMPLETED |
 | IT Services 0.2.1 (itservices-site PR7) | DONE | ebf1411 2x PASS, merged c54f910, LIVE 3 Dec deploy 9b738fe0 (rollback ab4db358) |
