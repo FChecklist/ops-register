@@ -6,7 +6,7 @@ Machines: partner = builds (ssh -i C:\Users\Dell\.ssh\id_ed25519_boss raaja@192.
 Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.md on PR -> phone audits A+B -> post both verdicts on PR -> merge only on 2x PASS same head -> deploy + rollback id -> checklist-50 row + CL-*.csv + VERSIONS.csv + version-history.csv -> push master.
 | Item | Step | State |
 |---|---|---|
-| Housie PR49 1.17.0 | audits r3 | 7e75770: audit A FAIL (1 MEDIUM: pricing.html:60 stale 'more than 1,000 ... contact' bullet; LOW: USD not in new test). Audit B running on OnePlus; then round 4 fix |
+| Housie PR49 1.17.0 | audits r4 | 7e75770 FAIL x2 (same single MEDIUM, verdicts on PR). Round 4 626dc61 pushed (stale >1,000 bullet removed); audits A+B queued on OnePlus (phone-queue3.sh, after Bingo) |
 | Lucky Draw PR16 1.6.0 | audits r4 | 6b10cd1 pushed 3 Dec ~13:00 IST (price table restored), report on PR; audits A+B next on OnePlus |
 | Bingo PR19 1.8.0 | audits | babf53a pushed 3 Dec, report on PR; audits A+B queued on OnePlus (~/aud/phone-queue2.sh, after first queue) |
 | IT Services 0.2.1 (itservices-site PR7) | audits | fd35dbc pushed, PR7 opened; audits A+B on partner (BossSiteAud) |
