@@ -1,5 +1,16 @@
 # Now (read this first on every 30-minute tick)
 
+## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+Rule: never redo a step already marked done here, in checklist-50.csv `result`, or in pending.csv. COMPLETED only when Proven.
+Machines: partner = builds (ssh -i C:\Users\Dell\.ssh\id_ed25519_boss raaja@192.168.50.2; folder C:\work\g3; tasks BossG3 games, BossIT021 IT 0.2.1; proxy 3128 tunnel). OnePlus = audits (adb forward 18022->8022, adb reverse 3128; ssh -p 18022 u0_a307@127.0.0.1; folder ~/aud, script ~/aud/phone-audit.sh <name> <branch> <sha> runs auditor A then B; result ~/aud/<name>-A|B/AUDIT.md). This laptop = push, merge, deploy, records only (RAM ~0.5 GB free). Laptop work dir: session scratchpad g\ (bare repos + bundles).
+Flow per PR: partner build -> scp out.bundle -> push from laptop -> post REPORT.md on PR -> phone audits A+B -> post both verdicts on PR -> merge only on 2x PASS same head -> deploy + rollback id -> checklist-50 row + CL-*.csv + VERSIONS.csv + version-history.csv -> push master.
+| Item | Step | State |
+|---|---|---|
+| Housie PR49 1.17.0 | audits | head 850f72e pushed 3 Dec, report posted; phone audit A running |
+| Lucky Draw PR16 1.6.0 | build | partner building (prompt C:\work\g3\prompt.txt) |
+| Bingo PR19 1.8.0 | build | queued on partner |
+| IT Services 0.2.1 (branch it-0.2.1) | build | queued on partner after Bingo |
+
 ## RESUME HERE (written 2 Dec 2026 about 18:30 IST by documentation builder D1; read this first)
 Checklists: checklists/INDEX.md (17 small numbered checklists, 210 points; none Proven). Registers and DISCREPANCIES.md are in the same folder. Next 10 actions, in order (owner only items marked OWNER):
 1. Game PRs 49 (Housie 1.17.0), 19 (Bingo 1.8.0), 16 (Lucky Draw 1.6.0): finish builds (PR49 address test must catch Gurugram/Gurgaon/Sector 14), two independent audits on ONE head each, post verdicts on the PR, merge, deploy, Gate R. All three carry the Devanagari 139 mark.
