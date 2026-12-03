@@ -316,3 +316,4 @@ townhall-site,0.8.0,2026-12-03,"rwa.townhall-records.com live: India home + Maha
 attendance.townhall-records.com,0.20.0,2026-12-04,"first deploy on Cloudflare Pages (D1, secrets, Functions)",checklist-50 row 21,PR19 8024c0c,5478c5ca,attendance CHANGELOG.md
 voterlist.townhall-records.com + console.townhall-records.com,0.27.1,2026-12-04,"voter, attendance and signer links open their own pages (Pages rewrite to folder)",found in UAT walk 3 Dec,PR34 b41a4a9,6e651eaa (rollback 6206b7f9),voter-list CHANGELOG.md
 lucifertech.com,1.0.1,2026-12-04,Devanagari 139 mark on every page,"owner ruling 2 Dec, checklist-50 row 51",PR3 fd91b2a,94172e7a (rollback 08604a40),lucifer-site CHANGELOG.md
+attendance.townhall-records.com,0.20.1,2026-12-04,attendance links /attend/<id> open their own page (Pages rewrite to folder),first deploy check 4 Dec,PR20 d469417,b8666829 (rollback 5478c5ca),attendance CHANGELOG.md
