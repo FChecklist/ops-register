@@ -1,6 +1,7 @@
 # Now (read this first on every 30-minute tick)
 
 ## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+- 4 Dec: lucifertech.com 1.0.1 LIVE (PR3 fd91b2a, deploy 94172e7a, rb 08604a40), mark on 3 pages. dpdp 0.2.3 pages -> compliance-tracker PR2225 (3032221; snapshot head dfd5d4d), audits queued OnePlus after vlmark; dpdp mail half (Rs->rupee in 3 mails, mark in 8 senders under supabase/functions) TODO as separate PR. OnePlus: attfix running -> vlmark -> dpdp023. Partner: PROJEXA 0.2.3 building.
 - 4 Dec later: voter-list mark PR35 rebased as 0.27.2 (head 3f72367, 1467 pass). OnePlus queue: markls (running) -> attfix (PR20) -> vlmark (PR35). Partner: building dpdp 0.2.3, then PROJEXA 0.2.3. Duplicate vlfix phone audit stopped (already 2x PASS on partner).
 - 4 Dec: voter-list 0.27.1 LIVE (PR34 merge b41a4a9, deploy 6e651eaa, rollback 6206b7f9): voter/attend/sign links work on voterlist. and console. Row 53 COMPLETED. Partner now builds dpdp 0.2.3 then PROJEXA 0.2.3.
 - 4 Dec: attendance 0.20.0 LIVE on Pages (merge 8024c0c, deploy 5478c5ca, D1 aef54c73); domain attendance.townhall-records.com added; /attend/<id> 404 -> PR20 0.20.1 audits queued OnePlus (att -> markls -> attfix).
