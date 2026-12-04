@@ -151,3 +151,9 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 ## ~05:00 IST 5 Dec (BOSS)
 - LIVE: Housie 1.17.3 (3a9d3d0) claim pause ON. Audits A+B PASS same head. Pages deploy a672773b, rollback id 7caefbb5 (1.17.2). version.json 1.17.3, /, /zc, /big, /board, /gamelog, /pricing, /z, /pay all 200; live big.js passes holds, zgame.js has claim-hold wording.
 - Next for Housie: live false-claim run (kit2 --false --live-ok) in all 4 ways to play + G1 rows; needs an owner test game with TSTE IDs.
+
+## ~05:40 IST 5 Dec tick (BOSS)
+- Console 0.4.6 8a8f551: AUDIT PASS x2 (partner A+B). Home 2.6.3 bbdc210: AUDIT PASS x2. Both HELD to deploy together with Moneypenny (they open paying; Moneypenny rail not live yet).
+- Moneypenny fac93b8: A FAIL (MEDIUM: "Rs 239,900" not rupee sign, gamepay.js:49), B PASS. Fix round 2 started on partner (BossMnp2): rupee sign everywhere, no "free" in wrangler.toml, make the documented Rs 1 test pack work (settings refused {"100":100}), guard health ping + invoice lookup tests. v0.4.1.
+- Housie PR #50 merged into master (1.17.2 + 1.17.3).
+- TEST CSV: G1 rows filled from 4 Dec E7yeq4c evidence (20 PASS, rest FINDING/NOT-CHECKED/PENDING). Claim/false-claim rows in all 4 modes now testable live; need new games made in owner console (Chrome) + kit2 --false --live-ok.

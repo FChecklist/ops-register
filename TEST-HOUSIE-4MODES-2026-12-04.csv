@@ -35,40 +35,40 @@ step,phase,check,how,status,evidence
 34,A smoke,partner and OnePlus reach site (direct/proxy),curl,PASS,"Emggrz9 run 4 Dec (owner Chrome signed in, waiver, kit on 3 machines, D1 2,875 records, findings logged)"
 35,A smoke,"D1 counts read (game_record, engagement)",D1,PASS,"Emggrz9 run 4 Dec (owner Chrome signed in, waiver, kit on 3 machines, D1 2,875 records, findings logged)"
 36,A smoke,"Emggrz9 findings logged (cv 500s, full2 2nd prize)",ops-register,PASS,"Emggrz9 run 4 Dec (owner Chrome signed in, waiver, kit on 3 machines, D1 2,875 records, findings logged)"
-37,G1 auto start - auto play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PENDING,
-38,G1 auto start - auto play,set start mode = auto,console/kit/D1,PENDING,
-39,G1 auto start - auto play,set play mode = game,console/kit/D1,PENDING,
-40,G1 auto start - auto play,add brand break (logo/message) between numbers,console/kit/D1,PENDING,
-41,G1 auto start - auto play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PENDING,
-42,G1 auto start - auto play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PENDING,
-43,G1 auto start - auto play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,PENDING,
-44,G1 auto start - auto play,publish game,console/kit/D1,PENDING,
-45,G1 auto start - auto play,game shows 'payment pending',console/kit/D1,PENDING,
-46,G1 auto start - auto play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PENDING,
-47,G1 auto start - auto play,organizer page shows game is on,console/kit/D1,PENDING,
-48,G1 auto start - auto play,publish link opens for a phone,console/kit/D1,PENDING,
-49,G1 auto start - auto play,join link: fake player 1 joins (smoke),console/kit/D1,PENDING,
-50,G1 auto start - auto play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PENDING,
-51,G1 auto start - auto play,"all 100 joined, 0 failed",console/kit/D1,PENDING,
-52,G1 auto start - auto play,info shows start time and mode words correct,console/kit/D1,PENDING,
-53,G1 auto start - auto play,start happens: by itself at the time,console/kit/D1,PENDING,
-54,G1 auto start - auto play,numbers called: by the game every N s,console/kit/D1,PENDING,
-55,G1 auto start - auto play,brand break shown to phones at its slot,console/kit/D1,PENDING,
-56,G1 auto start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PENDING,
-57,G1 auto start - auto play,claims accepted only for true patterns (rules),console/kit/D1,PENDING,
-58,G1 auto start - auto play,false claim rejected,console/kit/D1,PENDING,
-59,G1 auto start - auto play,all prize lines awarded per agreed rules,console/kit/D1,PENDING,
-60,G1 auto start - auto play,ties shared as configured,console/kit/D1,PENDING,
-61,G1 auto start - auto play,game ends after last prize / 90 numbers,console/kit/D1,PENDING,
-62,G1 auto start - auto play,all 100 phones reach 'ended',console/kit/D1,PENDING,
-63,G1 auto start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PENDING,
-64,G1 auto start - auto play,game_record written,console/kit/D1,PENDING,
-65,G1 auto start - auto play,winner + prize rows match phones' view,console/kit/D1,PENDING,
-66,G1 auto start - auto play,organizer e-mail with PDF received,console/kit/D1,PENDING,
-67,G1 auto start - auto play,"PDF content: winners, prizes, no extra PII",console/kit/D1,PENDING,
-68,G1 auto start - auto play,host/co-host view checked,console/kit/D1,PENDING,
-69,G1 auto start - auto play,rules check vs agreed rules (owner decisions),console/kit/D1,PENDING,
-70,G1 auto start - auto play,results recorded in NOW.md + CL file,console/kit/D1,PENDING,
+37,G1 auto start - auto play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+38,G1 auto start - auto play,set start mode = auto,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+39,G1 auto start - auto play,set play mode = game,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+40,G1 auto start - auto play,add brand break (logo/message) between numbers,console/kit/D1,NOT-CHECKED,break configured; kit does not read break screen
+41,G1 auto start - auto play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+42,G1 auto start - auto play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+43,G1 auto start - auto play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,FINDING,F1 Adding... ~15s (same as G2-G4)
+44,G1 auto start - auto play,publish game,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+45,G1 auto start - auto play,game shows 'payment pending',console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+46,G1 auto start - auto play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+47,G1 auto start - auto play,organizer page shows game is on,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+48,G1 auto start - auto play,publish link opens for a phone,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+49,G1 auto start - auto play,join link: fake player 1 joins (smoke),console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+50,G1 auto start - auto play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+51,G1 auto start - auto play,"all 100 joined, 0 failed",console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+52,G1 auto start - auto play,info shows start time and mode words correct,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+53,G1 auto start - auto play,start happens: by itself at the time,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+54,G1 auto start - auto play,numbers called: by the game every N s,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+55,G1 auto start - auto play,brand break shown to phones at its slot,console/kit/D1,NOT-CHECKED,break configured; kit does not read break screen
+56,G1 auto start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PENDING,claim pause live from 1.17.3 (5 Dec); needs live false-claim run
+57,G1 auto start - auto play,claims accepted only for true patterns (rules),console/kit/D1,PENDING,claim pause live from 1.17.3 (5 Dec); needs live false-claim run
+58,G1 auto start - auto play,false claim rejected,console/kit/D1,PENDING,claim pause live from 1.17.3 (5 Dec); needs live false-claim run
+59,G1 auto start - auto play,all prize lines awarded per agreed rules,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+60,G1 auto start - auto play,ties shared as configured,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
+61,G1 auto start - auto play,game ends after last prize / 90 numbers,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+62,G1 auto start - auto play,all 100 phones reach 'ended',console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+63,G1 auto start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
+64,G1 auto start - auto play,game_record written,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
+65,G1 auto start - auto play,winner + prize rows match phones' view,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
+66,G1 auto start - auto play,organizer e-mail with PDF received,console/kit/D1,FINDING,"C4: report e-mail reached owner Gmail as a link, not PDF"
+67,G1 auto start - auto play,"PDF content: winners, prizes, no extra PII",console/kit/D1,FINDING,"C4: report e-mail reached owner Gmail as a link, not PDF"
+68,G1 auto start - auto play,host/co-host view checked,console/kit/D1,NOT-RUN,host/co-host view not run
+69,G1 auto start - auto play,rules check vs agreed rules (owner decisions),console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
+70,G1 auto start - auto play,results recorded in NOW.md + CL file,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
 71,G2 auto start - manual play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
 72,G2 auto start - manual play,set start mode = auto,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
 73,G2 auto start - manual play,set play mode = host,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
