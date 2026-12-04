@@ -147,3 +147,7 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Console 0.4.6 8a8f551: pushed console-0.4.6; partner audits A+B running (aud-con-A/B).
 - Home 2.6.3 bbdc210: pushed home-2.6.3; partner audits A+B queued after console.
 - Rs 1 test: owner, at the very end.
+
+## ~05:00 IST 5 Dec (BOSS)
+- LIVE: Housie 1.17.3 (3a9d3d0) claim pause ON. Audits A+B PASS same head. Pages deploy a672773b, rollback id 7caefbb5 (1.17.2). version.json 1.17.3, /, /zc, /big, /board, /gamelog, /pricing, /z, /pay all 200; live big.js passes holds, zgame.js has claim-hold wording.
+- Next for Housie: live false-claim run (kit2 --false --live-ok) in all 4 ways to play + G1 rows; needs an owner test game with TSTE IDs.
