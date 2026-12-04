@@ -167,3 +167,7 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Moneypenny 0.4.1 7936165: AUDIT PASS x2 (OnePlus mnp2-A/B). DEPLOYED DARK: go-live steps 1-5 done. Rollback version 8893855d. Version b83718de (0.4.1) then a635e129 (+ MNP_STATUS_URL = https://veridian-api-hub.pages.dev/status.json, MNP_STATUS_OPTIONAL removed; commit 511142a pushed). /health db:true rail.ok:false (correct). IT Services ping ok; credit-order without key 401. Hub status.json readable with empty UA (python UA gets 403; Worker fetch has no UA).
 - BLOCKED on owner: steps 6-7 need MNP_MASTER_SECRET (not on laptop). Step 8 (site key) waits for 6-7 per doc order.
 - Console 0.4.6 sets PAY_VIA_MONEYPENNY=1, so it deploys only after the Rs 1 test (doc step 10). Home 2.6.3 says paying is open: deploys with console.
+
+## 05:35 IST 5 Dec (BOSS) - time correction: earlier blocks today stamped ~06:45/07:50 IST were really ~04:45/05:15 IST.
+- Still blocked: MNP_MASTER_SECRET not on laptop (go-live steps 6-7).
+- Housie certification: new free game E6hf4cm (test.organizer250 account, Team party, 5 Dec 06:00 IST, up to 10, auto start + auto calls = G1 shape, 5 prizes undecided, 10 IDs TSTE0001-0010 on list). Published (free, fake contact test.organizer250@example.com / 9800000001). kit2 run g1f (10 players, 3 false claimers, --all-full --live-ok) scheduled on partner 05:52 IST.
