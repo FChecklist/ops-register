@@ -157,3 +157,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Moneypenny fac93b8: A FAIL (MEDIUM: "Rs 239,900" not rupee sign, gamepay.js:49), B PASS. Fix round 2 started on partner (BossMnp2): rupee sign everywhere, no "free" in wrangler.toml, make the documented Rs 1 test pack work (settings refused {"100":100}), guard health ping + invoice lookup tests. v0.4.1.
 - Housie PR #50 merged into master (1.17.2 + 1.17.3).
 - TEST CSV: G1 rows filled from 4 Dec E7yeq4c evidence (20 PASS, rest FINDING/NOT-CHECKED/PENDING). Claim/false-claim rows in all 4 modes now testable live; need new games made in owner console (Chrome) + kit2 --false --live-ok.
+
+## ~06:45 IST 5 Dec tick (BOSS)
+- Moneypenny round 2 DONE: 7936165 (v0.4.1: rupee sign everywhere, Rs 1 test pack via inr_test_pack, health ping + invoice lookup guards). Pushed mnp-paid-path. OnePlus audits mnp2-A/B running.
+- Console 0.4.6 + Home 2.6.3: 2x PASS, held for Moneypenny.
+- Go-live (docs/GO-LIVE-PAID-PATH.md, 10 steps) read. BLOCKER for steps 6-7: MNP_MASTER_SECRET (issues the IT Services call-back purchase key and the tenant admin key) is only on the live Worker and in the owner's safe; not on this laptop or in GitHub secrets. Asked owner to add it to C:\ct\ct\.env.local (never in chat). Steps 1-5 and 8 (deploy dark, site key) can run without it.
