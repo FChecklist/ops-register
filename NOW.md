@@ -162,3 +162,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Moneypenny round 2 DONE: 7936165 (v0.4.1: rupee sign everywhere, Rs 1 test pack via inr_test_pack, health ping + invoice lookup guards). Pushed mnp-paid-path. OnePlus audits mnp2-A/B running.
 - Console 0.4.6 + Home 2.6.3: 2x PASS, held for Moneypenny.
 - Go-live (docs/GO-LIVE-PAID-PATH.md, 10 steps) read. BLOCKER for steps 6-7: MNP_MASTER_SECRET (issues the IT Services call-back purchase key and the tenant admin key) is only on the live Worker and in the owner's safe; not on this laptop or in GitHub secrets. Asked owner to add it to C:\ct\ct\.env.local (never in chat). Steps 1-5 and 8 (deploy dark, site key) can run without it.
+
+## ~07:50 IST 5 Dec tick (BOSS)
+- Moneypenny 0.4.1 7936165: AUDIT PASS x2 (OnePlus mnp2-A/B). DEPLOYED DARK: go-live steps 1-5 done. Rollback version 8893855d. Version b83718de (0.4.1) then a635e129 (+ MNP_STATUS_URL = https://veridian-api-hub.pages.dev/status.json, MNP_STATUS_OPTIONAL removed; commit 511142a pushed). /health db:true rail.ok:false (correct). IT Services ping ok; credit-order without key 401. Hub status.json readable with empty UA (python UA gets 403; Worker fetch has no UA).
+- BLOCKED on owner: steps 6-7 need MNP_MASTER_SECRET (not on laptop). Step 8 (site key) waits for 6-7 per doc order.
+- Console 0.4.6 sets PAY_VIA_MONEYPENNY=1, so it deploys only after the Rs 1 test (doc step 10). Home 2.6.3 says paying is open: deploys with console.
