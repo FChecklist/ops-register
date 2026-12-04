@@ -1,6 +1,7 @@
 # Now (read this first on every 30-minute tick)
 
 ## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+- 4 Dec 06:40 tick: vlmark audit A FAIL on 3f72367 (MEDIUM: undated CHANGELOG heading). Fixed on laptop -> PR35 head 8e0a89c (1467 pass, same 3 Windows fails as main); audit B of old head stopped; vlmark2 audits queued after pj023. OnePlus now: dpdp023 -> pj023 -> vlmark2. Partner API Hub build had failed at start (snip wrapper had rewritten git in run-ah.ps1 to a laptop-only path; write partner scripts via Python, never a bash heredoc); rewritten, BossAH running since ~07:00. Laptop RAM 0.7 GB.
 - 4 Dec 05:45 tick: vlmark audit A still running on OnePlus (started 04:39). Partner started API Hub 0.2.0 build (row 40, task BossAH, b-ah, from suite-wiring-moneypenny-monopoly ca44a48). Laptop RAM 1.0 GB.
 - 4 Dec 04:40 tick: vlmark (PR35) waiter on OnePlus had been lost, so nothing ran for ~3 h; vlmark audit started directly at 04:39 (head 3f72367). dpdp023 and pj023 waiters still chained behind it. Partner idle (next build to pick: row 40 or 37, B6). Laptop RAM 1.0 GB.
 - 4 Dec tick: attendance 0.20.1 LIVE on attendance.townhall-records.com (PR20 merge d469417, deploy b8666829, rb 5478c5ca); all live checks pass; row 21 COMPLETED. PROJEXA 0.2.3 built by partner -> PR FChecklist/projexa#506 (67711bc0), owner deploys; audits pj023 queued on OnePlus after dpdp023. OnePlus queue: vlmark (running) -> dpdp023 -> pj023. Partner idle. Laptop RAM 1.1 GB.
