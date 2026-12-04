@@ -69,57 +69,57 @@ step,phase,check,how,status,evidence
 68,G1 auto start - auto play,host/co-host view checked,console/kit/D1,PENDING,
 69,G1 auto start - auto play,rules check vs agreed rules (owner decisions),console/kit/D1,PENDING,
 70,G1 auto start - auto play,results recorded in NOW.md + CL file,console/kit/D1,PENDING,
-71,G2 auto start - manual play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PENDING,
-72,G2 auto start - manual play,set start mode = auto,console/kit/D1,PENDING,
-73,G2 auto start - manual play,set play mode = host,console/kit/D1,PENDING,
-74,G2 auto start - manual play,add brand break (logo/message) between numbers,console/kit/D1,PENDING,
-75,G2 auto start - manual play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PENDING,
-76,G2 auto start - manual play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PENDING,
-77,G2 auto start - manual play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,PENDING,
-78,G2 auto start - manual play,publish game,console/kit/D1,PENDING,
-79,G2 auto start - manual play,game shows 'payment pending',console/kit/D1,PENDING,
-80,G2 auto start - manual play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PENDING,
-81,G2 auto start - manual play,organizer page shows game is on,console/kit/D1,PENDING,
-82,G2 auto start - manual play,publish link opens for a phone,console/kit/D1,PENDING,
-83,G2 auto start - manual play,join link: fake player 1 joins (smoke),console/kit/D1,PENDING,
-84,G2 auto start - manual play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PENDING,
-85,G2 auto start - manual play,"all 100 joined, 0 failed",console/kit/D1,PENDING,
-86,G2 auto start - manual play,info shows start time and mode words correct,console/kit/D1,PENDING,
-87,G2 auto start - manual play,start happens: by itself at the time,console/kit/D1,PENDING,
-88,G2 auto start - manual play,numbers called: host presses Next for each number,console/kit/D1,PENDING,
-89,G2 auto start - manual play,brand break shown to phones at its slot,console/kit/D1,PENDING,
-90,G2 auto start - manual play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PENDING,
-91,G2 auto start - manual play,claims accepted only for true patterns (rules),console/kit/D1,PENDING,
-92,G2 auto start - manual play,false claim rejected,console/kit/D1,PENDING,
-93,G2 auto start - manual play,all prize lines awarded per agreed rules,console/kit/D1,PENDING,
-94,G2 auto start - manual play,ties shared as configured,console/kit/D1,PENDING,
-95,G2 auto start - manual play,game ends after last prize / 90 numbers,console/kit/D1,PENDING,
-96,G2 auto start - manual play,all 100 phones reach 'ended',console/kit/D1,PENDING,
-97,G2 auto start - manual play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PENDING,
-98,G2 auto start - manual play,game_record written,console/kit/D1,PENDING,
-99,G2 auto start - manual play,winner + prize rows match phones' view,console/kit/D1,PENDING,
-100,G2 auto start - manual play,organizer e-mail with PDF received,console/kit/D1,PENDING,
+71,G2 auto start - manual play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+72,G2 auto start - manual play,set start mode = auto,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+73,G2 auto start - manual play,set play mode = host,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+74,G2 auto start - manual play,add brand break (logo/message) between numbers,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+75,G2 auto start - manual play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+76,G2 auto start - manual play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+77,G2 auto start - manual play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,FINDING,list saved 100 but Adding... ~15s (F1)
+78,G2 auto start - manual play,publish game,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+79,G2 auto start - manual play,game shows 'payment pending',console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+80,G2 auto start - manual play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+81,G2 auto start - manual play,organizer page shows game is on,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+82,G2 auto start - manual play,publish link opens for a phone,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+83,G2 auto start - manual play,join link: fake player 1 joins (smoke),console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+84,G2 auto start - manual play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+85,G2 auto start - manual play,"all 100 joined, 0 failed",console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+86,G2 auto start - manual play,info shows start time and mode words correct,console/kit/D1,PASS,"G2 Enujzfe made in owner console, waived, 100/100 joined"
+87,G2 auto start - manual play,start happens: by itself at the time,console/kit/D1,PASS,started by itself 13:15 UTC
+88,G2 auto start - manual play,numbers called: host presses Next for each number,console/kit/D1,PASS,host Next number pressed 66 times; Chrome froze background tab 13:24-13:27 (F9: host tab must stay in front)
+89,G2 auto start - manual play,brand break shown to phones at its slot,console/kit/D1,NOT-CHECKED,break configured; kit does not read break screen - check on real phone
+90,G2 auto start - manual play,"claim: game pauses, other tickets notified to claim",console/kit/D1,FINDING,claim pause switch not set in live (rules file); not exercised
+91,G2 auto start - manual play,claims accepted only for true patterns (rules),console/kit/D1,NOT-RUN,kit claims only true patterns
+92,G2 auto start - manual play,false claim rejected,console/kit/D1,NOT-RUN,no false-claim players in kit
+93,G2 auto start - manual play,all prize lines awarded per agreed rules,console/kit/D1,PASS,"14/14 prize lines, 21 winner rows, src phones"
+94,G2 auto start - manual play,ties shared as configured,console/kit/D1,PASS,"ties shared (full2 5 rows, bot@1 2)"
+95,G2 auto start - manual play,game ends after last prize / 90 numbers,console/kit/D1,PASS,"All prizes awarded after 82 numbers, ended 13:43 UTC"
+96,G2 auto start - manual play,all 100 phones reach 'ended',console/kit/D1,PASS,kit phases ended 40+60
+97,G2 auto start - manual play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"5xx 46 (OnePlus) + 55 (partner) over ~180k calls, 0 hard fails"
+98,G2 auto start - manual play,game_record written,console/kit/D1,PASS,game_record winnerPositions 21 joined 100
+99,G2 auto start - manual play,winner + prize rows match phones' view,console/kit/D1,PASS,D1 winner rows src=phones
+100,G2 auto start - manual play,organizer e-mail with PDF received,console/kit/D1,PENDING,check owner Gmail; C4 says link not PDF
 101,G2 auto start - manual play,"PDF content: winners, prizes, no extra PII",console/kit/D1,PENDING,
 102,G2 auto start - manual play,host/co-host view checked,console/kit/D1,PENDING,
 103,G2 auto start - manual play,rules check vs agreed rules (owner decisions),console/kit/D1,PENDING,
-104,G2 auto start - manual play,results recorded in NOW.md + CL file,console/kit/D1,PENDING,
-105,G3 manual start - manual play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PENDING,
-106,G3 manual start - manual play,set start mode = manual,console/kit/D1,PENDING,
-107,G3 manual start - manual play,set play mode = host,console/kit/D1,PENDING,
-108,G3 manual start - manual play,add brand break (logo/message) between numbers,console/kit/D1,PENDING,
-109,G3 manual start - manual play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PENDING,
-110,G3 manual start - manual play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PENDING,
-111,G3 manual start - manual play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,PENDING,
-112,G3 manual start - manual play,publish game,console/kit/D1,PENDING,
-113,G3 manual start - manual play,game shows 'payment pending',console/kit/D1,PENDING,
-114,G3 manual start - manual play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PENDING,
-115,G3 manual start - manual play,organizer page shows game is on,console/kit/D1,PENDING,
-116,G3 manual start - manual play,publish link opens for a phone,console/kit/D1,PENDING,
-117,G3 manual start - manual play,join link: fake player 1 joins (smoke),console/kit/D1,PENDING,
-118,G3 manual start - manual play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PENDING,
-119,G3 manual start - manual play,"all 100 joined, 0 failed",console/kit/D1,PENDING,
-120,G3 manual start - manual play,info shows start time and mode words correct,console/kit/D1,PENDING,
-121,G3 manual start - manual play,start happens: host presses Start in console,console/kit/D1,PENDING,
+104,G2 auto start - manual play,results recorded in NOW.md + CL file,console/kit/D1,PASS,NOW.md updated
+105,G3 manual start - manual play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+106,G3 manual start - manual play,set start mode = manual,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+107,G3 manual start - manual play,set play mode = host,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+108,G3 manual start - manual play,add brand break (logo/message) between numbers,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+109,G3 manual start - manual play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+110,G3 manual start - manual play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+111,G3 manual start - manual play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,FINDING,Adding... ~15s (F1)
+112,G3 manual start - manual play,publish game,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+113,G3 manual start - manual play,game shows 'payment pending',console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+114,G3 manual start - manual play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+115,G3 manual start - manual play,organizer page shows game is on,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+116,G3 manual start - manual play,publish link opens for a phone,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+117,G3 manual start - manual play,join link: fake player 1 joins (smoke),console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+118,G3 manual start - manual play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+119,G3 manual start - manual play,"all 100 joined, 0 failed",console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+120,G3 manual start - manual play,info shows start time and mode words correct,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
+121,G3 manual start - manual play,start happens: host presses Start in console,console/kit/D1,PASS,host pressed Start 13:45:04 UTC
 122,G3 manual start - manual play,numbers called: host presses Next for each number,console/kit/D1,PENDING,
 123,G3 manual start - manual play,brand break shown to phones at its slot,console/kit/D1,PENDING,
 124,G3 manual start - manual play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PENDING,
