@@ -1,6 +1,7 @@
 # Now (read this first on every 30-minute tick)
 
 ## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+- 4 Dec 15:45 tick: attendance 0.20.2 mark built on partner (d6c8cff; 986 pass, 1 fail same as base) -> PR FChecklist/attendance#21; attmark audits running on OnePlus. Owner gates unchanged: PROJEXA PR506 merge+deploy, API Hub 0.2.0 deploy yes, Moneypenny rail. Partner idle. Laptop RAM 0.6 GB.
 - 4 Dec 14:45 tick: pipeline idle except owner gates (PROJEXA PR506 merge+deploy; API Hub 0.2.0 deploy yes). Row 37: rail.ok false is by design (no real rail connected) -> owner payment decision. Mark live check on 16 hosts: only attendance. and projects. missing. Partner now builds attendance 0.20.2 mark (task BossATT, C:\work\g3-att, base main d469417; writes b-att\DONE + out.bundle + REPORT.md; brief scratchpad gtt-BRIEF.md). OnePlus idle. Laptop RAM 0.6 GB.
 - 4 Dec 13:45 tick: voter-list 0.27.2 LIVE (vlmark4 2x PASS 7a8527a; PR35 merged 2614edc; Pages bf7270de, rollback 6e651eaa; version.json 0.27.2 on voterlist. and console., mark on 5 paths). API Hub 0.2.0 ah020b 2x PASS 5e347b0, PR2 merged 7afd323 into suite-wiring-moneypenny-monopoly; deploy waits on owner yes. PROJEXA PR506 2x PASS, waits on owner. OnePlus and partner idle. Laptop RAM 0.8 GB.
 - 4 Dec 12:45 tick: vlmark4 audit A PASS on 7a8527a, B running. API Hub partner fix 5e347b0 pushed to PR2; ah020b audits queued after vlmark4. PROJEXA PR506 2x PASS, waits on owner. Partner idle. Laptop RAM 1.1 GB.
