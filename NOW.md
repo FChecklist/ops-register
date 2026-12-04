@@ -1,6 +1,7 @@
 # Now (read this first on every 30-minute tick)
 
 ## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+- 4 Dec 12:45 tick: vlmark4 audit A PASS on 7a8527a, B running. API Hub partner fix 5e347b0 pushed to PR2; ah020b audits queued after vlmark4. PROJEXA PR506 2x PASS, waits on owner. Partner idle. Laptop RAM 1.1 GB.
 - 4 Dec 11:45 tick: vlmark3 A PASS / B FAIL on 4e979e3 (MEDIUM: CHANGELOG 0.27.2 must be dated 2026-12-03) -> fixed on laptop, PR35 head 7a8527a, vlmark4 audits running on OnePlus. ah020 A+B FAIL on 7d55c7f (MEDIUM: openapi.json says 0.1.0; README/docs still say DPDP/PROJEXA Testing) -> partner fixing (task BossAHFIX; writes b-ah\FIX-DONE + fix-out.bundle). PROJEXA PR506 2x PASS, waits on owner. GitHub unreachable from laptop at 11:45 (push retry loop). Laptop RAM 0.6 GB.
 - 4 Dec 10:45 tick: vlmark3 audit A PASS on 4e979e3, B running on OnePlus; ah020 (API Hub 7d55c7f) next. PROJEXA PR506 2x PASS, still open (owner merges + deploys). Partner idle. Laptop RAM 0.8 GB.
 - 4 Dec 09:45 tick: DPDP 0.2.3 LIVE (dpdp023b 2x PASS b9d6666; PR2225 merged d6c05ae; Pages 1b057898, rollback 8a0f420e; 9 mail Edge Functions deployed, each one version up, sign-in check still off). PROJEXA PR506 2x PASS on 0beb065 -> owner merges + deploys. OnePlus: vlmark3 (4e979e3) running -> ah020 (7d55c7f). Partner idle. Laptop RAM 0.8 GB.
