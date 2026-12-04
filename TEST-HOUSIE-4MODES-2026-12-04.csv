@@ -120,57 +120,57 @@ step,phase,check,how,status,evidence
 119,G3 manual start - manual play,"all 100 joined, 0 failed",console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
 120,G3 manual start - manual play,info shows start time and mode words correct,console/kit/D1,PASS,"G3 Ekadsdp made, waived, 100/100 joined"
 121,G3 manual start - manual play,start happens: host presses Start in console,console/kit/D1,PASS,host pressed Start 13:45:04 UTC
-122,G3 manual start - manual play,numbers called: host presses Next for each number,console/kit/D1,PENDING,
-123,G3 manual start - manual play,brand break shown to phones at its slot,console/kit/D1,PENDING,
-124,G3 manual start - manual play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PENDING,
-125,G3 manual start - manual play,claims accepted only for true patterns (rules),console/kit/D1,PENDING,
-126,G3 manual start - manual play,false claim rejected,console/kit/D1,PENDING,
-127,G3 manual start - manual play,all prize lines awarded per agreed rules,console/kit/D1,PENDING,
-128,G3 manual start - manual play,ties shared as configured,console/kit/D1,PENDING,
-129,G3 manual start - manual play,game ends after last prize / 90 numbers,console/kit/D1,PENDING,
-130,G3 manual start - manual play,all 100 phones reach 'ended',console/kit/D1,PENDING,
-131,G3 manual start - manual play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PENDING,
-132,G3 manual start - manual play,game_record written,console/kit/D1,PENDING,
-133,G3 manual start - manual play,winner + prize rows match phones' view,console/kit/D1,PENDING,
-134,G3 manual start - manual play,organizer e-mail with PDF received,console/kit/D1,PENDING,
-135,G3 manual start - manual play,"PDF content: winners, prizes, no extra PII",console/kit/D1,PENDING,
-136,G3 manual start - manual play,host/co-host view checked,console/kit/D1,PENDING,
-137,G3 manual start - manual play,rules check vs agreed rules (owner decisions),console/kit/D1,PENDING,
-138,G3 manual start - manual play,results recorded in NOW.md + CL file,console/kit/D1,PENDING,
-139,G4 manual start - auto play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PENDING,
-140,G4 manual start - auto play,set start mode = manual,console/kit/D1,PENDING,
-141,G4 manual start - auto play,set play mode = game,console/kit/D1,PENDING,
-142,G4 manual start - auto play,add brand break (logo/message) between numbers,console/kit/D1,PENDING,
-143,G4 manual start - auto play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PENDING,
-144,G4 manual start - auto play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PENDING,
-145,G4 manual start - auto play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,PENDING,
-146,G4 manual start - auto play,publish game,console/kit/D1,PENDING,
-147,G4 manual start - auto play,game shows 'payment pending',console/kit/D1,PENDING,
-148,G4 manual start - auto play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PENDING,
-149,G4 manual start - auto play,organizer page shows game is on,console/kit/D1,PENDING,
-150,G4 manual start - auto play,publish link opens for a phone,console/kit/D1,PENDING,
-151,G4 manual start - auto play,join link: fake player 1 joins (smoke),console/kit/D1,PENDING,
-152,G4 manual start - auto play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PENDING,
-153,G4 manual start - auto play,"all 100 joined, 0 failed",console/kit/D1,PENDING,
-154,G4 manual start - auto play,info shows start time and mode words correct,console/kit/D1,PENDING,
-155,G4 manual start - auto play,start happens: host presses Start in console,console/kit/D1,PENDING,
-156,G4 manual start - auto play,numbers called: by the game every N s,console/kit/D1,PENDING,
-157,G4 manual start - auto play,brand break shown to phones at its slot,console/kit/D1,PENDING,
-158,G4 manual start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PENDING,
-159,G4 manual start - auto play,claims accepted only for true patterns (rules),console/kit/D1,PENDING,
-160,G4 manual start - auto play,false claim rejected,console/kit/D1,PENDING,
-161,G4 manual start - auto play,all prize lines awarded per agreed rules,console/kit/D1,PENDING,
-162,G4 manual start - auto play,ties shared as configured,console/kit/D1,PENDING,
-163,G4 manual start - auto play,game ends after last prize / 90 numbers,console/kit/D1,PENDING,
-164,G4 manual start - auto play,all 100 phones reach 'ended',console/kit/D1,PENDING,
-165,G4 manual start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PENDING,
-166,G4 manual start - auto play,game_record written,console/kit/D1,PENDING,
-167,G4 manual start - auto play,winner + prize rows match phones' view,console/kit/D1,PENDING,
-168,G4 manual start - auto play,organizer e-mail with PDF received,console/kit/D1,PENDING,
-169,G4 manual start - auto play,"PDF content: winners, prizes, no extra PII",console/kit/D1,PENDING,
-170,G4 manual start - auto play,host/co-host view checked,console/kit/D1,PENDING,
-171,G4 manual start - auto play,rules check vs agreed rules (owner decisions),console/kit/D1,PENDING,
-172,G4 manual start - auto play,results recorded in NOW.md + CL file,console/kit/D1,PENDING,
+122,G3 manual start - manual play,numbers called: host presses Next for each number,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+123,G3 manual start - manual play,brand break shown to phones at its slot,console/kit/D1,NOT-CHECKED,kit does not read break screen
+124,G3 manual start - manual play,"claim: game pauses, other tickets notified to claim",console/kit/D1,FINDING,claim pause switch not set live
+125,G3 manual start - manual play,claims accepted only for true patterns (rules),console/kit/D1,NOT-RUN,kit has no false claimers
+126,G3 manual start - manual play,false claim rejected,console/kit/D1,NOT-RUN,kit has no false claimers
+127,G3 manual start - manual play,all prize lines awarded per agreed rules,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+128,G3 manual start - manual play,ties shared as configured,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+129,G3 manual start - manual play,game ends after last prize / 90 numbers,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+130,G3 manual start - manual play,all 100 phones reach 'ended',console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+131,G3 manual start - manual play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+132,G3 manual start - manual play,game_record written,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+133,G3 manual start - manual play,winner + prize rows match phones' view,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+134,G3 manual start - manual play,organizer e-mail with PDF received,console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
+135,G3 manual start - manual play,"PDF content: winners, prizes, no extra PII",console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
+136,G3 manual start - manual play,host/co-host view checked,console/kit/D1,NOT-RUN,
+137,G3 manual start - manual play,rules check vs agreed rules (owner decisions),console/kit/D1,PASS,see TEST-HOUSIE-RULES-2026-12-04.md
+138,G3 manual start - manual play,results recorded in NOW.md + CL file,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
+139,G4 manual start - auto play,"create game in console (Housie, 100 seats, 2 tickets, auto prizes)",console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+140,G4 manual start - auto play,set start mode = manual,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+141,G4 manual start - auto play,set play mode = game,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+142,G4 manual start - auto play,add brand break (logo/message) between numbers,console/kit/D1,NOT-CHECKED,kit does not read break screen
+143,G4 manual start - auto play,set fake organizer contact (example.com) - keep owner account e-mail for PDF,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+144,G4 manual start - auto play,add 100 fake IDs to the list (TSTxNNN),console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+145,G4 manual start - auto play,"confirm list saved (count 100), no 'Adding...' hang",console/kit/D1,FINDING,F1 ~15s
+146,G4 manual start - auto play,publish game,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+147,G4 manual start - auto play,game shows 'payment pending',console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+148,G4 manual start - auto play,"owner console waiver applied (free entitlement, audit row)",console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+149,G4 manual start - auto play,organizer page shows game is on,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+150,G4 manual start - auto play,publish link opens for a phone,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+151,G4 manual start - auto play,join link: fake player 1 joins (smoke),console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+152,G4 manual start - auto play,schedule players: partner 60 + OnePlus 40,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+153,G4 manual start - auto play,"all 100 joined, 0 failed",console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+154,G4 manual start - auto play,info shows start time and mode words correct,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+155,G4 manual start - auto play,start happens: host presses Start in console,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+156,G4 manual start - auto play,numbers called: by the game every N s,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+157,G4 manual start - auto play,brand break shown to phones at its slot,console/kit/D1,NOT-CHECKED,kit does not read break screen
+158,G4 manual start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,FINDING,claim pause switch not set live
+159,G4 manual start - auto play,claims accepted only for true patterns (rules),console/kit/D1,NOT-RUN,kit has no false claimers
+160,G4 manual start - auto play,false claim rejected,console/kit/D1,NOT-RUN,kit has no false claimers
+161,G4 manual start - auto play,all prize lines awarded per agreed rules,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+162,G4 manual start - auto play,ties shared as configured,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+163,G4 manual start - auto play,game ends after last prize / 90 numbers,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+164,G4 manual start - auto play,all 100 phones reach 'ended',console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+165,G4 manual start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+166,G4 manual start - auto play,game_record written,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+167,G4 manual start - auto play,winner + prize rows match phones' view,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
+168,G4 manual start - auto play,organizer e-mail with PDF received,console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
+169,G4 manual start - auto play,"PDF content: winners, prizes, no extra PII",console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
+170,G4 manual start - auto play,host/co-host view checked,console/kit/D1,NOT-RUN,
+171,G4 manual start - auto play,rules check vs agreed rules (owner decisions),console/kit/D1,PASS,see TEST-HOUSIE-RULES-2026-12-04.md
+172,G4 manual start - auto play,results recorded in NOW.md + CL file,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
 173,P paid path,IT Services 0.2.2 fixes built and 2x PASS audit,pipeline,PENDING,
 174,P paid path,IT Services deploy + site key active,pipeline,PENDING,
 175,P paid path,Moneypenny/console/IT Services secrets set,pipeline,PENDING,
