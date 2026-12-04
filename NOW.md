@@ -139,3 +139,11 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Moneypenny paid path: builder (b-mnp) now unblocked by b-inv DONE2.
 - Console 0.4.6, Home 2.6.3: still building on partner.
 - Open decision from builder: zgame.js not rebuilt (would cut "more games" list 6->3); left for its own change.
+
+## ~04:15 IST 5 Dec (BOSS) - owner: "complete everything of priority 1, will do rs 1 testing at the end"
+- Hourly tick rewritten: priority 1 + game end-to-end only (session cron 22858141, :17).
+- Claim pause 3a9d3d0: audit B PASS; audit A running (OnePlus). Deploy script dep-h1173 ready (build + deploy, rollback id read first).
+- Moneypenny paid path fac93b8 (includes invoice 0.3.1 fixes 1a1cec7): pushed mnp-paid-path; OnePlus audit B running, A after chold-A.
+- Console 0.4.6 8a8f551: pushed console-0.4.6; partner audits A+B running (aud-con-A/B).
+- Home 2.6.3 bbdc210: pushed home-2.6.3; partner audits A+B queued after console.
+- Rs 1 test: owner, at the very end.
