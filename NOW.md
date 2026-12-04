@@ -132,3 +132,10 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
   - BossMnp re-queued: now waits on b-inv\DONE2 (not claim pause), clones out2.bundle. Old run-mnp.ps1 had corrupted git lines; rewritten.
   - Partner: chold2 (18 dirty), con2 (50 dirty), home (18 dirty) still building. OnePlus idle. RAM laptop 0.7 GB, partner 3.5 GB.
   - CERTIFICATION GAPS (from TEST-HOUSIE-4MODES, only not-yet-PASS rows): G1 auto-start/auto-play 34 rows never run; claim pause + true/false claims (rows 90-92,124-126,158-160) wait on 1.17.3 deploy; brand break on phones (89,123,142,157) unchecked; host/co-host view (136,170); F1 list save "Adding..." ~15s (77,111,145); C4 report e-mail is link not PDF (134,135,168,169); health route missing on home/console/apex (18,24,27); paid path P (10 rows) + D after (18 rows). F1, C4, health are in NO running build: queue as next builder rounds when con2/chold2 finish.
+
+## ~03:30 IST 5 Dec tick (BOSS)
+- Claim pause 1.17.3: build round 2 DONE, head 3a9d3d0 (CLAIM_HOLD="1", all 5 screens pass holds, 10 planted breaks caught). Pushed corporate-tambola branch housie-1.17.3-claim-hold. OnePlus audits A+B running (chold-A/B). Deploy on 2x PASS (owner go-ahead 4 Dec).
+- Invoice engine 0.3.1: fix round DONE, head 1a1cec7, 330 tests pass, 3 MEDIUM fixed. Re-audits A+B queued on OnePlus right after claim-pause audits (mnpinv2-A/B).
+- Moneypenny paid path: builder (b-mnp) now unblocked by b-inv DONE2.
+- Console 0.4.6, Home 2.6.3: still building on partner.
+- Open decision from builder: zgame.js not rebuilt (would cut "more games" list 6->3); left for its own change.
