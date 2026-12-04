@@ -1,5 +1,7 @@
 # Housie / Tambola (housie.corporatetambola.com) dossier (written 2 Dec 2026; update in place after every release)
 
+- 4 Dec 2026 OWNER CORRECTION: Housie was tested and passed many times (owner: at least 1,000 tests). Live D1 `corporate-tambola` held 2,875 game_record rows over 2,799 games (first about 1 Oct 2026; 8 finished games of 250+ seats; largest 1,000). Never call Housie's past test evidence weak; count in D1 first (`SELECT count(*) FROM game_record`). Also in corporate-tambola docs/KNOWLEDGE/04-RESULTS.md (90b927b).
+
 Sources: ops-register (README, GATES, NOW, VERSIONS.csv, releases.csv, audits.csv, pending.csv, checklist-50.csv, BOSS-PROMPT s11-12, STATE-GAMES, COMPARE-GAMES, TAMBOLA-STANDARD, STATE-CLOUDFLARE), repo FChecklist/corporate-tambola (CHANGELOG.md, docs/KNOWLEDGE/*, docs/DEPLOYS.md, apps/edge/src/releases.json, package.json, pages/wrangler.toml, .github/workflows/tests.yml, git tags and log, gh PRs), memory notes. Live state NOT re-checked now; "live" = what ops-register recorded 2 Dec 2026. Words: Built / Audited / Live / Proven (nothing here is Proven).
 
 ## 1. Identity
