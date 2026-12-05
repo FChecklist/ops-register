@@ -98,3 +98,12 @@ Head now cd4d44212a04466d08cd8c19adfe6bbbbc09e0ea (PR #8, commits 9546765 + cd4d
 - Tests on partner, new folder C:\work\g3\bld-con049-rebase (git bundle, bun install, no lockfile), one file at a time: 92 files, 1588 pass, 0 fail (cron-sweep 8/8, cancel-credit 14/14, pay-core 34/34, pay-step 17/17, release-0-2-2..0-4-9 all green).
 - Falsified on partner: currency default non-IN -> INR => pay-core 3 fail; cron wrong-token 401 check disabled => cron-sweep 2 fail; both restored to green, tree clean.
 - Not deployed, not merged.
+
+## Console 0.4.9 fix round 1
+- Repo FChecklist/corporate-console, PR #20, branch feat/currency-inr-usd-2026-12-06. Old head 14f0633; new head fa5ba75366da301a113ab6659ff8e1cae0b770c1. Version stays 0.4.9; CHANGELOG line added.
+- M1 fixed: the pay-step currency switch reads "₹ INR" / "US$" (was "US$ USD", zc-flow.js:866); the prize "Worth up to" currency list reads "US$" for dollars (was "$ USD", zc-flow.js:562). Grep of public/ and the game pack: no other shown "USD" (pay-link.js and billing.js already "US$"). Internal codes / API fields stay "USD".
+- New test CUR-UI-3 (tests/pay-step.test.ts): steps 1-6 drawn in both currencies, no visible text, option, button or label holds "USD" as a word; plus a scan of public/ pages/scripts and zc-flow.js text literals. Falsified: 0.4.9 head's zc-flow.js put back -> 1 fail; restored 18/18.
+- New test PRICE-GUARD (tests/pay-core.test.ts, L2): a lower `price` plus amount/amount_minor/amountMinor/credits in the request: the start body has only order_ref/product/item/email/credits/currency, credits = the guard, no amount field; Moneypenny refuses, no frame, not paid; a normal buy sends credits 5000 (Moneypenny's figure) and works; link body likewise. Falsified: gp() forwarding request amount_minor -> 1 fail; restored 35/35.
+- L1 (INR worth line shows only ₹): left as is, noted. L3 (host choice per browser session): left as is, noted.
+- Tests on partner, new folder C:\work\g3\bld-con049-r1 (git bundle, bun install), one file at a time: 92 files, 1590 pass, 0 fail (cron-sweep 8, cancel-credit 14, cancel-credit-limits 7, pay-core 35, pay-step 18, wording-g 7, customer-text-guard 15, release-0-4-9 2). Tree clean except untracked bun.lock.
+- Not deployed, not merged. Needs audit B re-run on fa5ba75.
