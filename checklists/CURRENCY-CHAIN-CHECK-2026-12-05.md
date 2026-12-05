@@ -47,3 +47,11 @@ Live: bingo 1.8.2 (432faccdf9b9), housie 1.17.5 (87ab860d2464), luckydraw 1.6.2 
 3. GST / invoice wording for US$ (export of service, LUT or not).
 4. Refund credit currency: confirm credits stay currency-neutral (one unit), or fix them to the paying currency.
 5. Which list is live: the 8-size table (₹2,399...) or the 2,872/4,872/7,882 cups.
+
+## Webhook signature RCA (5 Dec 2026, investigator)
+
+- Where "bad signature here" comes from: IT Services itself, verifying Razorpay's `x-razorpay-signature` with `env.RAZORPAY_WEBHOOK_SECRET` (its022 `functions/_central.js`, `handleRazorpayWebhook`: `const ok = !!env.RAZORPAY_WEBHOOK_SECRET && same(await hmacHex(env.RAZORPAY_WEBHOOK_SECRET, raw), sig)`; on failure it records `"bad signature here"`). Not a Moneypenny internal HMAC: "Moneypenny" in the rows is only the `site` column (moneypenny.corporatetambola.com, from the order notes). Entry point `functions/api/pay/webhook.js` only calls this.
+- Secret names on Pages project itservices-rajat-agarwal (production): `RAZORPAY_WEBHOOK_SECRET` (the only Razorpay webhook secret). Production deploy 2ccb7fce (commit a3c1464) was from ~08:00 IST, before the owner's change; the new value from the file had never been put into IT Services' env.
+- The 3 failed rows are one payment, pay_U8Du8AbkkJXMER (order_U8DpWMhsB2ILwS, Rs 1): order.paid + payment.captured at 15:03 IST, payment.authorized at 20:44 IST (a Razorpay re-delivery of the same payment, not a new purchase). No event id was stored (rzp_event_id null), so retry vs new cannot be proved beyond this.
+- Fix done: `RAZORPAY_WEBHOOK_SECRET` set from C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt (trimmed, 40 chars, piped, never printed). Direct-upload deploys cannot be retried, so the same commit a3c1464 was rebuilt (build.py, clean tree) and deployed. Old deploy 2ccb7fce-7e51-461e-a098-9ea530b071a1, new deploy 78019549 (https://78019549.itservices-rajat-agarwal.pages.dev). No code change.
+- Proof: the next Razorpay event in `webhook_log_safe` shows signature_ok=1. If it still shows 0, the Razorpay dashboard value differs from the file (owner to re-paste the same value in both).
