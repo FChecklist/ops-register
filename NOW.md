@@ -419,3 +419,9 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 - Live checks: /version.json 1.17.5 87ab860d2464 dirty false; / 200; /zc 200; #payBtn -> console.corporatetambola.com; no checkout.razorpay.com on /; /api/payments/status viaConsole true.
 - Carried to 1.17.6: Lows H175-L1, H175-L2, audit A L1 'route block only on exactly "1"'.
 - Open: PR #52 not merged (not the deploy agent's job).
+
+## 5 Dec (DEPLOYER) - Lucky Draw 1.6.2 LIVE
+- Deployed head cb2101d73b4f7cfd8edc2a432517f55919837e44 (PR #18, clean checkout, built on laptop).
+- Pages deploy d0f41ee9-b6b9-4a05-8c24-f09cbf1cf4f8. Rollback b65516a7-d449-4e8d-b17b-ca52291e6c6c (1.6.1 89bc424).
+- PAY_VIA_CONSOLE = "1" from pages/wrangler.toml; no env, price or seller change.
+- Live checks: /version.json 1.6.2 cb2101d73b4f dirty false; viaConsole true; /pay links console.corporatetambola.com; no checkout.razorpay.com on / /pay /zc /terms; refund sentence on / and /terms; /zc 200.

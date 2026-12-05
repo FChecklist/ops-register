@@ -138,3 +138,8 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 - What: Completed / Please recheck marks on every organizer/host question (owner order 5 Dec); Co-host gate wording; mobile 'undefined' fixed.
 - Audits: A-E FAIL with 5 fix rounds; F PASS + G PASS on 89bc424. Merged PR17 (1cca4cd) into feat/luckydraw-on-engine-2026-10-31.
 - Open (Low): Co-host message says the page opens once accepted, but the page has no accept step (G L1); marks lost on refresh; no marks on step 6; screen-reader names for choice groups.
+
+## 1.6.2 LIVE 5 Dec 2026
+- Pages deployment d0f41ee9 (rollback b65516a7 = 1.6.1 89bc424). /version.json 1.6.2 commit cb2101d dirty false; /api/payments/status viaConsole true.
+- What: every game paid only through the console (PAY_VIA_CONSOLE=1 from pages/wrangler.toml); own checkout removed; cancel -> Moneypenny Credits 365 days sentence.
+- Audits: luckydraw-162-A2 PASS + B2 PASS on cb2101d. PR #18.
