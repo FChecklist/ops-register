@@ -453,3 +453,9 @@ BUILT, NOT LIVE (GitHub unreachable, PRs pending, not audited):
 - Bingo 1.8.3 head 22634f5 (branch bingo-1.8.3): terms page, autoupdate caches, CSP, flag check, L6.
 Payment: owner re-set the Razorpay webhook secret 5 Dec 20:31 IST (itservices webhook); proof pending until the next real event shows signature_ok=1.
 Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of payment" wording; Bingo US$; console sign-in code; OnePlus SSH key.
+
+## 5 Dec (DEPLOYER) - Bingo 1.8.3 LIVE
+- Head 268abde (PR #22, 2x PASS bingo-183-A/B2). Pages deploy b2fbd143-289e-4fa3-b498-9b53311851ba. Rollback 23d2dda0-2495-41fd-9c99-7940b890f9a0 (1.8.2).
+- PAY_VIA_CONSOLE present on production (name checked); no D1 migration; no env/price/seller change.
+- Live checks pass: version 1.8.3 dirty false; CSP no razorpay; viaConsole true; own-order 410; pay to console; consent 2026-12-05; sw cb-game-v35; refund sentence; /zc 200.
+- Lows for 1.8.4: L1 MANIFEST.json says 1.8.2; L2 bad flag value pauses credit/ledger timers.

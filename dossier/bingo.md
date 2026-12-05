@@ -128,3 +128,8 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/BINGO_GAME.md, docs/STATE.md (stale)
 ## 5 Dec 2026 (RECORDER): 1.8.3 BUILT, NOT LIVE
 - Branch bingo-1.8.3, head 22634f5 (base 432facc). Terms page, autoupdate caches, CSP (checkout.razorpay.com removed), flag check, L6. Builder report audit-reports/2026-12-05/bingo-183-builder.md. PR pending (GitHub unreachable). Not audited, not deployed.
 - 1.8.2 note: /terms redirects to home.corporatetambola.com/terms by design.
+
+## 1.8.3 LIVE 5 Dec 2026
+- Pages deployment b2fbd143-289e-4fa3-b498-9b53311851ba (rollback 23d2dda0-2495-41fd-9c99-7940b890f9a0 = 1.8.2 432facc). Head 268abde, PR #22, 2x PASS bingo-183-A/B2. Built on partner from a clean checkout (an earlier upload 5126a21f was dirty:true from bun.lock and was replaced at once).
+- Live: /version.json 1.8.3 268abde dirty false; no razorpay in CSP on / and /pay.html; viaConsole true; POST /api/checkout 410; /pay.html 302 to console; consent 'Corporate Bingo Terms, Version 2026-12-05'; sw cb-game-v35; Moneypenny 365-day credit sentence; /zc 200; no console-domain fetch needing CSP. Screenshots evidence/2026-12-05/bingo-183-home.png, bingo-183-pay.png.
+- For 1.8.4: L1 MANIFEST.json still says 1.8.2; L2 a bad flag value (e.g. 'closed') pauses the credit/ledger timers.
