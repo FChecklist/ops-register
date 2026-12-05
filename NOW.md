@@ -250,3 +250,9 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Bingo 1.8.1 c1f7dd2: audit A FAIL (bingo-181-A.md, F1-F13; pack must also change in console packages/game-pack). Fix round 1 sent to its builder.
 - Lucky Draw 1.6.1 53da43b: audit A FAIL (luckydraw-161-A.md: false Completed on colour/size, first-save wipe, untagged date/brand). Fix round 1 sent to its builder.
 - Owner order: review 45-day history before any change; one consolidated step register (~1000 steps, reusing existing rows, no duplicates, Sneha suggestions) is being built: checklists/STEPS-1000-GAMES-E2E-2026-12-05.csv.
+
+## ~14:40 IST 5 Dec (BOSS) - register saved; plan to close priority 1
+- Register: checklists/STEPS-1000-GAMES-E2E-2026-12-05.csv (1,733 steps, reuses every existing row once, 731 duplicate pairs merged, PASS rows kept) + SUMMARY (Sneha 22 points: 10 done, 3 built not proven, 5 partly, 2 not done, 2 unclear). Also loaded into D1 corporate-games-master-console table ops_step_register (1,733 rows, loaded 5 Dec).
+- Lucky Draw 1.6.1: audit B FAIL (colour flag never cleared; one old test) -> fix round 2 with builder. Housie 1.17.4 and Bingo 1.8.1 fix rounds running.
+- Plan (batch, one go-live): fold Housie 1.17.1 pay-on (bfa4aa8, never audited/merged) into 1.17.4 after the fix round; Bingo pay switch next; 2x audit each; deploy on 2x PASS; then the not-yet-PASS register rows by kind: 211 code-only, 418 live smoke without money, 177 need a real payment (owner Rs 1 / 100-player run at the end), 98 need the owner.
+- Owner action still open: paste the Razorpay webhook secret (C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt) in Razorpay Dashboard > Settings > Webhooks.
