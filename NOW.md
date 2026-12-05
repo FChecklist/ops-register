@@ -271,3 +271,9 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Audit reports committed: bingo-181-B/C, housie-1174-B/C, luckydraw-161-C/D/E/F.
 - ~18:10 IST: Lucky Draw 1.6.1 LIVE (2x PASS F+G on 89bc424): deploy b65516a7, rollback c28ac2bf, PR17 merged 1cca4cd. Verified /version.json 1.6.1 89bc424, health ok, mode LIVE.
 - Bingo 1.8.1 fix round 3 head d4b7c35 -> audit D running (real-browser keystroke check). Housie 1.17.4 round 3 still testing. Console credit-return builder running.
+
+## ~18:30 IST 5 Dec tick (BOSS)
+- Partner: all b-* builders DONE (con2, home, hou, hfix, inv, mnp, its); nothing new to bring. OnePlus ssh: permission denied (key) - audits run as laptop agents. Laptop 1.06 GB free.
+- LIVE: claim pause (1.17.3), invoice/Moneypenny paid path (0.4.1, dark until MNP_MASTER_SECRET), console 0.4.6, home 2.6.3, Lucky Draw 1.6.1 (today).
+- Running: Housie 1.17.4 audit D (head 5e302d4); Bingo 1.8.1 audit D (d4b7c35, real-browser keystroke check); console credit-return builder (console-cancel-credit); Home 2.6.4 refund-wording builder.
+- Owner actions open: Razorpay webhook secret paste; MNP_MASTER_SECRET in .env.local; OnePlus ssh key.
