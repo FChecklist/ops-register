@@ -191,3 +191,9 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Game Ezc5re4 (manual start, host calls, free 10), start 08:20 IST; 10 IDs TSTE0001-0010; kit2 g3f joined 10/10 with 3 false claimers.
 - F10 seen again: publish box says "The game starts on time by itself" on a manual-start game.
 - F12 (small): right after publish the page showed "Payment pending" for a few seconds, then "Free up to 10 people".
+
+## 08:30 IST tick
+- Live: Housie 1.17.3 (claim pause), Moneypenny 0.4.1 dark. Console 0.4.6 + home 2.6.3: 2x PASS, held for Moneypenny go-live.
+- Moneypenny steps 6-9 still blocked: MNP_MASTER_SECRET not in .env.local.
+- G3 (manual start, host calls) game Ezc5re4 running since 08:21, host Next every 10 s, 3 false claimers.
+- Laptop free RAM 0.8 GB; no OnePlus audits running.
