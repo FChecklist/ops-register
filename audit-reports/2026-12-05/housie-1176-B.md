@@ -1,0 +1,26 @@
+# Housie 1.17.6 - Auditor B (closed checks)
+
+Repo: FChecklist/corporate-tambola, PR #54 (base master, title "Housie 1.17.6 ...").
+Head audited: 327752702f871e73d5fee46e18b3688f8dc1c28f (from `gh pr view 54 --json headRefOid`; checkout clean, `git status` empty).
+Layout used: `apps/web/public/` (_headers, trust.html, zc.js, pay.js), `apps/edge/src/` (console-adapter.ts, pay.ts, worker.ts, trust-page.ts, releases.json), `apps/edge/test/`, `apps/web/test/`, `pages/` (build.mjs, version.mjs), root `package.json`, `CHANGELOG.md`, `docs/KNOWLEDGE/`. There is no top-level `public/` or `functions/` folder; the Pages functions live in `pages/functions/`.
+Diff base: 87ab860d..327752702f (16 files, 115 insertions, 18 deletions).
+
+| # | Check | Answer | Proof |
+|---|---|---|---|
+| 1 | `_headers` contains no "razorpay" anywhere | YES | `grep -ci razorpay apps/web/public/_headers` = 0. CSP for `/pay.html` (line 19) and `/pay` (line 24) is now: `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self'; frame-src https://itservices-rajat-agarwal.pages.dev; frame-ancestors 'none'; base-uri 'none'; form-action 'none'` |
+| 2 | Diff `87ab860d..HEAD --stat` touches only _headers, trust.html, guard/status code, version files, tests | YES (with classification) | Non-test files changed: `apps/web/public/_headers`, `apps/web/public/trust.html` (scope); `apps/edge/src/pay.ts`, `apps/edge/src/console-adapter.ts` (guard and status code); `apps/edge/src/trust-page.ts` (generator of trust.html); `pages/build.mjs` (source of the `_headers` CSP); `apps/edge/src/releases.json`, `package.json`, `CHANGELOG.md` (version files); `docs/KNOWLEDGE/22-RELEASE-1.17.6.md` and `docs/KNOWLEDGE/README.md` (release note required by the version standard, classed here as a version file); 6 test files. Nothing else. Judgment call stated: the docs files and trust-page.ts / build.mjs are counted as in scope. |
+| 3 | trust.html changed line; avoids whole-word we/our/us | YES | `apps/web/public/trust.html:118`: `<li><b>console.corporatetambola.com</b>: Payment is made only in the console, kindly handled by Moneypenny, IT Services by Rajat Agarwal and Razorpay. Participants never pay.</li>`. No we/our/us in the line. (File-wide, a case-sensitive whole-word search finds only "US CCPA" at line 22, the country name, not the pronoun.) |
+| 4 | Own-order and direct-Razorpay routes refuse 410 when PAY_VIA_CONSOLE is "1" | YES | Direct routes: `apps/edge/src/console-adapter.ts:247`: `if (env.PAY_VIA_CONSOLE === undefined \|\| env.PAY_VIA_CONSOLE === "0" \|\| method === "OPTIONS" \|\| !PAY_VIA_CONSOLE_BLOCKED.test(path)) return null;` (the "1" case falls through and returns 410 for `/api/checkout`, `/api/proforma`, `/api/org/credit`, `/api/payments/test|paytest|verify`), called from `apps/edge/src/worker.ts:1074`. Own-order routes: `apps/edge/src/pay.ts:577` `payViaConsoleOn = env.PAY_VIA_CONSOLE !== undefined && env.PAY_VIA_CONSOLE !== "0"`; `pay.ts:579` `if (!payViaConsoleOn(env) \|\| method === "OPTIONS" \|\| !OWN_ORDER_ROUTE.test(path)) return null;` then 410 JSON; called at `pay.ts:587` on every path. |
+| 5 | /api/payments/status returns viaConsole true when PAY_VIA_CONSOLE is "1" | YES | `apps/edge/src/pay.ts:589`: `... international: env.RAZORPAY_INTERNATIONAL === "1", viaConsole: payViaConsoleOn(env), consoleOrigin: ...`. With "1", `payViaConsoleOn` returns true (pay.ts:577). |
+| 6 | No `checkout.razorpay.com` in a script src on pages | YES | Search of `apps`, `pages`, `packages` for `<script ...razorpay` and `src=...razorpay` returns nothing. The only `checkout.razorpay` hit in the tree is a comment in `apps/web/test/console-only-1-17-5.test.ts`. `apps/web/public/pay.js:127` mentions `r.mode === "razorpay"` (an API response field, not a script). |
+| 7 | Exact refund sentence present | YES | Exact string matched by `grep -F` (full sentence, including "Unused credits end at the end of the 365th day."): `apps/edge/src/console-words.ts:7` (source), `apps/web/public/zc.js:74` (served page script), `apps/web/public/trust.html:24` (served page). |
+| 8 | 1.17.6 in package.json, releases.json, CHANGELOG top, visible version string | YES | package.json: `"version": "1.17.6"` (line 3). `apps/edge/src/releases.json` line 3: `"version": "1.17.6"` (index 0; index 1 is 1.17.5). CHANGELOG.md line 5: `## 1.17.6 - 2026-12-05`. Visible: no hardcoded version in pages; the footer is built by `pages/version.mjs` `versionLine()` from `releases.json[0]`. Run against this head (commit stubbed): `Version 1.17.6, released 05 Dec 2026, 23:26 IST`. The full site build was not run. |
+
+Judging: all 8 steps YES, so PASS.
+
+Notes (not failures):
+- No code was changed by this audit. The clone is at C:/ct/aud-housie1176-b (checked out to the head sha).
+- Step 2 is the one judgment call: strictly, docs/KNOWLEDGE release notes and the two source generators are outside the literal list, and were counted as in scope. Owner may disagree.
+- Not verified here: a live deployment or live request against the 410 routes (audit was static plus the derived footer check). No deploy, merge, or secret read was done.
+
+AUDIT: PASS Head audited: 327752702f871e73d5fee46e18b3688f8dc1c28f
