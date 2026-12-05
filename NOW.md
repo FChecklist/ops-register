@@ -226,3 +226,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Step 9: scheduler reconcile.yml now also calls credit-outbox-run (23d52d8). GitHub runs it only a few times a day, not every 30 min.
 - Restored: inr_test_pack null, rs1_test inactive, CREDIT_PACKS removed (IT Services c729b01e).
 - Console 0.4.6 NOT deployed: its MNP_URL is the blocked custom domain; needs zone fix or a one-line MNP_URL change.
+
+## 5 Dec 2026 ~10:40 IST - console 0.4.6 and home 2.6.3 LIVE (owner "Yes, deploy it")
+- Console 0.4.6 live: deploy 76a37a57 (commit cdb136b = audited 8a8f551 + one-line MNP_URL change to moneypenny.raajat-agarwal.workers.dev + release stamp). Rollback e32143c3. Tests 45/45, planted wrong address caught. MNP_KEY/MNP_SECRET (api_console key) set from keys.json, never printed. PAY_VIA_MONEYPENNY=1.
+- Home 2.6.3 live: deploy b143779e (bbdc210, audits home-A/B). Rollback 75d54e7f. Pages 200, 139 mark, no "not open yet".
+- Not yet proven: a real paid game end to end through the console (owner Rs 1 at the end). Housie live 1.17.3 has no pay-on, so paid Housie games still need the game side.

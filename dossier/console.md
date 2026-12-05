@@ -122,3 +122,5 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 - Commit 8a8f551 (branch console-0.4.6): pay via Moneypenny (PAY_VIA_MONEYPENNY=1) and wording.
 - Audits: partner aud-con-A PASS, aud-con-B PASS (copies in audit-reports/2026-12-05/).
 - Held: deploys only after Moneypenny go-live and the owner's Rs 1 test. Live stays 0.4.5.
+
+- 5 Dec 2026 ~10:40 IST: LIVE. See NOW.md and releases.csv (console 0.4.6 deploy 76a37a57, rollback e32143c3; home 2.6.3 deploy b143779e, rollback 75d54e7f).

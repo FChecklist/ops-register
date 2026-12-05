@@ -132,3 +132,5 @@ Deployed from PR17 merge cc38da5 (branch home-bar-qa) with wrangler to corporate
 - Commit bbdc210 (branch home-2.6.3): paying-open wording.
 - Audits: partner aud-home-A PASS, aud-home-B PASS (copies in audit-reports/2026-12-05/).
 - Held: deploys together with console 0.4.6. Live stays 2.6.2.
+
+- 5 Dec 2026 ~10:40 IST: LIVE. See NOW.md and releases.csv (console 0.4.6 deploy 76a37a57, rollback e32143c3; home 2.6.3 deploy b143779e, rollback 75d54e7f).
