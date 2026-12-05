@@ -74,3 +74,12 @@ Head now cd4d44212a04466d08cd8c19adfe6bbbbc09e0ea (PR #8, commits 9546765 + cd4d
 1. Bonus credits (promotional, no currency, nothing paid) may pay in either currency. Accepted: no money was paid for them, and treating them as INR would block US$ hosts from using them.
 2. Game spends (`reserve_item` with no currency) are priced in credits, and 1 credit = 1 US cent in both currencies under the owner's table, so a credit-priced game spend stays currency-neutral. Accepted.
 3. What must hold: a spend that names a currency (a pay link or order) uses only lots of that currency, and a refund or return keeps the original lot currency and the 365-day expiry. Auditors check exactly this.
+
+## Fix round 2 (audit A2 FAIL M1 on cd4d442) - head be7931623f66b05b7bcea4b4dc565930b4567340
+- M1 fixed: `src/gamepay.js` new `linkCurrency(l, asked)`. `linkStart` opens the order in the link's stored currency (migration 0007 column); a request currency that differs from it is refused with 400 `bad_currency` ("This pay link is in USD. Kindly pay in USD."); a legacy link (currency NULL) keeps the old behaviour (request currency, else tenant base INR). `linkInfo` (GET) uses the same rule, so the amount shown and the order opened always match.
+- L1 (pay-link game partly paid from other-currency credits) left as is, per BOSS ruling.
+- Test C6 (`test/currency.test.js`): US$ link started with no currency opens a US$ order for the shown amount; US$ link started with INR refused (start and GET); legacy link opens INR.
+- Falsified on partner (each broken then restored, file byte-equal): F1 link currency ignored -> C5,C6 red; F2 no refusal -> C6 red; F3 legacy not base -> C5,C6 red; restored 6/6 green each time.
+- Full suite on partner, one file at a time, fresh folder C:\work\g3\bld-mnp050-r2 (git bundle, `bun install --frozen-lockfile`): 30/30 files pass.
+- Version stays 0.5.0; CHANGELOG "Fix round 2" line. Pushed to PR #8 branch. Not deployed, not merged, no migration run.
+- Note: a stray extra clone C:\work\g3\bld-mnp050-r2-src was also made on the partner (not deleted, per rules).
