@@ -103,3 +103,19 @@ Wording everywhere on the paid path: "If you cancel a paid game before it starts
 Checked 5 Dec: console live 0.4.6 (origin/console-0.4.6-live) Billing says credit 365 days on cancel, but NO code returns Moneypenny credits when an Organizer/Host cancels a console-paid game before start: console only shows status cancelled / payment none; Moneypenny /v1/refund (type order, hold_id) exists but is only called by packages/console-wallet when a game refuses the paid step; Housie own credit (credit.ts) is off with PAY_VIA_CONSOLE=1. Searched all branches of console, Housie, Moneypenny. Moneypenny: bought credit 365 days (settings bought_expiry_days), returned lot keeps original expiry, min 30 days (reinstate_min_days).
 Owner 5 Dec (later, verbatim): "How long payment notes are kept: - for ever"; "1. 365 days is from the cancellation date only if complete payment was done. 2. no refund applicable if payment not done". Moneypenny today returns credits only for captured (complete) orders (rule 2 holds) but gives the returned lot its original expiry (min 30 days): being changed to end of the 365th day IST from the return (branch mnp-returned-credit-365), then 2 audits + deploy.
 BOSS wording decision 5 Dec ~21:00 (home audit A: "Moneypenny games credit" clashes with the 4 Dec product name "Moneypenny Credits", enforced by home T20/T31): the one sentence is now "If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day." Applied to console 0.4.7, Housie 1.17.4, home 2.6.4 as wording-only commits. Owner may overrule.
+
+## 14. Model routing and workflow (owner, 5 Dec 2026)
+Owner: "use minimum tokens and maximum work".
+| Work | Model | Effort |
+|---|---|---|
+| Testing, smoke, normal tests, check-only audits, mundane | Haiku 5.5 | medium |
+| Coding, fix rounds, deploys | Sonnet 5.5 | medium or low |
+
+Haiku brief template (all steps close-ended):
+1. WHERE: repo/folder/URL.
+2. WHY: one line.
+3. Numbered steps, each: exact command or check -> expected result -> record PASS/FAIL + evidence (file:line, output line, HTTP code).
+4. No code edits, no judgment calls; anything unclear = record NEEDS-BOSS and move on.
+5. Output: fixed CSV/table + last line "DONE".
+
+Workflow per item: build (Sonnet) -> 2 audits on same head (Haiku runs checks; Sonnet only where code reading/judgment is needed) -> 2x PASS -> deploy (Sonnet; rollback id first) -> verify live -> record releases/audits/VERSIONS/dossier/NOW -> merge PR.
