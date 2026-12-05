@@ -411,3 +411,11 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 - Live checks: /version.json 1.17.4 commit f90f104c2b93 dirty false; / 200; /zc 200; /api/payments/status viaConsole true, consoleOrigin https://console.corporatetambola.com, siteMode LIVE; owner refund sentence present in /zc.js and /pack/zc-flow.js.
 - Open: PR for housie-1.17.4-occasions not merged into master (not the deploy agent's job).
 - 5 Dec 20:31 IST: OWNER pasted the new webhook secret into Razorpay (itservices-rajat-agarwal.pages.dev/api/pay/webhook, 55 events; dashboard "Last Updated 05 Dec 2026 08:31 pm"). Secret file C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt restored to one line (owner paste had duplicated it; same value). Proof still open: next real Razorpay event must show signature_ok=1 in itservices-payments webhook_log_safe (last events 15:03 IST were all "bad signature", before the save). Second webhook corporate-tambola.pages.dev/api/payments/webhook untouched (legacy Housie own path; propose disable after the paid test).
+
+## 5 Dec (BOSS) - Housie 1.17.5 LIVE
+- Deployed head 87ab860d24648f5264c80dc7aff1b2a1c9e354f3 (branch housie-1.17.5-console-only, PR #52, tree clean, 2x PASS housie-1175-A/B).
+- Pages deploy 9af0708f-e6d3-4c0e-9133-73cdef6d8e5c. Rollback 5f3f53ea-48df-4967-80fa-e63980721977 (1.17.4 f90f104).
+- PAY_VIA_CONSOLE = "1" from pages/wrangler.toml at 87ab860; no flag, price, seller, brand or TEST_MODE change.
+- Live checks: /version.json 1.17.5 87ab860d2464 dirty false; / 200; /zc 200; #payBtn -> console.corporatetambola.com; no checkout.razorpay.com on /; /api/payments/status viaConsole true.
+- Carried to 1.17.6: Lows H175-L1, H175-L2, audit A L1 'route block only on exactly "1"'.
+- Open: PR #52 not merged (not the deploy agent's job).
