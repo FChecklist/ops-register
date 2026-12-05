@@ -179,3 +179,10 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 - Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
 - Housie 1.17.4: with PAY_VIA_CONSOLE=1 Housie keeps no credit of its own; refund help/About/cancel texts use the owner sentence.
 - Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
+
+## Update 5 Dec 2026: 1.17.4 LIVE (PAY_VIA_CONSOLE=1)
+- Version 1.17.4, commit f90f104c2b93367d5e1cb092e4f4a46b26550e8c (branch housie-1.17.4-occasions, audited head; PR not merged by the deploy agent).
+- What: online occasions (nothing picked by default), Completed / Please recheck mark beside every organizer question, payment through the console (PAY_VIA_CONSOLE = "1" in pages/wrangler.toml), a cancelled console-paid game can never be moved back (E1), refund sentence "If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day."
+- Audits: housie-1174-H PASS, housie-1174-I PASS (BOSS addendum) on f90f104.
+- Deploy: from partner C:\work\g3\dep-h1174 (bun run pages/build.mjs, wrangler@3 pages deploy public --branch main). Pages 5f3f53ea-48df-4967-80fa-e63980721977; rollback a672773b-49c4-4a5b-ac98-c7f46d898a95 (1.17.3). No D1 migration (apps/edge/migrations unchanged since 1.17.3); no edge Worker deploy.
+- Live checks: /version.json 1.17.4 f90f104c2b93 dirty false; / 200; /zc 200; /api/payments/status viaConsole true, consoleOrigin https://console.corporatetambola.com, siteMode LIVE; refund sentence present in /zc.js and /pack/zc-flow.js.

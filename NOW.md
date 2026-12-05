@@ -403,3 +403,10 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 ## 5 Dec (BOSS) - home 2.6.4 LIVE
 - Home 2.6.4 live: deploy de2a9f6b-c8f0-4eb3-9977-6d3831f81be4 (commit ce27a94, audits home-264-B/C PASS x2). Rollback b143779e (2.6.3 bbdc210).
 - Live checks: version.json 2.6.4 commit ce27a94; /terms has the exact owner refund sentence (Moneypenny Credits, 365 days); / /pricing /terms 200; footer v2.6.4. Built on laptop (node tools/build.mjs) in C:\ct\dep-home264.
+
+## 5 Dec (BOSS) - Housie 1.17.4 LIVE (PAY_VIA_CONSOLE=1)
+- Deployed head f90f104c2b93367d5e1cb092e4f4a46b26550e8c (branch housie-1.17.4-occasions, tree clean, 2x PASS housie-1174-H + housie-1174-I with BOSS addendum). Built and deployed from partner C:\work\g3\dep-h1174 (bun run pages/build.mjs; wrangler@3 pages deploy public --project-name corporate-tambola --branch main).
+- Pages deploy 5f3f53ea-48df-4967-80fa-e63980721977. Rollback a672773b-49c4-4a5b-ac98-c7f46d898a95 (1.17.3 3a9d3d0).
+- PAY_VIA_CONSOLE = "1" comes from pages/wrangler.toml [vars] at f90f104 (no other flag, price, seller or brand text changed; CLAIM_HOLD stays 1). No D1 migration (apps/edge/migrations unchanged vs 1.17.3). No edge Worker deploy (docs: Pages only).
+- Live checks: /version.json 1.17.4 commit f90f104c2b93 dirty false; / 200; /zc 200; /api/payments/status viaConsole true, consoleOrigin https://console.corporatetambola.com, siteMode LIVE; owner refund sentence present in /zc.js and /pack/zc-flow.js.
+- Open: PR for housie-1.17.4-occasions not merged into master (not the deploy agent's job).
