@@ -365,3 +365,7 @@ Rows 12, 37, 38, 44 changed in reality on 5 Dec: update them via a reviewed chan
 
 ### H. Percent (priority 1, games end to end)
 Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.1, Moneypenny 0.4.1). Remaining to go live: Moneypenny 0.4.2, console 0.4.7, Housie 1.17.4, home 2.6.4. Register: 867/1,762 PASS in audit B (49%), A pending. Overall about 86%.
+
+## 5 Dec night (BOSS) - Moneypenny 0.4.2 fix round 1 head 393e466
+- Builder: workers_dev = true + guard test; refund answer has expires_at + returned_lots; expiry inclusive to 23:59:59.999 IST (all credit kinds); docs fixed; live ead9d52 IS an ancestor; suite 408/408 node + DO adapter. RX1/RX6 fail on 2df3c7b, pass on 393e466.
+- Audits started: C (Haiku, closed checks + tests) and D (Sonnet, code read). Reports: audit-reports/2026-12-05/moneypenny-042-C.md and -D.md. On 2x PASS: deploy per docs/GO-LIVE-PAID-PATH.md section 10 (note live version id aacd1fab first, versions upload, versions deploy 100%, check workers.dev /health).
