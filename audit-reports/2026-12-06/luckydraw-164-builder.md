@@ -30,3 +30,12 @@ Unchanged: "within 365 days of payment", seller line, Grievance Officer name/e-m
 - customer-text-1-6-0: 1 fail (brochure-pdf.sha256 != sha of brochure-print.html). Pre-existing: base 11cf5c0 has the same mismatch; apps/web/tools untouched. Not fixed (out of scope).
 
 Not done: deploy, merge.
+
+## Fix round 1 (M1), 6 Dec 2026
+Commit 2001d33d28fd7b844e69b9b4defa2e743a07f1d2 on PR #20 (feat/ld-164-legal-third-person). Version stays 1.6.4. Only apps/web/test/no-address.test.ts changed; clause 20.2 keeps "New Delhi".
+- Why the served terms.html passed: the test strips one exact sentence (SEAT, "The seat of the arbitration is New Delhi, India. The courts at New Delhi, India have exclusive jurisdiction.") from apps/web/public/terms.html only, before the ban check.
+- Fix: the same mechanism, one more exact sentence (FRAG_SEAT, "seated in New Delhi, India, in English. Subject to this, the courts at New Delhi, India have exclusive jurisdiction.") stripped from tools/legal/terms.frag.html only. Nothing is loosened globally.
+- New test: FRAG_SEAT appears exactly once in the fragment, inside 20.2; FRAG_SEAT in privacy.frag.html or in terms.html is caught; a second "New Delhi" added to the fragment is caught.
+- Falsify on partner: "New Delhi" appended to privacy.frag.html -> 4 pass 1 fail (hit tools/legal/privacy.frag.html); reverted -> 5 pass 0 fail, git status clean.
+- Partner C:\work\g3\bld-ld164-r1 (clone via proxy, bun install --frozen-lockfile, 17 packages), one file at a time, all 0 fail: no-address 5, no-we-wording-1-6-3 1, legal 3, terms 13, privacy-line 7, releases 2, version-stamp 4, version-standard 3, cache-versioning 3, brand-site 33, owner-claims 21, seo 24, cups-same-amounts 11.
+- Only remaining failure: customer-text-1-6-0 "brochure.pdf was made from exactly that file" (12 pass 1 fail), identical on 11cf5c0 (12 pass 1 fail, same test).
