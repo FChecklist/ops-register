@@ -231,3 +231,9 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Console 0.4.6 live: deploy 76a37a57 (commit cdb136b = audited 8a8f551 + one-line MNP_URL change to moneypenny.raajat-agarwal.workers.dev + release stamp). Rollback e32143c3. Tests 45/45, planted wrong address caught. MNP_KEY/MNP_SECRET (api_console key) set from keys.json, never printed. PAY_VIA_MONEYPENNY=1.
 - Home 2.6.3 live: deploy b143779e (bbdc210, audits home-A/B). Rollback 75d54e7f. Pages 200, 139 mark, no "not open yet".
 - Not yet proven: a real paid game end to end through the console (owner Rs 1 at the end). Housie live 1.17.3 has no pay-on, so paid Housie games still need the game side.
+
+## ~10:55 IST 5 Dec (BOSS)
+- G3 (manual start, host calls, false claimers) PASS on Ezc5re4: 10/10 ended, 0 errors / 57,412 calls, 5 prizes after 73, 6 false claims -> 0 winners, claim pause on all 10 phones. CSV rows 90-92 / 124-126 can be marked from this.
+- Razorpay webhook: ROOT CAUSE = IT Services secret never matched Razorpay's (117/117 real events failed since 12 Oct; the 2 "good" were our own probes). New secret made (C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt, never printed) and set on IT Services (deploy 2ccb7fce, rollback c729b01e); signed probe PASS, wrong-key probe refused. WAITS ON OWNER: paste the same secret in Razorpay Dashboard > Settings > Webhooks (edit the itservices webhook) and Save.
+- F15 (new, console): "Start from an earlier game" > "Use this game" did nothing twice; createfrom.js re-renders the list when a slow game list (Lucky Draw "slow, try again") arrives while chosen is still null. Not from 0.4.6 (file unchanged).
+- Chrome extension dropped (laptop 0.73 GB free). G2 false-claim run and Bingo pause/false-claim run next.
