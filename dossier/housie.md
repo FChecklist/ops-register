@@ -194,3 +194,6 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 - Deploy: partner C:\work\g3\dep-h1175 (bun run pages/build.mjs, wrangler@3 pages deploy public --branch main). Pages 9af0708f-e6d3-4c0e-9133-73cdef6d8e5c; rollback 5f3f53ea-48df-4967-80fa-e63980721977 (1.17.4 f90f104). First deploy try failed (partner proxy tunnel down, nothing deployed); tunnel restarted, second try OK.
 - Live checks: /version.json 1.17.5 87ab860d2464 dirty false; / 200; /zc 200; #payBtn -> https://console.corporatetambola.com/?from=housie...; 0 checkout.razorpay.com on /; /api/payments/status viaConsole true, siteMode LIVE.
 - Carried to 1.17.6: Lows H175-L1, H175-L2; audit A L1 (route block only when PAY_VIA_CONSOLE is exactly "1").
+
+## 5 Dec 2026 (RECORDER): 1.17.6 BUILT, NOT LIVE
+- Branch housie-1.17.6-lows, head 3277527 (on live 1.17.5 87ab860). Lows H175-L1 CSP (razorpay hosts removed), H175-L2 trust wording, flag check only on exactly "1". Builder report audit-reports/2026-12-05/housie-1176-builder.md. GitHub was unreachable; PR pending. Not audited, not deployed.

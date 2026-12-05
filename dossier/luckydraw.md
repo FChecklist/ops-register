@@ -143,3 +143,7 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 - Pages deployment d0f41ee9 (rollback b65516a7 = 1.6.1 89bc424). /version.json 1.6.2 commit cb2101d dirty false; /api/payments/status viaConsole true.
 - What: every game paid only through the console (PAY_VIA_CONSOLE=1 from pages/wrangler.toml); own checkout removed; cancel -> Moneypenny Credits 365 days sentence.
 - Audits: luckydraw-162-A2 PASS + B2 PASS on cb2101d. PR #18.
+
+## 5 Dec 2026 (RECORDER): 1.6.3 BUILT, NOT LIVE
+- Branch luckydraw-1.6.3-lows, local head b08c56e (from cb2101d). Credit route fail-closed, exact "1" flag helper, 0-test files fixed, we/us guard test. Builder report audit-reports/2026-12-05/luckydraw-163-builder.md. PR pending (GitHub unreachable). Not audited, not deployed.
+- 1.6.2 audit trail: A FAIL (M1) on c308a5b, A2 PASS + B2 PASS on cb2101d; late audit B on c308a5b FAIL, superseded.

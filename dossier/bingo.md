@@ -124,3 +124,7 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/BINGO_GAME.md, docs/STATE.md (stale)
 - Pages deployment 23d2dda0-2495-41fd-9c99-7940b890f9a0 (rollback 0347e587 = 1.8.1 d4b7c35). Head 432facc, PR #21, 2x PASS bingo-182-A2/B.
 - Live: /version.json 1.8.2 432facc dirty false; /api/payments/status viaConsole true; no checkout.razorpay.com; console link + Moneypenny 365-day credit sentence; zsw cb-game-v34; consent.js terms 2026-12-05.
 - Note: /terms 301s to home.corporatetambola.com/terms by design, so the Bingo terms.html version line is only in the built file.
+
+## 5 Dec 2026 (RECORDER): 1.8.3 BUILT, NOT LIVE
+- Branch bingo-1.8.3, head 22634f5 (base 432facc). Terms page, autoupdate caches, CSP (checkout.razorpay.com removed), flag check, L6. Builder report audit-reports/2026-12-05/bingo-183-builder.md. PR pending (GitHub unreachable). Not audited, not deployed.
+- 1.8.2 note: /terms redirects to home.corporatetambola.com/terms by design.

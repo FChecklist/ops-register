@@ -430,3 +430,18 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 - Head 432faccdf9b9 (PR #21, 2x PASS bingo-182-A2/B). Pages deploy 23d2dda0-2495-41fd-9c99-7940b890f9a0. Rollback 0347e587-0a0a-4f27-903a-4fd21c4a0e03 (1.8.1).
 - PAY_VIA_CONSOLE present on production (name checked) and "1" in wrangler.toml; no D1 migration; no env/price/seller change.
 - Live checks pass: version 1.8.2 dirty false; viaConsole true; no checkout.razorpay.com; console pay link; refund sentence; /zc 200; sw cb-game-v34; consent.js 2026-12-05. /terms redirects to home terms by design (not a regression).
+
+## 5 Dec 2026 session log (BOSS) - recorded by RECORDER
+LIVE today:
+- Moneypenny 0.4.2: deploy d4cfe90a, rollback aacd1fab.
+- Console 0.4.7: deploy 3547a635, rollback 76a37a57, D1 migration 0005, bookmark 000005d1-00000000-00005138-eae4b9eab994145cebe4f0fe262c3f25.
+- Home 2.6.4: deploy de2a9f6b, rollback b143779e.
+- Housie 1.17.4: deploy 5f3f53ea, rollback a672773b. Housie 1.17.5: deploy 9af0708f, rollback 5f3f53ea.
+- Lucky Draw 1.6.2: head cb2101d, deploy d0f41ee9, rollback b65516a7, PR #18 merge 5801eaa; audits A FAIL (M1), A2 PASS, B2 PASS; late audit B on old head c308a5b FAIL, superseded.
+- Bingo 1.8.2: head 432facc, deploy 23d2dda0, rollback 0347e587, PR #21 merge 7b914ae; audits A FAIL (M1 terms version), A2 PASS, B PASS; /terms redirects to the home terms page.
+BUILT, NOT LIVE (GitHub unreachable, PRs pending, not audited):
+- Housie 1.17.6 head 3277527 (branch housie-1.17.6-lows): H175-L1 CSP, L2 trust wording, flag check.
+- Lucky Draw 1.6.3 local head b08c56e (branch luckydraw-1.6.3-lows): credit route fail-closed, exact "1" flag helper, 0-test files fixed, we/us guard test.
+- Bingo 1.8.3 head 22634f5 (branch bingo-1.8.3): terms page, autoupdate caches, CSP, flag check, L6.
+Payment: owner re-set the Razorpay webhook secret 5 Dec 20:31 IST (itservices webhook); proof pending until the next real event shows signature_ok=1.
+Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of payment" wording; Bingo US$; console sign-in code; OnePlus SSH key.
