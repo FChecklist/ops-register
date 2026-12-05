@@ -32,3 +32,10 @@
 - With flag on, /api/start and /api/auth/* go home (existing go-live design).
 - TB.pay hop path kept but unreachable.
 - No VERSION-MAP in repo; ops-register websites.csv and version-history rows need the 1.6.2 update after deploy.
+
+## Fix round 1 (M1 from luckydraw-162-A.md)
+- New head: cb2101d73b4f7cfd8edc2a432517f55919837e44 (branch luckydraw-1.6.2-console-only, PR #18). Test-only change; no product code touched.
+- apps/web/test/id-invite-pages.test.ts: the openCheckout assertion now expects the 1.6.2 first statement `if (CONSOLE_ONLY || PAYVIA !== false) { location.href = CONSOLE; return; }` (CONSOLE_ONLY is still asserted to be the constant `true`, so the own-checkout lines after it can never run).
+- Partner (C:\work\g3\b-ld162\head, at cb2101d): id-invite-pages.test.ts 12 pass / 0 fail.
+- Falsify: replaced that console redirect in site.js openCheckout with the old own-checkout start (`if (FREE.on) return openFree();`) -> 11 pass / 1 fail (the openCheckout test). Reverted (git status clean) -> 12 / 0.
+- apps/web, 30 test files one at a time: 283 pass / 1 fail. The 1 fail is customer-text-1-6-0.test.ts brochure source hash, already failing on base (A-NEW-1009). All other files green.
