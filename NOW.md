@@ -425,3 +425,8 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 - Pages deploy d0f41ee9-b6b9-4a05-8c24-f09cbf1cf4f8. Rollback b65516a7-d449-4e8d-b17b-ca52291e6c6c (1.6.1 89bc424).
 - PAY_VIA_CONSOLE = "1" from pages/wrangler.toml; no env, price or seller change.
 - Live checks: /version.json 1.6.2 cb2101d73b4f dirty false; viaConsole true; /pay links console.corporatetambola.com; no checkout.razorpay.com on / /pay /zc /terms; refund sentence on / and /terms; /zc 200.
+
+## 5 Dec (DEPLOYER) - Bingo 1.8.2 LIVE
+- Head 432faccdf9b9 (PR #21, 2x PASS bingo-182-A2/B). Pages deploy 23d2dda0-2495-41fd-9c99-7940b890f9a0. Rollback 0347e587-0a0a-4f27-903a-4fd21c4a0e03 (1.8.1).
+- PAY_VIA_CONSOLE present on production (name checked) and "1" in wrangler.toml; no D1 migration; no env/price/seller change.
+- Live checks pass: version 1.8.2 dirty false; viaConsole true; no checkout.razorpay.com; console pay link; refund sentence; /zc 200; sw cb-game-v34; consent.js 2026-12-05. /terms redirects to home terms by design (not a regression).

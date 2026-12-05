@@ -119,3 +119,8 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/BINGO_GAME.md, docs/STATE.md (stale)
 - Completed / Please recheck marks (owner order 5 Dec). Audits A-C FAIL (3 fix rounds), D PASS (real-browser keystrokes) + E PASS. PR20 merged 8d4c97a.
 - Open for 1.8.2: service worker cache cb-game-v33 not bumped (open consoles get old zc.js until a manual reload); 2 switch questions in step 2 never show Completed; ?flow=new date redraw (from 1.8.0).
 - Console pack branch game-pack-question-marks (e53f51c) must be merged in the console before any vendor-pack run (sent to the console 0.4.7 builder).
+
+## 1.8.2 LIVE 5 Dec 2026
+- Pages deployment 23d2dda0-2495-41fd-9c99-7940b890f9a0 (rollback 0347e587 = 1.8.1 d4b7c35). Head 432facc, PR #21, 2x PASS bingo-182-A2/B.
+- Live: /version.json 1.8.2 432facc dirty false; /api/payments/status viaConsole true; no checkout.razorpay.com; console link + Moneypenny 365-day credit sentence; zsw cb-game-v34; consent.js terms 2026-12-05.
+- Note: /terms 301s to home.corporatetambola.com/terms by design, so the Bingo terms.html version line is only in the built file.
