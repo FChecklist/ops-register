@@ -212,3 +212,9 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Order TESTRS1 for the owner e-mail: awaiting_payment, INR 100 paise.
 - Pay page: http://localhost:8787/ on the laptop (Razorpay checkout for that order; the IT Services payframe refuses localhost by its frame-ancestors rule, correct).
 - After payment: check status paid, one credit lot, one invoice, outbox sent, Razorpay captured; then RESTORE (inr_test_pack null, remove CREDIT_PACKS + redeploy, rs1_test inactive).
+
+## 09:21 IST 5 Dec tick (BOSS)
+- Time note: the two blocks above stamped 09:05 and 09:40 were really about 09:00 and 09:15 IST.
+- Rs 1 test: order TESTRS1 still awaiting_payment (owner to pay at http://localhost:8787/).
+- G3 Ezc5re4: 48 numbers, 5xx 0, 6 false claims sent (3 wrong, 3 early); console tab slow (laptop 0.78 GB free).
+- Console 0.4.6 + home 2.6.3: 2x PASS, deploy after the Rs 1 test passes.
