@@ -205,3 +205,10 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Step 8: ITS_SITE_KEY secret + site row active with hash; vars in ead9d52; Worker aacd1fab (rollback a635e129). /health rail ok TRUE.
 - Left: step 9 scheduler (outbox-run needs RECONCILE_KEY, not on laptop; sweep with admin key), then owner Rs 1 test (step 10), then console 0.4.6 + home 2.6.3 deploy.
 - G3 game Ezc5re4: 30 numbers, 4 false claims sent; console tab keeps freezing (laptop 0.8 GB free).
+
+## 09:40 IST 5 Dec: Rs 1 test SET UP, waiting for owner to pay
+- IT Services: CREDIT_PACKS={"100":100} (Pages secret), redeployed a3c1464 as 5c0fd66d. While set, only the Rs 1 pack is accepted (no customer can buy yet: console still 0.4.5).
+- Moneypenny: inr_test_pack {"100":100}; catalogue tambola/rs1_test = 100 credits; /health rail ok true.
+- Order TESTRS1 for the owner e-mail: awaiting_payment, INR 100 paise.
+- Pay page: http://localhost:8787/ on the laptop (Razorpay checkout for that order; the IT Services payframe refuses localhost by its frame-ancestors rule, correct).
+- After payment: check status paid, one credit lot, one invoice, outbox sent, Razorpay captured; then RESTORE (inr_test_pack null, remove CREDIT_PACKS + redeploy, rs1_test inactive).
