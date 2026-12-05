@@ -202,3 +202,5 @@ console 0.4.6,head 8a8f551,partner aud-con-A,PASS,2026-12-05,audit-reports/2026-
 console 0.4.6,head 8a8f551,partner aud-con-B,PASS,2026-12-05,audit-reports/2026-12-05/con-B.md
 home 2.6.3,head bbdc210,partner aud-home-A,PASS,2026-12-05,audit-reports/2026-12-05/home-A.md
 home 2.6.3,head bbdc210,partner aud-home-B,PASS,2026-12-05,audit-reports/2026-12-05/home-B.md
+corporate-luckydraw 89bc424,1.6.1,luckydraw-161-F,PASS,2026-12-05,audit-reports/2026-12-05/luckydraw-161-F.md
+corporate-luckydraw 89bc424,1.6.1,luckydraw-161-G,PASS,2026-12-05,audit-reports/2026-12-05/luckydraw-161-G.md

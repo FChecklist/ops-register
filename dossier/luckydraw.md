@@ -132,3 +132,9 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 - Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
 - Lucky Draw: when its pay switch to the console is built, the same sentence and the console credit return apply.
 - Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
+
+## 1.6.1 LIVE 5 Dec 2026
+- Pages deployment b65516a7 (rollback c28ac2bf = 1.6.0 54d993d). /version.json 1.6.1 commit 89bc424 dirty false; health ok (free_only, pay_via_console false), mode LIVE.
+- What: Completed / Please recheck marks on every organizer/host question (owner order 5 Dec); Co-host gate wording; mobile 'undefined' fixed.
+- Audits: A-E FAIL with 5 fix rounds; F PASS + G PASS on 89bc424. Merged PR17 (1cca4cd) into feat/luckydraw-on-engine-2026-10-31.
+- Open (Low): Co-host message says the page opens once accepted, but the page has no accept step (G L1); marks lost on refresh; no marks on step 6; screen-reader names for choice groups.
