@@ -7,9 +7,9 @@ The one price list is housie common.js `TB.PACKS`: [100, 2399, 34], [250, 3499, 
 
 | Repo | PR | Base | Head | Version |
 |---|---|---|---|---|
-| corporate-console | https://github.com/FChecklist/corporate-console/pull/20 | console-cancel-credit (live 0.4.7, 7d4eb03) | a86f83d25247 | 0.4.7 -> 0.4.8 |
-| moneypenny | https://github.com/FChecklist/moneypenny/pull/8 | mnp-returned-credit-365 (live 0.4.2, 393e466) | 9087d3a82971 | 0.4.2 -> 0.5.0 |
-| itservices-site | https://github.com/FChecklist/itservices-site/pull/9 | master (a3c1464) | 1edfa0491626 | 0.2.2 -> 0.3.0 |
+| corporate-console | https://github.com/FChecklist/corporate-console/pull/20 | console-cancel-credit (live 0.4.7, 7d4eb03) | f9a1ed4 | 0.4.7 -> 0.4.9 (0.4.8 = CON-CRON-1 #19; rebase onto #19 after it merges) |
+| moneypenny | https://github.com/FChecklist/moneypenny/pull/8 | mnp-returned-credit-365 (live 0.4.2, 393e466) | 1643157 | 0.4.2 -> 0.5.0 |
+| itservices-site | https://github.com/FChecklist/itservices-site/pull/9 | master (a3c1464) | 6aae551 | 0.2.2 -> 0.3.0 |
 
 The console and Moneypenny PRs are based on the live branches, not on `main`/`master`: their `main` is behind what is live.
 
@@ -54,3 +54,8 @@ The console and Moneypenny PRs are based on the live branches, not on `main`/`ma
 - Pay button: open the console pay step with a currency hint, e.g. `https://console.corporatetambola.com/...&currency=INR|USD`, from the game's own guess (housie `TB.guessCurrency` uses the time zone; the console then uses IP when no hint is given). The console's `?currency=` on `/pay/quote` already accepts it; the pack screen only needs to pass it through.
 - Price display: show INR and US$ from TB.PACKS (bingo and luckydraw /pricing show INR only today; housie already shows both). No GST line next to a US$ price.
 - No change to the games' own pay routes (they stay 410 -> console).
+
+## BOSS rulings applied (6 Dec 2026, before audits)
+1. IT Services receipt reads `US$34`. The wording guard (test/site-rules.test.js `wordingHits`) allows the exact token `US$` (capitals + dollar) and still refuses whole-word "us" in any case, `us$` and `Us$`; new test. Falsified: no allowance -> 3 red; case-insensitive allowance -> 1 red; restored green. Head 6aae551.
+2. Console renumbered to 0.4.9 (version files, CHANGELOG, KNOWLEDGE 2l, release tests, tests/release-0-4-9.test.ts). PR #20 says it must be rebased onto #19 after #19 merges. Head f9a1ed4. All 85 test files green on the partner.
+3. Shared pay link now carries the host's currency (done, not a follow-up): console `/pay/link` sends `currency` (400 for anything else, CUR-5); Moneypenny stores it on `game_pay_link` (migration 0007_paylink_currency.sql) and `GET /v1/game_pay/link` uses it (C5). Both falsified (drop the field -> red). Moneypenny head 1643157, all 29 files green on the partner. Blocker 2 above is closed; blocker 4 is closed.
