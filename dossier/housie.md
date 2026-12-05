@@ -173,3 +173,9 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 - Deploy: Pages a672773b, rollback 7caefbb5 (1.17.2). Live /version.json says 1.17.3.
 - Live tests (kit2, 10 players, 3 false claimers): G1 auto/auto PASS (E6hf4cm); G4 manual start/auto calls PASS (E6hf4cm-MTTK); G3 manual start/host calls running (Ezc5re4).
 - Findings: F10 publish box says "starts on time by itself" for a manual-start game; F11 copied game code has old code + suffix and old screen redraws; F12 "Payment pending" flashes after publishing a free game; F13 host-call "Next number" sticks on "On its way..." until reload.
+
+## 5 Dec 2026: owner payment SOP and refund ruling
+- Chain: any site/product -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny games credit, valid 365 days, ends at the end of the 365th day.
+- Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
+- Housie 1.17.4: with PAY_VIA_CONSOLE=1 Housie keeps no credit of its own; refund help/About/cancel texts use the owner sentence.
+- Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.

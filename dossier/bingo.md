@@ -107,3 +107,9 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/BINGO_GAME.md, docs/STATE.md (stale)
 3. `curl https://bingo.corporatetambola.com/version.json`, `/api/status/health`, and open /terms (expect the dead-end if not yet fixed).
 4. Fresh clone; read docs/KNOWLEDGE.md and CHANGELOG top; run tests ONE FILE AT A TIME (pages.test.ts alone).
 5. Version bump in all five places, PR with "not verified" list, two independent audits, BOSS deploys with rollback id written first; do not enable console invitations or payment without the owner.
+
+## 5 Dec 2026: owner payment SOP and refund ruling
+- Chain: any site/product -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny games credit, valid 365 days, ends at the end of the 365th day.
+- Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
+- Bingo: when its pay switch to the console is built, the same sentence and the console credit return apply (no Bingo-side credit).
+- Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.

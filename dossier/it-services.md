@@ -123,3 +123,9 @@ In flight: builder B3's PR #5 (RS-8). Nothing else.
 
 ## Release 0.2.1 (3 Dec 2026)
 PR7 ebf1411 (merge c54f910): pay frame Devanagari 139 mark, Terms s9 New Delhi seat, owner wording rules, mail mark CSS, tests use python3. Audit r1 A FAIL ("We could not match" in functions/_paytest.js) fixed with a test scanning every string literal in functions/; r2 2x PASS. Deployed 9b738fe0 by `python build.py` + `npx wrangler@3 pages deploy dist --project-name itservices-rajat-agarwal --branch main` from the repo root (Functions included). Rollback: ab4db358.
+
+## 5 Dec 2026: owner payment SOP and refund ruling
+- Chain: any site/product -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny games credit, valid 365 days, ends at the end of the 365th day.
+- Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
+- IT Services by Rajat Agarwal: the payee in the chain console -> Moneypenny -> IT Services -> Razorpay (owner SOP 5 Dec).
+- Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.

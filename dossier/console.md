@@ -124,3 +124,9 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 - Held: deploys only after Moneypenny go-live and the owner's Rs 1 test. Live stays 0.4.5.
 
 - 5 Dec 2026 ~10:40 IST: LIVE. See NOW.md and releases.csv (console 0.4.6 deploy 76a37a57, rollback e32143c3; home 2.6.3 deploy b143779e, rollback 75d54e7f).
+
+## 5 Dec 2026: owner payment SOP and refund ruling
+- Chain: any site/product -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny games credit, valid 365 days, ends at the end of the 365th day.
+- Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
+- Console side to build (priority 1): return Moneypenny credits on cancel of a console-paid game before start; branch console-cancel-credit from console-0.4.6-live.
+- Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.

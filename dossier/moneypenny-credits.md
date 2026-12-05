@@ -92,3 +92,9 @@ Rows in version-history-part3.csv. No git tags exist.
 - Paid path 0.4.0 fac93b8: mnp-A FAIL (Rs text not rupee sign), mnp-B PASS. Fix round 2 -> 0.4.1 7936165: mnp2-A PASS, mnp2-B PASS.
 - Deploy: Worker version a635e129 (includes 511142a: Hub off-switch URL); rollback 8893855d. /health db true, rail ok false (dark, correct).
 - Go-live steps 1-5 done. Steps 6-9 wait for MNP_MASTER_SECRET in C:\ct\ct\.env.local (owner pastes it). Step 10 = owner's Rs 1 test.
+
+## 5 Dec 2026: owner payment SOP and refund ruling
+- Chain: any site/product -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny games credit, valid 365 days, ends at the end of the 365th day.
+- Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
+- Moneypenny: /v1/refund type order returns a captured order's credits; the console will call it on a cancel before start.
+- Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.

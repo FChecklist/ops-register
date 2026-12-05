@@ -126,3 +126,9 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 3. `curl https://luckydraw.corporatetambola.com/version.json` (expect 1.5.6, dirty false), `/api/status/health` (free_only), `/api/console/capabilities`.
 4. Fresh clone, read docs/KNOWLEDGE.md and the CHANGELOG top; run tests with `node tools/run-each-file.mjs --jobs 4` (or one file at a time on this low-RAM laptop).
 5. Version bump in all places, PR with a "not verified" list, two independent audits, BOSS deploys with the rollback id written first (current rollback 9e527f20); never switch payment (PAY_VIA_CONSOLE=1) or DEMO_GAME without the owner's yes.
+
+## 5 Dec 2026: owner payment SOP and refund ruling
+- Chain: any site/product -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny games credit, valid 365 days, ends at the end of the 365th day.
+- Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
+- Lucky Draw: when its pay switch to the console is built, the same sentence and the console credit return apply.
+- Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
