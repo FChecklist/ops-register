@@ -186,3 +186,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 
 ## 07:45 IST 5 Dec (BOSS)
 - g4f RESULT PASS (E6hf4cm-MTTK, manual start + auto calls, 1.17.3): Start pressed 07:15, ended at 80, 10/10 ended, 5xx 0 / 12,590 calls, 6 false claims -> 0 winner rows, 131 pause episodes on all 10 phones, no names. CSV 158-160 PASS. Next: host-call modes G2/G3 (claim pause off by design in host mode; check false claims refused).
+
+## 07:52 IST 5 Dec: G3 host-call test set up
+- Game Ezc5re4 (manual start, host calls, free 10), start 08:20 IST; 10 IDs TSTE0001-0010; kit2 g3f joined 10/10 with 3 false claimers.
+- F10 seen again: publish box says "The game starts on time by itself" on a manual-start game.
+- F12 (small): right after publish the page showed "Payment pending" for a few seconds, then "Free up to 10 people".
