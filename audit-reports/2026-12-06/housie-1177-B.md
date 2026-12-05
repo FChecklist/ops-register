@@ -1,0 +1,34 @@
+# Housie 1.17.7 - auditor B (closed checks)
+
+Repo: FChecklist/corporate-tambola, PR #55 (base master, state OPEN, headRefOid matches the audited head).
+Head audited: 9a801c6cc65aad047c6517edf834de5501facf98 ("Housie 1.17.7: release pin names 1.17.7").
+Clone used: C:\ct\aud-housie1177-b (read only; no code changed, nothing deployed or merged). Partner laptop not used.
+Method: `git grep` and direct reads of the files cited below, at the audited head only.
+
+## Step table
+
+| # | Check | Verdict | Proof (file:line, short quote) |
+|---|---|---|---|
+| 1 | Pages function reads request.cf.country / CF-IPCountry; IN->INR, others->USD, unknown->INR | YES | `apps/edge/src/visitor-currency.ts:19-20` `if (cf && typeof cf.country === "string" && cf.country) return cf.country;` then `return req.headers.get("CF-IPCountry") \|\| "";`. `visitor-currency.ts:10-13` `if (!/^[A-Z][A-Z0-9]$/.test(c) \|\| c === "XX" \|\| c === "T1") return "INR";` then `return c === "IN" ? "INR" : "USD";`. Wired in `pages/functions/_middleware.ts` (calls `decoratePricePage` for /pay and /pricing only). |
+| 2 | INR / US$ switch remembered (localStorage or cookie) | YES | `apps/web/public/cur.js:6` `var KEY = "tb-cur";`; `cur.js:11` `get: ... window.localStorage.getItem(KEY) ...`; `cur.js:12` `set: ... window.localStorage.setItem(KEY, c)`. |
+| 3 | Displayed figures for all 8 sizes match TB.PACKS in both currencies | YES | TB.PACKS (`apps/web/public/common.js:105`) = [100,2399,34] [250,3499,51] [500,4699,67] [750,5899,84] [1000,7099,101] [2500,11799,169] [5000,17699,253] [10000,29499,421]. Displayed in `apps/web/public/pricing.html:58-60`: Up to 100 ₹2,399 / US$ 34; 250 ₹3,499 / US$ 51; 500 ₹4,699 / US$ 67; 750 ₹5,899 / US$ 84; 1,000 ₹7,099 / US$ 101; 2,500 ₹11,799 / US$ 169; 5,000 ₹17,699 / US$ 253; 10,000 ₹29,499 / US$ 421. All 8 match. The pay page builds its list straight from TB.PACKS (`apps/web/public/pay.js:30`). Note: the pricing page values are typed in by hand, not read from TB.PACKS. They match today. |
+| 4 | `git grep -w USD` over pages/public HTML and JS: no customer-visible "USD" | NO | Visible hits: `apps/web/public/pack/zc-flow.js:568` `c[1].trim() + " " + c[0]` renders the prize-currency option as "$ USD" (its `CURRENCIES` list at `zc-flow.js:113` includes `["USD", "$", "en-US"]`). `apps/web/public/zc-flow-prizes.js:94` `c[1] + " " + c[0]` renders the same "$ USD" (list at `zc-flow-prizes.js:9`). Both are organizer-facing. Non-visible hits (code values, args, comments) include `site.js:24` (`TB.money(x.total, "USD")`, which renders "US$") and `v2.js:42`. The pricing and pay pages themselves show no "USD". |
+| 5 | No GST line shown with US$ | YES | `apps/web/public/paykit.js:117` `if (cur === "INR" && Number(p.gst) > 0 && o.listTotal == null) rows.push(... "GST" ...)`, so the GST row exists only for INR. `paykit.js:121` `${cur === "INR" ? "" : '<p class="pk-note"><b>Charged in US$.</b> No Indian GST is added.</p>'}`. The pay.js price list (`pay.js:30`) has no GST line. |
+| 6 | Pay button links only to console.corporatetambola.com, with a currency param | YES (conditional) | `apps/web/public/pay.js:29` `const u = new URL((S.consoleOrigin \|\| "https://console.corporatetambola.com").replace(/\/+$/, "") + "/"); u.searchParams.set("currency", payCur());`. `pay.js:62` `<a class="pk-btn" id="payBtn" href="${esc(consoleLink())}"`. Caveat: `S.consoleOrigin` comes from the server (`apps/edge/src/pay.ts:590`, default `https://console.corporatetambola.com`). No `CONSOLE_ORIGIN` is set in any repo toml, so the effective value is the default. The client does not check it against an allowlist. |
+| 7 | Own-order routes answer 410 when the flag is on, via one shared reader | NO | The shared reader is `apps/edge/src/pay-flag.ts:3` `export const payViaConsoleOn = (env) => !!env && env.PAY_VIA_CONSOLE !== undefined && env.PAY_VIA_CONSOLE !== "0";`, which its own header calls "the ONE reader of PAY_VIA_CONSOLE" (`pay-flag.ts:1`). Call site 1 uses it: `apps/edge/src/pay.ts:580` `if (!payViaConsoleOn(env) \|\| method === "OPTIONS" \|\| !OWN_ORDER_ROUTE.test(path)) return null;` then 410 at `pay.ts:581`; called from `pay.ts:588`. Call site 2 does NOT use it: `apps/edge/src/console-adapter.ts:248` `if (env.PAY_VIA_CONSOLE === undefined \|\| env.PAY_VIA_CONSOLE === "0" \|\| method === "OPTIONS" \|\| !PAY_VIA_CONSOLE_BLOCKED.test(path)) return null;` then 410 at `console-adapter.ts:249`; called from `apps/edge/src/worker.ts:1075`. That path covers /api/checkout and /api/proforma. `pay.ts:73` also reads the flag inline. The decision is the same for any object env, but the "one shared reader" claim is false. |
+| 8 | `_headers` CSP has no "razorpay" and no 'unsafe-inline' in script-src | YES | `apps/web/public/_headers:19` and `:24` `Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; ...` (the unsafe-inline is in style-src only). `grep -ic razorpay apps/web/public/_headers` = 0. Also `_headers:7` and `:13` have `script-src 'self'` only. |
+| 9 | Exact refund sentence present, with file:line | YES | `apps/edge/src/console-words.ts:7` `export const MONEYPENNY_CREDIT_LINE = "If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day.";` Also `apps/web/public/zc.js:74` (`CON_CREDIT`, same text). Observation, not a step failure: the pay page (`pay.js:80`) uses different wording ("stays with you as credit for your next game, valid for 365 days"). |
+| 10 | 1.17.7 in package.json, releases.json, CHANGELOG top, visible version | YES | `package.json` version = "1.17.7". `apps/edge/src/releases.json` entry [0] = `"version":"1.17.7","date":"2026-12-06"`. `CHANGELOG.md:5` `## 1.17.7 - 2026-12-06`. Visible: the footer line is generated at build time from releases.json[0] (`pages/version.mjs:12` reads `[0].version`; `pages/version.mjs:21` `Version ${st.version}, released ...`; `pages/build.mjs:48` writes it into `<footer class="uf">`). It is not a literal in the HTML, so it reads 1.17.7 at this head. |
+
+## Result
+
+Steps 4 and 7 are NO. Every other step is YES.
+
+- Step 4: "USD" is visible text in the organizer's prize-currency dropdowns (`pack/zc-flow.js:568`, `zc-flow-prizes.js:94`). The pricing and pay pages are clean.
+- Step 7: `payViaConsoleBlock` (`console-adapter.ts:248`) reads `PAY_VIA_CONSOLE` directly and does not go through `payViaConsoleOn` (`pay-flag.ts:3`). The behaviour matches, but the single-reader claim does not hold.
+
+Not failing, but noted: the pay page's refund wording (`pay.js:80`) differs from the required sentence; the pricing-page prices are hand-typed rather than read from TB.PACKS; the pay button's origin is server-supplied without an allowlist.
+
+Judging rule: every step must be YES for PASS, so the verdict is FAIL.
+
+AUDIT: FAIL 4,7 Head audited: 9a801c6cc65aad047c6517edf834de5501facf98
