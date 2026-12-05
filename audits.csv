@@ -204,3 +204,5 @@ home 2.6.3,head bbdc210,partner aud-home-A,PASS,2026-12-05,audit-reports/2026-12
 home 2.6.3,head bbdc210,partner aud-home-B,PASS,2026-12-05,audit-reports/2026-12-05/home-B.md
 corporate-luckydraw 89bc424,1.6.1,luckydraw-161-F,PASS,2026-12-05,audit-reports/2026-12-05/luckydraw-161-F.md
 corporate-luckydraw 89bc424,1.6.1,luckydraw-161-G,PASS,2026-12-05,audit-reports/2026-12-05/luckydraw-161-G.md
+corporate-bingo d4b7c35,1.8.1,bingo-181-D,PASS,2026-12-05,audit-reports/2026-12-05/bingo-181-D.md
+corporate-bingo d4b7c35,1.8.1,bingo-181-E,PASS,2026-12-05,audit-reports/2026-12-05/bingo-181-E.md

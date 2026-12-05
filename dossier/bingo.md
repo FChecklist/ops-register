@@ -113,3 +113,9 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/BINGO_GAME.md, docs/STATE.md (stale)
 - Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
 - Bingo: when its pay switch to the console is built, the same sentence and the console credit return apply (no Bingo-side credit).
 - Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
+
+## 1.8.1 LIVE 5 Dec 2026
+- Pages deployment 0347e587 (rollback 048de697 = 1.8.0 fde13e1). /version.json 1.8.1 d4b7c35 dirty false; health ok (free_only), mode LIVE.
+- Completed / Please recheck marks (owner order 5 Dec). Audits A-C FAIL (3 fix rounds), D PASS (real-browser keystrokes) + E PASS. PR20 merged 8d4c97a.
+- Open for 1.8.2: service worker cache cb-game-v33 not bumped (open consoles get old zc.js until a manual reload); 2 switch questions in step 2 never show Completed; ?flow=new date redraw (from 1.8.0).
+- Console pack branch game-pack-question-marks (e53f51c) must be merged in the console before any vendor-pack run (sent to the console 0.4.7 builder).

@@ -282,3 +282,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Owner: payment notes kept "for ever" -> sent to console 0.4.7 builder (paid pay_order + pay_refund never purged).
 - Owner pointed out the keys are on the laptop: correct. Stale dossier line "steps 6-9 wait for MNP_MASTER_SECRET" fixed (done 5 Dec morning). Console 0.4.7 cron worker gets MNP_KEY/MNP_SECRET from keys.json api_console via wrangler stdin at deploy; migration 0005 run by BOSS at deploy. No owner action needed for 0.4.7.
 - Bingo 1.8.1 audit D PASS (d4b7c35, real-browser keystrokes); audit E running. Housie 1.17.4 audit D FAIL (D1 cancelled console-paid game could be moved back to life = double use; D2 reminder mail) -> fix round 4 with the console-credit items. Console 0.4.7 audit A running. Home 2.6.4 audit A running (browser suite on partner).
+
+## ~19:45 IST 5 Dec (BOSS)
+- Bingo 1.8.1 LIVE (2x PASS D+E on d4b7c35): deploy 0347e587, rollback 048de697, PR20 merged 8d4c97a. Verified version.json 1.8.1 d4b7c35, health ok, mode LIVE.
+- Console 0.4.7 audit A FAIL (H1 newer cancels skipped, H2 reopen after credit return, M1 no re-check) -> fix round 1 (+ notes for ever, complete-payment only, merge pack branch e53f51c).
+- Moneypenny: returned credit to end of day 365 IST from the cancel (owner ruling) -> builder on mnp-returned-credit-365.
