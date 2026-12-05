@@ -412,6 +412,14 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 - Open: PR for housie-1.17.4-occasions not merged into master (not the deploy agent's job).
 - 5 Dec 20:31 IST: OWNER pasted the new webhook secret into Razorpay (itservices-rajat-agarwal.pages.dev/api/pay/webhook, 55 events; dashboard "Last Updated 05 Dec 2026 08:31 pm"). Secret file C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt restored to one line (owner paste had duplicated it; same value). Proof still open: next real Razorpay event must show signature_ok=1 in itservices-payments webhook_log_safe (last events 15:03 IST were all "bad signature", before the save). Second webhook corporate-tambola.pages.dev/api/payments/webhook untouched (legacy Housie own path; propose disable after the paid test).
 
+## 5 Dec (DEPLOYER) - Housie 1.17.6 LIVE- Version 1.17.6, commit 327752702f871e73d5fee46e18b3688f8dc1c28f (PR #54). Audits housie-1176-A PASS, housie-1176-B PASS on this head.
+- Deploy: laptop clean worktree C:\ct\dep-housie1176 (bun install --frozen-lockfile; bun run pages/build.mjs; wrangler@3 pages deploy public --branch main). Pages b5907db6-bebe-4728-bb43-0159b9725128; rollback 9af0708f-e6d3-4c0e-9133-73cdef6d8e5c (1.17.5 87ab860).
+- PAY_VIA_CONSOLE present on production (name checked); no env, price or seller change.
+- Live checks: /version.json 1.17.6 327752702f87 dirty false; CSP on / and /pay has no razorpay; frame-src itservices-rajat-agarwal.pages.dev kept; /trust shows the console wording; /api/payments/status viaConsole true; POST /api/checkout and /api/payments/verify 410; #payBtn -> console.corporatetambola.com; credit (refund) sentence on / and /terms; /zc 200; /pay loads, no CSP violation for console/IT Services domains.
+- Pre-existing (also on 1.17.5 9af0708f): one inline footer script on /pay blocked by script-src (no 'unsafe-inline'); not a regression.
+- Phone screenshots evidence/2026-12-05/housie-1176-home.png, -pay.png (phone had no internet at capture; pay shot shows Loading).
+- Carried to 1.17.7: Low A1176-L1 (some places still need exactly "1"; a mistyped flag blocks payment).
+
 ## 5 Dec (BOSS) - Housie 1.17.5 LIVE
 - Deployed head 87ab860d24648f5264c80dc7aff1b2a1c9e354f3 (branch housie-1.17.5-console-only, PR #52, tree clean, 2x PASS housie-1175-A/B).
 - Pages deploy 9af0708f-e6d3-4c0e-9133-73cdef6d8e5c. Rollback 5f3f53ea-48df-4967-80fa-e63980721977 (1.17.4 f90f104).

@@ -197,3 +197,12 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 
 ## 5 Dec 2026 (RECORDER): 1.17.6 BUILT, NOT LIVE
 - Branch housie-1.17.6-lows, head 3277527 (on live 1.17.5 87ab860). Lows H175-L1 CSP (razorpay hosts removed), H175-L2 trust wording, flag check only on exactly "1". Builder report audit-reports/2026-12-05/housie-1176-builder.md. GitHub was unreachable; PR pending. Not audited, not deployed.
+
+## Update 5 Dec 2026: 1.17.6 LIVE (audit Lows)
+- Version 1.17.6, commit 327752702f871e73d5fee46e18b3688f8dc1c28f (PR #54). Audits housie-1176-A PASS, housie-1176-B PASS on this head.
+- Deploy: laptop clean worktree C:\ct\dep-housie1176 (bun install --frozen-lockfile; bun run pages/build.mjs; wrangler@3 pages deploy public --branch main). Pages b5907db6-bebe-4728-bb43-0159b9725128; rollback 9af0708f-e6d3-4c0e-9133-73cdef6d8e5c (1.17.5 87ab860).
+- PAY_VIA_CONSOLE present on production (name checked); no env, price or seller change.
+- Live checks: /version.json 1.17.6 327752702f87 dirty false; CSP on / and /pay has no razorpay; frame-src itservices-rajat-agarwal.pages.dev kept; /trust shows the console wording; /api/payments/status viaConsole true; POST /api/checkout and /api/payments/verify 410; #payBtn -> console.corporatetambola.com; credit (refund) sentence on / and /terms; /zc 200; /pay loads, no CSP violation for console/IT Services domains.
+- Pre-existing (also on 1.17.5 9af0708f): one inline footer script on /pay blocked by script-src (no 'unsafe-inline'); not a regression.
+- Phone screenshots evidence/2026-12-05/housie-1176-home.png, -pay.png (phone had no internet at capture; pay shot shows Loading).
+- Carried to 1.17.7: Low A1176-L1 (some places still need exactly "1"; a mistyped flag blocks payment).
