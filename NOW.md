@@ -312,7 +312,7 @@ Restart order: (1) memory index C:\Users\Dell\.claude\projects\C--ct-ct\memory\M
 ### B. LIVE now (verified 5 Dec)
 | product | version | deploy | rollback | evidence |
 |---|---|---|---|---|
-| home.corporatetambola.com | 2.6.3 | b143779e (bbdc210) | 75d54e7f | audits home-A/B |
+| home.corporatetambola.com | 2.6.4 | de2a9f6b (ce27a94) | b143779e | audits home-264-B/C |
 | console.corporatetambola.com | 0.4.7 | 3547a635 (7d4eb03) | 76a37a57 | credits back on cancel; audits console-047-C/D |
 | housie | 1.17.3 (claim pause) | dep-h1172 on partner | see releases.csv | G3 PASS Ezc5re4 |
 | bingo | 1.8.1 | 0347e587 (d4b7c35) | 048de697 | audits bingo-181-D/E, PR20 8d4c97a |
@@ -399,3 +399,7 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 - Live checks: / 200 (Sign in), /version.json 0.4.7 commit 7d4eb037a9e4 env live, /auth/me {"ok":true,"signedIn":false}, /stats/pay-faults 401 signed out, /pay/credits and /pay/quote refuse a bare POST (403 csrf). No flags, prices, seller or MNP_MASTER_SECRET touched.
 - BOSS decision (console 0.4.7 cron): the cron Worker corporate-console-cron does not exist on the account; creating it needs CONSOLE_SIGNING_KEY + SESSION_PEPPER (values cannot be read back from Pages). Deferred: cancel-credit sweep runs on console page/Billing opens (at most every 10 min) until the cron Worker is set up in a separate, audited step. Low risk today: paid path switches are still OFF. Follow-up item: CON-CRON-1 (before the paid switch goes ON).
 - Note: the console deploy records were swept into commit 42a9c23 (shared index with a Housie audit commit); content complete.
+
+## 5 Dec (BOSS) - home 2.6.4 LIVE
+- Home 2.6.4 live: deploy de2a9f6b-c8f0-4eb3-9977-6d3831f81be4 (commit ce27a94, audits home-264-B/C PASS x2). Rollback b143779e (2.6.3 bbdc210).
+- Live checks: version.json 2.6.4 commit ce27a94; /terms has the exact owner refund sentence (Moneypenny Credits, 365 days); / /pricing /terms 200; footer v2.6.4. Built on laptop (node tools/build.mjs) in C:\ct\dep-home264.

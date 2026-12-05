@@ -140,3 +140,7 @@ Deployed from PR17 merge cc38da5 (branch home-bar-qa) with wrangler to corporate
 - Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
 - Home: any refund/credit line must use the owner sentence below; home takes no payment.
 - Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
+
+## 5 Dec 2026: 2.6.4 LIVE (refund words)
+- Commit ce27a94 (branch home-2.6.4-refund-words); Terms carry the owner refund sentence. Audits home-264-B, home-264-C PASS.
+- Deploy de2a9f6b (wrangler, branch main), rollback b143779e (2.6.3). Live: version.json 2.6.4 ce27a94, /terms sentence exact, / /pricing /terms 200, footer v2.6.4.
