@@ -54,14 +54,14 @@ step,phase,check,how,status,evidence
 53,G1 auto start - auto play,start happens: by itself at the time,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
 54,G1 auto start - auto play,numbers called: by the game every N s,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
 55,G1 auto start - auto play,brand break shown to phones at its slot,console/kit/D1,NOT-CHECKED,break configured; kit does not read break screen
-56,G1 auto start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PENDING,claim pause live from 1.17.3 (5 Dec); needs live false-claim run
-57,G1 auto start - auto play,claims accepted only for true patterns (rules),console/kit/D1,PENDING,claim pause live from 1.17.3 (5 Dec); needs live false-claim run
-58,G1 auto start - auto play,false claim rejected,console/kit/D1,PENDING,claim pause live from 1.17.3 (5 Dec); needs live false-claim run
+56,G1 auto start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PASS,"g1f E6hf4cm 5 Dec 06:00 IST (1.17.3, 10 players, 3 false claimers): all 10 phones showed Claim being checked (173 hold episodes), claim feed on all 10, no names in feed"
+57,G1 auto start - auto play,claims accepted only for true patterns (rules),console/kit/D1,PASS,"g1f E6hf4cm 5 Dec 06:00 IST (1.17.3, 10 players, 3 false claimers): 6 false claims (3 wrong, 3 one-early), 0 became winner rows"
+58,G1 auto start - auto play,false claim rejected,console/kit/D1,PASS,"g1f E6hf4cm 5 Dec 06:00 IST (1.17.3, 10 players, 3 false claimers): falseWinnerRows 0; note: 3 honest claims not kept because a false claim used that ticket slot (known limit)"
 59,G1 auto start - auto play,all prize lines awarded per agreed rules,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
 60,G1 auto start - auto play,ties shared as configured,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
-61,G1 auto start - auto play,game ends after last prize / 90 numbers,console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
+61,G1 auto start - auto play,game ends after last prize / 90 numbers,console/kit/D1,PASS,"g1f E6hf4cm 5 Dec 06:00 IST (1.17.3, 10 players, 3 false claimers): all prizes awarded, ended at 73 numbers, 10/10 phones ended"
 62,G1 auto start - auto play,all 100 phones reach 'ended',console/kit/D1,PASS,"G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): 100/100 joined, 14/14 prize lines, 16 winner rows, ended at 77"
-63,G1 auto start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
+63,G1 auto start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"g1f E6hf4cm 5 Dec 06:00 IST (1.17.3, 10 players, 3 false claimers): 5xx 0 over 11,483 calls"
 64,G1 auto start - auto play,game_record written,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
 65,G1 auto start - auto play,winner + prize rows match phones' view,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
 66,G1 auto start - auto play,organizer e-mail with PDF received,console/kit/D1,FINDING,"C4: report e-mail reached owner Gmail as a link, not PDF"

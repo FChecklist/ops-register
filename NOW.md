@@ -175,3 +175,6 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 ## 06:21 IST 5 Dec tick (BOSS)
 - g1f live run on E6hf4cm in progress: 50 numbers, 0 5xx, 3 false claimers sent 4 (1 wrong, 3 early), winner rows from false claims 0, all 10 phones showed "Claim being checked" (104 times), no names in feed.
 - Moneypenny still blocked on MNP_MASTER_SECRET.
+
+## 06:35 IST 5 Dec (BOSS)
+- g1f RESULT PASS (E6hf4cm, auto start + auto play, 1.17.3): ended at 73, 10/10 phones ended, 5xx 0 / 11,483 calls, 6 false claims (3 wrong, 3 early) -> 0 winner rows, 10 phones showed the claim pause (173 times), no names in feed. Known limit: 3 honest claims lost to a false claim on the same ticket slot. CSV rows 56,57,58,61,63 updated. Next: same run for G2 (auto start/host calls), G3 (manual/host), G4 (manual start/auto calls).
