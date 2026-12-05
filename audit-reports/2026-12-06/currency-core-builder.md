@@ -83,3 +83,18 @@ Head now cd4d44212a04466d08cd8c19adfe6bbbbc09e0ea (PR #8, commits 9546765 + cd4d
 - Full suite on partner, one file at a time, fresh folder C:\work\g3\bld-mnp050-r2 (git bundle, `bun install --frozen-lockfile`): 30/30 files pass.
 - Version stays 0.5.0; CHANGELOG "Fix round 2" line. Pushed to PR #8 branch. Not deployed, not merged, no migration run.
 - Note: a stray extra clone C:\work\g3\bld-mnp050-r2-src was also made on the partner (not deleted, per rules).
+
+## Rebase onto 0.4.8 (console PR #20, 6 Dec)
+- Live 0.4.8 source put on record: commit 3fc869bf61a7 (found in C:\ct\dep-con048; 8f35057 + one release stamp, only `releases.json` 0.4.8 `releasedAt` -> 2026-12-05T19:34:52.435Z) pushed as branch `release/0.4.8-stamp`; PR #21 into claude/master-console-complete-882589 (https://github.com/FChecklist/corporate-console/pull/21), noted as matching live (Pages 5b57b907). The #19 merge bd2dcfb has the same tree as 8f35057, so 3fc869b = "merge of #19 + stamp". No default-branch history rewritten.
+- PR #20 rebased onto 3fc869b. New head 14f0633ec8aa65cb70df549a294b12cc1fd9f288 (was f9a1ed4). PR base moved to `release/0.4.8-stamp` so the diff is only the currency work (24 files). Force-pushed with lease on the feature branch only.
+- Conflicts and resolution:
+  - CHANGELOG.md / releases.json / docs/KNOWLEDGE.md / tests/release-*.test.ts in the intermediate "0.4.8" currency commits: kept the live 0.4.8 (CON-CRON-1) side; final state written in the last commit.
+  - releases.json: 0.4.9 entry (from f9a1ed4) inserted on top; 0.4.8 kept as stamped live.
+  - CHANGELOG.md: "## 0.4.9" currency section inserted above "## 0.4.8"; its numbering line now says it is rebased onto live 0.4.8.
+  - docs/KNOWLEDGE.md: header "for version 0.4.9"; new "2m. What 0.4.9 added" (currency) above the untouched "2l. What 0.4.8 added" (cron).
+  - tests/release-0-2-2 .. 0-4-8: every `releases[N]` / `changes[N]` index +1, version lists start "0.4.9", "0.4.8"; 0.4.8 test now checks the stamped time and package.json = newest. tests/release-0-4-9: releases[1]=0.4.8, releases[2]=0.4.7, CHANGELOG order 0.4.9 < 0.4.8 < 0.4.7, KNOWLEDGE 2m.
+  - seo/sitemap tests and package.json 0.4.9 taken from f9a1ed4.
+- Code check: cron files (functions/cron, functions/_lib/cron-core.ts, apps/cron, tests/cron-sweep, cancel-credit, GO_LIVE_RUNBOOK) have zero diff to 3fc869b; currency files (pay-core.ts, zc-flow.js, pay-core/pay-step tests) zero diff to f9a1ed4.
+- Tests on partner, new folder C:\work\g3\bld-con049-rebase (git bundle, bun install, no lockfile), one file at a time: 92 files, 1588 pass, 0 fail (cron-sweep 8/8, cancel-credit 14/14, pay-core 34/34, pay-step 17/17, release-0-2-2..0-4-9 all green).
+- Falsified on partner: currency default non-IN -> INR => pay-core 3 fail; cron wrong-token 401 check disabled => cron-sweep 2 fail; both restored to green, tree clean.
+- Not deployed, not merged.
