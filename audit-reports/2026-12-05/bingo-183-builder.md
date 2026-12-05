@@ -29,3 +29,10 @@ Re-run: console-only-1-8-2 edge 20/0, web 7/0; consent 24/0; consent-pages 5/0; 
 
 ## Open
 - PR not opened yet if GitHub stays down (see final line). OWNER items from 1.8.2 unchanged (US$ gap, PDF S0394, console 0.4.7 Moneypenny refund, zc-flow.js into console source).
+
+## Fix round 1 (audit B step 4 FAIL; BOSS ruling: no razorpay host in any CSP, payment only via the console)
+- Head 22634f5 -> 268abde (commits 35a438f, 268abde) on bingo-1.8.3, PR #22. Version stays 1.8.3. Not merged, not deployed.
+- Removed api.razorpay.com (connect-src, frame-src) from pages/build.mjs CSP, and api.razorpay.com + lumberjack.razorpay.com from both CSP lines in apps/web/public/_headers. Checked first: no file in apps/web/public/*.js calls any razorpay.com host (the pay button goes to the console). Kept: itservices-rajat-agarwal.pages.dev frame, drand, cloudflareinsights. Server-side packages/billing untouched.
+- apps/edge/test/no-participant-payment.test.ts:29 now asserts PAYCSP (comment dropped) has no razorpay; bingo-1-8-3.test.ts fix 3 frame-src expectation updated; new test "fix round 1": every `const ...CSP =` line in build.mjs and every Content-Security-Policy line in _headers has no "razorpay" (case-insensitive).
+- Tests (partner C:\work\g3\bld-bingo183-r1, bundle via scp, real `bun install --frozen-lockfile` 17 packages, `bun test --isolate` one file at a time): edge bingo-1-8-3 15/0, no-participant-payment 4/0, csp-google 3/0, pay 58/0, pay-via-console 10/0, console-only-1-8-2 20/0, paylink 19/0, version 2/0, funnel 15/0; web pages 132/0, console-only-1-8-2 7/0, pay-persist 6/0, private-site 3/0, bingo-1-8-3 3/0.
+- Falsify (mutate -> red, git checkout -> green, tree clean): R1 api.razorpay.com back in build.mjs frame-src -> bingo 13/2 -> 15/0. R2 lumberjack.razorpay.com back in _headers connect-src -> bingo 14/1 -> 15/0. R3 PAYCSP = CSP + checkout.razorpay.com -> no-participant 3/1 -> 4/0.
