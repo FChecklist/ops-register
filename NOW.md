@@ -244,3 +244,9 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Lucky Draw 1.6.1: branch luckydraw-question-marks 53da43b (2 pre-existing failures only). Audit A running.
 - Bingo: builder still running (branch bingo-question-marks).
 - Earlier items: claim pause 1.17.3, console 0.4.6, home 2.6.3 LIVE; Rs 1 test PASS. OnePlus did not answer ssh this tick. G2 kit g2f still running on partner (no .done yet).
+
+## ~13:30 IST 5 Dec (BOSS) - question marks: audit A round 1 = FAIL on all three, fix rounds started
+- Housie 1.17.4 head 6118309: audit A FAIL (housie-1174-A.md: untagged checks, prize cross, date fields, new-flow false Completed, 4 tests). Fix round 1 started (separate builder).
+- Bingo 1.8.1 c1f7dd2: audit A FAIL (bingo-181-A.md, F1-F13; pack must also change in console packages/game-pack). Fix round 1 sent to its builder.
+- Lucky Draw 1.6.1 53da43b: audit A FAIL (luckydraw-161-A.md: false Completed on colour/size, first-save wipe, untagged date/brand). Fix round 1 sent to its builder.
+- Owner order: review 45-day history before any change; one consolidated step register (~1000 steps, reusing existing rows, no duplicates, Sneha suggestions) is being built: checklists/STEPS-1000-GAMES-E2E-2026-12-05.csv.
