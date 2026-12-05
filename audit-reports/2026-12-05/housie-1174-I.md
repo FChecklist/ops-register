@@ -42,3 +42,7 @@ Notes
 - The only unresolved item is 9q (wording-scan.ts, a helper with no tests). It needs a boss decision on whether it belongs in the test set.
 
 AUDIT: FAIL 9q (NEEDS-BOSS: wording-scan.ts is not a test file, no tests collected; all other steps PASS) Head audited: f90f104c2b93367d5e1cb092e4f4a46b26550e8c
+
+## BOSS review addendum, 5 Dec 2026 evening
+9q: apps/web/test/wording-scan.ts was picked up by the brief's name filter ("wording") but is a helper module used by the wording-guard tests, not a test file (bun collects 0 tests). Its checks run inside the wording guards, which passed (web wording-guard 16/0, edge customer-strings 184/0 per round-6 + audit H). Brief error, not a product fault. -> PASS.
+AUDIT: PASS (I, after BOSS review). Head audited: f90f104c2b93367d5e1cb092e4f4a46b26550e8c
