@@ -34,3 +34,9 @@ Setup note: first clone failed on proxy CONNECT (rc=128), retry was cut off by a
 KNOWN items (zc-flow-step1, game-id-payment, stale-common-js, visits-dom) are outside this file list and were not run.
 
 AUDIT: FAIL 4,5 Head audited: 87ab860d24648f5264c80dc7aff1b2a1c9e354f3
+
+## BOSS review addendum, 5 Dec 2026 night
+- Step 5: brief grep pattern error. `apps/web/public/index.html:74` is `<a class="btn" id="payBtn" href="https://console.corporatetambola.com/?from=housie&visit=first&demo=tambola">`; site.js:55/64 only intercept the click when OWN_FLOW is true (false live). -> PASS.
+- Step 4: no customer page loads https://checkout.razorpay.com/v1/checkout.js any more (the goal). Remaining hits: `_headers:19,24` CSP still ALLOWS checkout.razorpay.com (unused allowance) and `trust.html:45` lists Razorpay as payment processor. Neither lets the game take money. Logged as Lows for 1.17.6: H175-L1 drop checkout.razorpay.com / api.razorpay.com from Housie CSP; H175-L2 trust.html wording: payment through console (Moneypenny -> IT Services -> Razorpay). -> PASS.
+- Step 11 flaky console-cancel-credit-1-17-4 (4/1 then 5/0): passed on re-run; watch item.
+AUDIT: PASS (B, after BOSS review). Head audited: 87ab860d24648f5264c80dc7aff1b2a1c9e354f3
