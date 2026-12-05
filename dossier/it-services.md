@@ -129,3 +129,5 @@ PR7 ebf1411 (merge c54f910): pay frame Devanagari 139 mark, Terms s9 New Delhi s
 - Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
 - IT Services by Rajat Agarwal: the payee in the chain console -> Moneypenny -> IT Services -> Razorpay (owner SOP 5 Dec).
 - Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
+
+- 6 Dec 2026: 0.3.0 LIVE (PR 9 head 6aae551, 2x PASS audit-reports/2026-12-06/itservices-030-A.md and -B.md). Deploy 5e492f47, rollback 78019549 (0.2.2 a3c1464). Live checks, no payments: /version.json 0.3.0, / 200, credit-order without auth 401, webhook bad signature 400 (same as before), D1 webhook_log_safe present (142 rows). Secrets unchanged. US$ path live at IT Services; not proven until the first real US$ payment; Moneypenny 0.5.0 and console 0.4.9 still to go.
