@@ -156,9 +156,9 @@ step,phase,check,how,status,evidence
 155,G4 manual start - auto play,start happens: host presses Start in console,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
 156,G4 manual start - auto play,numbers called: by the game every N s,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
 157,G4 manual start - auto play,brand break shown to phones at its slot,console/kit/D1,NOT-CHECKED,kit does not read break screen
-158,G4 manual start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,FINDING,claim pause switch not set live
-159,G4 manual start - auto play,claims accepted only for true patterns (rules),console/kit/D1,NOT-RUN,kit has no false claimers
-160,G4 manual start - auto play,false claim rejected,console/kit/D1,NOT-RUN,kit has no false claimers
+158,G4 manual start - auto play,"claim: game pauses, other tickets notified to claim",console/kit/D1,PASS,"g4f E6hf4cm-MTTK 5 Dec 07:15 IST manual Start pressed by BOSS (1.17.3, 10 players, 3 false claimers): all 10 phones showed Claim being checked (131 hold episodes), claim feed on all 10, no names"
+159,G4 manual start - auto play,claims accepted only for true patterns (rules),console/kit/D1,PASS,"g4f E6hf4cm-MTTK 5 Dec 07:15 IST manual Start pressed by BOSS (1.17.3, 10 players, 3 false claimers): 6 false claims (3 wrong, 3 one-early), 0 winner rows; ended at 80, 10/10 ended, 5xx 0 / 12,590 calls"
+160,G4 manual start - auto play,false claim rejected,console/kit/D1,PASS,"g4f E6hf4cm-MTTK 5 Dec 07:15 IST manual Start pressed by BOSS (1.17.3, 10 players, 3 false claimers): falseWinnerRows 0; 4 honest claims not kept (false claim used the ticket slot, known limit)"
 161,G4 manual start - auto play,all prize lines awarded per agreed rules,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
 162,G4 manual start - auto play,ties shared as configured,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
 163,G4 manual start - auto play,game ends after last prize / 90 numbers,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
