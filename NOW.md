@@ -299,3 +299,69 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Usage limit stopped all agents; reset now. Resumed: Housie fix round 5, console wording commit + audit B (c0ebebf), Moneypenny fix round 1, home fix round 1, register audits A+B.
 - Partner: all b-* DONE except b-home264 (in progress). OnePlus: no answer (key). Laptop 0.68 GB free.
 - Committed audit reports home-264-A, housie-1174-E, moneypenny-042-A/B.
+
+## FULL HANDOVER, 5 Dec 2026 late night (BOSS) - read this block first after /clear
+Restart order: (1) memory index C:\Users\Dell\.claude\projects\C--ct-ct\memory\MEMORY.md; (2) C:\ct\ops-register\BOSS-PROMPT.md sections 13, 14, 15; (3) this block; (4) VERSIONS.csv, releases.csv, audits.csv (last rows).
+
+### A. Standing orders (owner, in force)
+1. Priority 1 only: "complete priority 1 and deploy and go live with complete end to end for games". Hourly tick: read NOW.md; one ssh check each to partner (C:\work\g3\b-*), OnePlus, laptop free RAM; advance each item; deploy each item on 2x AUDIT PASS on the same head (no further ask); on FAIL send a fix round; append NOW.md, push master; report a short % table.
+2. Payment SOP: any site -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny Credits, 365 days from the cancellation date, only if the payment was complete; no refund if not paid. Payment notes kept for ever. Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day."
+3. Model routing (BOSS-PROMPT s14): tests/smoke/mundane = Haiku 5.5 medium with closed yes/no line-by-line briefs; coding/fixes/deploys = Sonnet 5.5 medium/low. Fewer parallel agents (max 2 builders + 2 auditors), agents report one line, full report in a file.
+4. Never: Vercel, print secrets, type passwords/codes, paid steps, change brand breaks, prices or seller identity, MNP_MASTER_SECRET, TEST_MODE to production; never edit checklist-50.csv; never delete a builder folder unchecked; branch master only.
+
+### B. LIVE now (verified 5 Dec)
+| product | version | deploy | rollback | evidence |
+|---|---|---|---|---|
+| home.corporatetambola.com | 2.6.3 | b143779e (bbdc210) | 75d54e7f | audits home-A/B |
+| console.corporatetambola.com | 0.4.6 | 76a37a57 (cdb136b) | e32143c3 | MNP_URL = moneypenny.raajat-agarwal.workers.dev |
+| housie | 1.17.3 (claim pause) | dep-h1172 on partner | see releases.csv | G3 PASS Ezc5re4 |
+| bingo | 1.8.1 | 0347e587 (d4b7c35) | 048de697 | audits bingo-181-D/E, PR20 8d4c97a |
+| luckydraw | 1.6.1 | b65516a7 (89bc424) | c28ac2bf | audits luckydraw-161-F/G, PR17 1cca4cd |
+| Moneypenny paid path | 0.4.1 (Worker aacd1fab, ead9d52) | | a635e129 | /health rail ok true |
+| IT Services | webhook secret deploy 2ccb7fce | | c729b01e | signed probe PASS |
+Owner Rs 1 test PASS (pay_U8Du8AbkkJXMER, invoice ITS/IN/2026-27/000001); test packs restored.
+
+### C. IN PROGRESS (priority 1) - deploy order: Moneypenny 0.4.2 -> console 0.4.7 -> Housie 1.17.4 -> home 2.6.4
+| # | item | branch / head | state | next step |
+|---|---|---|---|---|
+| 1 | Moneypenny 0.4.2 returned credit to end of day 365 IST | mnp-returned-credit-365, 2df3c7b + fix round 1 | audits A+B on 2df3c7b PASS, then fix round 1 (workers_dev, refund expires_at, inclusive 23:59:59.999, stale docs); builder agent a00c40e5f44e49de7 running suite; told to make sure live commit ead9d52 is an ancestor (live code is NOT on master 3f09172) | new head -> 2 audits -> deploy; check workers.dev /health after |
+| 2 | Console 0.4.7 cancel -> Moneypenny credit return | console-cancel-credit, c0ebebf + wording + fix round 2 | audit A FAIL (fixed r1), audit B FAIL on c0ebebf (H1 ~2 D1 queries per kept note breaks Free-plan 1,000 queries/run at ~600 notes; M1 full payment refused forever after earlier failed credit order; M2 missing expires_at in Billing; M3 50-call cap marks pairs looked at unchecked; M4 reads all notes, 5M rows/day risk; Lows). Fix round 2 with builder a4f090ef40aa74ff7 | new head -> 2 audits -> deploy: migration 0005 first; cron MNP_KEY/MNP_SECRET from keys.json api_console via wrangler stdin; merge pack branch e53f51c |
+| 3 | Housie 1.17.4 occasions + question marks + pay via console | h1174, 80e7a39 + round 5 | audits A-E FAIL, fix round 5 with builder a5cc508c4c459c0b0 (includes 1.17.1 pay-on fold, cancelled console-paid game can't be revived, owner sentence) | new head -> 2 audits -> deploy from partner like dep-h1172.ps1 with PAY_VIA_CONSOLE=1 |
+| 4 | Home 2.6.4 refund words | home-2.6.4-refund-words, bea44c9 (pushed) | audit A FAIL fixed in round 1; partner browser suite in C:\work\g3\b-home264\logs2; builder aba0a856797977400 finished (final report in its task output) | read builder report/final head -> 2 audits (Haiku) -> deploy last |
+| 5 | Register audits of the 1,740-step register | checklists/STEPS-1000-GAMES-E2E-2026-12-05.csv + D1 corporate-games-master-console.ops_step_register | B DONE: REGISTER-AUDIT-B-2026-12-05.csv/.md (867 PASS, 110 FAIL, 531 PARTIAL, 20 NEEDS-MONEY, 79 NEEDS-OWNER, 155 N/A; 22 new rows). A running (agent a8d0af007856f9289) | when A done: merge (PASS only if A and B agree) into register + D1, commit; FAILs -> fix rounds |
+| 6 | Audit chunks 01-12 (housie, bingo, modes, rules, console, audit+testing, luckydraw+card, claims+links, money chain) | agents a030fd8a..., acd0a620..., aa53d179..., a4d9a115..., a90d2060..., ad560b63..., ab161f8d..., a8874f77..., abd6678d..., a66bbbe4..., a97f6226... | running | collect one-line results; feed into register merge |
+| 7 | Bingo 1.8.2 | not started | service worker cache cb-game-v33 not bumped; 2 switch questions never show Completed; ?flow=new date redraw | after the 4 deploys |
+
+### D. Key FAILs from register audit B to turn into fix rounds
+High: home 2.6.3 says paying is open but games are free-only (fixed when Housie 1.17.4 + console 0.4.7 live); 365-day credit not live (items C1-C2); paid path off in all games (S0462..S1227); paid Housie in 4 modes not buyable (S1670-S1673); refund wording differs (housie "within 365 days of payment", home/bingo/LD "credit for 365 days", IT Services /refund "no refund is given") -> one sentence everywhere incl. IT Services /refund; no "Your credit" line / day-365 expiry (S1369, S1721, S1734-S1739).
+Medium: IT Services /paytest/ has "I agree to the Terms" tick box (B-NEW-0002); Moneypenny live ead9d52 not on master (B-NEW-0004); 14 failing test files at live commits; report is a link not PDF; Moneypenny chat widget 401 / not embedded; bingo (USA) shows rupees and Diwali; host calls stop when organizer tab is in background (F9); "Adding..." ~15 s (F1-F6); honest claim lost to false claim on same slot (g1f); "Use this game" does nothing (F15, createfrom.js re-render); Razorpay webhook (owner paste); Cloudflare 403 IT Services -> moneypenny custom domain; "Rs"/"(INR)" in Housie copy.
+Low: parked luck./snakes./tictactoe. pages "we/our", no १३९; no /changes on games; no release date in home/console footers; no /health on home/console/apex; VERSIONS.csv stale rows; publish box wording F10-F12; privacy heading "Privacy and Data"; console sign-in says "work e-mail"; Cloudflare "[email protected]" obfuscation on 57 pages.
+
+### E. checklist-50.csv (58 rows; DO NOT EDIT the file) - status by row as of this block
+COMPLETED (19): 1, 3, 6, 7, 8, 9, 10, 14, 21, 24, 26, 47, 52, 53, 54, 55, 56, 57, 58.
+PENDING (39):
+- Games: 2 home cards/three cups (2.6.2 live, cards/banner to verify); 4 console sign-in proven walk; 5 console journey Proven (owner types sign-in code); 11 smoke permutations (owner sign-in code; register audits cover most); 12 games payment via Moneypenny (rail on 5 Dec, Rs 1 PASS; game side = C2+C3); 13 notify-me decision.
+- dpdp: 15, 16 (address/Gmail owner), 17 chat + payment, 18 journey Proven.
+- Townhall: 19 voter-list proven live, 20 voter-list. hyphen address, 22 meetings, 23 elections (go order), 25 key_hash rotation (owner).
+- Rajat Sir: 27 booking mail switch, 28 payment (payment yes), 29 grievance mailbox, 30 chat.
+- PROJEXA: 31 seller (G5), 32 price/refund, 33 0.2.3 2x PASS not deployed (Vercel = owner), 34 Vercel/payment (owner).
+- Moneypenny: 35 chat build pick, 36 chat embed, 37 rail.ok TRUE since 5 Dec 09:05 (row text stale), 38 credits flow Proven (Rs 1 PASS 5 Dec covers buy+invoice; spend/balance still to prove).
+- 39 Partner Circle go/park; 40 API hub register (0.2.0 2x PASS); 41 API hub domain; 42-43 marketing; 44 IT Services pay frame/refund wording (now must use owner sentence); 45 payee statement; 46 Cloudflare stray projects; 48 Vercel reconcile; 49 key rotation; 50 records/KNOWLEDGE; 51 १३९ on all hosts (12/16 on 4 Dec).
+Rows 12, 37, 38, 44 changed in reality on 5 Dec: update them via a reviewed change only when the owner allows editing checklist-50.
+
+### F. Owner actions open
+1. Razorpay Dashboard > Settings > Webhooks: paste secret from C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt into the itservices webhook, Save.
+2. Console sign-in e-mail code for any live free TEST game / journey proofs (rows 4, 5, 11; register NEEDS-OWNER rows).
+3. OnePlus ssh key (ssh fails: permission denied).
+4. Final real paid game end to end (Rs 1 / 100-player certification) after the 4 deploys.
+
+### G. Files and places
+- Register: C:\ct\ops-register\checklists\STEPS-1000-GAMES-E2E-2026-12-05.csv, STEPS-1000-SUMMARY-2026-12-05.md, REGISTER-AUDIT-BRIEF-2026-12-05.md, REGISTER-AUDIT-B-2026-12-05.csv/.md (A pending).
+- Audit reports: C:\ct\ops-register\audit-reports\2026-12-05\ (console-047-B.md committed in this push).
+- Dossiers: C:\ct\ops-register\dossier\*.md. Versions: VERSIONS.csv, releases.csv, audits.csv.
+- Partner laptop: ssh -i /c/Users/Dell/.ssh/id_ed25519_boss -o BatchMode=yes raaja@192.168.50.2; folders C:\work\g3\b-*; run scripts with powershell -ExecutionPolicy Bypass -File; tick C:\work\g3\tick.ps1.
+- Secrets (names only): C:\ct\ct\.env.local (CLOUDFLARE_API_TOKEN), C:\Users\Dell\.moneypenny\ (master.txt, keys.json, razorpay-webhook-secret.txt). Pass to wrangler via stdin only.
+- Agent task outputs: C:\Users\Dell\AppData\Local\Temp\claude\6f7221b8d37fe65b\02bc6882-b2e4-4cc2-9671-b191b555980a\tasks\<agent-id>.output (lost after /clear: agents keep running but report to the old session; check branch heads with git ls-remote instead).
+
+### H. Percent (priority 1, games end to end)
+Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.1, Moneypenny 0.4.1). Remaining to go live: Moneypenny 0.4.2, console 0.4.7, Housie 1.17.4, home 2.6.4. Register: 867/1,762 PASS in audit B (49%), A pending. Overall about 86%.

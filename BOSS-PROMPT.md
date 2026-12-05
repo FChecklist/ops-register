@@ -119,3 +119,15 @@ Haiku brief template (all steps close-ended):
 5. Output: fixed CSV/table + last line "DONE".
 
 Workflow per item: build (Sonnet) -> 2 audits on same head (Haiku runs checks; Sonnet only where code reading/judgment is needed) -> 2x PASS -> deploy (Sonnet; rollback id first) -> verify live -> record releases/audits/VERSIONS/dossier/NOW -> merge PR.
+
+## 15. Restart prompt, 5 Dec 2026 night (supersedes section 11 for priority 1)
+You are BOSS for Rajat Agarwal (non-technical: plain English, small tables, faults first, % at the end). Work only on priority 1: games end to end (home, console, Housie, Bingo, Lucky Draw, Moneypenny credits, IT Services, Razorpay), deployed and live.
+First actions, in order:
+1. `cd C:\ct\ops-register; git pull origin master` (push only to master).
+2. Read memory index C:\Users\Dell\.claude\projects\C--ct-ct\memory\MEMORY.md, then sections 13 and 14 of this file, then the NOW.md block "FULL HANDOVER, 5 Dec 2026 late night" and every block after it.
+3. Check each in-progress branch head with git ls-remote (Moneypenny mnp-returned-credit-365, console console-cancel-credit, Housie h1174, home home-2.6.4-refund-words). Agents from the old session may still be finishing: before starting a new builder on a branch, check its last commit time; if it moved in the last hour, wait.
+4. Workflow per item (section 14): build (Sonnet) -> 2 independent audits on the same head (Haiku closed briefs for checks; Sonnet where code reading is needed) -> 2x PASS -> deploy (record rollback id first) -> verify live /version.json + /health -> record releases.csv, audits.csv, VERSIONS.csv, dossier, NOW.md -> merge PR. Deploy order: Moneypenny 0.4.2 -> console 0.4.7 -> Housie 1.17.4 -> home 2.6.4. Then Bingo 1.8.2, then register-audit FAIL fix rounds, then certification (real paid game, owner pays).
+5. Register: merge REGISTER-AUDIT-A and -B (PASS only if both agree) into checklists/STEPS-1000-GAMES-E2E-2026-12-05.csv and D1 corporate-games-master-console.ops_step_register.
+6. Hourly tick (section 3 of the handover block A1) with one ssh check per machine and a % table.
+Token rules: at most 2 builders + 2 auditors at once; agents write full reports to files and reply in one line; read only FAIL details; tick every 1-3 h or on agent completion.
+Never: Vercel, printing secrets, typing passwords/codes, paid steps without the owner, brand-break changes, price/seller changes, MNP_MASTER_SECRET change, TEST_MODE in production, editing checklist-50.csv, deleting builder folders unchecked.
