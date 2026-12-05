@@ -1,4 +1,4 @@
-# Moneypenny, the credits wallet (worker "moneypenny", moneypenny.corporatetambola.com) dossier (written 2 Dec 2026; update in place after every release)
+﻿# Moneypenny, the credits wallet (worker "moneypenny", moneypenny.corporatetambola.com) dossier (written 2 Dec 2026; update in place after every release)
 
 Plain English. Status words: Built, Audited, Live, Proven. "unchecked" means I did not look at it live today. The chat side is in moneypenny-chat.md.
 
@@ -91,7 +91,7 @@ Rows in version-history-part3.csv. No git tags exist.
 - Invoice engine 0.3.1 (1a1cec7): fix round after mnpinv-A/B FAIL on e14a87c; folded into the paid path.
 - Paid path 0.4.0 fac93b8: mnp-A FAIL (Rs text not rupee sign), mnp-B PASS. Fix round 2 -> 0.4.1 7936165: mnp2-A PASS, mnp2-B PASS.
 - Deploy: Worker version a635e129 (includes 511142a: Hub off-switch URL); rollback 8893855d. /health db true, rail ok false (dark, correct).
-- Go-live steps 1-5 done. Steps 6-9 wait for MNP_MASTER_SECRET in C:\ct\ct\.env.local (owner pastes it). Step 10 = owner's Rs 1 test.
+- Go-live steps 1-5 done. CORRECTED 5 Dec: steps 6-9 DONE 5 Dec 09:05-10:00 with the master secret found on the laptop (C:\Users\Dell\.moneypenny\master.txt, never printed); step 10 owner Rs 1 test PASS ~10:00 (NOW.md). Rail on. Only owner item left: paste the Razorpay webhook secret in the Razorpay dashboard (fault 1).
 
 ## 5 Dec 2026: owner payment SOP and refund ruling
 - Chain: any site/product -> console -> Moneypenny -> IT Services by Rajat Agarwal -> Razorpay. Refund = Moneypenny games credit, valid 365 days, ends at the end of the 365th day.

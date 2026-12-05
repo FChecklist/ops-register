@@ -277,3 +277,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - LIVE: claim pause (1.17.3), invoice/Moneypenny paid path (0.4.1, dark until MNP_MASTER_SECRET), console 0.4.6, home 2.6.3, Lucky Draw 1.6.1 (today).
 - Running: Housie 1.17.4 audit D (head 5e302d4); Bingo 1.8.1 audit D (d4b7c35, real-browser keystroke check); console credit-return builder (console-cancel-credit); Home 2.6.4 refund-wording builder.
 - Owner actions open: Razorpay webhook secret paste; MNP_MASTER_SECRET in .env.local; OnePlus ssh key.
+
+## ~19:15 IST 5 Dec (BOSS) - owner decisions; stale note corrected
+- Owner: payment notes kept "for ever" -> sent to console 0.4.7 builder (paid pay_order + pay_refund never purged).
+- Owner pointed out the keys are on the laptop: correct. Stale dossier line "steps 6-9 wait for MNP_MASTER_SECRET" fixed (done 5 Dec morning). Console 0.4.7 cron worker gets MNP_KEY/MNP_SECRET from keys.json api_console via wrangler stdin at deploy; migration 0005 run by BOSS at deploy. No owner action needed for 0.4.7.
+- Bingo 1.8.1 audit D PASS (d4b7c35, real-browser keystrokes); audit E running. Housie 1.17.4 audit D FAIL (D1 cancelled console-paid game could be moved back to life = double use; D2 reminder mail) -> fix round 4 with the console-credit items. Console 0.4.7 audit A running. Home 2.6.4 audit A running (browser suite on partner).
