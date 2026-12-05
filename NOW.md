@@ -178,3 +178,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 
 ## 06:35 IST 5 Dec (BOSS)
 - g1f RESULT PASS (E6hf4cm, auto start + auto play, 1.17.3): ended at 73, 10/10 phones ended, 5xx 0 / 11,483 calls, 6 false claims (3 wrong, 3 early) -> 0 winner rows, 10 phones showed the claim pause (173 times), no names in feed. Known limit: 3 honest claims lost to a false claim on the same ticket slot. CSV rows 56,57,58,61,63 updated. Next: same run for G2 (auto start/host calls), G3 (manual/host), G4 (manual start/auto calls).
+
+## 06:55 IST 5 Dec (BOSS)
+- G4-shape test game E6hf4cm-MTTK (copy of E6hf4cm): manual start 07:15 IST, game calls numbers, up to 10, 10 IDs. Published free. kit2 g4f (3 false claimers) starts 07:05 on partner; BOSS presses Start at 07:15 in the test organizer console.
+- FINDING F10 (LOW wording): publish box says "The game starts on time by itself" even for a manual-start game.
+- FINDING F11 (LOW): copied game is published with code "E6hf4cm-MTTK" (old code + suffix) and the old screen shows "Could not refresh. Retrying..." and redraws every few seconds.
