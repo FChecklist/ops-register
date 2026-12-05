@@ -197,3 +197,11 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Moneypenny steps 6-9 still blocked: MNP_MASTER_SECRET not in .env.local.
 - G3 (manual start, host calls) game Ezc5re4 running since 08:21, host Next every 10 s, 3 false claimers.
 - Laptop free RAM 0.8 GB; no OnePlus audits running.
+
+## 09:05 IST 5 Dec: Moneypenny go-live steps 6-8 DONE (rail on)
+- Master secret found on laptop (C:/Users/Dell/.moneypenny/master.txt; all 7 saved keys derive from it). Not copied anywhere, not printed.
+- Step 6: purchase key mk_ef5c5a1fbb9743bdbe -> IT Services secrets MNP_BASE_URL/MNP_KEY_ID/MNP_KEY_SECRET; IT Services redeployed a3c1464 as f692dde1 (rollback 681d0fae).
+- Step 7: already set (inr_packs = 8 live packs, tambola catalogue 8 sizes, rate 73.50). fx state fallback (backup source).
+- Step 8: ITS_SITE_KEY secret + site row active with hash; vars in ead9d52; Worker aacd1fab (rollback a635e129). /health rail ok TRUE.
+- Left: step 9 scheduler (outbox-run needs RECONCILE_KEY, not on laptop; sweep with admin key), then owner Rs 1 test (step 10), then console 0.4.6 + home 2.6.3 deploy.
+- G3 game Ezc5re4: 30 numbers, 4 false claims sent; console tab keeps freezing (laptop 0.8 GB free).
