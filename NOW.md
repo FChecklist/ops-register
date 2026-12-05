@@ -171,3 +171,7 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 ## 05:35 IST 5 Dec (BOSS) - time correction: earlier blocks today stamped ~06:45/07:50 IST were really ~04:45/05:15 IST.
 - Still blocked: MNP_MASTER_SECRET not on laptop (go-live steps 6-7).
 - Housie certification: new free game E6hf4cm (test.organizer250 account, Team party, 5 Dec 06:00 IST, up to 10, auto start + auto calls = G1 shape, 5 prizes undecided, 10 IDs TSTE0001-0010 on list). Published (free, fake contact test.organizer250@example.com / 9800000001). kit2 run g1f (10 players, 3 false claimers, --all-full --live-ok) scheduled on partner 05:52 IST.
+
+## 06:21 IST 5 Dec tick (BOSS)
+- g1f live run on E6hf4cm in progress: 50 numbers, 0 5xx, 3 false claimers sent 4 (1 wrong, 3 early), winner rows from false claims 0, all 10 phones showed "Claim being checked" (104 times), no names in feed.
+- Moneypenny still blocked on MNP_MASTER_SECRET.
