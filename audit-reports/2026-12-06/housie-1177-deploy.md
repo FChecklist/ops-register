@@ -15,3 +15,5 @@ Gate: A2 PASS (housie-1177-A2.md), B2 PASS by BOSS addendum (housie-1177-B2-boss
 - Live checks: /version.json 1.17.7 1eee13f01716 dirty false. From an India IP (cdn-cgi/trace loc=IN) /pay and /pricing carry meta tb-cur INR; a client CF-IPCountry: US header is overwritten by Cloudflare (still INR), so the US$ default by IP was not proven live (unit tests only). /pricing US$ column = TB.PACKS (34, 51, 67, 84, 101, 169, 253, 421), "US$" label, no "USD" text, GST line says no GST is added. pay.js #payBtn -> console.corporatetambola.com/?currency=<chosen>. POST /api/checkout and /api/payments/verify 410. CSP on /, /pay, /pricing has no razorpay; /pay and /pricing script-src carries a per-request nonce, served private no-store, and the inline script carries the matching nonce. No Cloudflare challenge script was injected at check time, so the nonce copy onto it was not observed. Credit sentence (365 days) on /terms. Browser console CSP check not run (no browser used).
 
 Verdict: LIVE. No rollback needed.
+
+- PR #55 merged into master (merge commit, same method as PR #54).
