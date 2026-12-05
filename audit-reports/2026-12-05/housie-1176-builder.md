@@ -20,7 +20,7 @@ Repo FChecklist/corporate-tambola, branch `housie-1.17.6-lows`, built on live 1.
 - Unchanged and green: releases 2/0, pay-via-console 9/0, csp-google 3/0, customer-strings 184/0, no-erase-words 202/0, mark139 82/0, data-map 8/0, branding 40/0, web console-only-1-17-5 5/0, web wording-guard 16/0.
 
 ## Open items
-- GitHub unreachable from this laptop and the partner (proxy CONNECT aborted) at build time; push of the branch and PR retried every 5 min. See the PR line below once it lands.
+- Pushed after 6 failed tries (GitHub unreachable ~30 min). PR https://github.com/FChecklist/corporate-tambola/pull/54, head 327752702f871e73d5fee46e18b3688f8dc1c28f, base master.
 - Full typecheck / full suite not run (partner low on RAM, shared with another builder); auditors should run tsc on apps/edge.
 - Not touched: worker.ts:563 and lifecycle/cancel/console-origin checks that still read `=== "1"` (not part of the Lows; unset/"0" behaviour is the same). apps/server (local dev only) unchanged.
 - No deploy, no merge, no prices/brand/seller/secrets/TEST_MODE changes.
