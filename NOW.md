@@ -287,3 +287,4 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Bingo 1.8.1 LIVE (2x PASS D+E on d4b7c35): deploy 0347e587, rollback 048de697, PR20 merged 8d4c97a. Verified version.json 1.8.1 d4b7c35, health ok, mode LIVE.
 - Console 0.4.7 audit A FAIL (H1 newer cancels skipped, H2 reopen after credit return, M1 no re-check) -> fix round 1 (+ notes for ever, complete-payment only, merge pack branch e53f51c).
 - Moneypenny: returned credit to end of day 365 IST from the cancel (owner ruling) -> builder on mnp-returned-credit-365.
+- ~20:00 IST: owner order: 2 independent complete audits of the step register (all 1,740 rows, all permutations, non-real smoke). Brief: checklists/REGISTER-AUDIT-BRIEF-2026-12-05.md. Auditor A (code/tests angle) and B (live no-money smoke angle, heavy runs on partner) started; outputs REGISTER-AUDIT-A/B-2026-12-05.csv/.md; BOSS merges into the register + D1 ops_step_register; confirmed FAILs become fix rounds.
