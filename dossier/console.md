@@ -133,3 +133,9 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 
 ## 5 Dec 2026: 0.4.7 LIVE
 - Deploy 3547a635 (commit 7d4eb03, audits console-047-C/D), rollback 76a37a57 (0.4.6). Migration 0005 applied (D1 bookmark before 000005d1-00000000-00005138-eae4b9eab994145cebe4f0fe262c3f25). Cron Worker not deployed (needs CONSOLE_SIGNING_KEY/SESSION_PEPPER too); credits-back runs from pages and Billing. See NOW.md.
+
+## 6 Dec 2026: 0.4.8 LIVE (CON-CRON-1 closed)
+- Pages deploy 5b57b907 (redeploy after the secret; first 0ef85d58), PR #19 head 8f35057 + release stamp 3fc869bf61a7. Rollback 3547a635 (0.4.7). No migration.
+- Cron Worker corporate-console-cron: version c1877e31 (first upload 78ea45d7), schedules `30 18 * * *` and `*/30 * * * *`. CRON_SWEEP_TOKEN set in both (Pages + Worker), value never printed.
+- Checks: before the token POST /cron/sweep 503, GET 405; after the token no/wrong token 401; home, /auth/me, billing screen, /pay/credits (403 unsigned, as before) unchanged. First tick 20:00 UTC 5 Dec: outcome ok, 0 exceptions, cancelCredit looked 0 returned 0; pay_refund 0 rows (order_ref is the primary key, so no double return).
+- Currency console (PR #20, 0.4.9) must now be rebased onto this.

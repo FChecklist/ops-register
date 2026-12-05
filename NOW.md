@@ -314,7 +314,7 @@ Restart order: (1) memory index C:\Users\Dell\.claude\projects\C--ct-ct\memory\M
 | product | version | deploy | rollback | evidence |
 |---|---|---|---|---|
 | home.corporatetambola.com | 2.6.4 | de2a9f6b (ce27a94) | b143779e | audits home-264-B/C |
-| console.corporatetambola.com | 0.4.7 | 3547a635 (7d4eb03) | 76a37a57 | credits back on cancel; audits console-047-C/D |
+| console.corporatetambola.com | 0.4.8 | 5b57b907 (8f35057+stamp) | 3547a635 | cron Worker c1877e31; audits console-cron-A2/B2 |
 | housie | 1.17.3 (claim pause) | dep-h1172 on partner | see releases.csv | G3 PASS Ezc5re4 |
 | bingo | 1.8.1 | 0347e587 (d4b7c35) | 048de697 | audits bingo-181-D/E, PR20 8d4c97a |
 | luckydraw | 1.6.1 | b65516a7 (89bc424) | c28ac2bf | audits luckydraw-161-F/G, PR17 1cca4cd |
@@ -480,3 +480,4 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - Audits: luckydraw-164-A2 PASS + luckydraw-164-B PASS on 2001d33. PR #20.
 - Follow-ups for 1.6.5: (1) tools/legal/refund-policy.frag.html says "There is no refund after payment", which conflicts with the served Moneypenny Credits refund wording; align the draft to the served terms. (2) vendor/game-core/.../wording/src/documents.ts:60 has a copy of the dispute clause; check it is consistent.
 - OnePlus had no internet (ping: Network is unreachable), so no new screenshots; Lucky Draw 1.6.3 shots and the Housie 1.17.6 pay retake still pending.
+- 20:01 UTC 5 Dec: console 0.4.8 LIVE (CON-CRON-1 closed): pages 5b57b907 (first 0ef85d58), rollback 3547a635, cron Worker c1877e31 schedules 30 18 * * * + */30, CRON_SWEEP_TOKEN set in both, value never printed; first tick ok. PR #20 (0.4.9 currency) must be rebased onto 0.4.8.
