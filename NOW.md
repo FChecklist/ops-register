@@ -289,3 +289,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Moneypenny: returned credit to end of day 365 IST from the cancel (owner ruling) -> builder on mnp-returned-credit-365.
 - ~20:00 IST: owner order: 2 independent complete audits of the step register (all 1,740 rows, all permutations, non-real smoke). Brief: checklists/REGISTER-AUDIT-BRIEF-2026-12-05.md. Auditor A (code/tests angle) and B (live no-money smoke angle, heavy runs on partner) started; outputs REGISTER-AUDIT-A/B-2026-12-05.csv/.md; BOSS merges into the register + D1 ops_step_register; confirmed FAILs become fix rounds.
 - ~21:00 IST: Home 2.6.4 audit A FAIL (name clash Moneypenny games credit vs Moneypenny Credits; /changes language entry pushed off) -> fix round 1. Sentence changed to "...comes back as Moneypenny Credits..." in console/Housie/home. Housie 1.17.4 round 4 head 80e7a39 -> audit E running. Console 0.4.7 fix round head c0ebebf -> audit B running. Moneypenny 0.4.2 (2df3c7b) audits A+B running. Register audits A+B running.
+
+## ~21:30 IST 5 Dec tick (BOSS)
+- Partner: all b-* DONE (no new builds). OnePlus: no answer (key). Laptop 0.61 GB free (8 agents running).
+- LIVE today: Lucky Draw 1.6.1, Bingo 1.8.1. Earlier live: claim pause 1.17.3, Moneypenny paid path 0.4.1 (steps 1-10 done), console 0.4.6, home 2.6.3.
+- Moneypenny 0.4.2 (returned credit to end of day 365): audit A PASS, B running. Console 0.4.7 audit B running (c0ebebf) + wording commit. Housie 1.17.4 audit E running (80e7a39) + wording commit. Home 2.6.4 fix round 1. Register audits A+B running.
