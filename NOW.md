@@ -481,3 +481,11 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - Follow-ups for 1.6.5: (1) tools/legal/refund-policy.frag.html says "There is no refund after payment", which conflicts with the served Moneypenny Credits refund wording; align the draft to the served terms. (2) vendor/game-core/.../wording/src/documents.ts:60 has a copy of the dispute clause; check it is consistent.
 - OnePlus had no internet (ping: Network is unreachable), so no new screenshots; Lucky Draw 1.6.3 shots and the Housie 1.17.6 pay retake still pending.
 - 20:01 UTC 5 Dec: console 0.4.8 LIVE (CON-CRON-1 closed): pages 5b57b907 (first 0ef85d58), rollback 3547a635, cron Worker c1877e31 schedules 30 18 * * * + */30, CRON_SWEEP_TOKEN set in both, value never printed; first tick ok. PR #20 (0.4.9 currency) must be rebased onto 0.4.8.
+
+## 6 Dec 02:00 IST (DEPLOYER) - console 0.4.9 LIVE (INR + US$)
+- PR #20 head fa5ba75 + release stamp 3b508334d4ca, pushed to GitHub branch release/0.4.9-stamp (live source on record). Clean clone C:\ct\dep-con049. Audits console-049-A2 + console-049-B2 PASS.
+- Pages deploy 3c14a70d, rollback 5b57b907 (0.4.8). No migration in this head (migrations 0001-0005 unchanged), so no D1 bookmark taken. Cron Worker c1877e31 and CRON_SWEEP_TOKEN not touched.
+- Live checks (no payments): /version.json 0.4.9 commit 3b508334d4ca; / and /changes 200; /auth/me signedIn:false 200; POST /cron/sweep no token 401, wrong token 401; GET /pay/quote unsigned 403 csrf (as 0.4.8, no 5xx); POST /pay/credits 403 as before; served billing.js and pay-link.js byte-identical to the build (US$ label, symbol map INR ₹ / USD 'US$ '). Laptop IP country IN.
+- NOT checked live: the signed-in quote (currencyDefault + sizes ₹ and US$34..US$421, no GST line on US$) needs a sign-in (owner's code); covered by tests/pay-core.test.ts + pay-step.test.ts. OnePlus had no internet (Network is unreachable): no screenshots.
+- INR+US$ chain live end to end (console 0.4.9, Moneypenny 0.5.0, IT Services 0.3.0); not proven until the first real US$ payment; games' own price pages next.
+- Lows for 0.4.10: the INR worth line; the per-session host choice of currency.
