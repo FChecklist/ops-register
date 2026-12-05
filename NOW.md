@@ -218,3 +218,11 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Rs 1 test: order TESTRS1 still awaiting_payment (owner to pay at http://localhost:8787/).
 - G3 Ezc5re4: 48 numbers, 5xx 0, 6 false claims sent (3 wrong, 3 early); console tab slow (laptop 0.78 GB free).
 - Console 0.4.6 + home 2.6.3: 2x PASS, deploy after the Rs 1 test passes.
+
+## ~10:00 IST 5 Dec: OWNER Rs 1 TEST PASS (after 2 fixes) + go-live step 9
+- Paid Rs 1 (pay_U8Du8AbkkJXMER). Moneypenny TESTRS1 paid; ONE invoice ITS/IN/2026-27/000001; IT Services credit_outbox sent.
+- Fault 1 (old, owner): Razorpay webhook signature fails on IT Services since ~21 Nov (108 bad / 2 good). Payments still get filed by the reconcile run, but only when it runs. Fix: same webhook secret in Razorpay dashboard and IT Services RAZORPAY_WEBHOOK_SECRET.
+- Fault 2: IT Services -> moneypenny.corporatetambola.com gets a bare Cloudflare 403 (zone security rule; token cannot read zone settings). Switched IT Services MNP_BASE_URL to moneypenny.raajat-agarwal.workers.dev (workers.dev enabled) -> works.
+- Step 9: scheduler reconcile.yml now also calls credit-outbox-run (23d52d8). GitHub runs it only a few times a day, not every 30 min.
+- Restored: inr_test_pack null, rs1_test inactive, CREDIT_PACKS removed (IT Services c729b01e).
+- Console 0.4.6 NOT deployed: its MNP_URL is the blocked custom domain; needs zone fix or a one-line MNP_URL change.
