@@ -25,6 +25,7 @@ Plain English. Status words: Built, Audited, Live, Proven. "unchecked" means I d
 |---|---|---|---|---|
 | 0.1.0 | 19 Nov live (first build 17 Nov, ec68fd0; audit rounds 1 to 19; wallet module 19 and 20 Nov) | Hash-chained credits ledger, signed API, five key types, wallet | 65b86c8 | 5d8ac727 live now (rollback 8f26e747) |
 | 0.2.0 | 27 Nov | Real exchange-rate sources (Exchange Rate API with fawaz fallback), rate max age 24 hours (was 72), INR orders refused while the rate is a stub, quote answers carry source and attribution; migration 0005 | cd3218b, PR7 merge 3f09172 | not deployed |
+| 0.4.2 | 5 Dec LIVE | Returned credit 365 days to 23:59:59.999 IST for a cancelled fully paid game; workers_dev kept on + guard test; audits moneypenny-042-C/D PASS | 393e466 | d4cfe90a live now (rollback aacd1fab) |
 
 Rows in version-history-part3.csv. No git tags exist.
 
