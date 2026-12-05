@@ -256,3 +256,8 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Lucky Draw 1.6.1: audit B FAIL (colour flag never cleared; one old test) -> fix round 2 with builder. Housie 1.17.4 and Bingo 1.8.1 fix rounds running.
 - Plan (batch, one go-live): fold Housie 1.17.1 pay-on (bfa4aa8, never audited/merged) into 1.17.4 after the fix round; Bingo pay switch next; 2x audit each; deploy on 2x PASS; then the not-yet-PASS register rows by kind: 211 code-only, 418 live smoke without money, 177 need a real payment (owner Rs 1 / 100-player run at the end), 98 need the owner.
 - Owner action still open: paste the Razorpay webhook secret (C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt) in Razorpay Dashboard > Settings > Webhooks.
+
+## ~15:30 IST 5 Dec tick (BOSS)
+- G2 (Enujzfe-4G79, auto start + host calls, false claimers): never called a number - the laptop host presser tab froze at the 11:00 start (low RAM), so the kit sat at 0 numbers (36k calls, 485 5xx). Kit stopped. G2 false-claim row stays NOT-RUN; re-run in the certification round with the presser on the partner, not the laptop.
+- Lucky Draw 1.6.1 fix round 2 head 435d8f6 (colour flag, size test, notes, co-host wording) -> audit C running. Housie 1.17.4 and Bingo 1.8.1 fix rounds still running.
+- OnePlus ssh: permission denied (key). Audits run as independent laptop agents meanwhile. Laptop 0.79 GB free.
