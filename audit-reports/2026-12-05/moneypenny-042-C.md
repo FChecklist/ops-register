@@ -23,3 +23,10 @@ Notes for the boss:
 - Step 7: MNP_DB=do gave the same 408/408 result as the default run. This report does not show that MNP_DB changes which tests run.
 
 AUDIT: FAIL 4
+
+## Addendum, 5 Dec 2026 17:23 IST (BOSS, new session) - step 4 re-run with corrected closed check
+- Check: `grep -n "^workers_dev" wrangler.toml` at head 393e46673c5c21f9499eb4b63cc7e6a873585f44 (C:\ct\mnp-ret365, equals origin/mnp-returned-credit-365).
+- Expected: exactly one line, `workers_dev = true`. Output: `9:workers_dev = true`. PASS.
+- The original FAIL was a brief error (the comment on line 5 also mentioned workers_dev). Every other step was already PASS.
+
+AUDIT: PASS (C, after step-4 re-run). Head audited: 393e46673c5c21f9499eb4b63cc7e6a873585f44
