@@ -130,3 +130,6 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 - Sentence: "If you cancel a paid game before it starts, your payment comes back as Moneypenny games credit, valid for 365 days. Unused credit ends at the end of the 365th day."
 - Console side to build (priority 1): return Moneypenny credits on cancel of a console-paid game before start; branch console-cancel-credit from console-0.4.6-live.
 - Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
+
+## 5 Dec 2026: 0.4.7 LIVE
+- Deploy 3547a635 (commit 7d4eb03, audits console-047-C/D), rollback 76a37a57 (0.4.6). Migration 0005 applied (D1 bookmark before 000005d1-00000000-00005138-eae4b9eab994145cebe4f0fe262c3f25). Cron Worker not deployed (needs CONSOLE_SIGNING_KEY/SESSION_PEPPER too); credits-back runs from pages and Billing. See NOW.md.

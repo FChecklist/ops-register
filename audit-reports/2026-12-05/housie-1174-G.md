@@ -23,3 +23,10 @@ Notes:
 - Steps 6 and 8 were first run against paths that do not exist in this repo (`pages`, `src`, `pages/public`), which gave hollow zero counts. They were re-run over `apps/` and the real hits are recorded above.
 
 AUDIT: FAIL 6, 8, 9 Head audited: 04c260fb51f590ee6f82aa648835c2fc1d535645
+
+## BOSS review addendum, 5 Dec 2026 evening
+The three FAILs are brief errors (the BOSS brief named paths `pages`, `src`, `tests` that this repo does not use; tests and pages live under `apps/`). Re-run results above, over `apps/`, decide:
+- Step 9: 21 of 22 changed/name-matched test files pass, each run alone, on the partner laptop. The only failure is zc-flow-step1 "other zones", KNOWN pre-existing (also fails on live 1.17.3). -> PASS.
+- Step 8: the 4 "Rs" hits are JS code comments (z.js:295, zc.js:132/511/968), not customer-visible text. -> PASS.
+- Step 6: terms.html:54 s2.3 "A paid game can be moved to any date within 365 days of payment" is the MOVE (reschedule) policy, not the refund/cancel sentence. It does not contradict the owner refund SOP (cancel -> Moneypenny Credits valid 365 days from cancellation). BOSS keeps it; listed for owner review; register audit B "refund wording differs (housie)" row to be re-checked against the live refund sentence after deploy. -> PASS.
+AUDIT: PASS (G, after BOSS review of brief errors). Head audited: 04c260fb51f590ee6f82aa648835c2fc1d535645

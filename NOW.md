@@ -313,7 +313,7 @@ Restart order: (1) memory index C:\Users\Dell\.claude\projects\C--ct-ct\memory\M
 | product | version | deploy | rollback | evidence |
 |---|---|---|---|---|
 | home.corporatetambola.com | 2.6.3 | b143779e (bbdc210) | 75d54e7f | audits home-A/B |
-| console.corporatetambola.com | 0.4.6 | 76a37a57 (cdb136b) | e32143c3 | MNP_URL = moneypenny.raajat-agarwal.workers.dev |
+| console.corporatetambola.com | 0.4.7 | 3547a635 (7d4eb03) | 76a37a57 | credits back on cancel; audits console-047-C/D |
 | housie | 1.17.3 (claim pause) | dep-h1172 on partner | see releases.csv | G3 PASS Ezc5re4 |
 | bingo | 1.8.1 | 0347e587 (d4b7c35) | 048de697 | audits bingo-181-D/E, PR20 8d4c97a |
 | luckydraw | 1.6.1 | b65516a7 (89bc424) | c28ac2bf | audits luckydraw-161-F/G, PR17 1cca4cd |
@@ -390,3 +390,10 @@ Live pieces 6/10 (home 2.6.3, console 0.4.6, housie 1.17.3, bingo 1.8.1, LD 1.6.
 - /health BEFORE: {"ok":false,"db":true,"rail":{"ok":true},"fx":{"state":"stale","as_of":"2026-12-04T10:46:27.684Z"}}
 - /health AFTER (workers.dev and custom domain, identical): {"ok":false,"db":true,"rail":{"ok":true},"fx":{"state":"stale","as_of":"2026-12-04T10:46:27.684Z"}}. No field worse; ok:false is the pre-existing stale FX rate, not this release. /health has no version field; version checked via wrangler deployments list (d4cfe90a, message "0.4.2 393e466").
 - Open: FX rate stale since 4 Dec 10:46 UTC keeps ok:false and blocks non-fixed INR pricing; needs its own look. Moneypenny repo branch not merged to main (not this agent's job).
+
+## 5 Dec (BOSS) - console 0.4.7 LIVE
+- Deploy 3547a635 (Pages corporate-console, production, commit 7d4eb03 = audited head 7d4eb037a9e4, no stamp commit; releases.json already dated 5 Dec, check-dist --deploy fresh). Rollback 76a37a57 (0.4.6, cdb136b).
+- D1 corporate-games-master-console: time-travel bookmark before = 000005d1-00000000-00005138-eae4b9eab994145cebe4f0fe262c3f25. Migration 0005_pay_refund.sql applied --remote OK (pay_refund, pay_check, pay_mark + 5 indexes now present).
+- Secrets: none set. Pages already has MNP_KEY, MNP_SECRET (set at 0.4.6). Cron Worker corporate-console-cron does NOT exist on the account (never deployed; runbook 2.8 marks it optional) and would also need CONSOLE_SIGNING_KEY and SESSION_PEPPER, which this agent may not touch -> not created. Credits-back still runs from the console pages (at most every 10 min) and Billing. Open: owner/BOSS to decide on deploying the cron Worker with all four secrets.
+- Pack branch game-pack-question-marks e53f51c: already an ancestor of 7d4eb03 (merged in c0ebebf, inside the audited head). Nothing to merge.
+- Live checks: / 200 (Sign in), /version.json 0.4.7 commit 7d4eb037a9e4 env live, /auth/me {"ok":true,"signedIn":false}, /stats/pay-faults 401 signed out, /pay/credits and /pay/quote refuse a bare POST (403 csrf). No flags, prices, seller or MNP_MASTER_SECRET touched.
