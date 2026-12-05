@@ -147,3 +147,10 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 ## 5 Dec 2026 (RECORDER): 1.6.3 BUILT, NOT LIVE
 - Branch luckydraw-1.6.3-lows, local head b08c56e (from cb2101d). Credit route fail-closed, exact "1" flag helper, 0-test files fixed, we/us guard test. Builder report audit-reports/2026-12-05/luckydraw-163-builder.md. PR pending (GitHub unreachable). Not audited, not deployed.
 - 1.6.2 audit trail: A FAIL (M1) on c308a5b, A2 PASS + B2 PASS on cb2101d; late audit B on c308a5b FAIL, superseded.
+
+## 1.6.3 LIVE 6 Dec 2026
+- Pages deployment 1e4268ed (rollback d0f41ee9 = 1.6.2 cb2101d). /version.json 1.6.3 commit b08c56e5aa04 dirty false; viaConsole true; own-order routes and pay-with-credit 410; /pay -> console; no checkout.razorpay.com; refund sentence on / and /terms; /zc 200; no whole-word we/our/us on served pages.
+- Audits: luckydraw-163-A PASS + luckydraw-163-B PASS (+ BOSS addendum) on b08c56e. PR #19.
+- Low LD163-A-L1: a mistyped PAY_VIA_CONSOLE value means nothing is payable (fail closed, by design).
+- OnePlus screenshots taken (evidence/2026-12-06/luckydraw-163-home.png, -pay.png) but the phone had no internet (ping: network unreachable), so they likely show an offline page.
+- Next: 1.6.4 rewrite the tools/legal fragments without we/our/us (owner approved 6 Dec).

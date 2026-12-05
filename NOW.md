@@ -459,3 +459,10 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - PAY_VIA_CONSOLE present on production (name checked); no D1 migration; no env/price/seller change.
 - Live checks pass: version 1.8.3 dirty false; CSP no razorpay; viaConsole true; own-order 410; pay to console; consent 2026-12-05; sw cb-game-v35; refund sentence; /zc 200.
 - Lows for 1.8.4: L1 MANIFEST.json says 1.8.2; L2 bad flag value pauses credit/ledger timers.
+
+## 6 Dec (DEPLOYER) - Lucky Draw 1.6.3 LIVE
+- Pages deployment 1e4268ed (rollback d0f41ee9 = 1.6.2 cb2101d). /version.json 1.6.3 commit b08c56e5aa04 dirty false; viaConsole true; own-order routes and pay-with-credit 410; /pay -> console; no checkout.razorpay.com; refund sentence on / and /terms; /zc 200; no whole-word we/our/us on served pages.
+- Audits: luckydraw-163-A PASS + luckydraw-163-B PASS (+ BOSS addendum) on b08c56e. PR #19.
+- Low LD163-A-L1: a mistyped PAY_VIA_CONSOLE value means nothing is payable (fail closed, by design).
+- OnePlus screenshots taken (evidence/2026-12-06/luckydraw-163-home.png, -pay.png) but the phone had no internet (ping: network unreachable), so they likely show an offline page.
+- Next: 1.6.4 rewrite the tools/legal fragments without we/our/us (owner approved 6 Dec).
