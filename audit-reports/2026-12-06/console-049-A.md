@@ -41,6 +41,11 @@ Falsification (each broken, run, restored with checkout):
 - (d) pay link currency dropped: pay-core 1 fail. (e) sessionStorage write removed: pay-step 1 fail.
 - Final: pay-core 34/34, pay-step 17/17, cron-sweep 8/8, `git status` clean except untracked bun.lock, HEAD 14f0633.
 
+## BOSS extra check: gp() `credits: a.price` (audit B step 4)
+- Console pay-core.ts:279 `gp()` sends `credits: a.price` (from the browser) when present. Identical line already in live 0.4.8 (3fc869b, pay-core.ts:262); not new in 0.4.9.
+- Moneypenny 0.5.0 (be79316) `gameStart`, src/gamepay.js:211-212: `const cat = await catalogueItem(ctx, product, item); if (b.credits != null && b.credits !== cat.credits) throw new ApiError(409, 'price_changed', ...)`. The game row is written/updated with `cat.credits` only (:220, :223); settle and `openOrder` use `g.credits` (:151-152), and the order amount comes from the pack table (`packFor`, :154). `b.credits` is never stored or charged.
+- A lower `credits` can never be charged: any value other than the catalogue price is refused 409 before anything is written. Pure guard. **Audit B step 4: not a fault.**
+
 ## Findings
 - High: none.
 - Medium: **M1** "US$ USD" / "USD" text on the host's currency switch (owner rule: US$, not USD).
