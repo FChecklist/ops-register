@@ -237,3 +237,10 @@ DONE 2 Dec: itservices 0.2.0 LIVE (PR6 merge 48434c1, deploy ab4db358, rollback 
 - Razorpay webhook: ROOT CAUSE = IT Services secret never matched Razorpay's (117/117 real events failed since 12 Oct; the 2 "good" were our own probes). New secret made (C:\Users\Dell\.moneypenny\razorpay-webhook-secret.txt, never printed) and set on IT Services (deploy 2ccb7fce, rollback c729b01e); signed probe PASS, wrong-key probe refused. WAITS ON OWNER: paste the same secret in Razorpay Dashboard > Settings > Webhooks (edit the itservices webhook) and Save.
 - F15 (new, console): "Start from an earlier game" > "Use this game" did nothing twice; createfrom.js re-renders the list when a slow game list (Lucky Draw "slow, try again") arrives while chosen is still null. Not from 0.4.6 (file unchanged).
 - Chrome extension dropped (laptop 0.73 GB free). G2 false-claim run and Bingo pause/false-claim run next.
+
+## ~12:15 IST 5 Dec (BOSS tick) - owner added to priority 1: occasions + question marks, Housie/Bingo/Lucky Draw
+- Owner orders: Housie occasions -> 6 online occasions + "Others (you can name it)", nothing picked; Bingo list unchanged; every organizer/host question shows dark blue "Completed" or maroon "Please recheck" + what to fix; all 3 games via console; full sub-step audit with all combinations, smoke tests, fix, re-audit, re-test, until clean.
+- Housie 1.17.4: branch housie-1.17.4-occasions head 6118309 (tests updated; new question-marks test proved to fail when clearing removed; only known pre-existing failures). Audit A running.
+- Lucky Draw 1.6.1: branch luckydraw-question-marks 53da43b (2 pre-existing failures only). Audit A running.
+- Bingo: builder still running (branch bingo-question-marks).
+- Earlier items: claim pause 1.17.3, console 0.4.6, home 2.6.3 LIVE; Rs 1 test PASS. OnePlus did not answer ssh this tick. G2 kit g2f still running on partner (no .done yet).
