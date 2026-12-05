@@ -154,3 +154,9 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 - Low LD163-A-L1: a mistyped PAY_VIA_CONSOLE value means nothing is payable (fail closed, by design).
 - OnePlus screenshots taken (evidence/2026-12-06/luckydraw-163-home.png, -pay.png) but the phone had no internet (ping: network unreachable), so they likely show an offline page.
 - Next: 1.6.4 rewrite the tools/legal fragments without we/our/us (owner approved 6 Dec).
+
+## 1.6.4 LIVE 6 Dec 2026
+- Pages deployment 20b078e1 (rollback 1e4268ed = 1.6.3 b08c56e). /version.json 1.6.4 commit 2001d33d28fd dirty false; viaConsole true; own-order routes and pay-with-credit 410; /pay -> console; no checkout.razorpay.com; refund sentence on / and /terms; /terms New Delhi only in the dispute clause; /zc 200; no whole-word we/our/us on served pages (only 'US privacy laws', the country).
+- Audits: luckydraw-164-A2 PASS + luckydraw-164-B PASS on 2001d33. PR #20.
+- Follow-ups for 1.6.5: (1) tools/legal/refund-policy.frag.html says "There is no refund after payment", which conflicts with the served Moneypenny Credits refund wording; align the draft to the served terms. (2) vendor/game-core/.../wording/src/documents.ts:60 has a copy of the dispute clause; check it is consistent.
+- OnePlus had no internet (ping: Network is unreachable), so no new screenshots; Lucky Draw 1.6.3 shots and the Housie 1.17.6 pay retake still pending.
