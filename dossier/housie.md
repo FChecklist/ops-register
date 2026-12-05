@@ -166,3 +166,10 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 3. `curl https://housie.corporatetambola.com/version.json` and `/api/status/health`; confirm version and `free_only:true`.
 4. Fresh clone, branch off master, read docs/KNOWLEDGE/README.md and the CHANGELOG top; add the new releases.json entry first; run tests one file at a time.
 5. Version bump (package.json, releases.json, CHANGELOG, docs/KNOWLEDGE/NN-RELEASE-x.md, release tests), PR with "not verified" list, two independent audits, BOSS deploys with rollback id written first; never touch PAY_VIA_CONSOLE or prices without the owner's yes.
+
+## Update 5 Dec 2026: 1.17.3 claim pause LIVE
+- Version 1.17.3, commit 3a9d3d0 (PR50 merge e34503f). Claim pause on (CLAIM_HOLD=1); every screen follows the holds.
+- Audits: OnePlus chold-A PASS, chold-B PASS on 3a9d3d0 (copies in audit-reports/2026-12-05/).
+- Deploy: Pages a672773b, rollback 7caefbb5 (1.17.2). Live /version.json says 1.17.3.
+- Live tests (kit2, 10 players, 3 false claimers): G1 auto/auto PASS (E6hf4cm); G4 manual start/auto calls PASS (E6hf4cm-MTTK); G3 manual start/host calls running (Ezc5re4).
+- Findings: F10 publish box says "starts on time by itself" for a manual-start game; F11 copied game code has old code + suffix and old screen redraws; F12 "Payment pending" flashes after publishing a free game; F13 host-call "Next number" sticks on "On its way..." until reload.

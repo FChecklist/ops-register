@@ -117,3 +117,8 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/RELEASE_RECIPE.md, docs/GO_LIVE_RUNB
 
 ## 12. 0.4.5 live (2 Dec)
 Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-console-complete-882589) with the release recipe. Live checks by GET: version.json 0.4.5; /, changes, pay-link, games/, llms.txt, sitemap, /api/me all 200; no address words; no Rs or erase words; mark on pages. Not Proven by a browser journey (no sign-in walk). Open: pending CONSOLE-0.4.6.
+
+## Update 5 Dec 2026: 0.4.6 built and audited, NOT deployed
+- Commit 8a8f551 (branch console-0.4.6): pay via Moneypenny (PAY_VIA_MONEYPENNY=1) and wording.
+- Audits: partner aud-con-A PASS, aud-con-B PASS (copies in audit-reports/2026-12-05/).
+- Held: deploys only after Moneypenny go-live and the owner's Rs 1 test. Live stays 0.4.5.

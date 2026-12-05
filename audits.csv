@@ -190,3 +190,15 @@ itservices-site PR6,head 8af32ca4aaffb7bd3aa19bce4c859c6d654846bf,B (independent
 itservices-site PR6,head 29d65ea0a20892251660ca62f26a9b574f4bcfe7,A2 (independent session),"PASS (low: mail mark not verbatim css, payframe no mark)",2026-12-02,PR6 comment 7345515004
 itservices-site PR6,head 29d65ea0a20892251660ca62f26a9b574f4bcfe7,B2 (independent session),"PASS (low: PR body 14 vs 15 tests, CI python vs python3)",2026-12-02,PR6 comment 7345538599
 housie 1.17.0 PR49 (head f5ca0a3),1.17.0,"audit A (independent session; verdict only in checklist-50 row 6 notes, NOT posted on the PR: 0 comments on GitHub 2 Dec)",FAIL (address test misses Gurugram/Gurgaon/Sector 14; small),2026-12-02,"source: checklist-50.csv row 6 status text; no PR comment exists. Re-audit needed on the fixed head, verdict must be posted on PR49"
+housie 1.17.3 claim pause,head 3a9d3d0,OnePlus chold-A,PASS,2026-12-05,audit-reports/2026-12-05/chold-A.md
+housie 1.17.3 claim pause,head 3a9d3d0,OnePlus chold-B,PASS,2026-12-05,audit-reports/2026-12-05/chold-B.md
+moneypenny invoice engine 0.3.0,head e14a87c,OnePlus mnpinv-A,"FAIL (MEDIUM, fixed in 1a1cec7)",2026-12-04,audit-reports/2026-12-05/mnpinv-A.md
+moneypenny invoice engine 0.3.0,head e14a87c,OnePlus mnpinv-B,"FAIL (MEDIUM, fixed in 1a1cec7)",2026-12-04,audit-reports/2026-12-05/mnpinv-B.md
+moneypenny paid path 0.4.0,head fac93b8 (includes 1a1cec7),OnePlus mnp-A,"FAIL (MEDIUM: Rs text not rupee sign, gamepay.js:49)",2026-12-05,audit-reports/2026-12-05/mnp-A.md
+moneypenny paid path 0.4.0,head fac93b8,OnePlus mnp-B,PASS,2026-12-05,audit-reports/2026-12-05/mnp-B.md
+moneypenny paid path 0.4.1,head 7936165,OnePlus mnp2-A,PASS,2026-12-05,audit-reports/2026-12-05/mnp2-A.md
+moneypenny paid path 0.4.1,head 7936165,OnePlus mnp2-B,PASS,2026-12-05,audit-reports/2026-12-05/mnp2-B.md
+console 0.4.6,head 8a8f551,partner aud-con-A,PASS,2026-12-05,audit-reports/2026-12-05/con-A.md
+console 0.4.6,head 8a8f551,partner aud-con-B,PASS,2026-12-05,audit-reports/2026-12-05/con-B.md
+home 2.6.3,head bbdc210,partner aud-home-A,PASS,2026-12-05,audit-reports/2026-12-05/home-A.md
+home 2.6.3,head bbdc210,partner aud-home-B,PASS,2026-12-05,audit-reports/2026-12-05/home-B.md
