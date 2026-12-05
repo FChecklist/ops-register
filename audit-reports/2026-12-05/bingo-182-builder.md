@@ -31,3 +31,13 @@
 - The zc-flow.js fix must also go into the console source before the next vendor-pack, or it will be overwritten.
 - The console must actually refund Bingo cancels as Moneypenny Credits (console 0.4.7 side).
 - Partner proxy 127.0.0.1:3128 was down; code reached the partner by git bundle.
+
+## Fix round 1 (M1), 2026-12-05
+
+- Head: 432faccdf9b9c4400500251e404cf57f0545ea2f (from 55a2a699).
+- Terms version bumped 2026-11-01 -> 2026-12-05 (date 5 December 2026) in brand.ts TERMS_VERSION, game-core documents.ts TERMS_VERSION/TERMS_DATE, consent-text.json, consent.js, terms.html (version line, data-version, 3 meta descriptions); test pins in account/branding/pages tests updated.
+- Old consents kept: brand.ts PREVIOUS_TERMS_VERSIONS=["2026-11-01"]; hasConsent (co-host K5 gate) accepts current or previous version.
+- New tests: terms.test.ts M1 (page data-version and version line == TERMS_VERSION == 2026-12-05, consent-text + consent.js match); consent.test.ts (2026-11-01 row honoured, unknown version not).
+- Partner (C:\work\g3\bld-bingo182-r1, frozen install, one file at a time): terms 14/0, consent 24/0, account 8/0, branding 34/0, web pages 132/0.
+- Falsified: brand.ts reverted to 2026-11-01 -> terms.test 4 fail incl. M1 test; restored.
+- L1-L5 untouched.
