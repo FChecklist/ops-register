@@ -69,3 +69,8 @@ Head now cd4d44212a04466d08cd8c19adfe6bbbbc09e0ea (PR #8, commits 9546765 + cd4d
 - `test/fx.test.js` hold-rate test paid an INR order from US$ credits (the very bug); it now buys INR credits.
 - Tests `test/currency-spend.test.js` CS1-CS7: USD-only cannot pay INR; INR-only cannot pay USD; mixed pays only matching lots; legacy lot = INR; reserve_item with currency; refund returns INR with 365-day end; bonus currency-free. Falsified: reserve filter removed -> CS1-4 red; usableCredits filter removed -> CS5 red; legacy-as-INR removed -> CS4 red; refund currency dropped -> CS6 red; bonus made strict -> CS7 red; restored -> green.
 - Partner run (C:\work\g3\bld-mnp050-r1, bundle, `bun install --frozen-lockfile`, one file at a time): all 30 test files PASS at cd4d442.
+
+## BOSS ruling on fix round 1 (head cd4d442)
+1. Bonus credits (promotional, no currency, nothing paid) may pay in either currency. Accepted: no money was paid for them, and treating them as INR would block US$ hosts from using them.
+2. Game spends (`reserve_item` with no currency) are priced in credits, and 1 credit = 1 US cent in both currencies under the owner's table, so a credit-priced game spend stays currency-neutral. Accepted.
+3. What must hold: a spend that names a currency (a pay link or order) uses only lots of that currency, and a refund or return keeps the original lot currency and the 365-day expiry. Auditors check exactly this.
