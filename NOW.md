@@ -467,3 +467,10 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - Low LD163-A-L1: a mistyped PAY_VIA_CONSOLE value means nothing is payable (fail closed, by design).
 - OnePlus screenshots taken (evidence/2026-12-06/luckydraw-163-home.png, -pay.png) but the phone had no internet (ping: network unreachable), so they likely show an offline page.
 - Next: 1.6.4 rewrite the tools/legal fragments without we/our/us (owner approved 6 Dec).
+
+## 6 Dec 01:20 IST (DEPLOYER) - Moneypenny 0.5.0 LIVE (INR + US$)
+- Head be7931623f66 (PR #8), clean worktree C:\ct\dep-mnp050, 421/421 tests, migrations.gen.js matches commit.
+- Worker version 2ef05323-becb-4206-a1d5-5da6d9df5039 (100%), rollback d4cfe90a-4041-4d91-884c-1c58b0793c71; migration 0007_paylink_currency.sql applied (in-DO on first request, additive nullable column); DB is a SQLite Durable Object not D1: no bookmark id API from wrangler, point-in-time restore reference = 2026-12-05T19:49:05Z (DO PITR 30 days).
+- /health before and after identical (workers.dev + custom domain): ok:false (stale FX since 4 Dec 10:46 UTC), db:true, rail ok:true. /health has no version field; version per wrangler message "0.5.0 be79316".
+- Unauthenticated POST /v1/purchase, /v1/spend/reserve, /v1/credit: 401. EUR refusal (bad_currency) sits behind auth: skipped, covered by test/currency.test.js. Console live 0.4.8: /auth/me ok, /pay/credits 403 bare; signed-in billing balance view NOT checked (needs sign-in); /v1/balance unchanged in this diff.
+- currency rules per the BOSS ruling; US$ not proven until the first real US$ payment; console 0.4.9 next.
