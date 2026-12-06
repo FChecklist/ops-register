@@ -19,3 +19,7 @@ UAT is released when, on the UAT replica with all changes above applied: (1) eve
 
 ## Log
 - 2026-12-06: checklist created. Live deploys of U02 and U03 are ON HOLD until UAT is released (supersedes the earlier "deploy if both pass" for Home 2.6.5).
+- 2026-12-06 ~14:20 IST: U02 console 0.4.13 head d8cf75be21fe15d88aed1785c4e1b03a8ce57e3c (PR 25): audit A PASS (console-0413-A.md), audit B PASS (console-0413-B.md). Live deploy HELD until UAT released. Plan: club 0.4.13 + 0.4.14 into ONE live deploy (0.4.14 stacks on PR 25) to save a cycle.
+- 2026-12-06: U03 Home 2.6.5 head 896ba8853ceec3236c37a28699a91f12a22f3560 (PR 19): audit A PASS (056f714, home-265-A.md), audit B2 PASS (home-265-B2.md). Live deploy HELD until UAT released.
+- 2026-12-06: money trace (money-oddities-trace.md): F1 serious (Moneypenny 0.5.1 fix + console wording, building), F2 and F3 display (console 0.4.14), F4 backlog (needs owner okay to expose unpaid flag or neutral status).
+- Backlog (audit A on 0.4.13, not blockers): malformed server rows can still print undefined/NaN/Invalid Date on console screens (missing cap, billing date/payer, credit fields, pay-link amount); harden in a later release.
