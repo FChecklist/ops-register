@@ -87,3 +87,6 @@ Deploy to Vercel / change Vercel or Cloudflare dashboard settings / type OTP cod
 
 ## Result rule (owner, 3 Dec 2026)
 checklist-50.csv column `result` is a yes/no check: COMPLETED or PENDING, nothing else. COMPLETED only when the row is Proven (a real journey walked on live with evidence); Built, Audited or Live stay PENDING. After every release or decision: update the row's status, live_version, release_date, version_notes, result and result_date, the matching checklists/CL-*.csv point, VERSIONS.csv / version-history.csv, and push to master in the same step. Before starting any work, check the row and pending.csv so nothing is done twice.
+
+## GATE P1-RELEASE: Priority 1 gate to release (owner accepted 6 Dec 2026)
+File: COMMERCIAL-RELEASE-GATE-2026-12-06.md. 1. Did I read it? NO -> read it. 2. Is every G line DONE with evidence before I write "ready", "complete" or "commercial release"? NO -> say OPEN lines to the owner in one line, do not claim ready. 3. Did I make any real payment myself? (must be NO; G1-G3 are the owner's step.)

@@ -515,3 +515,5 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - PR #56 merged into master (merge commit, same method as PR #55).
 
 - 6 Dec: repo defaults now match live: moneypenny master = 0.5.0 (PR #9, a1d739295bfd); corporate-home home-bar-qa = 2.6.4 (PR #20, 97e1a3756fc2). Home 2.6.5 PR 19 not merged.
+
+- 2026-12-06 PRIORITY 1 GATE TO RELEASE written: COMMERCIAL-RELEASE-GATE-2026-12-06.md (15 lines G1-G15, all OPEN except G13 partly). Linked in GATES.md as GATE P1-RELEASE. Read before saying ready/complete.
