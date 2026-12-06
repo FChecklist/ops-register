@@ -137,3 +137,8 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/BINGO_GAME.md, docs/STATE.md (stale)
 ## 1.8.4 LIVE 6 Dec 2026
 - Pages deployment 1ef0bca5 (rollback b2fbd143-289e-4fa3-b498-9b53311851ba = 1.8.3 268abde). Head 9d2d2414a21b (release/1.8.4, PR #23), 2x PASS bingo-184-A2/B2. Clean clone C:\ct\dep-bingo184, frozen lockfile, version.json dirty false.
 - Live: /version.json 1.8.4 9d2d2414a21b dirty false; served pack/zc-flow.js identical to build, curLabel USD -> "US$", no "$ USD"; home 200; CSP no razorpay; viaConsole true; POST /api/checkout 410; /pay.html 302; /zc 200. Browser console CSP check not run (no browser used).
+
+## 6 Dec 2026 version reconcile (append, audit-reports/2026-12-06/version-reconcile.md)
+- Live: Bingo 1.8.4. Deploy 1ef0bca5-6015-4de7-ab39-f06b912b7a94 created 2026-12-06 01:39:50 UTC = 07:09:50 IST (build 01:39:32Z); PR #23 merged to master 01:42:00Z (master head 438230c6c312). Rollback b2fbd143 = 1.8.3 (created 5 Dec 18:24:51Z = 23:54:51 IST).
+- MISMATCH: live /version.json and version.json in the repo (9d2d241 and master) carry releasedAtIST 2026-12-06T20:00:00+05:30. The real deploy time is 07:09:50 IST, so that field is a placeholder that was 12 h 50 min in the future when the file went live. Not changed (would need a new audited release); proposal in version-reconcile.md.
+- Bingo D1 corporate-bingo has only a generic kv table; no key matching version or release (read-only check, names and key patterns only).

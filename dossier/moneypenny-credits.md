@@ -106,3 +106,8 @@ Rows in version-history-part3.csv. No git tags exist.
 - /health before and after identical (workers.dev + custom domain): ok:false (stale FX since 4 Dec 10:46 UTC), db:true, rail ok:true. /health has no version field; version per wrangler message "0.5.0 be79316".
 - Unauthenticated POST /v1/purchase, /v1/spend/reserve, /v1/credit: 401. EUR refusal (bad_currency) sits behind auth: skipped, covered by test/currency.test.js. Console live 0.4.8: /auth/me ok, /pay/credits 403 bare; signed-in billing balance view NOT checked (needs sign-in); /v1/balance unchanged in this diff.
 - currency rules per the BOSS ruling; US$ not proven until the first real US$ payment; console 0.4.9 next.
+
+## 6 Dec 2026 version reconcile (append, audit-reports/2026-12-06/version-reconcile.md)
+- Live: Moneypenny 0.5.0. Worker moneypenny deployment 4554b1b9 created 2026-12-05 19:49:49 UTC = 2026-12-06 01:19:49 IST at 100% of version 2ef05323-becb-4206-a1d5-5da6d9df5039 (uploaded 19:49:35Z, message '0.5.0 be79316'). Rollback version d4cfe90a (0.4.2 393e466; deployed 5 Dec 12:03:19Z = 17:33:19 IST). /health has no version field.
+- Repo: PR #8 (be793162) merged 2026-12-05 19:51:18Z into the stacked branch mnp-returned-credit-365, NOT master. Master head 3f09172bdc9b is still 0.2.0; be79316 is 23 commits ahead of master. CHANGELOG headings 0.5.0 and 0.4.2 still say 'not deployed'. Merging the chain to master is a proposal for an audited step.
+- The database is a Durable Object (SQLite), not D1; it was not read. Nothing in the repo's migrations writes an app version row.

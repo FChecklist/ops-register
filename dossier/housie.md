@@ -220,3 +220,8 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 - Live checks: version.json 1.17.8 69b5a29897d3 dirty false; home 200; unauthenticated /api/whoami 403 with no e-mail; handoff preflight 204; /api/checkout and /api/payments/verify 410; no razorpay in CSP on /, /pay, /pricing. Record: audit-reports/2026-12-06/housie-1178-deploy.md.
 
 - PR #56 merged into master (merge commit, same method as PR #55).
+
+## 6 Dec 2026 version reconcile (append, audit-reports/2026-12-06/version-reconcile.md)
+- Live: Housie 1.17.8. Deploy 9fdfcbda-5fcb-47a7-8c0c-e254439b759c created 2026-12-06 02:32:51 UTC = 08:02:51 IST (live /version.json releasedAtIST '06 Dec 2026, 08:02 IST' is correct); PR #56 merged to master 02:36:08Z (master head 27915ad0847f). Rollback 861dda52 = 1.17.7 (created 5 Dec 21:24:32Z = 6 Dec 02:54:32 IST).
+- Exact deploy times: 1.17.6 b5907db6 5 Dec 18:19:20Z = 23:49:20 IST; 1.17.5 9af0708f 15:38:59Z = 21:08:59 IST; 1.17.4 5f3f53ea 12:39:49Z = 18:09:49 IST; 1.17.3 a672773b 4 Dec 20:03:20Z = 5 Dec 01:33:20 IST; 1.17.2 7caefbb5 4 Dec 17:37:12Z = 23:07:12 IST (earlier note says 23:15 IST: report time); 1.17.0 b3240a0f 3 Dec 08:42:41Z = 14:12:41 IST.
+- apps/edge/src/releases.json entries 1.17.6 to 1.17.8 say 'time set at deploy' and were never stamped with the real time. Housie D1 corporate-tambola has only a generic kv table; no key matching version or release.

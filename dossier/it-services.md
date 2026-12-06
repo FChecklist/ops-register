@@ -131,3 +131,8 @@ PR7 ebf1411 (merge c54f910): pay frame Devanagari 139 mark, Terms s9 New Delhi s
 - Status 5 Dec: the credit return on cancel is NOT built yet (see BOSS-PROMPT.md section 13); building in priority 1.
 
 - 6 Dec 2026: 0.3.0 LIVE (PR 9 head 6aae551, 2x PASS audit-reports/2026-12-06/itservices-030-A.md and -B.md). Deploy 5e492f47, rollback 78019549 (0.2.2 a3c1464). Live checks, no payments: /version.json 0.3.0, / 200, credit-order without auth 401, webhook bad signature 400 (same as before), D1 webhook_log_safe present (142 rows). Secrets unchanged. US$ path live at IT Services; not proven until the first real US$ payment; Moneypenny 0.5.0 and console 0.4.9 still to go.
+
+## 6 Dec 2026 version reconcile (append, audit-reports/2026-12-06/version-reconcile.md)
+- Live: IT Services 0.3.0. Deploy 5e492f47 created 2026-12-05 19:29:11 UTC = 2026-12-06 00:59:11 IST; PR #9 merged 19:30:05Z (master head 0cdbe05b05a9 carries 0.3.0 in CHANGELOG and static/version.json). Rollback 78019549 = 0.2.2 a3c1464 (18:02:31Z = 23:32:31 IST).
+- CORRECTION (append-only) to the 0.2.2 timing: Cloudflare shows 0.2.2 first went live 4 Dec 2026 23:27:34 IST = 17:57:34 UTC (deploy 681d0fae, 21 s after PR #8 merged 17:57:13Z), not 5 Dec 00:05 IST. The same commit was re-uploaded on 5 Dec (f692dde1, 5c0fd66d, ebfdd187, c729b01e, 028e0965, 2ccb7fce, 78019549). Rollback 9b738fe0 = 0.2.1 c54f910 (3 Dec 09:03:11Z = 14:33:11 IST).
+- D1 itservices-payments (d1_migrations, product_catalog, plan_catalog, site, ...) has no app-version row; d1_migrations is the schema migration list, not a product version (table names only, not read).

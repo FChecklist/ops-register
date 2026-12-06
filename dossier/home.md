@@ -144,3 +144,9 @@ Deployed from PR17 merge cc38da5 (branch home-bar-qa) with wrangler to corporate
 ## 5 Dec 2026: 2.6.4 LIVE (refund words)
 - Commit ce27a94 (branch home-2.6.4-refund-words); Terms carry the owner refund sentence. Audits home-264-B, home-264-C PASS.
 - Deploy de2a9f6b (wrangler, branch main), rollback b143779e (2.6.3). Live: version.json 2.6.4 ce27a94, /terms sentence exact, / /pricing /terms 200, footer v2.6.4.
+
+## 6 Dec 2026 version reconcile (append, audit-reports/2026-12-06/version-reconcile.md)
+- Live: Home 2.6.4. Cloudflare Pages deploy de2a9f6b-c8f0-4eb3-9977-6d3831f81be4 created 2026-12-05 12:22:48 UTC = 17:52:48 IST, commit ce27a94d1419 (live /version.json 2.6.4, builtAt 12:21:05Z). Rollback b143779e = 2.6.3 bbdc210 (04:15:57Z = 09:45:57 IST).
+- Repo: default branch home-bar-qa (head c5002eb8d151) still holds 2.6.2; the 2.6.4 branch home-2.6.4-refund-words is NOT merged and its CHANGELOG says 'NOT deployed' (stale text; docs fix proposed, not made).
+- BUILT, NOT AUDITED, NOT LIVE: Home 2.6.5 (top-bar button reads Open Console), PR #19 head 056f714ee48461b56783a9cb13be35d676905cea, branch home-2.6.5-open-console, stacked on home-2.6.4-refund-words. Builder report says T01-T32 32 cases 3074 checks 0 failed; no independent audit; not merged; not deployed. The builder report's sentence 'Live Home is 2.6.3' is out of date: live is 2.6.4.
+- No version row exists in any database for Home (static site).

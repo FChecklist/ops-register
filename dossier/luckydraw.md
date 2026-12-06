@@ -166,3 +166,7 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 - What: prices in rupees or US$ by country (8 pairs equal Housie TB.PACKS), console links carry currency, refund as Moneypenny Credits 365 days in the same currency, consent 2026-12-06 accepted alongside 2026-11-01 and recorded as the browser sent it.
 - Audits: ld-165-A6 PASS + ld-165-B6 PASS on a893c64 (A..A5 / B..B5 failed or were superseded on earlier heads). PR #21.
 - Open: (1) the built CSP on /, /pricing, /terms, /partner still lists https://checkout.razorpay.com and https://api.razorpay.com (pages/build.mjs base CSP; unchanged since 1.6.4; no page there opens Razorpay), while the 1.6.5 CHANGELOG says no Razorpay host in any CSP; only /zc and /signin are clean. (2) apps/web/public/partner-terms.html:51 says "does not give refunds" (B6 note, not changed).
+
+## 6 Dec 2026 version reconcile (append, audit-reports/2026-12-06/version-reconcile.md)
+- Live: Lucky Draw 1.6.5. Deploy fb244556 created 2026-12-06 03:14:30 UTC = 08:44:30 IST (live /version.json builtAt 03:14:13Z; this product's version.json has no release-time field); PR #21 merged 03:18:03Z (merge 41eb27dedd48 on default branch feat/luckydraw-on-engine-2026-10-31). Rollback 20b078e1 = 1.6.4 (5 Dec 19:51:51Z = 6 Dec 01:21:51 IST).
+- Exact times: 1.6.3 1e4268ed 5 Dec 19:18:35Z = 6 Dec 00:48:35 IST; 1.6.2 d0f41ee9 16:24:21Z = 21:54:21 IST; 1.6.0 c28ac2bf 3 Dec 10:09:55Z = 15:39:55 IST. Lucky Draw D1 corporate-luckydraw has only a generic kv table; no key matching version or release.
