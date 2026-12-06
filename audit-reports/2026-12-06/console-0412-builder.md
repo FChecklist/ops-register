@@ -7,3 +7,12 @@
 - Tests: full suite one file at a time, 89 files, 1540 pass 0 fail (run before the last added test; tests/release-0-4-12.test.ts is 23 pass).
 - Mutations (repo "."): 449 run. 421 caught. 28 not caught, identical at 0.4.11 (checked on a clean 61187d2 copy: stale not-applicable, baseline-red dist/secrets/stamp/runbook, flow-pack-idkind-not-saved), so not caused by this release. 39 new c0412-* all caught; 9 older mutations re-pointed at the new Create/Home code and caught. 33 mutations aimed at other repos (bingo-* etc.) not run here.
 - Not done / open: live overlay payment window (owner chose same tab); the four sites' start buttons (later); game screens still count 1 to 6.
+
+## Fix round (audit A/B findings)
+- Old words "Copy link for finance" removed from public/ comments, CHANGELOG, KNOWLEDGE, releases.json (0.4.11 note); test no longer requires them.
+- Create hint now "Choose one game to go on."
+- Credit: real server sends only {credits, usd, inrMinor}, no currency word. Removed the invented currency; the credit shows rupees with US$ beside it, sentence now "The amount is shown in rupees and in US$." Test mock matches the real shape; CHANGELOG corrected; known limits (3-item To do, completed one-liner) listed.
+- not_started is no longer grouped as Completed (groupOf); test G1 + mutation c0412-notstarted-completed; screens.test updated.
+- c0412-home-next-no-pay applies and is caught.
+- Results: full suite 89 files, 1542 pass / 0 fail; c0411+c0412 mutations 47 of 47 caught.
+- Branch release/0.4.12, head 46d79d17212acbdc83b88f7244385ac311056848, PR 24.
