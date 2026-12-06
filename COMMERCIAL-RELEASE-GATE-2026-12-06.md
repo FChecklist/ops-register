@@ -36,3 +36,4 @@ Cosmetic items; audit low findings (3-item To do cap on Home, completed games on
 
 - 2026-12-06 (owner order): UAT stage added. All fixes are applied and tested FIRST in the UAT replica on the partner laptop; UAT is released for commercial release first; then the same changes are deployed live. See UAT-CHANGE-CHECKLIST-2026-12-06.md. Live deploys of console 0.4.13 and Home 2.6.5 are on hold until UAT is released.
 - 2026-12-06 17:59 IST: G12 first half DONE: Home 2.6.5 live (deploy 2f1cd871-e4f3-49bd-8c5d-8d2bc15143f1, rollback de2a9f6b). Bingo placeholder fix still OPEN, so G12 stays OPEN.
+- 2026-12-06 18:10 IST: Moneypenny 0.5.1 live (d72fc8e2, rollback 2ef05323) and console 0.4.14 live (c74efaba, rollback 8a5b4cf6). G10 US$ start for a foreign visitor still UNPROVEN live: an AI cannot start a payment without the owner's sign-in; R25 (503 in replica) open, see live-deploy-mnp051-con0414.md. G13 to repeat after merges.
