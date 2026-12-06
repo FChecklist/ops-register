@@ -1,0 +1,4 @@
+# Home 2.6.5 deploy, 6 Dec 2026
+Head 896ba8853ceec3236c37a28699a91f12a22f3560 confirmed via git ls-remote before and after clone (fresh clone C:\ct\dep-home265, tree clean). Before: live deploy de2a9f6b (2.6.4, ce27a94); rollback known b143779e (2.6.3).
+Deploy: node tools/build.mjs then npx wrangler@3 pages deploy dist --project-name corporatetambola-home --branch main. New deploy id 2f1cd871-e4f3-49bd-8c5d-8d2bc15143f1 (12:29:25 UTC). Rollback: redeploy de2a9f6b (or b143779e).
+Live checks: version.json 2.6.5 commit 896ba885 dirty false; / /games /pricing /terms /privacy /how-it-works /contact /llms.txt all 200; footer shows v2.6.5; gate.js has Open Console code; no target=_blank on any checked page (console links same tab); signed-out shows Sign in; no page console errors (the only CSP console lines came from my own injected test script). Signed-in label not checked live (needs owner session).
