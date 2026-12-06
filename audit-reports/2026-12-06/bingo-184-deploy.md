@@ -17,3 +17,4 @@ Gate: bingo-184-A2 PASS, bingo-184-B2 PASS, both on this head.
 - Browser console CSP errors not checked in a browser (no browser used); CSP header itself unchanged from 1.8.3 pattern.
 
 Verdict: LIVE. No rollback needed.
+- PR #23 merged into master (merge commit, head check 9d2d241).
