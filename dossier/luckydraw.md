@@ -160,3 +160,9 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 - Audits: luckydraw-164-A2 PASS + luckydraw-164-B PASS on 2001d33. PR #20.
 - Follow-ups for 1.6.5: (1) tools/legal/refund-policy.frag.html says "There is no refund after payment", which conflicts with the served Moneypenny Credits refund wording; align the draft to the served terms. (2) vendor/game-core/.../wording/src/documents.ts:60 has a copy of the dispute clause; check it is consistent.
 - OnePlus had no internet (ping: Network is unreachable), so no new screenshots; Lucky Draw 1.6.3 shots and the Housie 1.17.6 pay retake still pending.
+
+## 1.6.5 LIVE 6 Dec 2026
+- Pages deployment fb244556 (rollback 20b078e1 = 1.6.4 2001d33). /version.json 1.6.5 commit a893c6469047 dirty false; viaConsole true; POST /api/checkout and /api/payments/verify 410; /pay 302 to console with ?currency; /zc 200; /api/whoami 403; OPTIONS /api/console/handoff from the console origin 204; no visible "USD" on /, /pricing, /terms, /pay, /partner, /helpdesk, /privacy, /legal, /trust, /signin; consent.js served with 2026-12-06.
+- What: prices in rupees or US$ by country (8 pairs equal Housie TB.PACKS), console links carry currency, refund as Moneypenny Credits 365 days in the same currency, consent 2026-12-06 accepted alongside 2026-11-01 and recorded as the browser sent it.
+- Audits: ld-165-A6 PASS + ld-165-B6 PASS on a893c64 (A..A5 / B..B5 failed or were superseded on earlier heads). PR #21.
+- Open: (1) the built CSP on /, /pricing, /terms, /partner still lists https://checkout.razorpay.com and https://api.razorpay.com (pages/build.mjs base CSP; unchanged since 1.6.4; no page there opens Razorpay), while the 1.6.5 CHANGELOG says no Razorpay host in any CSP; only /zc and /signin are clean. (2) apps/web/public/partner-terms.html:51 says "does not give refunds" (B6 note, not changed).

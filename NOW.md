@@ -1,6 +1,7 @@
 # Now (read this first on every 30-minute tick)
 
 ## BOSS PIPELINE 3 Dec (read first; updated every 60 min by session "admiring-rubin")
+- 6 Dec IST: LUCKY DRAW 1.6.5 LIVE (PR 21 a893c64, 2x PASS A6 + B6; deploy fb244556, rollback 20b078e1). INR/US$ by country, refund as Moneypenny Credits, consent 2026-12-06. Open: Razorpay hosts still in built CSP on home/pricing/terms (unchanged since 1.6.4); partner-terms.html:51 wording. Details audit-reports/2026-12-06/ld-165-deploy.md.
 - 6 Dec IST: CONSOLE 0.4.10 LIVE (PR 22 ee88e7d, 2x PASS on 0015370 + restamp addendum; deploy 0b7e2328, rollback 303b22ce). Release stamp 08:30 IST. Follow-ups in audit-reports/2026-12-06/console-0410-deploy.md.
 - 6 Dec IST: IT SERVICES 0.3.0 LIVE (PR 9 6aae551, 2x PASS; deploy 5e492f47, rollback 78019549). US$ path live at IT Services; not proven until the first real US$ payment; Moneypenny 0.5.0 and console 0.4.9 still to go.
 - 5 Dec 00:45 IST TICK: partner BossChold2 still building (18 files changed, screens + flag), BossCon (b-con2) and BossHome running; BossHome RESTARTED with corrected brief (first brief wrongly named old prices 2,872/4,872/7,882 that 2.6.2 removed; nothing had been committed). BossMnp waiting for ChOld2. OnePlus mnpinv A+B running. Laptop RAM 0.9 GB, partner 2.8 GB. Nothing to merge/deploy this tick. Pipeline 2/9 live today (Housie 1.17.2, IT Services 0.2.2).
