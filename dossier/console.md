@@ -152,3 +152,8 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 - Fault: deploy 3c14a70d was built with `--env preview` (ENV preview, *.pages.dev game origins), so Start failed (wrong-address) for Housie/Bingo/Lucky Draw and Lucky Draw showed "slow". RCA: audit-reports/2026-12-06/console-start-handoff-rca.md.
 - Fix: fresh clone C:\ct\dep-con049-live at 3b508334d4ca, `node build.mjs --env live`, diffed against preview output (env-dependent values only), `wrangler pages deploy dist --branch main`. Deploy 303b22ce. Rollback 3c14a70d (also 5b57b907, 0.4.8).
 - Live: version 0.4.9 env live commit 3b508334d4ca; games.config.js ENV live with housie./bingo./luckydraw.corporatetambola.com; home 200; game homes + capabilities 200; handoff preflight 204. Start not clicked (needs sign-in).
+
+## 0.4.10 (6 Dec 2026, 08:30 IST)
+- PR 22 audited head 00153703e2e0 (audits A and B PASS); owner-ordered restamp ee88e7d8f835 (releases.json time only; audits carry, see console-0410-restamp-boss-addendum.md).
+- Clean clone at ee88e7d, `node build.mjs --env live`, check-dist --deploy fresh, deploy via the deploy.mjs guard then wrangler pages deploy (branch main). Deploy 0b7e2328. Rollback 303b22ce (0.4.9 live build).
+- Live: version.json 0.4.10 env live commit ee88e7d8f835, releasedAtIST 06 Dec 2026, 08:30 IST; games.config.js ENV live, *.corporatetambola.com origins; module imports carry ?v=ee88e7d8f835; HTML Cache-Control no-cache; sw.js CACHE console-shell-v2 network first; home 200; handoff preflight 204 for bingo, housie, luck, luckydraw, snakes, tictactoe.
