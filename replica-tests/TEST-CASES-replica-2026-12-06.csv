@@ -41,3 +41,9 @@ R39,phone-slow,oneplus,Throttle network then open My games,Page still usable; no
 R40,a11y-keyboard,partner,Tab through Create and My games,Every control reachable; radios arrow-key; visible focus,Accessibility
 R41,legal-words,partner,Read terms/privacy/footers on all five sites,No address; India only; no USD word; refund wording right,Legal rule
 R42,security-headers,partner,Fetch each site headers,No razorpay host in game CSP; consoles frame rules as designed,CSP rule
+R43,housie-ticket,partner,Join a fake Housie game as a player and take tickets,Ticket numbers valid (3 rows x 9 cols; 15 numbers; column ranges right); max 3 tickets per player; a 4th is refused kindly,Ticket rule
+R44,housie-ticket-claims,partner,Mark numbers and claim line/full house,Valid claim accepted; false claim refused; one winner recorded per prize,Ticket claims
+R45,bingo-card,partner,Join a fake Bingo game and open the card,Card has right size and numbers; free space; marking works; bingo claim validates,Card rule
+R46,card-ticket-print-view,partner,Open the printable/downloadable ticket or card if offered,Same numbers as on screen; no personal data beyond name given,Ticket/card output
+R47,ld-entry,partner,Enter a fake Lucky Draw,Entry recorded once per person; draw cannot pick the same person twice,Entry rule
+R48,ticket-card-phone,oneplus,Open a Housie ticket and a Bingo card on the phone,Numbers readable; tap to mark works; no sideways scroll,Phone UX
