@@ -150,3 +150,5 @@ Deployed from PR17 merge cc38da5 (branch home-bar-qa) with wrangler to corporate
 - Repo: default branch home-bar-qa (head c5002eb8d151) still holds 2.6.2; the 2.6.4 branch home-2.6.4-refund-words is NOT merged and its CHANGELOG says 'NOT deployed' (stale text; docs fix proposed, not made).
 - BUILT, NOT AUDITED, NOT LIVE: Home 2.6.5 (top-bar button reads Open Console), PR #19 head 056f714ee48461b56783a9cb13be35d676905cea, branch home-2.6.5-open-console, stacked on home-2.6.4-refund-words. Builder report says T01-T32 32 cases 3074 checks 0 failed; no independent audit; not merged; not deployed. The builder report's sentence 'Live Home is 2.6.3' is out of date: live is 2.6.4.
 - No version row exists in any database for Home (static site).
+
+## 6 Dec 2026 merge (append): live 2.6.4 (ce27a94) merged into default home-bar-qa by PR #20, merge commit 97e1a3756fc2; tree equals home-2.6.4-refund-words (git diff empty). PR 19 (2.6.5) untouched, base still home-2.6.4-refund-words. See audit-reports/2026-12-06/branch-merges.md.

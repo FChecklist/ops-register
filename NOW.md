@@ -513,3 +513,5 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - Live checks: version.json 1.17.8 69b5a29897d3 dirty false; home 200; unauthenticated /api/whoami 403 with no e-mail; handoff preflight 204; /api/checkout and /api/payments/verify 410; no razorpay in CSP on /, /pay, /pricing. Record: audit-reports/2026-12-06/housie-1178-deploy.md.
 
 - PR #56 merged into master (merge commit, same method as PR #55).
+
+- 6 Dec: repo defaults now match live: moneypenny master = 0.5.0 (PR #9, a1d739295bfd); corporate-home home-bar-qa = 2.6.4 (PR #20, 97e1a3756fc2). Home 2.6.5 PR 19 not merged.
