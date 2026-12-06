@@ -38,3 +38,9 @@ F20 consent.js old K3 1 red; F21 consent-text.json old K3 1; F22 "No refunds." i
 - All 10 recordConsent callers now pass the sent version: hostsetup.ts:135 (K5), pay.ts:511 and :568 (K3), people.ts:388 (K6), worker.ts:753 (K2), :964 and :1050 (K5), :1773 (K4), :2060 (K1), :2185 (K6). A test lists every call in apps/edge/src and fails if one lacks it.
 - Tests (affected files only, per instruction): edge ld-1-6-5 15/15, consent 23/23, people 43/43, account 8/8, google-signin 10/10, web guide 12/12, partner-notice 3/3. No full suite this round.
 - Falsified: F37 K2 call without the sent version 1 red; F38 K6 call without it 1. Both restored: 0 fail, git clean.
+
+## Fix round 5 (audit A5; head a893c6469047d809b64def474afd9d4f3b2cfab5)
+- worker.ts /api/host/become-organizer (K2 sign-up from a Host): createOrganizer(..., "host-to-organizer", true, b?.consent?.v). It now records the version the browser sent. All three createOrganizer calls with ticked=true (start, signin-google, host-to-organizer) pass it; the fourth call (ticked=false, no consent recorded) is unchanged.
+- Test (apps/edge/test/ld-1-6-5.test.ts) now takes every createOrganizer(env, req, ...) line with ticked=true in worker.ts, expects exactly 3, and requires b?.consent?.v on each, besides the earlier recordConsent( check.
+- Each file run alone on the partner (bld-ld165): edge ld-1-6-5 15/15, consent 23/23, people 43/43, account 8/8, google-signin 10/10, web ld-1-6-5 11/11. No full suite this round.
+- Falsified: F39 host-to-organizer call without the version 1 red; F40 start sign-up without it 1 red. Both restored: 0 fail, git clean.
