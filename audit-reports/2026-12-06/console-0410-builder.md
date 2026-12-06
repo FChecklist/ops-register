@@ -23,3 +23,7 @@ Edited on main laptop C:\ct\bld-console0410; tests run on partner laptop C:\work
 - Games must vendor this game-pack and keep `currency` through their signin.html redirect for the pay-step preselect to reach users.
 - Browsers with the old v1 worker get sw.js update on next navigation (browser bypasses HTTP cache for sw.js, max 24 h).
 - Deploy: `node build.mjs --env live`, `node tools/deploy/deploy.mjs --branch main` after merge + stamp. Not done.
+
+## Restamp (owner order)
+- releases.json 0.4.10 releasedAt 2026-12-06T12:00:00Z -> 2026-12-06T03:00:00Z (06 Dec 2026, 08:30 IST). version.json and footer text are generated from it at build (istText gives "06 Dec 2026, 08:30 IST"). No test held the old time; nothing else changed.
+- Diff: releases.json only. Commit ee88e7d on PR 22. Re-run one at a time on partner: release-0-4-10, release-0-2-2, sitemap-content, deploy-dist = 0 fail.
