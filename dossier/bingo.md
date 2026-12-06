@@ -133,3 +133,7 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE.md, docs/BINGO_GAME.md, docs/STATE.md (stale)
 - Pages deployment b2fbd143-289e-4fa3-b498-9b53311851ba (rollback 23d2dda0-2495-41fd-9c99-7940b890f9a0 = 1.8.2 432facc). Head 268abde, PR #22, 2x PASS bingo-183-A/B2. Built on partner from a clean checkout (an earlier upload 5126a21f was dirty:true from bun.lock and was replaced at once).
 - Live: /version.json 1.8.3 268abde dirty false; no razorpay in CSP on / and /pay.html; viaConsole true; POST /api/checkout 410; /pay.html 302 to console; consent 'Corporate Bingo Terms, Version 2026-12-05'; sw cb-game-v35; Moneypenny 365-day credit sentence; /zc 200; no console-domain fetch needing CSP. Screenshots evidence/2026-12-05/bingo-183-home.png, bingo-183-pay.png.
 - For 1.8.4: L1 MANIFEST.json still says 1.8.2; L2 a bad flag value (e.g. 'closed') pauses the credit/ledger timers.
+
+## 1.8.4 LIVE 6 Dec 2026
+- Pages deployment 1ef0bca5 (rollback b2fbd143-289e-4fa3-b498-9b53311851ba = 1.8.3 268abde). Head 9d2d2414a21b (release/1.8.4, PR #23), 2x PASS bingo-184-A2/B2. Clean clone C:\ct\dep-bingo184, frozen lockfile, version.json dirty false.
+- Live: /version.json 1.8.4 9d2d2414a21b dirty false; served pack/zc-flow.js identical to build, curLabel USD -> "US$", no "$ USD"; home 200; CSP no razorpay; viaConsole true; POST /api/checkout 410; /pay.html 302; /zc 200. Browser console CSP check not run (no browser used).
