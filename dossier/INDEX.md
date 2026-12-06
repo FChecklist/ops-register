@@ -36,3 +36,6 @@ Also written (added 2 Dec by D2; the earlier line said "no file yet" and was wro
 - partner-circle.md: Partner Circle (1.0.x, not deployed).
 
 Not yet written (no file): Lucifertech site (lucifertech.com), Rajat Sir older sites. They are mentioned in platform-cloudflare-domains.md and the state notes only.
+
+Also written (6 Dec, replica builder):
+- local-replica.md: the local replica of the whole suite on the partner laptop (ports, commits, start/stop, fake data, what is faked, re-sync).

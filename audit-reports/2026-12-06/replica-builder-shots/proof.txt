@@ -1,0 +1,538 @@
+
+===== visitor country IN =====
+signed in as the fake organizer: demo1@demo-test.invalid
+--- console mygames (IN) ---
+Home
+My games
+Create
+Billing
+Account
+demo1@demo-test.invalid
+Participant details are deleted within 24 hours of the game · built to follow India's DPDP Act, the EU GDPR, US privacy law and a global data policy · built for corporate close-group online games.More
+My games
+
+Every game you organize, host or help with, in one list.
+
+Control room
+
+A person who is on your list comes in with nothing else.
+The organizer or a Host lets in a person who is not on the list.
+Corporate Housie (Tambola): A person who came with a Co-host’s link is let in by that Co-host, a Host or the organizer.
+Corporate Housie (Tambola): A family host lets in their own family and friends, up to 15 minutes before the game begins. They need no ID.
+Corporate Housie (Tambola): In an open game nobody needs to let anyone in. A person gives their name, mobile number and email ID, and comes in.
+All
+Coming up
+Finished
+CORPORATE HOUSIE (TAMBOLA)
+rep-housie-unpaid-100
+Organizer
+Published, payment pending
+
+Game ID rep-housie-unpaid-100
+
+Published, payment is pending. Don’t worry. The game will not start until the payment is done, and you can cancel it at any time.
+
+You are at step 6 of 6: Pay. Next: nothing more to do here.
+
+Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+up to 100 people
+
+You let in the people who are not on your list. Your Hosts can help.
+
+Open
+Pay now
+Make a copy
+CORPORATE BINGO
+rep-bingo-unpaid-100
+Organ
+amounts seen: 
+--- console billing (IN) ---
+Home
+My games
+Create
+Billing
+Account
+demo1@demo-test.invalid
+Participant details are deleted within 24 hours of the game · built to follow India's DPDP Act, the EU GDPR, US privacy law and a global data policy · built for corporate close-group online games.More
+Billing
+
+If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day.
+
+Payment is taken by IT Services by Rajat Agarwal through Razorpay. Invoices and receipts name IT Services by Rajat Agarwal as the seller.
+
+To pay
+rep-housie-unpaid-100
+Corporate Housie (Tambola) · Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+Pay
+Copy link for finance
+rep-bingo-unpaid-100
+Corporate Bingo · Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+Pay
+Copy link for finance
+rep-luckydraw-unpaid-100
+Corporate Lucky Draw · Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+Pay
+Copy link for finance
+Paid
+rep-housie-done-100
+Corporate Housie (Tambola) · 6 Dec 2026 · paid by you
+₹0
+rep-housie-paid-250
+Corporate Housie (Tambola) · 6 Dec 2026 · paid by you
+₹0
+rep-housie-paid-100
+Corporate Housie (Tambola) · 6 Dec 2026 · paid by you
+₹0
+
+Download the list as CSV
+
+Your credit
+
+Credit is used automatically when you pay for a game: the payment step shows it and takes it off the price.
+
+Your Moneypenny Credits
+₹4,154
+Use it for a new game
+
+Need help? hello@corporatetambola.co
+amounts seen: ₹0  ₹4,154
+--- console pay screen, Housie game (IN) ---
+No personal details needed. All participant information is deleted within 24 hours of the game.
+
+Game ID
+rep-housie-unpaid-100
+Draft
+1
+Date and time
+2 Who is this game for
+3 Tickets and prizes
+4 Brand & Breaks (optional)
+5 Check and publish
+Game dashboard · Opens after you publish
+1. Date and time
+
+Choose when your game begins. People can join from any location.
+
+What is the occasion?
+Employee online meet
+Employee and their family online party
+Vendor online meet
+Customer online party
+Office online party
+New Year online party
+Others (you can name it)
+Which day and time?
+Day
+Time
+Choose a time
+Time zone
+India time (UTC+5:30)
+Gulf time (UTC+4)
+South-east Asia time (UTC+8)
+UK time (UTC+0)
+US Eastern time (UTC-5)
+US Pacific time (UTC-8)
+Australia Eastern time (UTC+10)
+Other
+
+How should the game start?
+ The game starts by itself
+The game begins at the time you set. You do nothing.
+ You start the game
+The game waits for you. Press Start when you are ready.
+Who calls the numbers?
+ Numbers come by themselves
+A new random number appears every 12 seconds.
+ You call the numbers
+Press Next whenever you want a new random number.
+
+Your game: starts by itself at the time you set. The game calls th
+amounts seen: 
+--- Housie home page (IN) ---
+4
+23
+45
+61
+82
+12
+37
+49
+76
+88
+9
+28
+53
+67
+79
+B
+I
+N
+G
+O
+7
+21
+38
+52
+67
+3
+18
+33
+60
+71
+12
+26
+49
+64
+9
+29
+41
+55
+73
+14
+16
+44
+58
+69
+LUCKY
+DRAW
+No 27
+CORPORATE
+Housie (Tambola)
+CORPORATE
+Bingo
+CORPORATE
+Lucky Draw
+१३९
+4
+23
+45
+61
+82
+12
+37
+49
+76
+88
+9
+28
+53
+67
+79
+B
+I
+N
+G
+O
+7
+21
+38
+52
+67
+3
+18
+33
+60
+71
+12
+26
+49
+64
+9
+29
+41
+55
+73
+14
+16
+44
+58
+69
+LUCKY
+DRAW
+No 27
+CORPORATE
+Housie (Tambola)
+How it works
+Free up to 10 people
+Guide
+Brochure
+Refer & earn
+Signed in as Organizer · Open my console
+FOR HR TEAMS AND MANAGERS
+This week, which teams will you invite to a close group online Housie?
+
+Close group online games for employees and associates.
+
+Free up to 10 people
+Watch the video
+
+No software to buy: you pay per 
+amounts seen: ₹2,399  US$67
+
+===== visitor country US =====
+signed in as the fake organizer: demo1@demo-test.invalid
+--- console mygames (US) ---
+Home
+My games
+Create
+Billing
+Account
+demo1@demo-test.invalid
+Participant details are deleted within 24 hours of the game · built to follow India's DPDP Act, the EU GDPR, US privacy law and a global data policy · built for corporate close-group online games.More
+My games
+
+Every game you organize, host or help with, in one list.
+
+Control room
+
+A person who is on your list comes in with nothing else.
+The organizer or a Host lets in a person who is not on the list.
+Corporate Housie (Tambola): A person who came with a Co-host’s link is let in by that Co-host, a Host or the organizer.
+Corporate Housie (Tambola): A family host lets in their own family and friends, up to 15 minutes before the game begins. They need no ID.
+Corporate Housie (Tambola): In an open game nobody needs to let anyone in. A person gives their name, mobile number and email ID, and comes in.
+All
+Coming up
+Finished
+CORPORATE HOUSIE (TAMBOLA)
+rep-housie-unpaid-100
+Organizer
+Published, payment pending
+
+Game ID rep-housie-unpaid-100
+
+Published, payment is pending. Don’t worry. The game will not start until the payment is done, and you can cancel it at any time.
+
+You are at step 6 of 6: Pay. Next: nothing more to do here.
+
+Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+up to 100 people
+
+You let in the people who are not on your list. Your Hosts can help.
+
+Open
+Pay now
+Make a copy
+CORPORATE BINGO
+rep-bingo-unpaid-100
+Organ
+amounts seen: 
+--- console billing (US) ---
+Home
+My games
+Create
+Billing
+Account
+demo1@demo-test.invalid
+Participant details are deleted within 24 hours of the game · built to follow India's DPDP Act, the EU GDPR, US privacy law and a global data policy · built for corporate close-group online games.More
+Billing
+
+If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day.
+
+Payment is taken by IT Services by Rajat Agarwal through Razorpay. Invoices and receipts name IT Services by Rajat Agarwal as the seller.
+
+To pay
+rep-housie-unpaid-100
+Corporate Housie (Tambola) · Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+Pay
+Copy link for finance
+rep-bingo-unpaid-100
+Corporate Bingo · Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+Pay
+Copy link for finance
+rep-luckydraw-unpaid-100
+Corporate Lucky Draw · Mon 14 Dec, 1:42 pm IST (2:12 am your time)
+Pay
+Copy link for finance
+Paid
+rep-housie-done-100
+Corporate Housie (Tambola) · 6 Dec 2026 · paid by you
+₹0
+rep-housie-paid-250
+Corporate Housie (Tambola) · 6 Dec 2026 · paid by you
+₹0
+rep-housie-paid-100
+Corporate Housie (Tambola) · 6 Dec 2026 · paid by you
+₹0
+
+Download the list as CSV
+
+Your credit
+
+Credit is used automatically when you pay for a game: the payment step shows it and takes it off the price.
+
+Your Moneypenny Credits
+₹4,154
+Use it for a new game
+
+Need help? hello@corporatetambola.co
+amounts seen: ₹0  ₹4,154
+--- console pay screen, Housie game (US) ---
+No personal details needed. All participant information is deleted within 24 hours of the game.
+
+Game ID
+rep-housie-unpaid-100
+Published, payment pending
+1
+Date and time
+2 Who is this game for
+3 Tickets and prizes
+4 Brand & Breaks (optional)
+5 Check and publish
+Game dashboard
+Game dashboard
+Share this game link with your participants.
+
+Game ID rep-housie-unpaid-100
+
+Game link for participants
+
+Copy game link
+Copy a message to share
+Share on WhatsApp
+
+You are welcome to join the game. Game ID: rep-housie-unpaid-100. Open this game link on your phone: http://localhost:9102/z.html?e=rep-housie-unpaid-100
+
+Hosts and Co-hosts use this same link.
+
+Published, payment is pending. Don’t worry. The game will not start until the payment is done, and you can cancel it at any time.
+Ready check
+Game link shared with your participants
+○ Payment
+○ Prizes chosen
+○ Rehearsal done (optional)
+Payment
+Pending
+
+The system is still checking how this game is paid. Please try again in a moment.
+
+Practice before the real game
+REHEARSAL GAME 1Opens after you publish and pay
+
+Practice only, not your real game
+
+REHEARSAL GAME 2Opens after you publish and pay
+
+Practice only, not your real game
+
+REHEARSAL GAME 3
+amounts seen: 
+--- Housie home page (US) ---
+4
+23
+45
+61
+82
+12
+37
+49
+76
+88
+9
+28
+53
+67
+79
+B
+I
+N
+G
+O
+7
+21
+38
+52
+67
+3
+18
+33
+60
+71
+12
+26
+49
+64
+9
+29
+41
+55
+73
+14
+16
+44
+58
+69
+LUCKY
+DRAW
+No 27
+CORPORATE
+Housie (Tambola)
+CORPORATE
+Bingo
+CORPORATE
+Lucky Draw
+१३९
+4
+23
+45
+61
+82
+12
+37
+49
+76
+88
+9
+28
+53
+67
+79
+B
+I
+N
+G
+O
+7
+21
+38
+52
+67
+3
+18
+33
+60
+71
+12
+26
+49
+64
+9
+29
+41
+55
+73
+14
+16
+44
+58
+69
+LUCKY
+DRAW
+No 27
+CORPORATE
+Housie (Tambola)
+How it works
+Free up to 10 people
+Guide
+Brochure
+Refer & earn
+Signed in as Organizer · Open my console
+FOR HR TEAMS AND MANAGERS
+This week, which teams will you invite to a close group online Housie?
+
+Close group online games for employees and associates.
+
+Free up to 10 people
+Watch the video
+
+No software to buy: you pay per 
+amounts seen: ₹2,399  US$67
