@@ -32,3 +32,9 @@ F20 consent.js old K3 1 red; F21 consent-text.json old K3 1; F22 "No refunds." i
 - Tests: edge ld-1-6-5 14/14 (both versions accepted, odd version gets the refresh line, record keeps the sent version, K5 under the old version still counts). web ld-1-6-5 11/11 (9 tags carry ?v=1.6.5; no tick text in any public js/html, consent.ts or worker.ts, comments ignored). consent 23/23, guide 12/12, partner-notice 3/3 (pin updated to the versioned tag), question-marks 33/33.
 - Full suite 178 files one at a time on partner at f758383: only go-live (3), customer-text-1-6-0 (1), google-signin (20, only in the sequential run) plus guide and partner-notice. The last two were fixed in 81c826c and pass. That commit changed only guide.js and one test, so the full suite was not run again after it.
 - Falsified: F31 old version refused 2 red; F32 record ignores the sent version 1; F33 hasConsent current version only (K5 asked again) 1; F34 tick line back on the server 1; F35 pay.html tag without ?v 1; F36 "tick the box" back in site.js 1. All restored: 0 fail, git clean.
+
+## Fix round 4 (audit A4; head 9f578785fcf86ad9842bf846a22d238a7cd9551e)
+- worker.ts K2 sign-up: createOrganizer takes the sent consent version (7th argument) from both callers (email sign-up and Google sign-up, b?.consent?.v) and passes it to recordConsent. people.ts addPeople (K6 list add) passes b?.consent?.v.
+- All 10 recordConsent callers now pass the sent version: hostsetup.ts:135 (K5), pay.ts:511 and :568 (K3), people.ts:388 (K6), worker.ts:753 (K2), :964 and :1050 (K5), :1773 (K4), :2060 (K1), :2185 (K6). A test lists every call in apps/edge/src and fails if one lacks it.
+- Tests (affected files only, per instruction): edge ld-1-6-5 15/15, consent 23/23, people 43/43, account 8/8, google-signin 10/10, web guide 12/12, partner-notice 3/3. No full suite this round.
+- Falsified: F37 K2 call without the sent version 1 red; F38 K6 call without it 1. Both restored: 0 fail, git clean.
