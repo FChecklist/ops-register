@@ -218,3 +218,5 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 - Version 1.17.8, commit 69b5a29897d35f6fd2568e0ffba086c8c123b5e8 (PR #56). Audits housie-1178-A PASS, housie-1178-B PASS, on this head.
 - Deploy: clean clone C:\ct\dep-housie1178, same method as 1.17.7 (Pages incl. Functions bundle with edge worker). Pages 9fdfcbda-5fcb-47a7-8c0c-e254439b759c; rollback 861dda52-1e40-43e9-a762-cd9a7f187233 (1.17.7). No D1 migration, no env change.
 - Live checks: version.json 1.17.8 69b5a29897d3 dirty false; home 200; unauthenticated /api/whoami 403 with no e-mail; handoff preflight 204; /api/checkout and /api/payments/verify 410; no razorpay in CSP on /, /pay, /pricing. Record: audit-reports/2026-12-06/housie-1178-deploy.md.
+
+- PR #56 merged into master (merge commit, same method as PR #55).

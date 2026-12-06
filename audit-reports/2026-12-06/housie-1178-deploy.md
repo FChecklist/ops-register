@@ -21,3 +21,5 @@ Gate: housie-1178-A.md PASS, housie-1178-B.md PASS, both on this head.
 - Not done: signed-in console hand-off in a browser (needs owner sign-in).
 
 Verdict: LIVE. No rollback needed.
+
+- PR #56 merged into master (merge commit).
