@@ -26,3 +26,9 @@ Live Home is 2.6.3 (ops-register VERSIONS.csv says 2.6.4 is "branch home-2.6.4-r
 ## Notes
 - One slip of mine: a first partner run wrote its output file into the repo root, so the build copied it into dist and T30/T31 went red on it. Output files now go to C:\work\g3\out265. Two overlapping runs were started by mistake and killed by PID (no image-name kills); nothing of other agents touched.
 - Known pre-existing: falsify T21 "internal details leak into the public What's new list" stays green (documented in 2.6.4).
+
+## Full falsify (tests/falsify.mjs, head 056f714, partner laptop)
+165 went red, 1 stayed green, 0 invalid, real folder untouched. The one green is T21 "internal details leak into the public What's new list", the known pre-existing gap (same on bbdc210; documented in 2.6.4). All 5 T32 breaks are among the red.
+
+## Result
+Branch `home-2.6.5-open-console`, head `056f714ee48461b56783a9cb13be35d676905cea`, PR #19. T01-T32: 32 cases, 3074 checks, 0 failed. Not deployed, not merged.
