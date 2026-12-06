@@ -147,3 +147,8 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 - NOT checked live: the signed-in quote (currencyDefault + sizes ₹ and US$34..US$421, no GST line on US$) needs a sign-in (owner's code); covered by tests/pay-core.test.ts + pay-step.test.ts. OnePlus had no internet (Network is unreachable): no screenshots.
 - INR+US$ chain live end to end (console 0.4.9, Moneypenny 0.5.0, IT Services 0.3.0); not proven until the first real US$ payment; games' own price pages next.
 - Lows for 0.4.10: the INR worth line; the per-session host choice of currency.
+
+## 6 Dec 2026: console 0.4.9 rebuilt as live build (no code change)
+- Fault: deploy 3c14a70d was built with `--env preview` (ENV preview, *.pages.dev game origins), so Start failed (wrong-address) for Housie/Bingo/Lucky Draw and Lucky Draw showed "slow". RCA: audit-reports/2026-12-06/console-start-handoff-rca.md.
+- Fix: fresh clone C:\ct\dep-con049-live at 3b508334d4ca, `node build.mjs --env live`, diffed against preview output (env-dependent values only), `wrangler pages deploy dist --branch main`. Deploy 303b22ce. Rollback 3c14a70d (also 5b57b907, 0.4.8).
+- Live: version 0.4.9 env live commit 3b508334d4ca; games.config.js ENV live with housie./bingo./luckydraw.corporatetambola.com; home 200; game homes + capabilities 200; handoff preflight 204. Start not clicked (needs sign-in).

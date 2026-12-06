@@ -498,3 +498,7 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 ## 6 Dec (DEPLOYER) - Bingo 1.8.4 LIVE
 - Head 9d2d2414a21b (release/1.8.4, PR #23, 2x PASS bingo-184-A2/B2). Pages deploy 1ef0bca5. Rollback b2fbd143-289e-4fa3-b498-9b53311851ba (1.8.3).
 - Live checks pass: version 1.8.4 dirty false; prize currency label US$ (no "$ USD"); home 200; CSP no razorpay; viaConsole true; own-order 410; pay to console; /zc 200. No D1 migration, no env change.
+
+## 6 Dec (DEPLOYER) - Console 0.4.9 rebuilt as LIVE build
+- Same commit 3b508334d4ca, `--env live` (3c14a70d was a preview build). Pages deploy 303b22ce. Rollback 3c14a70d (also 5b57b907).
+- Live checks pass: ENV live, game origins *.corporatetambola.com, version 0.4.9, home 200, games reachable. Signed-in Start click still to do by owner. Hardening (refuse preview build on main) open.
