@@ -1,0 +1,16 @@
+
+# Money fixes builder report, 6 Dec 2026 (append-only)
+## PART 1 Moneypenny 0.5.1 (F1)
+- Branch mnp-currency-fix-051 from master a1d7392, head 3571c64366c2313b5459cba4b7374a06d08efb08, PR FChecklist/moneypenny#10. Fresh clone C:\ct\b-mnp051 (autocrlf false).
+- Change (src/gamepay.js, about 10 lines): usableCredits(...) now gets the game currency in openOrder, gameQuote (cur moved above it) and linkInfo; trySettle takes currency and passes it to reserveItem; gameStart passes b.currency, settleForOrder passes order.currency; any other caller (settleOpen) falls back to the game's latest paid order currency, else base currency. No change to prices, fx, quote endpoint, ledger shapes, webhooks.
+- Tests: whole suite file by file 425 pass / 0 fail. New CS9-CS12 in currency-spend.test.js (CS7/CS8 already existed in that file, so the requested cases are numbered CS9 to CS12): US$43 credit + INR game start stays unpaid with USD lot untouched; INR credit + INR game paid; mirrors for US$. CS9 and CS11 fail without the fix (checked). GQ2 and GL3 updated as ordered. Also gamepay.test.js and gamepay-guards.test.js bought US$ credit for INR games (same bug encoded): they now buy INR lots (buyInr helper).
+- Version 0.5.1: package.json, CHANGELOG, KNOWLEDGE (no version.json or health constant exists in the repo).
+## PART 2 Console 0.4.14
+- Branch release/0.4.14 on d8cf75be21fe, head a6548da43c6c44ae70620f4439e8e5227c5c6912, PR FChecklist/corporate-console#26 against claude/master-console-complete-882589. Clone C:\ct\b-console-0414.
+- (a) public/pay-link.js: "Paid / already paid for" only when paid === true. Deviation, honest: the console's answer for a nothing_due link carries no amount, so the page cannot show "Amount due" and a Pay button without new server/money logic; it says "Nothing is due on this link yet. Please ask the organizer to press Pay in their console." (the wording proposed in the trace). No server change in pay-core.ts.
+- (b) functions/_lib/cancel-credit.ts creditView adds byCurrency from Moneypenny's /v1/balance by_currency (only when present); billing.js creditShown prints "US$ 43" for a US$ lot, rupees for an INR lot, "US$ 43 and 3,400 credits in rupees" for both; sentence now "... valid for 365 days, only in the currency it was paid in." (the 0.4.12 test line that pinned the old sentence was updated).
+- (c) billing.js: amount 0 prints "Paid with Moneypenny Credits"; CSV Amount empty, Currency Credits.
+- sw cache console-shell-v6 (public changed); 0.4.10-0.4.13 tests and c0411-c0413 sw mutations moved to v6; releases[N] and changes[N] indexes in older release tests moved up by one; sitemap-content test follows 0.4.14. releases.json stamp 2026-12-06T08:40:00Z (14:10 IST).
+- Tests: tests/release-0-4-14.test.ts (8 tests, real handlePay and creditView answers). Full suite one file at a time 1556 pass / 0 fail (91 files). Mutations c0414-* 6/6 caught; changed-area (c0411-13 sw-cache-old, c0412 credit and billing, c0413 billing) 9/9 caught. node_modules installed locally (bun install); bun.lock not committed.
+## UAT (partner replica, fake data)
+- Moneypenny 8/8 PASS (scripts\uat-mnp051.mjs), console 4/4 PASS (scripts\uat-con0414.mjs). Details in UAT-CHANGE-CHECKLIST-2026-12-06.md. R26 PASS, R18 opens correctly; R19-R25 not re-run.
