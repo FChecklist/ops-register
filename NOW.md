@@ -502,3 +502,8 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 ## 6 Dec (DEPLOYER) - Console 0.4.9 rebuilt as LIVE build
 - Same commit 3b508334d4ca, `--env live` (3c14a70d was a preview build). Pages deploy 303b22ce. Rollback 3c14a70d (also 5b57b907).
 - Live checks pass: ENV live, game origins *.corporatetambola.com, version 0.4.9, home 200, games reachable. Signed-in Start click still to do by owner. Hardening (refuse preview build on main) open.
+
+## 6 Dec (DEPLOYER) - Housie 1.17.8 LIVE
+- Version 1.17.8, commit 69b5a29897d35f6fd2568e0ffba086c8c123b5e8 (PR #56). Audits housie-1178-A PASS, housie-1178-B PASS, on this head.
+- Deploy: clean clone C:\ct\dep-housie1178, same method as 1.17.7 (Pages incl. Functions bundle with edge worker). Pages 9fdfcbda-5fcb-47a7-8c0c-e254439b759c; rollback 861dda52-1e40-43e9-a762-cd9a7f187233 (1.17.7). No D1 migration, no env change.
+- Live checks: version.json 1.17.8 69b5a29897d3 dirty false; home 200; unauthenticated /api/whoami 403 with no e-mail; handoff preflight 204; /api/checkout and /api/payments/verify 410; no razorpay in CSP on /, /pay, /pricing. Record: audit-reports/2026-12-06/housie-1178-deploy.md.

@@ -213,3 +213,8 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 - Live checks: /version.json 1.17.7 1eee13f01716 dirty false. From an India IP (cdn-cgi/trace loc=IN) /pay and /pricing carry meta tb-cur INR; a client CF-IPCountry: US header is overwritten by Cloudflare (still INR), so the US$ default by IP was not proven live (unit tests only). /pricing US$ column = TB.PACKS (34, 51, 67, 84, 101, 169, 253, 421), "US$" label, no "USD" text, GST line says no GST is added. pay.js #payBtn -> console.corporatetambola.com/?currency=<chosen>. POST /api/checkout and /api/payments/verify 410. CSP on /, /pay, /pricing has no razorpay; /pay and /pricing script-src carries a per-request nonce, served private no-store, and the inline script carries the matching nonce. No Cloudflare challenge script was injected at check time, so the nonce copy onto it was not observed. Credit sentence (365 days) on /terms. Browser console CSP check not run (no browser used).
 
 - PR #55 merged into master (merge commit, same method as PR #54).
+
+## 6 Dec (DEPLOYER) - Housie 1.17.8 LIVE
+- Version 1.17.8, commit 69b5a29897d35f6fd2568e0ffba086c8c123b5e8 (PR #56). Audits housie-1178-A PASS, housie-1178-B PASS, on this head.
+- Deploy: clean clone C:\ct\dep-housie1178, same method as 1.17.7 (Pages incl. Functions bundle with edge worker). Pages 9fdfcbda-5fcb-47a7-8c0c-e254439b759c; rollback 861dda52-1e40-43e9-a762-cd9a7f187233 (1.17.7). No D1 migration, no env change.
+- Live checks: version.json 1.17.8 69b5a29897d3 dirty false; home 200; unauthenticated /api/whoami 403 with no e-mail; handoff preflight 204; /api/checkout and /api/payments/verify 410; no razorpay in CSP on /, /pay, /pricing. Record: audit-reports/2026-12-06/housie-1178-deploy.md.
