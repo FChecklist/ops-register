@@ -157,3 +157,10 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 - PR 22 audited head 00153703e2e0 (audits A and B PASS); owner-ordered restamp ee88e7d8f835 (releases.json time only; audits carry, see console-0410-restamp-boss-addendum.md).
 - Clean clone at ee88e7d, `node build.mjs --env live`, check-dist --deploy fresh, deploy via the deploy.mjs guard then wrangler pages deploy (branch main). Deploy 0b7e2328. Rollback 303b22ce (0.4.9 live build).
 - Live: version.json 0.4.10 env live commit ee88e7d8f835, releasedAtIST 06 Dec 2026, 08:30 IST; games.config.js ENV live, *.corporatetambola.com origins; module imports carry ?v=ee88e7d8f835; HTML Cache-Control no-cache; sw.js CACHE console-shell-v2 network first; home 200; handoff preflight 204 for bingo, housie, luck, luckydraw, snakes, tictactoe.
+
+## 0.4.12 (6 Dec 2026, 12:55 IST; clubs 0.4.11)
+- PR 24 audited head 46d79d17212a (audits console-0412-A2 and B2 PASS); release stamp commit e8bd4dd5bd1a changes only releases.json releasedAt (2026-12-06T07:25:18Z). PR 24 merged into claude/master-console-complete-882589 as 8e9485f9; PR 23 (0.4.11) shows merged through it. Branches not deleted.
+- 0.4.11 (Pay stays in the console via POST /pay/link, Copy Payment Link works) and 0.4.12 (game-first Create, slim My games/Home/Billing, credit in rupees and US$, console-shell-v4) shipped as ONE deploy.
+- Full suite on the deployed build: 90 files one by one with `bun test --isolate`, 1542 pass, 0 fail. Fresh clone C:\ct\dep-console-0412, `node build.mjs --env live`, check-dist --deploy fresh, wrangler pages deploy (branch main).
+- Deploy 8a5b4cf6-ecea-4ac3-84b7-c54b2ef8c4e2. Rollback 0b7e2328-2a7c-4487-9db7-384207c58bce (0.4.10). No migration, cron Worker untouched.
+- Live: version.json 0.4.12 env live commit e8bd4dd5bd1a; sw.js console-shell-v4; served create.js/mygames.js/billing.js carry the new strings; CSP has no razorpay host; game /api/checkout and /api/payments/verify 410 on all three games. Not verified: signed-in screens, and /auth/begin missing-game 400 (auth answers 401 first when signed out). Report: audit-reports/2026-12-06/console-0412-deploy.md.
