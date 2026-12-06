@@ -15,3 +15,11 @@ PR https://github.com/FChecklist/corporate-luckydraw/pull/21, head e3c9f4c1de885
 
 ## Falsified (break -> red -> restore -> green, git clean)
 F20 consent.js old K3 1 red; F21 consent-text.json old K3 1; F22 "No refunds." in pricing.html 1; F23 "No refunds." in nested apps/web/public/pack/confirm.js 1; F24 "There are no refunds." in invoice terms 1; F25 invoice "(USD)" 1; F26 owner form "Dollars (USD)" 1.
+
+## Fix round 2 (audit A2, BOSS rulings; head 4b7b9a2f8ac3b7c29f330d065bd9fc42eb8fbba7)
+- (a) "GST is not charged." left unchanged (BOSS: true for both currencies, not a GST line). (d) pay.ts:588 refund line for a failed payment with no order left unchanged. Both recorded in ld-165-A2-boss-addendum.md.
+- (b) Consent version 2026-12-06 in apps/edge/src/consent-text.json and apps/web/public/consent.js. apps/edge/src/consent.ts CONSENT_VERSION now reads consent-text.json's version (was TERMS_VERSION), so consent_log rows and the server check name the wording shown. Terms document version (brand.ts, terms.html 2026-11-01) unchanged; organizer_terms still records TERMS_VERSION. consent.test.ts / terms.test.ts now compare against the consent version.
+- (c) credit.ts NO_REFUND_LINE (cancel and credit e-mails): "your payment comes back as Moneypenny Credits in the same currency, valid for 365 days." console-only-1-6-2 pin updated to match.
+- Tests: apps/edge/test/ld-1-6-5.test.ts 12/12 (new: consent version in both copies and on the server; credit mail line). consent 23/23, terms 13/13, console-only 28/28, cancel 27/27, credit 26/26.
+- Full suite 178 files one at a time on partner: only go-live (3), customer-text-1-6-0 (1) and google-signin (20, only in the sequential run, 10/10 alone) fail, as in earlier rounds. go-live and customer-text fail the same way on base 00eaa97.
+- Falsified: F27 consent-text.json back to 2026-11-01 1 red; F28 consent.js back to 2026-11-01 1; F29 server version hard-coded to 2026-11-01 1; F30 mail line without "in the same currency" 1. All restored: 0 fail, git clean.
