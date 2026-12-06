@@ -1,0 +1,10 @@
+import { launch, SHOTS } from "./lib/browser.mjs"; import { join } from "node:path"; import { resetLimits } from "./lib/reset-limits.mjs";
+resetLimits();
+const { browser, ctx } = await launch("IN"); const p = await ctx.newPage();
+await p.goto("http://localhost:9101/", { waitUntil: "networkidle" }); await p.waitForTimeout(1000);
+await p.fill("#si-email", "demo1@demo-test.invalid"); await p.click("button[type=submit]:has-text('Get your code')");
+await p.waitForSelector("#si-code", { state: "visible" }); await p.fill("#si-code", "123456"); await p.click("button[type=submit]:has-text('Sign in')");
+await p.waitForTimeout(4000);
+console.log("URL", p.url()); console.log("TEXT:", (await p.innerText("body")).slice(0, 900));
+console.log("LINKS:", JSON.stringify(await p.$$eval("a,button", (els) => els.slice(0, 40).map((e) => e.tagName + ":" + (e.id || "") + ":" + (e.innerText || "").slice(0, 25).replace(/\n/g, " ") + ":" + (e.getAttribute("href") || "")))));
+await p.screenshot({ path: join(SHOTS, "probe-console-after-signin.png") }); await browser.close();

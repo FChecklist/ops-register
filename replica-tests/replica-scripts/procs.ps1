@@ -1,0 +1,1 @@
+Get-CimInstance Win32_Process | Where-Object { $_.Name -match "workerd|node|bun|cmd" -and $_.CommandLine -match "replica|workerd|wrangler" } | ForEach-Object { "{0} {1} {2}" -f $_.ProcessId, $_.Name, $_.CommandLine.Substring(0, [Math]::Min(170, $_.CommandLine.Length)) }

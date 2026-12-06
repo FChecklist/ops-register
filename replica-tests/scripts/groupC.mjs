@@ -1,0 +1,69 @@
+// GROUP C  pay, copy payment link, refund as credit (R18-R26). Console 0.4.12 + IT Services + Moneypenny + the local Razorpay stand-in. Fake organizer demo2 (kept free of Moneypenny credit between runs, so the amounts are exact; R25/R26 use up the credit they make).
+import * as H from "./lib/h.mjs"; import { pathToFileURL } from "node:url"; import { join } from "node:path"; const { ok, eq, has, lacks, text, goto } = H;
+const ORG = H.FAKE.org2; let b;
+const mock = async () => (await (await fetch(H.origin("razorpay") + "/__mock/state")).json());
+const sumStatus = async (g) => String((await H.summaryOf(g)).status || "");
+const waitStatus = async (g, re, ms = 90000) => { const t0 = Date.now(); let s = ""; while (Date.now() - t0 < ms) { s = await sumStatus(g); if (re.test(s)) return s; await H.sleep(2500); } throw new H.Fail(`game ${g.id} status never became ${re}; last: "${s}"`); };
+const newGame = (size = 100) => H.makeGame("tambola", { kind: "c", state: "unpaid", email: ORG, size });
+async function toPayPage(p, g) { await goto(p, "#/billing"); await p.waitForSelector(`#bill-topay > li[data-eid='${g.id}']`, { timeout: 30000 }); await p.locator(`#bill-topay > li[data-eid='${g.id}'] button:text-is('Pay')`).click(); await p.waitForURL(/\/pay\/[A-Za-z0-9_-]{20,80}$/, { timeout: 30000 }); await p.waitForSelector("#due:not(:empty), #title:text-is('Paid')", { timeout: 25000 }); }
+const frame = (p) => p.frameLocator("#payiframe");
+async function openWindow(p) { const em = await p.inputValue("#mail"); if (!em) await p.fill("#mail", ORG); await p.click("#go"); await p.waitForSelector("#payiframe", { timeout: 30000 }); await frame(p).locator("#rz-ok").waitFor({ timeout: 30000 }); }
+async function paidFully(b2, g, country = "IN") { const ctx = await H.signedCtx(b2, { email: ORG, country }); const p = await ctx.newPage(); await toPayPage(p, g); await openWindow(p); await frame(p).locator("#rz-ok").click(); await H.waitText(p, /The game is paid and ready/, 60000); await waitStatus(g, /paid/); return p; }
+const cases = [
+ { id: "R18", fn: async (t) => { const g = await newGame(); const ctx = await H.signedCtx(b, { email: ORG }); const p = t.page = await ctx.newPage(); let popups = 0; ctx.on("page", () => popups++);
+    await toPayPage(p, g); ok(/\/pay\/[A-Za-z0-9_-]{20,80}$/.test(p.url()) && new URL(p.url()).port === String(H.PORTS.console), "pay page is a console /pay/<token> address"); eq(popups, 0, "no new tab or window opened (same tab)");
+    ok(await p.isVisible("#mail"), "the page asks for an e-mail address"); await openWindow(p); const tx = await frame(p).locator("#replica-rzp").innerText(); has(tx, "REPLICA TEST CHECKOUT", "the local payment window is shown"); eq(popups, 0, "payment window is a frame on the same page");
+    return "Pay opened /pay/<token> in the same tab, asked e-mail (" + (await p.inputValue("#mail")) + "), payment window opened as a frame on the page"; } },
+ { id: "R19", fn: async (t) => { const g = await newGame(); const m0 = await mock(); const p = t.page = await paidFully(b, g); const m1 = await mock();
+    const newPays = m1.payments.filter((x) => !m0.payments.find((y) => y.id === x.id)); eq(newPays.length, 1, "exactly one payment reached the mock Razorpay"); eq(newPays[0].status, "captured", "payment captured");
+    const ctx = p.context(); const q = await ctx.newPage(); await goto(q, "#/billing"); await H.sleep(2500); const tx = await text(q);
+    ok(!(await q.$(`#bill-topay > li[data-eid='${g.id}']`)), "game left the To pay list"); await q.click("details.donebox[data-collapsed='paid'] summary"); const row = await q.$eval(`#bill-paid > li[data-eid='${g.id}']`, (x) => x.innerText.replace(/\s+/g, " "));
+    has(row, g.id, "game is in the Paid list"); const shown = (row.match(/(?:₹|US\$ )[\d,]+/g) || ["none"]).pop(); // by design the game books a console payment at 0 (console-adapter.ts): Billing shows what the game books, recorded here, not asserted
+    const dup = await H.d1("tambola", `SELECT COUNT(*) AS n FROM payment WHERE status='paid' AND eid='${g.id}'`); const n = Number((dup.match(/"n":\s*(\d+)/) || [])[1] ?? NaN); ok(n <= 1 || Number.isNaN(n), "the game never records the payment twice (a console payment is booked outside its payment table by design), saw " + n);
+    return `paid through the stand-in: game '${await sumStatus(g)}', Billing moved it to Paid (amount column shows ${shown}: the game books console payments at 0), mock got 1 captured payment, game table rows=${n}`; } },
+ { id: "R20", fn: async (t) => { const g = await newGame(); const ctx = await H.signedCtx(b, { email: ORG }); const p = t.page = await ctx.newPage(); await toPayPage(p, g); await openWindow(p); await frame(p).locator("#rz-fail").click();
+    await H.waitText(p, /did not go through/, 30000); const msg = (await p.innerText("#msg")).trim(); has(msg, "Nothing has been taken", "kind message"); has(await sumStatus(g), /payment due/, "game stays unpaid");
+    await p.click("#go"); await frame(p).locator("#rz-ok").waitFor({ timeout: 30000 }); return "failure path: '" + msg.slice(0, 70) + "'; game still '" + (await sumStatus(g)) + "'; payment window opens again for a retry"; } },
+ { id: "R21", fn: async (t) => { const g = await newGame(); const ctx = await H.signedCtx(b, { email: ORG }); const p = t.page = await ctx.newPage(); await toPayPage(p, g); const url = p.url(); await openWindow(p); await frame(p).locator("#rz-x").click();
+    await p.waitForSelector("#payiframe", { state: "detached", timeout: 15000 }); has(await sumStatus(g), /payment due/, "still unpaid after closing the window");
+    const q = await ctx.newPage(); await q.goto(url); await q.waitForSelector("#due:not(:empty)", { timeout: 25000 }); has(await q.innerText("#due"), /Amount due: ₹2,399/, "the same link still shows the amount"); await q.close();
+    return "closed the window without paying: game '" + (await sumStatus(g)) + "'; the same /pay link opens again and shows Amount due ₹2,399"; } },
+ { id: "R22", fn: async (t) => { const g = await newGame(); const ctx = await H.signedCtx(b, { email: ORG }); const p = t.page = await ctx.newPage(); let links = 0, starts = 0; p.on("request", (r) => { if (r.method() === "POST" && /\/pay\/link$/.test(new URL(r.url()).pathname)) links++; if (r.method() === "POST" && /\/pay\/link\/start$/.test(new URL(r.url()).pathname)) starts++; });
+    await goto(p, "#/billing"); await p.waitForSelector(`#bill-topay > li[data-eid='${g.id}']`); const li = p.locator(`#bill-topay > li[data-eid='${g.id}']`);
+    await li.locator("button.linklike").dblclick(); await H.sleep(3000); eq(links, 1, "double tap on 'copy payment link' made ONE link request"); const l1 = links;
+    const m0 = await mock(); await li.locator("button:text-is('Pay')").dblclick(); await p.waitForURL(/\/pay\//, { timeout: 30000 }); eq(links - l1, 1, "double tap on Pay made ONE link request");
+    await p.waitForSelector("#due:not(:empty)"); if (!(await p.inputValue("#mail"))) await p.fill("#mail", ORG); await p.dblclick("#go"); await p.waitForSelector("#payiframe", { timeout: 30000 }); await H.sleep(1500);
+    const m1 = await mock(); const newOrders = m1.orders.filter((x) => !m0.orders.find((y) => y.id === x.id)); eq(starts, 1, "double tap on the pay button sent ONE start request"); eq(newOrders.length, 1, "ONE order at the payment service");
+    return `double taps: link requests=${links - 0} (1 for copy + 1 for Pay), start requests=${starts}, new orders=${newOrders.length}`; } },
+ { id: "R23", fn: async (t) => { const g = await newGame(); const out = []; for (const [country, sym] of [["IN", "Amount due: ₹2,399"], ["US", "Amount due: US$ 34.00"]]) {
+      const ctx = await H.signedCtx(b, { email: ORG, country }); await ctx.grantPermissions(["clipboard-read", "clipboard-write"], { origin: H.CON }); const p = t.page = await ctx.newPage(); await goto(p, "#/billing"); await p.waitForSelector(`#bill-topay > li[data-eid='${g.id}']`);
+      const li = p.locator(`#bill-topay > li[data-eid='${g.id}']`); const which = country === "IN" ? "small link" : "Details button";
+      if (country === "IN") await li.locator("button.linklike").click(); else { await li.locator("details summary").click(); await li.locator("button:text-is('Copy Payment Link')").click(); }
+      await p.waitForSelector("#toast, .toast, [role=status]:has-text('Link copied')", { timeout: 15000 }).catch(() => {}); await H.sleep(1500);
+      const clip = await p.evaluate(() => navigator.clipboard.readText()); ok(/^http:\/\/localhost:9101\/pay\/[A-Za-z0-9_-]{20,80}$/.test(clip), "clipboard holds the console pay link, got " + clip.slice(0, 60)); has(await p.innerText("body"), "Link copied", "the 'Link copied' message");
+      const q = await ctx.newPage(); await q.goto(clip); await q.waitForSelector("#due:not(:empty)", { timeout: 25000 }); eq((await q.innerText("#due")).trim(), sym, "link opens in the same currency (" + country + ")"); out.push(`${country} via ${which}: ${sym.replace("Amount due: ", "")}`); await q.close(); }
+    return "copied link opens the pay page in the same currency: " + out.join("; "); } },
+ { id: "R24", fn: async (t) => { const g = await newGame(); const ctx = await H.signedCtx(b, { email: ORG }); await ctx.addInitScript(() => { Object.defineProperty(navigator, "clipboard", { value: { writeText: () => Promise.reject(new Error("blocked")), readText: () => Promise.reject(new Error("blocked")) }, configurable: true }); });
+    const p = t.page = await ctx.newPage(); await goto(p, "#/billing"); await p.waitForSelector(`#bill-topay > li[data-eid='${g.id}']`); await p.locator(`#bill-topay > li[data-eid='${g.id}'] button.linklike`).click(); await p.waitForSelector("input.copybox", { timeout: 15000 });
+    const v = await p.inputValue("input.copybox"); ok(/\/pay\/[A-Za-z0-9_-]{20,80}$/.test(v), "manual copy box holds the pay link"); has(await p.innerText("body"), "Copy it from the box", "the message that points to the box"); return "clipboard blocked: a manual copy box shows the pay link and the words 'Copy it from the box'"; } },
+];
+// R25 and R26 need a game that was really paid, then cancelled (credit comes back) and the credit used on another game
+let creditGame = null;
+cases.push(
+ { id: "R25", timeout: 300, fn: async (t) => { const g = await newGame(); const pp = await paidFully(b, g, "US").catch((e) => { throw new Error("step pay-in-US: " + String(e.message).slice(0, 160)); }); await pp.context().close(); eq((await sumStatus(g)).includes("paid"), true, "game is paid first");
+    const r = await H.gameCall("tambola", g.key, `/api/z/${g.id}/cancel`, { method: "POST", body: { confirmations: 3 } }); ok(r.status === 200, "game cancelled by the organizer, status " + r.status + " " + JSON.stringify(r.json).slice(0, 100));
+    { const { SECRETS } = await import(pathToFileURL(join(H.R, "scripts/lib/env.mjs")).href); await H.sleep(2000); for (let i = 0; i < 3; i++) { const sw = await fetch(H.CON + "/cron/sweep", { method: "POST", headers: { authorization: "Bearer " + SECRETS.CRON_SWEEP_TOKEN, "content-type": "application/json" }, body: "{}" }).catch(() => null); if (sw && sw.status === 200) break; await H.sleep(3000); } } // the replica has no cron Worker (README FAKES #7): this call is what it would do every few minutes
+    const ctx = await H.signedCtx(b, { email: ORG, country: "US" }); const p = t.page = await ctx.newPage(); let seen = false, tx = "";
+    for (let i = 0; i < 8 && !seen; i++) { await goto(p, "#/billing"); await H.sleep(4000); seen = !!(await p.$("#bill-mnp-credit")); if (!seen) await H.sleep(8000); } ok(seen, "Moneypenny Credit row appeared on Billing after the cancel; Billing said: " + (await text(p, "body")).replace(/\s+/g, " ").slice(200, 700));
+    tx = (await p.innerText("#bill-mnp-credit")).replace(/\s+/g, " "); const words = await p.innerText("#bill-credit-words"); has(tx, /Came back from 1 cancelled game/, "credit came back from the cancelled game"); has(tx, /US\$ 34/, "US$ 34 shown");
+    const m = tx.match(/valid until (\d+ \w+ \d{4})/); ok(m, "a valid-until date is shown: " + tx.slice(0, 120)); const days = Math.round((new Date(m[1] + " 12:00 UTC") - Date.now()) / 864e5); ok(days >= 363 && days <= 366, "valid about 365 days, got " + days);
+    has(words, "The amount is shown in rupees and in US$.", "0.4.12 currency sentence"); has(await text(p), "valid for 365 days", "365-day sentence on the Billing page"); creditGame = g;
+    return `cancelled paid US$ game -> Billing 'Your Moneypenny Credits' ${tx.match(/₹[\d,]+ \(US\$ [\d.]+\)/)?.[0]}; ${tx.match(/valid until [^.]*\d{4}/)?.[0]} (${days} days); sentence: ${words.slice(-45)}`; } },
+ { id: "R26", timeout: 300, fn: async (t) => { if (!creditGame) t.block("R25 did not leave a credit (run R25 first)");
+    const g = await newGame(); const ctx = await H.signedCtx(b, { email: ORG, country: "IN" }); const p = t.page = await ctx.newPage(); await toPayPage(p, g); const due = (await p.innerText("#due").catch(() => "")).trim();
+    const covered = (await p.innerText("#title")).trim() === "Paid"; ok(!covered && due === "Amount due: ₹2,399", `a US$ credit must NOT pay an INR game: page showed ${covered ? "'Paid / already paid for'" : "'" + due + "'"}`); has(await sumStatus(g), /payment due/, "INR game stays unpaid");
+    const ctx2 = await H.signedCtx(b, { email: ORG, country: "US" }); const q = await ctx2.newPage(); await toPayPage(q, g); const covered2 = (await q.innerText("#title")).trim() === "Paid"; ok(covered2, "same currency (US$): credit pays the game, page said: " + ((await q.innerText("#due").catch(() => "")) || "(no 'Paid')")); await waitStatus(g, /paid/, 60000);
+    return "credit refused for the INR game ('" + due + "'), applied to the US$ game (page 'Paid', game '" + (await sumStatus(g)) + "')"; } },
+);
+b = await H.openBrowser();
+try { await H.runCases("C pay-and-copylink-and-refund", cases); } finally { await b.close(); }

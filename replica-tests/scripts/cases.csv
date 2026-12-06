@@ -1,0 +1,49 @@
+id,area,where,what_to_do,expected,why
+R01,console-signin,partner,Open local console; sign in as fake organizer with the local mail-sink code,Lands on Home with "Your next game" card,Proves sign-in works end to end
+R02,console-home,partner,Read Home,Next-game card then To do (max 3) then big "Create a new game",New Home layout
+R03,console-nav,partner,Read the top bar,Home | My games | Create New | Billing | Account,Nav wording
+R04,create-step1,partner,Open Create New with no choice,3 radio cards in order Housie/Bingo/Lucky Draw; none ticked; Continue disabled,Mandatory choice
+R05,create-forced,partner,Press Continue with nothing ticked (force via keyboard),Message "Please choose a game to go on"; focus on radio group; no game created,Mandatory choice
+R06,create-server,partner,POST /auth/begin with no game id and with a bad id,4xx kind message; no game created,Server-side check
+R07,create-housie,partner,Choose Housie then Continue,Reaches Housie own wizard (counts 1 of 6),Handoff
+R08,create-bingo,partner,Choose Bingo then Continue,Reaches Bingo own wizard,Handoff
+R09,create-ld,partner,Choose Lucky Draw then Continue,Reaches Lucky Draw own wizard,Handoff
+R10,mygames-order,partner,Open My games,Chips All|Next and Current|Completed|Draft; "C:\Users\Dell\AppData\Local\snip\bin\snip.exe" run -- next game card on top; sections Other coming-up/Drafts/Completed,New layout
+R11,mygames-control,partner,Check every live or upcoming card,"Each has an ""Open control room"" button",Owner request
+R12,mygames-completed,partner,Look at completed games,Collapsed one line each with View report,Owner request
+R13,mygames-empty,partner,Use an organizer with no games,Friendly empty state and Create button,Edge case
+R14,billing-topay,partner,Open Billing as organizer with an unpaid game,To pay row with Pay and small copy payment link; paid items collapsed,Billing layout
+R15,billing-currency-inr,partner,Local switch visitor=India,Amounts in rupees; GST shown as per game rules,INR rule
+R16,billing-currency-usd,partner,Local switch visitor=US,Amounts in US$ with no GST; label "US$" never "USD",US$ rule
+R17,billing-switch,partner,Organizer switches currency on Billing,Amounts switch; Housie pack table values only,Currency switch
+R18,pay-same-tab,partner,Press Pay on Billing,/pay/<token> page in same tab; asks email; payment window opens (local Razorpay stand-in),Pay chain
+R19,pay-success,partner,Complete payment with the local test success path,Game becomes Paid; Billing moves it to Paid; webhook recorded once,Payment
+R20,pay-fail,partner,Use the local failure path,Kind message; game stays unpaid; can retry,Payment
+R21,pay-abandon,partner,Close the window without paying,Still unpaid; link still works,Payment
+R22,pay-double-tap,partner,Double-tap Pay and copy payment link quickly,Only one link made; no duplicate order,Guard
+R23,copylink-button,partner,Press Copy Payment Link and the small copy payment link,Link copied message; link opens the pay page in same currency,Owner request
+R24,copylink-clipboard-blocked,partner,Block clipboard then copy,Manual copy box shown,Fallback
+R25,refund-credit,partner,Cancel a paid game before start,Moneypenny Credit in same currency valid 365 days; shown with same-currency sentence,Refund rule
+R26,credit-use,partner,Use the credit on a new game of the same currency,Credit applied; cannot use across currency,Refund rule
+R27,handoff-housie,partner,Open control room from My games for a Housie game,Lands on the game control room (not the wizard; no loop),Pay-loop regression
+R28,handoff-bingo,partner,Same for Bingo,Control room opens,Handoff
+R29,handoff-ld,partner,Same for Lucky Draw,Control room opens,Handoff
+R30,site-home-open-console,partner,Open local home signed in at 1280px,Top-bar button reads exactly Open Console with a space,Label fix
+R31,site-links,partner,Click start buttons on home/bingo/housie/luckydraw,All go to the console Create page,Single front door
+R32,housie-play,partner,Run a fake Housie game with 3 fake players,Numbers drawn; claims work; winners recorded; report made,Core game
+R33,bingo-play,partner,Run a fake Bingo game,Plays to a winner; report made,Core game
+R34,ld-draw,partner,Run a fake Lucky Draw,Winners drawn once; result recorded,Core game
+R35,free-10,partner,Create a game for up to 10 people,No payment needed; starts,Free tier
+R36,phone-layout,oneplus,Open the console URL on the phone (replica via adb reverse) for Home/My games/Create/Billing,Cards stack; buttons big; no sideways scroll,Phone UX
+R37,phone-create,oneplus,Choose a game by tapping the card,Radio ticks; Continue enables,Phone UX
+R38,phone-pay,oneplus,Tap Pay,Pay page opens; payment window fits the screen,Phone UX
+R39,phone-slow,oneplus,Throttle network then open My games,Page still usable; no blank screen,Resilience
+R40,a11y-keyboard,partner,Tab through Create and My games,Every control reachable; radios arrow-key; visible focus,Accessibility
+R41,legal-words,partner,Read terms/privacy/footers on all five sites,No address; India only; no USD word; refund wording right,Legal rule
+R42,security-headers,partner,Fetch each site headers,No razorpay host in game CSP; consoles frame rules as designed,CSP rule
+R43,housie-ticket,partner,Join a fake Housie game as a player and take tickets,Ticket numbers valid (3 rows x 9 cols; 15 numbers; column ranges right); max 3 tickets per player; a 4th is refused kindly,Ticket rule
+R44,housie-ticket-claims,partner,Mark numbers and claim line/full house,Valid claim accepted; false claim refused; one winner recorded per prize,Ticket claims
+R45,bingo-card,partner,Join a fake Bingo game and open the card,Card has right size and numbers; free space; marking works; bingo claim validates,Card rule
+R46,card-ticket-print-view,partner,Open the printable/downloadable ticket or card if offered,Same numbers as on screen; no personal data beyond name given,Ticket/card output
+R47,ld-entry,partner,Enter a fake Lucky Draw,Entry recorded once per person; draw cannot pick the same person twice,Entry rule
+R48,ticket-card-phone,oneplus,Open a Housie ticket and a Bingo card on the phone,Numbers readable; tap to mark works; no sideways scroll,Phone UX
