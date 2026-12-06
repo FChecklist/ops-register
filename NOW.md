@@ -520,3 +520,5 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 
 - 2026-12-06 UAT STAGE: all fixes first in UAT (partner laptop), then deploy live. Checklist: UAT-CHANGE-CHECKLIST-2026-12-06.md. Console 0.4.13 and Home 2.6.5 live deploys ON HOLD until UAT released.
 - 6 Dec IST: HOME 2.6.5 LIVE (owner approved; PR 19 head 896ba88, 2x PASS; deploy 2f1cd871-e4f3-49bd-8c5d-8d2bc15143f1 at 17:59 IST, rollback de2a9f6b = 2.6.4, older b143779e). Live checks PASS. Nothing else deployed.
+
+- 7 Dec: MONEYPENNY 0.5.2 LIVE (US$ rail fix R25, 196a8d4, Worker 8d40df9c, rollback d72fc8e2). Live US$ broken before 0.5.1 too. Replica US$ + INR pass.
