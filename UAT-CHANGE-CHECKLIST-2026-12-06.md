@@ -31,3 +31,23 @@ UAT is released when, on the UAT replica with all changes above applied: (1) eve
 - 2026-12-06 15:10 IST: U02 UAT test: R12 PASS. U03 UAT test: R30 PASS. Note: U03 head here is 896ba88 (the head the coordinator ordered), newer than the 056f714 first listed.
 - Full run-all started 15:20 IST on the UAT replica; final table goes in audit-reports/2026-12-06/replica-automation-builder.md.
 - 2026-12-06 (fix round, audit B step 4): console 0.4.14 new head 4d7644162cb991ec59b021d312f903d977c477f4 (PR corporate-console#26). pay-link.js watch poll and start() now decide Paid on paid === true only (covered alone shows "Nothing is due on this link yet"). Tests 1558 pass / 0 fail (91 files, file by file); c0414 mutations incl. new c0414-paidnow-covered and c0414-start-covered caught. UAT replica console rebuilt on this head: scripts\uat-con0414.mjs 4/4 PASS incl. R18 (INR pay link opens with Amount due, no "already paid").
+- 2026-12-06 16:10 IST, replica-test builder, FAIL triage on UAT (console 0.4.14 4d7644162cb9, Moneypenny 0.5.1 3571c64366c2, Home 2.6.5, Housie 1.17.8, Bingo 1.8.4, Lucky Draw 1.6.5):
+  | case | status | verdict | evidence |
+  |---|---|---|---|
+  | R12 | PASS | fixed by console 0.4.13+ | My games with only finished games shows the Completed list, no stray "null" |
+  | R30 | PASS | fixed by Home 2.6.5 | signed-in top bar reads exactly "Open Console" (needed a replica-only patch so Home can ask the console; FAKES #12) |
+  | R31 | PASS | (was TEST BUG: wrong button picked) | all four start buttons end on console #/create/<game>/free |
+  | R19 | PASS | (was TEST BUG: game books console payments outside its payment table, by design) | mock got 1 captured payment, Billing moved game to Paid |
+  | R18-R24 | PASS | (R18+ failed earlier: REPLICA GAP, payment frame never told the console it was ready; fixed replica-only, FAKES #13) | pay window opens, fail/close/retry, double taps, copy link, clipboard fallback |
+  | R25 | FAIL | UNRESOLVED, probable REAL BUG in the US$ path (or a FAKE LIMIT of the Razorpay stand-in) | a US visitor pressing Pay gets POST /pay/link/start 503 "Payment is not available just now" while the same flow for India works (R19 PASS). Moneypenny, IT Services rail and the Razorpay stand-in all report OK. Needs the Moneypenny 0.5.1 error for /v1/game_pay/start with currency USD (the replica logs do not show it). Also: after a cancel the cron sweep reported looked 1 / skipped 1 and pay_refund stayed empty (replica has no cron Worker; sweep was called by hand) |
+  | R26 | BLOCKED | depends on R25 (the test asserts the owner rule: a US$ credit must not cover an INR game; it will report FAIL loudly if the money bug appears) | |
+  | R09, R29 | was FAIL | TEST BUG (fixed) | Lucky Draw hand-off ends on a one-time page "PRESS THE BUTTON TO OPEN YOUR GAME ... Open" by design; the test now presses it |
+  | R28 | was FAIL | TEST BUG (fixed) | Bingo organizer page loads 15-20 s after the hand-off; with 20 s patience it shows rep-bingo-paid-100 and "Your game at a glance" |
+  | R40 | was FAIL | TEST BUG (fixed) | Continue and the free button are off until a game is ticked, so only 2 stops exist before a choice; the test now ticks a game first |
+  | R41 | FAIL | REAL BUG (copy) | housie/ and housie/terms (Housie 1.17.8) talk of cancelling a paid game but never say "Moneypenny Credits" |
+  | R42 | FAIL | EXPECTED (known held item U07) | luckydraw page CSP names the razorpay host |
+  | R43 | was FAIL | TEST BUG / busy local DB (fixed: retries) | passes alone: 3-ticket game gives 3 tickets, a 4-ticket game is refused 400 "Each participant gets 1, 2 or 3 tickets." |
+  | R32 | FAIL then reworked | FAKE LIMIT of time | numbers need the beacon stand-in (now built, Housie only); a whole Housie game is 18 min at the only allowed speed (12 s), so the test now proves numbers + claims + winners within 10 min |
+  | R33 R34 R44 R45 R46 R47 | BLOCKED | NOT BUILT | beacon stand-in is wired into Housie only; Bingo and Lucky Draw still trust drand's own key (need `reprep.cmd bingo/luckydraw`) and have no player driver yet |
+  | R35 | PASS | | free game for 10: no payment, card says Ready |
+- Replica-only changes made on the partner laptop (none in any product repo): beacon stand-in on :9109 and Housie rebuilt against it (FAKES #11); console run copy lets Home's http://localhost origin ask /api/me (#12); payment frame announces ready to the console origin (#13); pay chain re-seeded (seed-chain.mjs) after every console rebuild.
