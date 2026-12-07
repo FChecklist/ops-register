@@ -142,3 +142,7 @@ PR7 ebf1411 (merge c54f910): pay frame Devanagari 139 mark, Terms s9 New Delhi s
 - Audits: A PASS + B PASS on 6aae551 (itservices-030-A/B). No change today: it still takes both currencies through credit-order (INR or US$ only, amounts from the one price table, no GST line on a US$ receipt).
 - Status words: Built YES, Audited YES, Live YES, Proven NO (first real INR and US$ payment through the full chain is the owner's step, G1 and G2).
 - Open faults: owner report _report.js still says "USD" (decision e); a payee sentence on Housie partner.html (decision d); public pages once showed a postal address and personal email (owner call VP-8, 2 Dec): current state unchecked; no KNOWLEDGE.md found in the repo; live version.json lacks a commit.
+
+## 7 Dec 2026 evening, reconcile 3 (append; docs-only repo PRs, no code change, no deploy)
+- Live: IT Services 0.3.0, commit 6aae551 (PR 9), deploy 5e492f47, rollback 78019549 (0.2.2). Unchanged; the live static/version.json has no commit field.
+- Repo docs fixed by itservices-site PR #10 (docs only): CHANGELOG 0.3.0 no longer says only 'Built (not yet deployed)'; 0.2.2 (deploy 681d0fae), 0.2.1 (9b738fe0), 0.2.0 (ab4db358) carry live status. PR state: OPEN; the repo has no CI workflow, so it was not merged by the rule 'merge only if CI is green'. No KNOWLEDGE.md exists in this repo (not created; decision for the owner). releases.csv gained BACKFILL rows for 0.2.2 and 0.2.1. Source: this pass; per-product ids in VERSIONS.csv canonical rows and version-history.csv RECONCILE 3 rows.
