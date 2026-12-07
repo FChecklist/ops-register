@@ -1,3 +1,5 @@
+> **REJECTED by the owner on 7 Dec 2026. Not part of the commercial release. Do not use for any decision. Kept only because records are append-only.**
+
 # Archived Claude Code sessions: record, 2026-12-06
 
 Compiled by a read-only pass. Times are IST. No session was changed, unarchived, deleted or messaged.
