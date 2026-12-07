@@ -1,0 +1,2 @@
+# Audit A (Sonnet, falsify) - Moneypenny 0.5.4 head ab16b62
+Verdict: PASS. Diff only settings.js:51 def 1->0 plus RULES row, version, CHANGELOG, new test, helper. Suite 432/432 incl MNP_DB=do. Mutation (default back to 1) fails RF1-RF4. Setting read only at src/spend.js:343 (purchase refund); refundOrder does not read it. Stored live row (0) overrides DEFAULTS; seedDefaults only for new tenants. Scan clean.

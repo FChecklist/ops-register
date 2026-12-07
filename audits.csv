@@ -274,3 +274,5 @@ corporate-bingo PR24 head c110135,1.8.5,B,PASS,2026-12-07,audit-reports/2026-12-
 corporate-home PR19 head 056f714,2.6.5,home-265-A,"PASS (no blocker, no high, 3 low/info). NOTE: this A verdict is on 056f714, not on the deployed head 896ba88",2026-12-06,audit-reports/2026-12-06/home-265-A.md
 corporate-home PR19 head 056f714,2.6.5,home-265-B,FAIL (step 2: README did not say 2.6.5),2026-12-06,audit-reports/2026-12-06/home-265-B.md
 corporate-home PR19 head 896ba88,2.6.5,home-265-B2,PASS (all YES),2026-12-06,audit-reports/2026-12-06/home-265-B2.md
+moneypenny PR13 head ab16b62 (0.5.4 refund default 0),0.5.4,mnp054-A (Sonnet falsify),PASS,2026-12-07,audit-reports/2026-12-07/mnp-054-A.md
+moneypenny PR13 head ab16b62 (0.5.4 refund default 0),0.5.4,mnp054-B (Haiku yes/no 13 Q),PASS (all YES),2026-12-07,audit-reports/2026-12-07/mnp-054-B.md

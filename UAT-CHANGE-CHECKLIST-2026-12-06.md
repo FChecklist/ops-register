@@ -94,3 +94,4 @@ UAT release rule check (as of 7 Dec): rule (1) two full replica runs in a row: N
 ## Log (append)
 - 2026-12-07 evening reconcile: state table added; every row above carries its deploy and rollback ids. See audit-reports/2026-12-07/version-reconcile-2.md.
 - 2026-12-07 ~16:55 UTC: live Moneypenny setting refund_money_enabled 1 -> 0 (owner approved; setting only, no code or deploy; Worker 643d82f3 unchanged). Rollback = set back to 1. See audit-reports/2026-12-07/mnp-refund-flag-off.md
+- 2026-12-07: Moneypenny 0.5.4 (code default refund_money_enabled 0) built and audited PASS x2 on ab16b62, PR 13 open; NOT deployed, live 0.5.3 (643d82f3) unchanged, waiting on the live-setting read-only check (admin key not on laptop). No payments, refunds, test orders or FX refresh were made.
