@@ -206,3 +206,5 @@ corporate-luckydraw 89bc424,1.6.1,luckydraw-161-F,PASS,2026-12-05,audit-reports/
 corporate-luckydraw 89bc424,1.6.1,luckydraw-161-G,PASS,2026-12-05,audit-reports/2026-12-05/luckydraw-161-G.md
 corporate-bingo d4b7c35,1.8.1,bingo-181-D,PASS,2026-12-05,audit-reports/2026-12-05/bingo-181-D.md
 corporate-bingo d4b7c35,1.8.1,bingo-181-E,PASS,2026-12-05,audit-reports/2026-12-05/bingo-181-E.md
+moneypenny f9477ca,0.5.3,mnp-053-A (Sonnet falsification),PASS,2026-12-07,audit-reports/2026-12-07/mnp-053-deploy.md
+moneypenny f9477ca,0.5.3,mnp-053-B (Haiku YES/NO),PASS,2026-12-07,audit-reports/2026-12-07/mnp-053-deploy.md
