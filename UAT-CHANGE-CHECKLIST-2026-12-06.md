@@ -64,3 +64,32 @@ UAT is released when, on the UAT replica with all changes above applied: (1) eve
 - 2026-12-07: UAT-1M run (UAT-1M-2026-12-07/SUMMARY.md): all 7 families run on replica + OnePlus; 7 real bugs found (none fixed here), see SUMMARY section 5.
 
 - 2026-12-07 (evening): UAT bug-fix batch LIVE: Housie 1.17.11 (5958a622), Bingo 1.8.5 (71da1007), Lucky Draw 1.6.6 (5200e4d7); each 2x PASS + replica re-test PASS. Open: partner.html Razorpay payee wording (owner wording not in repo), Bingo claim pause not switched on (readers ignore holds). See audit-reports/2026-12-07/bugfix-batch-deploy.md
+
+## STATE TABLE as of 7 Dec 2026 evening (append; the table at the top is history and is NOT edited)
+Written by the 7 Dec reconcile (audit-reports/2026-12-07/version-reconcile-2.md). Status words: Built / Audited / Live / Proven. Proven = a real person did the whole journey; nothing below is Proven yet (no real payment, no signed-in walk by the owner).
+| id | change | built | audited (A / B) | live (id / rollback) | Proven | note |
+|---|---|---|---|---|---|---|
+| U01 | console 0.4.12 game-first Create, My games/Home/Billing, copy payment link (clubs 0.4.11 Pay fix) | YES | PASS / PASS (46d79d1) | LIVE 8a5b4cf6 / 0b7e2328 | NO | signed-in screens not checked by an AI |
+| U02 | console 0.4.13 "nullnullnull" hotfix | YES | PASS / PASS (d8cf75b) | LIVE c74efaba (clubbed with 0.4.14) / 8a5b4cf6 | NO | the earlier HOLD was lifted by the owner's approval on 6 Dec |
+| U03 | Home 2.6.5 "Open Console" label | YES | A PASS (056f714), B FAIL then B2 PASS (896ba88) | LIVE 2f1cd871 / de2a9f6b | NO | signed-in label not seen live (needs owner session); PR 19 not merged |
+| U04 | credit currency rule (Moneypenny 0.5.1) + console 0.4.14 wording | YES | 0.5.1 PASS / PASS (B2); 0.4.14 PASS / PASS (B3) | LIVE d72fc8e2 / 2ef05323 (Moneypenny); c74efaba / 8a5b4cf6 (console) | NO | live US$ and INR start NOT tested by an AI (needs sign-in or service signature) |
+| U05 | Billing INR 0 / credit balance display | YES (console 0.4.14: F2, F3) | PASS / PASS | LIVE c74efaba / 8a5b4cf6 | NO | explained and fixed in the trace money-oddities-trace.md |
+| U06 | "Published and paid" on an unpaid game (F4) | YES (Housie 1.17.11: paid only when the server says paid:true) | PASS / PASS (efa4eb1) | LIVE 5958a622 / 68a39cdd | NO | |
+| U07 | Lucky Draw HELD 1.6.6 plan: razorpay hosts out of CSP; partner-terms line 51 | NO | - | HELD by the owner | NO | live "1.6.6" is a different release (see U14); this stays OPEN, gate G8 |
+| U08 | Bingo release-time placeholder in version.json | NO | - | NOT DONE | NO | Bingo 1.8.5 is live but the live file still says 2026-12-06T20:00:00+05:30; gate G12 second half OPEN |
+| U09 | Housie 1.17.9 simpler create page, Classic seven prizes with share ties, R41 wording | YES | round 3 PASS / PASS (0a7a195) | LIVE 6554c7ee / 9fdfcbda | NO | |
+| U10 | Housie 1.17.10 hide only the 3-ticket pill in the new flow | YES | PASS / PASS (69d457b) | LIVE 68a39cdd / 6554c7ee | NO | owner decision h closed: new flow keeps Auto/Manual |
+| U11 | console 0.4.15 copy: "email" on sign-in and pay-link page | YES | PASS / PASS (9e6bc18; report files not in ops-register) | LIVE f3bf93c3 / c74efaba | NO | |
+| U12 | Moneypenny 0.5.2: US$ orders through the IT Services rail (R25) | YES | PASS / PASS (196a8d4; no report file) | LIVE Worker 8d40df9c / d72fc8e2 | NO | live US$ unproven until a real US$ payment |
+| U13 | Moneypenny 0.5.3: payer messages say US$ | YES | PASS / PASS (f9477ca) | LIVE Worker 643d82f3 / 8d40df9c | NO | live version not visible on /health |
+| U14 | UAT bug-fix batch: Housie 1.17.11, Bingo 1.8.5, Lucky Draw 1.6.6 (bug-fix on 1.6.5) | YES | PASS / PASS each | LIVE 5958a622 / 68a39cdd; 71da1007 / 1ef0bca5; 5200e4d7 / fb244556 | NO | replica re-test PASS; 4 of the 7 UAT findings fixed live here |
+| U15 | Bingo claim pause release (fix big.js:24, zc.js:1297 readers + guard test, then CLAIM_HOLD=1) | NO | - | NOT STARTED | NO | owner decision c |
+| U16 | partner.html payee sentence on Housie / Bingo / Lucky Draw | NO | - | NOT STARTED | NO | owner decision d: "Paid online through Razorpay to IT Services by Rajat Agarwal." |
+| U17 | currency chain 6 Dec: IT Services 0.3.0, Moneypenny 0.5.0, console 0.4.9-0.4.12, Housie 1.17.7/1.17.8, Bingo 1.8.4, Lucky Draw 1.6.4/1.6.5 | YES | PASS / PASS each (see audits.csv) | LIVE (ids in releases.csv) | NO | |
+| U18 | Moneypenny stale FX rate refresh; refund_money_enabled switch off | NO | - | NOT STARTED | NO | owner decisions b and a |
+| U19 | stale repo tests and CHANGELOG/KNOWLEDGE lines (Housie 17, Bingo 3, Lucky Draw 5 red in the UAT run; Home/console/Moneypenny docs stale) | NO | - | NOT STARTED | NO | version-reconcile-2.md section 4 |
+
+UAT release rule check (as of 7 Dec): rule (1) two full replica runs in a row: NOT met (R33, R34, R44-R47 BLOCKED, R42 expected fail); rule (4) audits A and B on every UAT change: met for U01-U06, U09-U14, U17; U07, U08, U15, U16, U18, U19 not built. UAT is therefore NOT "released for commercial release" by the checklist's own rule; the live deploys went ahead on the owner's per-release approvals.
+
+## Log (append)
+- 2026-12-07 evening reconcile: state table added; every row above carries its deploy and rollback ids. See audit-reports/2026-12-07/version-reconcile-2.md.

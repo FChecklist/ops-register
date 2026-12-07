@@ -152,3 +152,9 @@ Deployed from PR17 merge cc38da5 (branch home-bar-qa) with wrangler to corporate
 - No version row exists in any database for Home (static site).
 
 ## 6 Dec 2026 merge (append): live 2.6.4 (ce27a94) merged into default home-bar-qa by PR #20, merge commit 97e1a3756fc2; tree equals home-2.6.4-refund-words (git diff empty). PR 19 (2.6.5) untouched, base still home-2.6.4-refund-words. See audit-reports/2026-12-06/branch-merges.md.
+
+## 7 Dec 2026 reconcile (append, audit-reports/2026-12-07/version-reconcile-2.md)
+- LIVE: Home 2.6.5, commit 896ba8853cee (PR #19, branch home-2.6.5-open-console). Deploy 2f1cd871-e4f3-49bd-8c5d-8d2bc15143f1 (6 Dec 2026 17:59 IST, owner approved). ROLLBACK de2a9f6b-c8f0-4eb3-9977-6d3831f81be4 (2.6.4; older b143779e = 2.6.3). Live /version.json read 7 Dec 13:06 UTC: 2.6.5 896ba8853cee (drift MATCH).
+- Audits: A PASS on 056f714 (home-265-A.md); B FAIL on 056f714 (README did not say 2.6.5); B2 PASS on 896ba88 (home-265-B2.md). The A verdict is on the earlier head; delta is one README line.
+- Status words: Built YES, Audited YES (as above), Live YES, Proven NO (signed-in "Open Console" label not seen live; needs the owner's session).
+- Open faults: PR #19 not merged to the default branch (live code is on the release branch); repo CHANGELOG headings 2.6.5/2.6.4/2.6.3 still say "NOT deployed" and docs/KNOWLEDGE.md still says live is 2.6.3 / 2.4.1 (stale, listed in audit-reports/2026-12-07/version-reconcile-2.md section 4); Home test suite and language check BLOCKED in the UAT run (need the full playwright package); Home shows both currencies, no country detector (owner decision).
