@@ -62,3 +62,5 @@ UAT is released when, on the UAT replica with all changes above applied: (1) eve
 - 2026-12-07: MONEYPENNY 0.5.2 LIVE (R25 fix, US$ through IT Services rail; head 196a8d4; Worker 8d40df9c, rollback d72fc8e2 = 0.5.1). 2x PASS (A Sonnet with falsification, B Haiku). Replica US$ (demo3, fake): fake Razorpay got USD order amount 3400 cents, payment + webhook, game Paid; INR still Paid. Replica at 196a8d4. R25 now PASSES on replica; R26 can be re-run. Live US$ not proven until a real US$ payment.
 
 - 2026-12-07: UAT-1M run (UAT-1M-2026-12-07/SUMMARY.md): all 7 families run on replica + OnePlus; 7 real bugs found (none fixed here), see SUMMARY section 5.
+
+- 2026-12-07 (evening): UAT bug-fix batch LIVE: Housie 1.17.11 (5958a622), Bingo 1.8.5 (71da1007), Lucky Draw 1.6.6 (5200e4d7); each 2x PASS + replica re-test PASS. Open: partner.html Razorpay payee wording (owner wording not in repo), Bingo claim pause not switched on (readers ignore holds). See audit-reports/2026-12-07/bugfix-batch-deploy.md
