@@ -208,3 +208,69 @@ corporate-bingo d4b7c35,1.8.1,bingo-181-D,PASS,2026-12-05,audit-reports/2026-12-
 corporate-bingo d4b7c35,1.8.1,bingo-181-E,PASS,2026-12-05,audit-reports/2026-12-05/bingo-181-E.md
 moneypenny f9477ca,0.5.3,mnp-053-A (Sonnet falsification),PASS,2026-12-07,audit-reports/2026-12-07/mnp-053-deploy.md
 moneypenny f9477ca,0.5.3,mnp-053-B (Haiku YES/NO),PASS,2026-12-07,audit-reports/2026-12-07/mnp-053-deploy.md
+itservices-site PR9 head 6aae551,0.3.0,itservices-030-A,PASS,2026-12-06,audit-reports/2026-12-06/itservices-030-A.md
+itservices-site PR9 head 6aae551,0.3.0,itservices-030-B,PASS,2026-12-06,audit-reports/2026-12-06/itservices-030-B.md
+moneypenny PR8 head 1643157,0.5.0,moneypenny-050-B,FAIL (steps 3 and 8),2026-12-06,audit-reports/2026-12-06/moneypenny-050-B.md
+moneypenny PR8 head cd4d442,0.5.0,moneypenny-050-A2,FAIL (M1),2026-12-06,audit-reports/2026-12-06/moneypenny-050-A2.md (fail reason quoted in moneypenny-050-A3.md header)
+moneypenny PR8 head be79316,0.5.0,moneypenny-050-A3,PASS,2026-12-06,audit-reports/2026-12-06/moneypenny-050-A3.md
+moneypenny PR8 head be79316,0.5.0,moneypenny-050-B2,PASS,2026-12-06,audit-reports/2026-12-06/moneypenny-050-B2.md
+moneypenny PR10 head 3571c64,0.5.1,mnp-051-A,PASS,2026-12-06,audit-reports/2026-12-06/mnp-051-A.md
+moneypenny PR10 head 3571c64,0.5.1,mnp-051-B,FAIL (steps 3 and 7),2026-12-06,audit-reports/2026-12-06/mnp-051-B.md
+moneypenny PR10 head 3571c64,0.5.1,mnp-051-B2,PASS (all 11 steps YES),2026-12-06,audit-reports/2026-12-06/mnp-051-B2.md
+moneypenny PR mnp-usd-rail-052 head 196a8d4,0.5.2,"A (Sonnet, falsification)",PASS (as recorded in UAT-CHANGE-CHECKLIST-2026-12-06.md log 7 Dec; no audit report file found: UNCHECKED),2026-12-07,UAT-CHANGE-CHECKLIST-2026-12-06.md; releases.csv row 0.5.2
+moneypenny PR mnp-usd-rail-052 head 196a8d4,0.5.2,B (Haiku YES/NO),PASS (same source; no audit report file found: UNCHECKED),2026-12-07,UAT-CHANGE-CHECKLIST-2026-12-06.md; releases.csv row 0.5.2
+corporate-luckydraw PR19 head b08c56e,1.6.3,luckydraw-163-B,FAIL (step 2),2026-12-06,audit-reports/2026-12-06/luckydraw-163-B.md (later resolved by luckydraw-163-B-boss-addendum.md)
+corporate-luckydraw PR20 head 5f7ae0f,1.6.4,luckydraw-164-A,FAIL (M1),2026-12-06,audit-reports/2026-12-06/luckydraw-164-A.md
+corporate-luckydraw PR20 head 2001d33,1.6.4,luckydraw-164-A2,PASS,2026-12-06,audit-reports/2026-12-06/luckydraw-164-A2.md
+corporate-luckydraw PR20 head 2001d33,1.6.4,luckydraw-164-B,PASS,2026-12-06,audit-reports/2026-12-06/luckydraw-164-B.md
+corporate-luckydraw PR21 head 9c86265,1.6.5,ld-165-A,FAIL (K3 consent.js still says no refund),2026-12-06,audit-reports/2026-12-06/ld-165-A.md
+corporate-luckydraw PR21 head 9c86265,1.6.5,ld-165-B,FAIL (steps 3 and 6),2026-12-06,audit-reports/2026-12-06/ld-165-B.md
+corporate-luckydraw PR21 head e3c9f4c,1.6.5,ld-165-A2,FAIL (1: GST line on US$ invoices),2026-12-06,audit-reports/2026-12-06/ld-165-A2.md
+corporate-luckydraw PR21 head 4b7b9a2,1.6.5,ld-165-A3,FAIL (4: stale cached consent.js),2026-12-06,audit-reports/2026-12-06/ld-165-A3.md
+corporate-luckydraw PR21 head 81c826c,1.6.5,ld-165-A4,FAIL (1: K2/K6 consent version),2026-12-06,audit-reports/2026-12-06/ld-165-A4.md
+corporate-luckydraw PR21 head 9f57878,1.6.5,ld-165-A5,FAIL (1: worker.ts:1189 K2 version),2026-12-06,audit-reports/2026-12-06/ld-165-A5.md
+corporate-luckydraw PR21 head 9f57878,1.6.5,ld-165-B5,FAIL (8),2026-12-06,audit-reports/2026-12-06/ld-165-B5.md
+corporate-luckydraw PR21 head a893c64,1.6.5,ld-165-A6,PASS,2026-12-06,audit-reports/2026-12-06/ld-165-A6.md
+corporate-luckydraw PR21 head a893c64,1.6.5,ld-165-B6,PASS,2026-12-06,audit-reports/2026-12-06/ld-165-B6.md
+corporate-luckydraw PR22 head 7a37b03,1.6.6,A (Sonnet falsification),"PASS (round 1 on 89d8cf8 was A FAIL: page footers still 1.6.5, fixed in 72bf035; then CSS move, re-audited)",2026-12-07,audit-reports/2026-12-07/bugfix-batch-deploy.md (audit text only; separate A/B files not in ops-register)
+corporate-luckydraw PR22 head 7a37b03,1.6.6,B (Haiku YES/NO),PASS,2026-12-07,audit-reports/2026-12-07/bugfix-batch-deploy.md
+corporate-console PR20 head 14f0633,0.4.9,console-049-A,FAIL (A-M1: switch read US$ USD),2026-12-06,audit-reports/2026-12-06/console-049-A.md
+corporate-console PR20 head 14f0633,0.4.9,console-049-B,FAIL (step 4: amount from browser price),2026-12-06,audit-reports/2026-12-06/console-049-B.md
+corporate-console PR20 head fa5ba75,0.4.9,console-049-A2,PASS,2026-12-06,audit-reports/2026-12-06/console-049-A2.md
+corporate-console PR20 head fa5ba75,0.4.9,console-049-B2,PASS (all steps YES),2026-12-06,audit-reports/2026-12-06/console-049-B2.md
+corporate-console PR22 head 0015370,0.4.10,console-0410-A,PASS,2026-12-06,audit-reports/2026-12-06/console-0410-A.md
+corporate-console PR22 head 0015370,0.4.10,console-0410-B,PASS (12 of 12 YES),2026-12-06,audit-reports/2026-12-06/console-0410-B.md
+corporate-console PR23 head 037c0d3,0.4.11,pay-loop-B,FAIL (12),2026-12-06,audit-reports/2026-12-06/pay-loop-B.md
+corporate-console PR23 head 61187d2,0.4.11,pay-loop-A2,PASS,2026-12-06,audit-reports/2026-12-06/pay-loop-A2.md
+corporate-console PR23 head 61187d2,0.4.11,pay-loop-B2,PASS (all YES),2026-12-06,audit-reports/2026-12-06/pay-loop-B2.md
+corporate-console PR24 head 21aebdc,0.4.12,console-0412-A,"PASS (1 medium, 4 low)",2026-12-06,audit-reports/2026-12-06/console-0412-A.md
+corporate-console PR24 head 21aebdc,0.4.12,console-0412-B,FAIL (12),2026-12-06,audit-reports/2026-12-06/console-0412-B.md (round 1; fail quoted in console-0412-B2.md)
+corporate-console PR24 head 46d79d1,0.4.12,console-0412-A2,PASS,2026-12-06,audit-reports/2026-12-06/console-0412-A2.md
+corporate-console PR24 head 46d79d1,0.4.12,console-0412-B2,PASS (all YES),2026-12-06,audit-reports/2026-12-06/console-0412-B2.md
+corporate-console PR25 head d8cf75b,0.4.13,console-0413-A,PASS,2026-12-06,audit-reports/2026-12-06/console-0413-A.md
+corporate-console PR25 head d8cf75b,0.4.13,console-0413-B,PASS (all 12 YES),2026-12-06,audit-reports/2026-12-06/console-0413-B.md
+corporate-console PR26 head a6548da,0.4.14,console-0414-B,FAIL (step 4: poll/start Paid gate),2026-12-06,audit-reports/2026-12-06/console-0414-B.md
+corporate-console PR26 head 4d76441,0.4.14,console-0414-A,PASS,2026-12-06,audit-reports/2026-12-06/console-0414-A.md
+corporate-console PR26 head 4d76441,0.4.14,console-0414-B2,FAIL (5),2026-12-06,audit-reports/2026-12-06/console-0414-B2.md
+corporate-console PR26 head 4d76441,0.4.14,console-0414-B3,PASS (all YES),2026-12-06,audit-reports/2026-12-06/console-0414-B3.md
+corporate-console PR27 head 9e6bc18,0.4.15,A (Sonnet),PASS (as recorded in releases.csv and VERSIONS.csv; the audit report file is NOT in audit-reports/: UNCHECKED),2026-12-06,releases.csv console 0.4.15 row
+corporate-console PR27 head 9e6bc18,0.4.15,B (Haiku),PASS (same source; report file not in audit-reports/: UNCHECKED),2026-12-06,releases.csv console 0.4.15 row
+corporate-tambola PR55 head 9a801c6,1.17.7,housie-1177-B,FAIL (steps 4 and 7),2026-12-06,audit-reports/2026-12-06/housie-1177-B.md
+corporate-tambola PR55 head 1eee13f,1.17.7,housie-1177-A2,PASS,2026-12-06,audit-reports/2026-12-06/housie-1177-A2.md
+corporate-tambola PR55 head 1eee13f,1.17.7,housie-1177-B2,"FAIL (step 3) then PASS by BOSS addendum (the ruling reads step 3 as mis-scoped; this is a ruling on the same audit, NOT an independent re-run)",2026-12-06,audit-reports/2026-12-06/housie-1177-B2.md; audit-reports/2026-12-06/housie-1177-B2-boss-addendum.md
+corporate-tambola PR56 head 69b5a29,1.17.8,housie-1178-A,PASS,2026-12-06,audit-reports/2026-12-06/housie-1178-A.md
+corporate-tambola PR56 head 69b5a29,1.17.8,housie-1178-B,PASS (steps 1-8 all YES),2026-12-06,audit-reports/2026-12-06/housie-1178-B.md
+corporate-tambola release/1.17.9 head 0a7a195,1.17.9,round 3 A (agent a47fba8052d15b5e3),"PASS (rounds 1 and 2: A FAIL, B FAIL, A FAIL, B FAIL)",2026-12-06,audit-reports/2026-12-06/housie-1179-deploy.md
+corporate-tambola release/1.17.9 head 0a7a195,1.17.9,round 3 B (agent aabe8bdd806e59def),PASS,2026-12-06,audit-reports/2026-12-06/housie-1179-deploy.md
+corporate-tambola PR58 head 69d457b,1.17.10,"A (Sonnet, falsified)",PASS,2026-12-06,audit-reports/2026-12-06/housie-11710-deploy.md
+corporate-tambola PR58 head 69d457b,1.17.10,B (Haiku YES/NO),PASS,2026-12-06,audit-reports/2026-12-06/housie-11710-deploy.md
+corporate-tambola PR59 head efa4eb1,1.17.11,"A (Sonnet, falsification of 10 breaks)",PASS (an earlier pair on 9a3ea16 passed; A's Co-host finding fixed in efa4eb1),2026-12-07,audit-reports/2026-12-07/bugfix-batch-deploy.md
+corporate-tambola PR59 head efa4eb1,1.17.11,B (Haiku YES/NO),PASS,2026-12-07,audit-reports/2026-12-07/bugfix-batch-deploy.md
+corporate-bingo PR23 head 9c6206a,1.8.4,bingo-184-B,FAIL (zc-flow.js:535 shows $ USD),2026-12-06,audit-reports/2026-12-06/bingo-184-B.md
+corporate-bingo PR23 head 9d2d241,1.8.4,bingo-184-A2,PASS,2026-12-06,audit-reports/2026-12-06/bingo-184-A2.md
+corporate-bingo PR23 head 9d2d241,1.8.4,bingo-184-B2,PASS,2026-12-06,audit-reports/2026-12-06/bingo-184-B2.md
+corporate-bingo PR24 head c110135,1.8.5,A,"PASS (round 1 on cee1f95 passed; CSS rule moved after the replica test, re-audited)",2026-12-07,audit-reports/2026-12-07/bugfix-batch-deploy.md
+corporate-bingo PR24 head c110135,1.8.5,B,PASS,2026-12-07,audit-reports/2026-12-07/bugfix-batch-deploy.md
+corporate-home PR19 head 056f714,2.6.5,home-265-A,"PASS (no blocker, no high, 3 low/info). NOTE: this A verdict is on 056f714, not on the deployed head 896ba88",2026-12-06,audit-reports/2026-12-06/home-265-A.md
+corporate-home PR19 head 056f714,2.6.5,home-265-B,FAIL (step 2: README did not say 2.6.5),2026-12-06,audit-reports/2026-12-06/home-265-B.md
+corporate-home PR19 head 896ba88,2.6.5,home-265-B2,PASS (all YES),2026-12-06,audit-reports/2026-12-06/home-265-B2.md
