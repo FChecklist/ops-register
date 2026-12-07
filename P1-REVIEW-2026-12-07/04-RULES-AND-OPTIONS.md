@@ -1,10 +1,10 @@
 # Corporate Games: Rules and Options, End to End
 
-Date: 7 December 2026. For: the owner, to review. Written in plain words.
+Date: 7 December 2026 (refreshed the evening of 7 December 2026, version 2: versions and open items updated, section 0 added). For: the owner, to review. Written in plain words.
 
 **How to read this document.** Every rule or number has a short tag in square brackets. The tag is the file where it can be checked. If I could not check something, it says "unchecked". Nothing here is invented.
 
-**Status words.** Built = written. Audited = two independent checks passed. Live = on the real website. Proven = a real person did the whole journey end to end. Today nothing is Proven: 0 of 15 gate lines are closed [01-END-TO-END-REVIEW.md].
+**Status words.** Built = written. Audited = two independent checks passed. Live = on the real website. Proven = a real person did the whole journey end to end. Today nothing is Proven: 0 of 15 gate lines are closed [01-END-TO-END-REVIEW.md; COMMERCIAL-RELEASE-GATE-2026-12-06.md log 7 Dec evening].
 
 **Terms explained once.**
 - Console = the one place where an organizer signs in, makes a game, pays and finds past games.
@@ -14,7 +14,34 @@ Date: 7 December 2026. For: the owner, to review. Written in plain words.
 - Credits = Moneypenny Credits, the money balance used to pay for games.
 - Hand-off = the safe, one-time jump from the console into a game's own organizer screens.
 
-**Versions this document describes (7 Dec 2026).** Home 2.6.5, Console 0.4.15, Housie 1.17.10, Bingo 1.8.4, Lucky Draw 1.6.5, Moneypenny 0.5.2, IT Services 0.3.0 [01-END-TO-END-REVIEW.md]. These are what the written records say is live. I did not open the live sites. Where the newest code may not be live yet, it says "unchecked".
+**Versions this document describes (7 Dec 2026, evening).** Home 2.6.5, Console 0.4.15, Housie 1.17.11, Bingo 1.8.5, Lucky Draw 1.6.6, Moneypenny 0.5.3, IT Services 0.3.0 [NOW.md state block 7 Dec; version-reconcile-2.md]. The first five are checked against each product's own live version file read on 7 Dec 2026 at 13:06 UTC. **Moneypenny 0.5.3 could NOT be checked from outside** (its live /health shows no version) and IT Services shows 0.3.0 but no commit; both come from the deploy records. The text below still describes the code as read before these releases unless a sentence says otherwise; section 0 lists what changed. Anything I did not check says "unchecked".
+
+---
+
+## 0. What changed since this document was first written (7 Dec 2026, version 2)
+
+The first version described Housie 1.17.10, Bingo 1.8.4, Lucky Draw 1.6.5 and Moneypenny 0.5.2. These releases went live after that. Every item has the file where it can be checked. Built, Audited and Live are true for all of them; **none is Proven**.
+
+| What | Version, id | What it means for the rules in this document |
+|---|---|---|
+| Housie: the 3-ticket pill is hidden in the new 5-step flow | 1.17.10, deploy 68a39cdd (6 Dec, rollback 6554c7ee) | The new flow offers 1 or 2 tickets only. 3 is still valid on the server and in the old flow. The new flow keeps the Auto and Manual choices (owner decision h: closed). Sections 3.5 and 3.8 now read this way [housie-11710-deploy.md]. |
+| Housie bug-fix batch | 1.17.11, deploy 5958a622 (rollback 68a39cdd) | F4 fixed: the console reads a game as paid only when the server says paid:true (also for a Co-host). /ai-prompt now sends a Content-Security-Policy header. AI replies say US$, not USD. A country code like "A1" gives INR, the same as the console. "More about how it works" is 24 px tall. The owner-visits input fits a 360 px phone. Quick setup shows 3 occasions (4 hidden). Gap list items 2 and 5 are closed [bugfix-batch-deploy.md]. |
+| Moneypenny US$ path fixed (R25) | 0.5.2, Worker 8d40df9c (rollback d72fc8e2) | US$ orders now go through the IT Services rail. Before this, every US$ payment failed with "Payment is not available just now", on live 0.5.0 and 0.5.1 as well. In the replica a fake US$ payment now works. **Live US$ is still unproven** until the owner's real payment [UAT-CHANGE-CHECKLIST-2026-12-06.md log 7 Dec]. |
+| Moneypenny wording | 0.5.3, Worker 643d82f3 (rollback 8d40df9c) | Four payer messages say "pay in US$" instead of "USD". Codes and API fields unchanged [mnp-053-deploy.md]. |
+| Console wording | 0.4.15, deploy f3bf93c3 (rollback c74efaba) | Sign-in says "email" (not "work e-mail"); the box shows "email"; the home page lead says "Sign in with your email." (section 3.1 already read this way). |
+| Bingo bug-fix batch | 1.8.5, deploy 71da1007 (rollback 1ef0bca5) | /fair now sends a Content-Security-Policy header; AI list says US$; the retention table fits a 360 px phone. **The Bingo claim pause is NOT on** (CLAIM_HOLD unset): the big screen and the organizer console read the call times without the stored holds (big.js:24, zc.js:1297), so after one hold they would show other times than the phones. It needs its own release plus a guard test. Section 5.5 stands [bugfix-batch-deploy.md]. |
+| Lucky Draw bug-fix batch | 1.6.6, deploy 5200e4d7 (rollback fb244556) | cur.js and cups.js now ship (they answered 404, so the INR/US$ switch never ran on the home and pricing pages). AI list says US$; country "A1" gives INR; the retention table fits a phone. **Important: this 1.6.6 is the bug-fix release built on 1.6.5. It is NOT the owner-held 1.6.6 plan** (Razorpay hosts out of the safety list; partner-terms refund line). That held plan is still unbuilt; gate G8 stays OPEN. Section 6.8 is updated. |
+
+**New findings since the first version (all checked at the file named):**
+- **Stale FX rate.** Live Moneypenny /health says ok:false because the exchange rate has not been refreshed since 2026-12-04T10:46Z (checked 7 Dec 13:06 UTC). New INR orders at a non-fixed price are refused ("rate_stale"). The 8 fixed pack prices and US$ are not affected [mnp-053-deploy.md; live /health]. Owner decision (b).
+- **Refund flag.** Moneypenny's `refund_money_enabled` default is 1 while the owner rule is no money back to the card. Report says: switch it off and change the default to 0. Whether any screen can use it is still unchecked [NOW.md 7 Dec; RULES.md]. Owner decision (a).
+- **Bingo report and winner override** (owner decision i): the Bingo report is built in the organizer's own browser and holds every participant's name and mobile number (encrypted, deleted within 24 hours of the game; report-layout.ts lines 61-66, 144, 203-206). The winner override route POST /api/z/:id/override is allowed only for the host or master (not a Co-host, not an AI key), costs 4 spend units, needs no reason, does not tell the players, and writes an audit row [bugfix-batch-deploy.md]. Whether this fits the "no personal data" promise and the "nobody can change a winner" rule is the owner's call.
+- **Payee wording** (decision d): Housie partner.html:83 says "secure payment by Razorpay" without naming the payee. The approved sentence "Paid online through Razorpay to IT Services by Rajat Agarwal." is used on the other pages; the Bingo and Lucky Draw partner pages have the same gap [bugfix-batch-deploy.md].
+- **Invoice wording** (decision e): the invoice currency line reads "USD ($)" (Moneypenny render.js:31), the billing note says "US dollars (USD)", the owner price-adjust form says "Dollars (USD)". Not changed, because the owner has not decided if invoices are exempt from the US$ rule.
+- **Repo test suites are red** in the UAT run: Housie (17 failures seen at 1.17.10 before a 900 second timeout), Bingo (3), Lucky Draw (5). They are stale tests or drift; each name is in UAT-1M-2026-12-07/results/code-verify2.log [UAT-1M-2026-12-07/SUMMARY.md section 5]. Not re-run at the new versions: unchecked.
+- **Records.** Housie 1.17.1 was never released (numbering goes 1.17.0 to 1.17.2). Moneypenny and IT Services live files carry no commit hash [version-reconcile-2.md].
+- **UAT results are in git and the replica only.** Putting them on the live ops site needs the owner's approval (decision g) [UAT-1M-2026-12-07/SUMMARY.md section 8].
+- **Still unchecked and honest:** live US$ for a foreign visitor; any real payment; signed-in screens; real phones; the claim pause on real phones; Moneypenny 0.5.3 live version; deploy and rollback ids were taken from the deploy reports, not re-read from Cloudflare today.
 
 ---
 
@@ -156,7 +183,7 @@ It opens with "?flow=new" in the address. Which flow the owner sees by default: 
 |---|---|---|
 | 1 | Date and time | Date, time, time zone. |
 | 2 | Who is this game for | Three cards: Your people. Your people and their families (you choose up to 10 each, default 4). Extended family (family and friends). Plus the size of the game from the price table. |
-| 3 | Tickets and prizes | Tickets 1 or 2 (3 only if the game offers it). Prizes ticked from the game's own list. A gift for each, from a list of 10 plus "Other". **No cash prizes, ever.** An optional "worth up to" amount in INR, US$, EUR, GBP, AED or SGD. |
+| 3 | Tickets and prizes | Tickets 1 or 2 (the 3-ticket pill is hidden in this flow since 1.17.10; 3 stays valid on the server and in the old flow). Prizes ticked from the game's own list. A gift for each, from a list of 10 plus "Other". **No cash prizes, ever.** An optional "worth up to" amount in INR, US$, EUR, GBP, AED or SGD. |
 | 4 | Brand & Breaks (optional) | Company name (up to 40 letters, "&" becomes "and"), a logo, a colour, message breaks. |
 | 5 | Check and publish | Read-back. Needs your email and a 10-digit mobile. A warning if the game starts in under 30 minutes. Three rehearsal cards stay shut until published and paid. |
 
@@ -187,7 +214,7 @@ Housie 1.17.9 and 1.17.10. Hidden choices keep their default value [01-END-TO-EN
 |---|---|
 | 4 of 7 occasions in step 1 | Only 3 are shown. |
 | Start / call / speed choice screen | The four ways to play (section 4.5) are not offered to the organizer. |
-| The 3-ticket option in the pill | Still valid on the server. |
+| The 3-ticket option in the pill | Hidden in the new flow since 1.17.10. Still valid on the server. |
 | Who-can-join and invites | Default stays list-only, 4 invites per person. |
 | "Simple" and "Rich" prize cards | Only Classic and Choose myself are shown. |
 | Super Bumper House | A prize for both tickets of a 2-ticket player. |
@@ -203,7 +230,7 @@ Bingo and Lucky Draw hidden lists: **unchecked**. I did not list them from the c
 
 ---
 
-## 4. Housie (Tambola), version 1.17.10
+## 4. Housie (Tambola), version 1.17.11 (this section was written at 1.17.10; see section 0 for the 1.17.11 changes)
 
 Housie is for India, priced in rupees first. It has 90 numbers. Each player has 1 to 3 tickets of 15 numbers [TEST-HOUSIE-RULES-2026-12-04.md R4, R22].
 
@@ -400,7 +427,7 @@ Never "100% secure" and never "played by major companies". The prizes line is "Y
 
 ---
 
-## 5. Bingo, version 1.8.4
+## 5. Bingo, version 1.8.5 (written at 1.8.4; see section 0)
 
 Bingo is 75-number Bingo. It is sold to the USA first: US$ first, rupees for buyers in India [TEST-BINGO-RULES-2026-12-04.md B34].
 
@@ -503,7 +530,7 @@ Rule numbers are in [TEST-BINGO-RULES-2026-12-04.md]. One gap: the owner rule sa
 
 ---
 
-## 6. Lucky Draw, version 1.6.5
+## 6. Lucky Draw, version 1.6.6 (written at 1.6.5; see section 0)
 
 A lucky draw for company events. The organizer lists people by ID and shares one link. People enter their ID. At the draw time the software picks the winners. Players never pay [KNOWLEDGE.md of Lucky Draw].
 
@@ -564,7 +591,7 @@ The exact line shown to everyone: "Participant details are deleted within 24 hou
 
 ### 6.8 Release status
 
-Live 1.6.5. Version 1.6.6 is held by the owner. It removes Razorpay hosts from the page's safety list and fixes the partner-terms refund line [COMMERCIAL-RELEASE-GATE-2026-12-06.md G8].
+Live 1.6.6 (7 Dec 2026, deploy 5200e4d7, rollback fb244556): a bug-fix release built on 1.6.5. It ships cur.js and cups.js, says US$ in AI replies, gives INR for a country code like A1, and fits the retention table on a phone. **It is not the owner-held 1.6.6 plan.** That held plan removes Razorpay hosts from the page's safety list and fixes the partner-terms refund line; it is not built and not live [COMMERCIAL-RELEASE-GATE-2026-12-06.md G8; CHANGELOG.md of Lucky Draw 1.6.6].
 
 ---
 
@@ -675,7 +702,8 @@ Used only for non-table sizes and for the INR equivalent on a foreign invoice. D
 
 ### 8.6 Open money items
 
-- Moneypenny has a setting `refund_money_enabled` = 1, "allow refunds of the money paid for unspent bought credits". The owner rule says no money back to the card. Whether any screen can use it: **unchecked**. The owner should confirm it should be 0 [RULES.md].
+- Moneypenny has a setting `refund_money_enabled` = 1, "allow refunds of the money paid for unspent bought credits". The owner rule says no money back to the card. Whether any screen can use it: **unchecked**. Proposal for the owner: switch it off and change the default to 0 (decision a) [RULES.md; NOW.md 7 Dec].
+- **Stale exchange rate:** live /health says ok:false, rate last set 2026-12-04T10:46Z. New INR orders at a non-fixed price are refused. Fixed pack prices and US$ are unaffected. Needs a rate refresh (decision b) [live /health 7 Dec; mnp-053-deploy.md].
 - Live US$ through Razorpay is **unproven** until the owner's own real payment (G2) [01-END-TO-END-REVIEW.md C11].
 
 ---
@@ -746,32 +774,37 @@ From the end-to-end review and the smoke run: 28 test groups, 12,796 checks, 12,
 
 | # | Item | Where | What it means |
 |---|---|---|---|
-| 1 | "USD" appears in user text | AI helper lists in Housie, Bingo, Lucky Draw; Moneypenny payer error when the INR rate is stale; foreign invoice prints "USD ($)"; IT Services owner report | Owner rule is "US$". Whether invoices are exempt is an owner question. |
-| 2 | F4: Billing may read a missing "unpaid" flag as paid | zc-flow.js:253 | Display only. Backlog. |
+| 1 | "USD" appears in user text | PARTLY FIXED 7 Dec: AI helper lists in Housie 1.17.11, Bingo 1.8.5, Lucky Draw 1.6.6 and the Moneypenny payer errors (0.5.3) now say US$. STILL OPEN: foreign invoice prints "USD ($)"; billing note "US dollars (USD)"; owner price-adjust form; IT Services owner report | Owner rule is "US$". Whether invoices are exempt is an owner question (e). |
+| 2 | F4: Billing may read a missing "unpaid" flag as paid | zc-flow.js:253 | FIXED 7 Dec in Housie 1.17.11 (paid only when the server says paid:true). |
 | 3 | Private price is not on the console pay path | console adapter | A ₹1 test cannot work through the console. |
 | 4 | FREE_LAUNCH could free games up to 100 people | pay.ts of all three games | Latent. Live value unchecked. |
-| 5 | Quick-setup still lists all 7 occasions | zc.js:1694 | Against the owner order (3 shown). |
+| 5 | Quick-setup still lists all 7 occasions | zc.js:1694 | FIXED 7 Dec in Housie 1.17.11 (3 shown, 4 hidden). |
 | 6 | Server accepts prize plans that do not add to the budget | config.ts | Low. The screen enforces the sum. No money moves. |
 | 7 | Rules note says Start is refused above 2,000. Code allows it. | modes.ts | The note is stale. |
 | 8 | Lucky Draw free = 5 in a sample price file | price-list.json | Sample only. The game gives 10. |
-| 9 | Bingo release-time placeholder shows 20:00 IST, real is 07:09 | Bingo version.json | Gate G12. |
-| 10 | Lucky Draw 1.6.6 held: Razorpay in safety list; partner-terms refund wording | | Gate G8. |
-| 11 | Live US$ unproven after the R25 fix (Moneypenny 0.5.2) | | Needs the owner's real payment. |
+| 9 | Bingo release-time placeholder shows 20:00 IST (6 Dec), real times differ | Bingo version.json | STILL OPEN at 1.8.5 (live file read 7 Dec 13:06 UTC). Gate G12. |
+| 10 | The HELD Lucky Draw 1.6.6 plan: Razorpay in safety list; partner-terms refund wording | | Gate G8, still OPEN. Not the live 1.6.6 (that is a bug-fix release). |
+| 11 | Live US$ unproven after the R25 fix (Moneypenny 0.5.2, wording 0.5.3) | | Needs the owner's real payment. |
 | 12 | Note R10 "DEMO GAME on every screen" vs code | zc.js:132 | Unchecked. Needs the screen. |
 | 13 | Replica cases R33, R34, R44 to R47 blocked (no player drivers). R42 expected to fail. | replica CSV | Gate G4 cannot close. |
 | 14 | Home shows both currencies, no country detector. The brief says Home too. | Home | Owner to decide. |
 | 15 | Bingo family invites: code says 4, doc says 1 to 10 | config.ts | Doc stale or code limit. |
-| 16 | Bingo report holds every participant's name and mobile; owner rule says no per-participant rows | lifecycle.ts | Owner to decide. |
-| 17 | Bingo has an override route for winners; the rule says nobody can change a winner | | Gap. |
+| 16 | Bingo report holds every participant's name and mobile; owner rule says no per-participant rows | report-layout.ts, lifecycle.ts | Owner to decide (i). Names and mobiles are encrypted and deleted within 24 hours of the game. |
+| 17 | Bingo has an override route for winners (POST /api/z/:id/override, host or master, 4 spend units, no reason, no player notice, audit row); the rule says nobody can change a winner | worker.ts:2093, winners.ts:166-181 | Gap. Owner to decide (i). |
 | 18 | Bingo mail sender still hello@; owner rule says emma@ | wrangler.toml | A setting. |
 | 19 | Lucky Draw: organizer, host and co-host seats can be drawn | entryPids | Known gap. |
-| 20 | Moneypenny refund_money_enabled = 1 vs "no money-back" | RULES.md | Owner to confirm. |
+| 20 | Moneypenny refund_money_enabled = 1 vs "no money-back" | RULES.md | Owner to confirm: switch off and default to 0 (a). |
 | 21 | Payment link life: 72 hours (Moneypenny) vs 7 days (older console note) | | Unchecked. |
 | 22 | Source heads show PAY_VIA_CONSOLE="1" in all three games; older notes said "0" (free only) | wrangler.toml | **Live value unchecked.** |
 | 23 | Housie 4 Dec notes: colours refused, Super Bumper 2nd place under share | TEST-HOUSIE-RULES-2026-12-04.md C1, M2 | Current state unchecked. |
 | 24 | IT Services public pages once showed a postal address and a personal email (owner call VP-8, 2 Dec) | it-services.md | Current state unchecked. Conflicts with the no-address rule. |
+| 25 | Moneypenny live exchange rate stale since 2026-12-04T10:46Z (/health ok:false) | live /health | New INR orders at a non-fixed price refused; US$ and fixed packs fine. Owner decision (b). |
+| 26 | Bingo claim pause NOT on: big.js:24 and zc.js:1297 ignore the stored holds; no guard test | Bingo | Needs its own release, then CLAIM_HOLD=1. Owner decision (c). |
+| 27 | partner.html:83 (Housie, Bingo, Lucky Draw) says Razorpay without the payee | partner.html | Proposed: "Paid online through Razorpay to IT Services by Rajat Agarwal." Owner decision (d). |
+| 28 | Repo test suites red in the UAT run: Housie 17 seen, Bingo 3, Lucky Draw 5 | repo tests | Stale tests or drift; not re-run at the new versions (unchecked). |
+| 29 | Records: Moneypenny and IT Services live files show no commit; Housie 1.17.1 never released; attendance record hash mismatch | version-reconcile-2.md | Recorded; fix needs an audited release. |
 
-**Gate status (6 Dec):** G1 to G11, G14, G15 OPEN. G12 and G13 PARTLY. 0 of 15 Proven. G1 to G3 (real payments) are the owner's own step. An AI never pays [COMMERCIAL-RELEASE-GATE-2026-12-06.md].
+**Gate status (7 Dec evening):** G1 to G10, G14, G15 OPEN. G11, G12 and G13 PARTLY. G8 still held by the owner. 0 of 15 Proven. G1 to G3 (real payments) are the owner's own step. An AI never pays [COMMERCIAL-RELEASE-GATE-2026-12-06.md].
 
 **What is live-unproven (I could not check):** live behaviour of any product; real screens and phones; Razorpay; live settings; browser safety checks; the bot-check; Home page options on a screen; IT Services request handling; invoice rate text; Bingo and Lucky Draw hidden lists; gates G5, G14, G15 detail; claim pause on real phones; any real payment [01-END-TO-END-REVIEW.md D; 03-SMOKE-RESULTS.md].
 
