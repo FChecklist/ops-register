@@ -1,0 +1,4442 @@
+{
+ "pages": [
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/changes",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/for-hr",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/games",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/ai-prompt",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/big",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/board",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/confirm",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/console",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/demo",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/fair",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/play",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/preview",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/screen",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/verify",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/big?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/board?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/screen?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/big",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/demo",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/fair",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-funnel",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/preview",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/big?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/",
+   "kind": "static",
+   "signed": false
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/home",
+   "kind": "app",
+   "signed": true
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/mygames",
+   "kind": "app",
+   "signed": true
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/create",
+   "kind": "app",
+   "signed": true
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/billing",
+   "kind": "app",
+   "signed": true
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/account",
+   "kind": "app",
+   "signed": true
+  },
+  {
+   "site": "itservices",
+   "port": 9106,
+   "path": "/",
+   "kind": "static",
+   "signed": false
+  }
+ ],
+ "loads": [
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/changes",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/changes",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/for-hr",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/for-hr",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/games",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/games",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/games",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/games",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "home",
+   "port": 9100,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/ai-prompt",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/ai-prompt",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/big",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/big",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/board",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/board",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/confirm",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/confirm",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/console",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/console",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/demo",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/demo",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/fair",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/fair",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/play",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/play",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/preview",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/preview",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/screen",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/screen",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/verify",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/verify",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/big?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/big?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/board?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/board?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/screen?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/screen?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "housie",
+   "port": 9102,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/big",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/big",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/demo",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/demo",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/fair",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/fair",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-funnel",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-funnel",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/preview",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/preview",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/big?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/big?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "bingo",
+   "port": 9103,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/about",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/ai-link",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/brochure",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/contact",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/dpa",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk-accept",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk-approve",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/helpdesk",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/how-it-works",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/legal-position",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/legal",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/organizer-guide",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/owner-versions",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/owner-visits",
+   "kind": "owner",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/partner-terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/partner",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pay",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paylink",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/paytest",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/pricing",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/privacy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/refund-policy",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/report",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/subprocessors",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/terms",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/trust",
+   "kind": "static",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z",
+   "kind": "app",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/zc",
+   "kind": "app",
+   "signed": false,
+   "needsGame": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/z?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "luckydraw",
+   "port": 9104,
+   "path": "/report?e={id}",
+   "kind": "player",
+   "signed": false,
+   "needsGame": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/signin",
+   "kind": "static",
+   "signed": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/home",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/home",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/home",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/home",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/mygames",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/mygames",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/create",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/create",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/create",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/create",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/billing",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/billing",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/billing",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/billing",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "US"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/account",
+   "kind": "app",
+   "signed": true,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "console",
+   "port": 9101,
+   "path": "/#/account",
+   "kind": "app",
+   "signed": true,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "itservices",
+   "port": 9106,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "desktop",
+   "country": "IN"
+  },
+  {
+   "site": "itservices",
+   "port": 9106,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "desktop",
+   "country": "US"
+  },
+  {
+   "site": "itservices",
+   "port": 9106,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "mobile360",
+   "country": "IN"
+  },
+  {
+   "site": "itservices",
+   "port": 9106,
+   "path": "/",
+   "kind": "static",
+   "signed": false,
+   "vp": "mobile360",
+   "country": "US"
+  }
+ ]
+}

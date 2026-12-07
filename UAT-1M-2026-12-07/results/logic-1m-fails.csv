@@ -1,0 +1,4 @@
+class,rule,input,where,detail
+"L2-CURRENCY","R-CUR-BY-IP-AND-SWITCH","{'cn':'A1','got':'INR'}","console functions/_lib/pay-core.ts currencyOf","want USD"
+"L2-CURRENCY","R-CUR-BY-IP-AND-SWITCH","{'cn':'A1','sw':null,'got':'INR'}","console functions/_lib/pay-core.ts currencyOf","want USD"
+"L2-CURRENCY","R-CUR-BY-IP-AND-SWITCH","{'cn':'A1','sw':'','got':'INR'}","console functions/_lib/pay-core.ts currencyOf","want USD"

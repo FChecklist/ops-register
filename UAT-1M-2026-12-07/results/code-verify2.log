@@ -1,0 +1,238 @@
+### corporate-console install
+bun install v1.3.14 (0d9b296a)
+Resolving dependencies
+Resolved, downloaded and extracted [8]
+Saved lockfile
+
++ @types/bun@1.4.2
++ axe-core@4.14.0
++ happy-dom@20.14.6
++ playwright-core@1.64.0
++ typescript@5.9.3
+
+14 packages installed [4.47s]
+### corporate-console install EXIT 0
+### corporate-bingo install
+bun install v1.3.14 (0d9b296a)
+
++ @types/bun@1.4.2
++ axe-core@4.14.0
++ happy-dom@20.14.6
++ playwright-core@1.64.0
++ typescript@5.9.3
+
+34 packages installed [3.25s]
+### corporate-bingo install EXIT 0
+### corporate-luckydraw install
+bun install v1.3.14 (0d9b296a)
+
++ @types/bun@1.4.2
++ axe-core@4.14.0
++ happy-dom@20.14.6
++ playwright-core@1.64.0
++ typescript@5.9.3
+
+34 packages installed [2.78s]
+### corporate-luckydraw install EXIT 0
+### console-test2: bun test --isolate tests
+bun test v1.3.14 (0d9b296a)
+
+tests\cron-sweep.test.ts:
+{"daily":false,"purge":null,"unpaidNotes":0,"cancelCredit":{"looked":1,"returned":1,"due":0,"skipped":0,"voided":0,"faults":0,"held":0}}
+{"cron":"sweep refused","status":401}
+{"cron":"CRON_SWEEP_TOKEN is not set"}
+{"payFault":"a game is on again after its credits came back","count":1,"see":"/stats/pay-faults"}
+
+tests\smoke-auth.test.ts:
+sign-in mail not sent: no mail key
+sign-in mail not sent: mail 401
+sign-in mail not sent: mail 403
+sign-in mail not sent: mail 422
+sign-in mail not sent: mail 429
+sign-in mail not sent: mail 500
+sign-in mail not sent: network
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail timeout
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+sign-in mail not sent: mail 500
+
+ 1654 pass
+ 0 fail
+ 14784 expect() calls
+Ran 1654 tests across 98 files. [95.97s]
+### console-test2 EXIT 0
+### bingo-test2
+bun test v1.3.14 (0d9b296a)
+
+apps\edge\test\ai-enablement.test.ts:
+184 | 
+185 | describe("the third route: any AI that searches the web", () => {
+186 |   const pub = (f: string) => readFileSync(join(root, "apps/web/public", f), "utf8");
+187 |   test("the public Trust page and llms.txt are exactly what the facts generate, so a person, a search engine and the AI assistant read the same words", () => {
+188 |     expect(pub("trust.html")).toBe(trustHtml()); // fails if a fact changes and tools/make-trust.ts was not run
+189 |     expect(pub("llms.txt")).toBe(llmsTxt());
+                                  ^
+error: expect(received).toBe(expected)
+
+
+- Expected  - 0
++ Received  + 0
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-bingo\apps\edge\test\ai-enablement.test.ts:189:29)
+(fail) the third route: any AI that searches the web > the public Trust page and llms.txt are exactly what the facts generate, so a person, a search engine and the AI assistant read the same words [42.95ms]
+
+apps\edge\test\ai-mail.test.ts:
+72 | describe("the AI link is in the dedicated mails and nowhere else", () => {
+73 |   test("sign-up sends exactly one mail, the dedicated one; the console shows the same paste", async () => {
+74 |     const o = await organizer();
+75 |     const sent = outbox();
+76 |     expect(sent.length).toBe(1); expect(sent[0]!.to_addr).toBe("boss@acme.com"); expect(sent[0]!.subject).toBe("[Bingo] " + AI_SUBJECT);
+77 |     expect(sent[0]!.body.startsWith(AI_WARNING)).toBe(true); expect(sent[0]!.body).toMatch(/WORKS FOR 24 HOURS ONLY/);
+                                                      ^
+error: expect(received).toBe(expected)
+
+Expected: true
+Received: false
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-bingo\apps\edge\test\ai-mail.test.ts:77:50)
+(fail) the AI link is in the dedicated mails and nowhere else > sign-up sends exactly one mail, the dedicated one; the console shows the same paste [48.61ms]
+
+apps\edge\test\pay.test.ts:
+central order unreachable Error: down
+
+apps\web\test\brochure-pdf.test.ts:
+Warning: Please use the `legacy` build in Node.js environments.
+47 |   });
+48 |   test("the print page the PDF is made from follows the same rules, with the same mark as the first thing in the page", () => {
+49 |     const h = readFileSync(SRC, "utf8");
+50 |     const text = h.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<!--[\s\S]*?-->/g, " ").replace(/<[^>]+>/g, " ").replace(/&#8377;/g, "₹").replace(/\s+/g, " ");
+51 |     expect(words(text)).toEqual([]); expect(ADDRESS_RE.test(h)).toBe(false);
+52 |     expect(h).toContain('<div class="page">\n  <div class="mark139 notranslate" lang="hi" translate="no" aria-hidden="true"><span>१३९</span></div>');
+                   ^
+error: expect(received).toContain(expected)
+
+Expected to contain: "<div class=\"page\">\n  <div class=\"mark139 notranslate\" lang=\"hi\" translate=\"no\" aria-hidden=\"true\"><span>१३९</span></div>"
+Received: "<!doctype html>\r\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n<title>Corporate Bingo brochure (one page)</title>\r\n<meta name=\"robots\" content=\"noindex\">\r\n<!-- The source of apps/web/public/brochure.pdf. Make the PDF with:  node tools/make-brochure.mjs  (headless Chrome or Edge; exactly one A4 page).\r\n     Same look as the website: kit blue bar, marigold edge, Fraunces for headings, Inter for text, the Corporate Bingo badge from the brand kit. -->\r\n<style>\r\n@font-face{font-family:Inter;src:url(../public/fonts/Inter-normal-400.woff2) format(\"woff2\");font-weight:100 900}\r\n@font-face{font-family:Fraunces;src:url(../public/fonts/Fraunces-normal-500-700.woff2) format(\"woff2\");font-weight:500 700}\r\n@page{size:A4;margin:0}\r\n*{box-sizing:border-box}\r\nhtml,body{margin:0;background:#E9E6F2}\r\nbody{font-family:Inter,\"Segoe UI\",Arial,sans-serif;color:#1B1442;-webkit-print-color-adjust:exact;print-color-adjust:exact}\r\n.page{width:210mm;height:297mm;margin:0 auto;background:#FFFAF2;position:relative;overflow:hidden;display:flex;flex-direction:column}\r\n.hero{background:linear-gradient(180deg,#1553B8,#0B3D91);color:#fff;padding:8mm 14mm 6mm;border-bottom:2.2mm solid #E0B872}\r\n.lock{display:flex;align-items:center;gap:3.5mm}\r\n.lock img{width:15mm;height:15mm;border-radius:3.4mm;display:block}\r\n.lock .c{font-size:7.5pt;letter-spacing:.17em;text-transform:uppercase;color:#E3ECFF;font-weight:700;line-height:1.2}\r\n.lock .n{font:700 20pt/1.05 Fraunces,Georgia,serif;letter-spacing:-.01em}\r\nh1{font:700 21pt/1.12 Fraunces,Georgia,serif;margin:4mm 0 2mm;letter-spacing:-.01em}\r\n.sub{font-size:10.5pt;line-height:1.45;color:#E3ECFF;max-width:168mm;margin:0}\r\n.body{padding:5mm 14mm 0;flex:1;display:flex;flex-direction:column;gap:4mm}\r\nh2{font:700 11pt/1.2 Inter,Arial,sans-serif;margin:0 0 2.2mm;color:#9E3C00;text-transform:uppercase;letter-spacing:.09em}\r\n.grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2mm 6mm}\r\n.b{display:flex;gap:2.5mm;font-size:9.2pt;line-height:1.33}\r\n.b i{flex:none;width:5.2mm;height:5.2mm;border-radius:50%;background:#FFC93C;color:#1B1442;font-style:normal;font-weight:800;font-size:9pt;display:flex;align-items:center;justify-content:center;margin-top:.4mm}\r\n.b b{color:#0B3D91}\r\n.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}\r\n.step{background:#FFF0D6;border-radius:3mm;padding:2.6mm 3.4mm;font-size:9pt;line-height:1.38}\r\n.step .n{display:inline-flex;width:6mm;height:6mm;border-radius:50%;background:#0B3D91;color:#fff;font-weight:800;font-size:9pt;align-items:center;justify-content:center;margin-bottom:1.5mm}\r\n.step b{display:block;color:#0B3D91;font-size:10pt;margin-bottom:.8mm}\r\ntable{width:100%;border-collapse:collapse;font-size:9.2pt;background:#fff}\r\nth,td{padding:1mm 2.5mm;text-align:left;border-bottom:.25mm solid #EFDDBE}\r\nth{background:#0B3D91;color:#fff;font-weight:700}\r\ntd:last-child,th:last-child{text-align:right}\r\n.note{font-size:8.8pt;color:#4D4870;margin:1.8mm 0 0;line-height:1.4}\r\n.two{display:grid;grid-template-columns:1.25fr 1fr;gap:7mm}\r\n.cta{margin:auto -14mm 0;background:#FFE9F0;border-top:.5mm solid #FFC93C;padding:4mm 14mm;display:flex;justify-content:space-between;align-items:center;gap:6mm}\r\n.cta b{font:700 12.5pt Fraunces,Georgia,serif;color:#0B3D91}\r\n.cta p{margin:.8mm 0 0;font-size:9.6pt;line-height:1.4}\r\n.url{font-weight:800;color:#0B3D91;white-space:nowrap}\r\n.foot{padding:2.5mm 14mm 4mm;font-size:8.6pt;color:#4D4870;line-height:1.4;border-top:.25mm solid #EFDDBE}\r\n.mark139{background:#FFFAF2;position:static;margin:0;padding:1px 0 0;text-align:center;line-height:1;pointer-events:none;user-select:none;z-index:2147483647;font-family:\"Noto Sans Devanagari\",\"Mukta\",\"Nirmala UI\",\"Mangal\",\"Kohinoor Devanagari\",\"Devanagari Sangam MN\",sans-serif;font-size:6px;font-weight:700;color:#0B2A6B}\r\n.mark139 span{display:inline-block;border-bottom:.5px solid #7A1010;padding-bottom:.5px}\r\n@media screen and (max-width:820px){.page{width:100%;height:auto;min-height:297mm}}\r\n</style></head><body>\r\n<div class=\"page\">\r\n  <div class=\"mark139 notranslate\" lang=\"hi\" translate=\"no\" aria-hidden=\"true\"><span>१३९</span></div>\r\n  <div class=\"hero\">\r\n    <div class=\"lock\"><img src=\"../public/favicon.svg\" alt=\"\"><div><div class=\"c\">Corporate</div><div class=\"n\">Bingo</div></div></div>\r\n    <h1>Bingo on every phone, for the people you invite.</h1>\r\n    <p class=\"sub\">Turn your company event into a live 75-ball Bingo game. Share one link. No app to install. Easy for you to set up, fun for every participant.</p>\r\n  </div>\r\n  <div class=\"body\">\r\n    <section><h2>Why organizers choose it</h2>\r\n      <div class=\"grid\">\r\n        <div class=\"b\"><i>1</i><span><b>Ready in minutes.</b> Pick the time, the size and the prizes. Change anything until the game begins.</span></div>\r\n        <div class=\"b\"><i>2</i><span><b>Everyone plays on their phone.</b> Participants open one link, type a name and get a 5 by 5 card. One card for each phone.</span></div>\r\n        <div class=\"b\"><i>3</i><span><b>Your message in the game.</b> An opening, up to 3 moments during the game and a closing: a message, a video, audio, or a lucky draw.</span></div>\r\n        <div class=\"b\"><i>4</i><span><b>Fair for everyone.</b> The software, not a person, decides the winners from public random numbers that many phones check.</span></div>\r\n        <div class=\"b\"><i>5</i><span><b>Your team can help.</b> You, up to 5 Hosts and any number of Co-hosts. Only one payment is needed, from any one of you.</span></div>\r\n        <div class=\"b\"><i>6</i><span><b>An AI helper.</b> Give your own AI assistant the work link. It builds the draft. You press publish and pay.</span></div>\r\n        <div class=\"b\"><i>7</i><span><b>Participants pay nothing.</b> You give the prizes. The software never holds or pays prize money.</span></div>\r\n        <div class=\"b\"><i>8</i><span><b>Details auto-deleted in 24 hours.</b> Participant names are auto-deleted within 24 hours after the game. Designed to follow India&rsquo;s DPDP Act, the EU GDPR and US privacy laws.</span></div>\r\n      </div>\r\n    </section>\r\n    <section><h2>How it works</h2>\r\n      <div class=\"steps\">\r\n        <div class=\"step\"><span class=\"n\">1</span><b>Build your game</b>Pick the time, size, prizes and call speed. It stays a draft until you publish.</div>\r\n        <div class=\"step\"><span class=\"n\">2</span><b>Invite your people</b>Share one link by WhatsApp, e-mail, Teams or Slack. Show the big screen in the room or on a video call.</div>\r\n        <div class=\"step\"><span class=\"n\">3</span><b>Pay once, then play</b>Pay once for the game, before it begins. The numbers are called, and the software finds every winner.</div>\r\n      </div>\r\n    </section>\r\n    <section class=\"two\">\r\n      <div><h2>Simple pricing, one game at a time</h2>\r\n        <table><thead><tr><th>Participants</th><th>US dollars</th><th>Indian rupees</th></tr></thead><tbody><tr><td>Up to 100</td><td>US$ 34</td><td>&#8377;2,399</td></tr><tr><td>Up to 250</td><td>US$ 51</td><td>&#8377;3,499</td></tr><tr><td>Up to 500</td><td>US$ 67</td><td>&#8377;4,699</td></tr><tr><td>Up to 750</td><td>US$ 84</td><td>&#8377;5,899</td></tr><tr><td>Up to 1,000</td><td>US$ 101</td><td>&#8377;7,099</td></tr><tr><td>Up to 2,500</td><td>US$ 169</td><td>&#8377;11,799</td></tr><tr><td>Up to 5,000</td><td>US$ 253</td><td>&#8377;17,699</td></tr><tr><td>Up to 10,000</td><td>US$ 421</td><td>&#8377;29,499</td></tr></tbody></table>\r\n        <p class=\"note\">No tax added. One payment is for one game only. No commitment, no repeat charges. A game that is not paid for simply does not begin and nothing is charged. Refunds are not given. If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day. Planning for more than 10,000 people? Please get in touch.</p></div>\r\n      <div><h2>What a game can include</h2>\r\n        <div class=\"b\" style=\"margin-bottom:2mm\"><i>&#10003;</i><span>Up to 5 rounds, with prizes like Line, Four Corners, X and Blackout</span></div>\r\n        <div class=\"b\" style=\"margin-bottom:2mm\"><i>&#10003;</i><span>A lucky draw with scratch-card style</span></div>\r\n        <div class=\"b\" style=\"margin-bottom:2mm\"><i>&#10003;</i><span>Invitations: each participant can invite a few people</span></div>\r\n        <div class=\"b\" style=\"margin-bottom:2mm\"><i>&#10003;</i><span>A big-screen page for a projector or a video call</span></div>\r\n        <div class=\"b\" style=\"margin-bottom:2mm\"><i>&#10003;</i><span>A report link e-mailed to you after the game, with a PDF</span></div>\r\n        <div class=\"b\"><i>&#10003;</i><span>Free up to 10 people, so you can see it before you decide</span></div>\r\n      </div>\r\n    </section>\r\n    <div class=\"cta\">\r\n      <div><b>Free up to 10 people.</b><p>Open the website, press Free up to 10 people, and run a full game yourself.</p></div>\r\n      <div style=\"text-align:right\"><div class=\"url\">bingo.corporatetambola.com</div><p>hello@corporatetambola.com &middot; (+91) 96503 97480</p></div>\r\n    </div>\r\n  </div>\r\n  <div class=\"foot\">Online games for company events, for the people you invite. This is online software only; the organizer runs the game and gives the prizes. Owned and operated by IT Services by Rajat Agarwal. &copy; 2026 All rights reserved.</div>\r\n</div>\r\n</body></html>\r\n"
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-bingo\apps\web\test\brochure-pdf.test.ts:52:15)
+(fail) brochure.pdf and its source follow the owner rules > the print page the PDF is made from follows the same rules, with the same mark as the first thing in the page [1.69ms]
+
+packages\beacon\test\houses.test.ts:
+10,000 seats x 2 cards, every house: build 1290 ms in total, 75 calls 133 ms (1.8 ms per call)
+
+ 2593 pass
+ 3 fail
+ 93529 expect() calls
+Ran 2596 tests across 182 files. [531.09s]
+### bingo-test2 EXIT 1
+### luckydraw-test2
+bun test v1.3.14 (0d9b296a)
+
+apps\edge\test\draw-rules-sim.test.ts:
+DRAW SIMULATION: seed 20261120, 5000 draws. Rule failures now: 0 (0.00%). Control, the OLD entry list on the same draws: 3826 (76.52%). {}
+
+apps\edge\test\go-live.test.ts:
+66 | describe("the console page: what its CSP allows", () => {
+67 |   const out = spawnSync("bun", ["run", "pages/build.mjs"], { cwd: new URL("../../../", import.meta.url).pathname, encoding: "utf8" });
+68 |   const headers = out.status === 0 ? readFileSync(new URL("../../../pages/public/_headers", import.meta.url), "utf8") : "";
+69 |   const rule = (src: string, path: string) => { const i = src.indexOf("\n" + path + "\n"); return i < 0 ? "" : (src.slice(i + 1).match(/Content-Security-Policy: ([^\n]*)/)?.[1] ?? ""); };
+70 |   const dev = readFileSync(new URL("../../web/public/_headers", import.meta.url), "utf8");
+71 |   test("the build ran", () => { expect(out.status).toBe(0); });
+                                                        ^
+error: expect(received).toBe(expected)
+
+Expected: 0
+Received: undefined
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-luckydraw\apps\edge\test\go-live.test.ts:71:52)
+(fail) the console page: what its CSP allows > the build ran [0.59ms]
+70 |   const dev = readFileSync(new URL("../../web/public/_headers", import.meta.url), "utf8");
+71 |   test("the build ran", () => { expect(out.status).toBe(0); });
+72 |   for (const [label, src, paths] of [["deployed (pages/build.mjs)", () => headers, ["/zc", "/zc.html"]], ["the file in the repo (apps/web/public/_headers)", () => dev, ["/zc.html"]]] as const) {
+73 |     test(`${label}: frame-src is the payment window only; connect-src lets the page ask the console; no wildcard, no Google, no Razorpay`, () => {
+74 |       for (const p of paths) {
+75 |         const csp = rule(src(), p); expect([p, csp.length > 0]).toEqual([p, true]);
+                                                                     ^
+error: expect(received).toEqual(expected)
+
+@@ -2,3 +2,3 @@
+    "/zc",
+-   true,
++   false,
+  ]
+
+- Expected  - 1
++ Received  + 1
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-luckydraw\apps\edge\test\go-live.test.ts:75:65)
+(fail) the console page: what its CSP allows > deployed (pages/build.mjs): frame-src is the payment window only; connect-src lets the page ask the console; no wildcard, no Google, no Razorpay [7.01ms]
+70 |   const dev = readFileSync(new URL("../../web/public/_headers", import.meta.url), "utf8");
+71 |   test("the build ran", () => { expect(out.status).toBe(0); });
+72 |   for (const [label, src, paths] of [["deployed (pages/build.mjs)", () => headers, ["/zc", "/zc.html"]], ["the file in the repo (apps/web/public/_headers)", () => dev, ["/zc.html"]]] as const) {
+73 |     test(`${label}: frame-src is the payment window only; connect-src lets the page ask the console; no wildcard, no Google, no Razorpay`, () => {
+74 |       for (const p of paths) {
+75 |         const csp = rule(src(), p); expect([p, csp.length > 0]).toEqual([p, true]);
+                                                                     ^
+error: expect(received).toEqual(expected)
+
+@@ -2,3 +2,3 @@
+    "/zc.html",
+-   true,
++   false,
+  ]
+
+- Expected  - 1
++ Received  + 1
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-luckydraw\apps\edge\test\go-live.test.ts:75:65)
+(fail) the console page: what its CSP allows > the file in the repo (apps/web/public/_headers): frame-src is the payment window only; connect-src lets the page ask the console; no wildcard, no Google, no Razorpay [0.86ms]
+78 |         expect([p, /\*|https:\s*;|google|razorpay/i.test(csp)]).toEqual([p, false]);
+79 |       }
+80 |     });
+81 |   }
+82 |   test("the sign-in landing has its own rules (no frames, no Google, no Razorpay), and its page does not load Google", () => {
+83 |     for (const csp of [rule(headers, "/signin.html"), rule(headers, "/signin"), rule(dev, "/signin.html")]) { expect(csp.length).toBeGreaterThan(0); expect(csp).not.toMatch(/frame-src|google|razorpay|\*/i); expect(csp).toContain("frame-ancestors 'none'"); }
+                                                                                                                                      ^
+error: expect(received).toBeGreaterThan(expected)
+
+Expected: > 0
+Received: 0
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-luckydraw\apps\edge\test\go-live.test.ts:83:130)
+(fail) the console page: what its CSP allows > the sign-in landing has its own rules (no frames, no Google, no Razorpay), and its page does not load Google [0.71ms]
+
+apps\edge\test\pay.test.ts:
+central order unreachable Error: down
+
+apps\web\test\customer-text-1-6-0.test.ts:
+188 |     const src = readFileSync(join(ROOT, "apps/web/tools/brochure-print.html"), "utf8");
+189 |     expect(badWords(visible(src))).toEqual([]);
+190 |     expect(src).toContain("<span>१३९</span>"); expect(src.indexOf("१३९")).toBeLessThan(src.indexOf("<h1>"));
+191 |     expect(/\b139\b/.test(visible(src))).toBe(false);
+192 |     const sha = createHash("sha256").update(src.replace(/\r\n/g, "\n")).digest("hex");
+193 |     expect(readFileSync(join(ROOT, "apps/web/tools/brochure-pdf.sha256"), "utf8").trim()).toBe(sha); // node tools/make-brochure.mjs writes this next to the PDF
+                                                                                                ^
+error: expect(received).toBe(expected)
+
+Expected: "47de2d57a3b1e9c8b2c72885f97960ec1b8d5f65cee1e1566f3a259b5a41cfa3"
+Received: "358744426da0722a51dcf32b988c19a56df37280b3e6498471c52e9b524e58ba"
+
+      at <anonymous> (C:\Users\Dell\AppData\Local\Temp\claude\s\023858688401\scratchpad\r\corporate-luckydraw\apps\web\test\customer-text-1-6-0.test.ts:193:91)
+(fail) round 3: packages, one-word labels, SQL text, JSON, inline scripts and the brochure > the brochure source (apps/web/tools/brochure-print.html) is clean and has the mark first, and brochure.pdf was made from exactly that file [2.30ms]
+
+packages\beacon\test\houses.test.ts:
+10,000 seats x 2 cards, every house: build 1260 ms in total, 75 calls 182 ms (2.4 ms per call)
+
+ 2397 pass
+ 5 fail
+ 110591 expect() calls
+Ran 2402 tests across 178 files. [291.24s]
+### luckydraw-test2 EXIT 1
+### ALL DONE

@@ -1,0 +1,25 @@
+step_id,family,product,persona,viewport,country,page,action,expected,status,evidence
+J1-tambola-IN-100-01,1-smoke,Housie,organizer + payer,desktop,IN,console /,Sign in to the console as a fake organizer (email + code 123456),"You reach the console, signed in",PASS,signed in as demo3@demo-test.invalid
+J1-tambola-IN-100-02,1-smoke,Housie,organizer + payer,desktop,IN,Housie organizer,Make a 100-person Housie game and publish it,The game exists and says payment due,PASS,"rt-housie-j1-mxcxgh8s status ""published, payment due before the start"""
+J1-tambola-IN-100-03,2-wiring,Housie,organizer + payer,desktop,IN,console #/billing,Open Billing,The game is listed under To pay,PASS,listed
+J1-tambola-IN-100-04,7-navigation,Housie,organizer + payer,desktop,IN,console #/billing,Press Pay on the game,The console's own payment page opens in the SAME tab (no new window),PASS,/pay/hkGCMkENv...
+J1-tambola-IN-100-05,3-logic,Housie,organizer + payer,desktop,IN,console /pay/<token>,"Read the amount due (IN visitor, 100 people)","It says ""Amount due: ₹2,399"" (owner price table, INR)",PASS,"Amount due: ₹2,399"
+J1-tambola-IN-100-06,4-io,Housie,organizer + payer,desktop,IN,console /pay/<token>,Look at the e-mail box,It is filled with the organizer's sign-in email,PASS,demo3@demo-test.invalid
+J1-tambola-IN-100-07,6-uiux,Housie,organizer + payer,desktop,IN,console /pay/<token>,Read the words on the payment page,"No 'USD', no 'Rs', no 'work e-mail'",PASS,clean
+J1-tambola-IN-100-08,1-smoke,Housie,organizer + payer,desktop,IN,Housie organizer,Check the game after only opening the payment page,It still says payment due (nothing taken),PASS,"published, payment due before the start"
+J1-tambola-IN-250-01,1-smoke,Housie,organizer + payer,desktop,IN,console /,Sign in to the console as a fake organizer (email + code 123456),"You reach the console, signed in",PASS,signed in as demo3@demo-test.invalid
+J1-tambola-IN-250-02,1-smoke,Housie,organizer + payer,desktop,IN,Housie organizer,Make a 250-person Housie game and publish it,The game exists and says payment due,PASS,"rt-housie-j1-mxcxhbbi status ""published, payment due before the start"""
+J1-tambola-IN-250-03,2-wiring,Housie,organizer + payer,desktop,IN,console #/billing,Open Billing,The game is listed under To pay,PASS,listed
+J1-tambola-IN-250-04,7-navigation,Housie,organizer + payer,desktop,IN,console #/billing,Press Pay on the game,The console's own payment page opens in the SAME tab (no new window),PASS,/pay/buUIeQAGQ...
+J1-tambola-IN-250-05,3-logic,Housie,organizer + payer,desktop,IN,console /pay/<token>,"Read the amount due (IN visitor, 250 people)","It says ""Amount due: ₹3,499"" (owner price table, INR)",PASS,"Amount due: ₹3,499"
+J1-tambola-IN-250-06,4-io,Housie,organizer + payer,desktop,IN,console /pay/<token>,Look at the e-mail box,It is filled with the organizer's sign-in email,PASS,demo3@demo-test.invalid
+J1-tambola-IN-250-07,6-uiux,Housie,organizer + payer,desktop,IN,console /pay/<token>,Read the words on the payment page,"No 'USD', no 'Rs', no 'work e-mail'",PASS,clean
+J1-tambola-IN-250-08,1-smoke,Housie,organizer + payer,desktop,IN,Housie organizer,Check the game after only opening the payment page,It still says payment due (nothing taken),PASS,"published, payment due before the start"
+J1-tambola-IN-500-01,1-smoke,Housie,organizer + payer,desktop,IN,console /,Sign in to the console as a fake organizer (email + code 123456),"You reach the console, signed in",PASS,signed in as demo3@demo-test.invalid
+J1-tambola-IN-500-02,1-smoke,Housie,organizer + payer,desktop,IN,Housie organizer,Make a 500-person Housie game and publish it,The game exists and says payment due,PASS,"rt-housie-j1-mxcxhtcl status ""published, payment due before the start"""
+J1-tambola-IN-500-03,2-wiring,Housie,organizer + payer,desktop,IN,console #/billing,Open Billing,The game is listed under To pay,PASS,listed
+J1-tambola-IN-500-04,7-navigation,Housie,organizer + payer,desktop,IN,console #/billing,Press Pay on the game,The console's own payment page opens in the SAME tab (no new window),PASS,/pay/tvHYi182y...
+J1-tambola-IN-500-05,3-logic,Housie,organizer + payer,desktop,IN,console /pay/<token>,"Read the amount due (IN visitor, 500 people)","It says ""Amount due: ₹4,699"" (owner price table, INR)",PASS,"Amount due: ₹4,699"
+J1-tambola-IN-500-06,4-io,Housie,organizer + payer,desktop,IN,console /pay/<token>,Look at the e-mail box,It is filled with the organizer's sign-in email,PASS,demo3@demo-test.invalid
+J1-tambola-IN-500-07,6-uiux,Housie,organizer + payer,desktop,IN,console /pay/<token>,Read the words on the payment page,"No 'USD', no 'Rs', no 'work e-mail'",PASS,clean
+J1-tambola-IN-500-08,1-smoke,Housie,organizer + payer,desktop,IN,Housie organizer,Check the game after only opening the payment page,It still says payment due (nothing taken),PASS,"published, payment due before the start"

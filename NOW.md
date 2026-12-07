@@ -522,3 +522,5 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - 6 Dec IST: HOME 2.6.5 LIVE (owner approved; PR 19 head 896ba88, 2x PASS; deploy 2f1cd871-e4f3-49bd-8c5d-8d2bc15143f1 at 17:59 IST, rollback de2a9f6b = 2.6.4, older b143779e). Live checks PASS. Nothing else deployed.
 
 - 7 Dec: MONEYPENNY 0.5.2 LIVE (US$ rail fix R25, 196a8d4, Worker 8d40df9c, rollback d72fc8e2). Live US$ broken before 0.5.1 too. Replica US$ + INR pass.
+
+- 2026-12-07: UAT 1M RUN DONE (replica + OnePlus, fake data only): 5,335,723 logic combinations (10.7M checks, 3 FAIL = 1 finding), 19,737 UI/flow steps (PASS 18,950 / FAIL 713 / BLOCKED 74), 7 real bugs classified with file:line (Lucky Draw cur.js/cups.js 404 at pages/build.mjs:10 is the main one). Files: UAT-1M-2026-12-07/SUMMARY.md. Nothing touched live; results are in git and the replica D1 only.

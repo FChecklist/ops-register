@@ -1,0 +1,606 @@
+{
+ "at": "2026-12-07T06:22:39.204Z",
+ "total": {
+  "combos": 8906,
+  "checks": 12796,
+  "pass": 12777,
+  "fail": 19
+ },
+ "classes": [
+  {
+   "id": "HS-PRICE",
+   "product": "Housie",
+   "title": "pack size x currency (price())",
+   "dims": "pack(8 table + 8 invalid) x currency(INR,USD)",
+   "rules": [
+    "R-NOGST-SWITCH",
+    "R-PRICE-TABLE",
+    "R-NO-GST",
+    "R-USD-WHOLE",
+    "R-ONLY-PACKS"
+   ],
+   "combos": 36,
+   "checks": 61,
+   "pass": 61,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-PACKFOR",
+   "product": "Housie",
+   "title": "participants -> pack, free up to 10",
+   "dims": "cap(1..10001 sampled)",
+   "rules": [
+    "R-PACK-SIZES",
+    "R-FREE-10",
+    "R-MAX-10000"
+   ],
+   "combos": 22,
+   "checks": 24,
+   "pass": 24,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-CURRENCY",
+   "product": "Housie",
+   "title": "visitor country -> currency (IP)",
+   "dims": "country(14)",
+   "rules": [
+    "R-CUR-IP"
+   ],
+   "combos": 16,
+   "checks": 16,
+   "pass": 16,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-TICKETS",
+   "product": "Housie",
+   "title": "tickets per person",
+   "dims": "tickets(13 values)",
+   "rules": [
+    "R-TICKETS-1-3"
+   ],
+   "combos": 14,
+   "checks": 14,
+   "pass": 14,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-OPTS",
+   "product": "Housie",
+   "title": "ties x callMode x startMode x claimWindow x rounds (hidden options keep defaults)",
+   "dims": "ties(5) x call(4) x start(4) x claimWindow(8) x rounds(7)",
+   "rules": [
+    "R-HIDDEN-DEFAULTS",
+    "R-STORED-SHARE",
+    "R-OPTION-BOUNDS",
+    "R-CLAIM-WINDOW"
+   ],
+   "combos": 4490,
+   "checks": 4816,
+   "pass": 4816,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-4MODES",
+   "product": "Housie",
+   "title": "4 modes (start auto/manual x calls game/host) x people cap",
+   "dims": "start(2) x call(2) x cap(10,999,1000,1001,2000,2001,10000)",
+   "rules": [
+    "R-MANUAL-PLAY-1000",
+    "R-4MODES-ACCEPTED",
+    "R-WORDS-NO-USD",
+    "R39-DOC-START-2000",
+    "R-4MODES-DISTINCT",
+    "R-PAUSE-2000",
+    "R-HOLD-60S"
+   ],
+   "combos": 28,
+   "checks": 89,
+   "pass": 87,
+   "fail": 2,
+   "fails": [
+    {
+     "rule": "R39-DOC-START-2000",
+     "input": "{\"m\":{\"startMode\":\"manual\",\"callMode\":\"auto\"},\"cap\":2001}",
+     "where": "modes.ts:25 (comment) vs TEST-HOUSIE-RULES R39",
+     "detail": "rules doc R39 says Start refused above 2,000; code lets it through (startOnly profile). Decide which is true"
+    },
+    {
+     "rule": "R39-DOC-START-2000",
+     "input": "{\"m\":{\"startMode\":\"manual\",\"callMode\":\"auto\"},\"cap\":10000}",
+     "where": "modes.ts:25 (comment) vs TEST-HOUSIE-RULES R39",
+     "detail": "rules doc R39 says Start refused above 2,000; code lets it through (startOnly profile). Decide which is true"
+    }
+   ]
+  },
+  {
+   "id": "HS-BRAND",
+   "product": "Housie",
+   "title": "brand moments on/off x tickets (limits 1/3/1 per ticket)",
+   "dims": "tickets(3) x opening(0-4) x during(0-10) x closing(0-4)",
+   "rules": [
+    "R-BRAND-PER-TICKET",
+    "R-BREAKS-SPREAD",
+    "R-BRAND-TOTAL-5-10-15",
+    "R-LUCKY-COUNTS",
+    "R-LUCKY-ONLY-DURING"
+   ],
+   "combos": 677,
+   "checks": 847,
+   "pass": 847,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-REWARDS",
+   "product": "Housie",
+   "title": "prize house x scope x tickets x ordinal (winners per prize)",
+   "dims": "house(20) x scope(4) x tickets(3) x ordinal(1,max,max+1)",
+   "rules": [
+    "R-WINNERS-PER-PRIZE",
+    "R-MAX-300",
+    "R-ORDER-2ND-NEEDS-1ST",
+    "R-DUP-REWARD"
+   ],
+   "combos": 675,
+   "checks": 675,
+   "pass": 675,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-PRIZEPLAN",
+   "product": "Housie",
+   "title": "prize mode Auto x tickets x number of prizes x budget (sum == budget)",
+   "dims": "tickets(3) x count(4 valid + 3 invalid) x budget(19)",
+   "rules": [
+    "R-SPLIT-100PCT",
+    "R-PRIZES-SUM-BUDGET",
+    "R-PRIZE-WHOLE",
+    "R-PRIZE-IDS-UNIQUE",
+    "R-ZERO-PRIZE-REFUSED",
+    "R-PLAN-ACCEPTED-BY-SERVER",
+    "R-PRIZES-SUM-BUDGET-SERVER",
+    "R-USD-LABEL"
+   ],
+   "combos": 632,
+   "checks": 2414,
+   "pass": 2413,
+   "fail": 1,
+   "fails": [
+    {
+     "rule": "R-PRIZES-SUM-BUDGET-SERVER",
+     "input": "budget 1000, prizes add to 30",
+     "where": "packages/beacon/src/config.ts:cleanPlan (lines 24-42)",
+     "detail": "server stores any plan whose amounts do not add to the budget (informational plan; no money moves; the screen enforces the sum)"
+    }
+   ]
+  },
+  {
+   "id": "HS-WINNERS",
+   "product": "Housie",
+   "title": "tie rule share/next x tickets x prize sets x people (real settleAll)",
+   "dims": "ties(2) x tickets(2) x prize-set(3) x people(3)",
+   "rules": [
+    "R-SEAT-ORDER-INDEPENDENT",
+    "R-ONLY-CONFIGURED-PRIZES",
+    "R-ORDINALS-CONSECUTIVE",
+    "R-ONE-WIN-PER-HOUSE",
+    "R-SHARE-LATER-CALLS",
+    "R-NEXT-ONE-WINNER-EACH"
+   ],
+   "combos": 36,
+   "checks": 684,
+   "pass": 684,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "HS-CLAIMHOLD",
+   "product": "Housie",
+   "title": "claim pause (CLAIM_HOLD) flag x claims queued x decided/undecided x big game",
+   "dims": "flag(2) x claims(1,2,5) x outcome(3) x startOnly(2)",
+   "rules": [
+    "R-HOLD-FLAG",
+    "R-NO-HOLD-WHEN-OFF",
+    "R-HOLD-STARTS-AFTER-LEAD",
+    "R-HOLD-MAX-60S",
+    "R-HOLD-ENDS-WHEN-DECIDED",
+    "R-HOLD-NEVER-STUCK",
+    "R-HOLD-WAITS-FOR-ALL"
+   ],
+   "combos": 36,
+   "checks": 95,
+   "pass": 95,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "BG-PRICE",
+   "product": "Bingo",
+   "title": "pack x currency (price())",
+   "dims": "pack(8) x currency(2) + invalid",
+   "rules": [
+    "R-NOGST-SWITCH",
+    "R-PRICE-TABLE",
+    "R-ONLY-PACKS",
+    "R-FREE-10"
+   ],
+   "combos": 21,
+   "checks": 23,
+   "pass": 23,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "BG-OPTS",
+   "product": "Bingo",
+   "title": "cards per person x winner cap x prize house x ordinal x brand moments",
+   "dims": "cards(10) x winnerCap(9) x house(10) x ordinal(3) x tickets/brand",
+   "rules": [
+    "R-CARDS-1-2",
+    "R-WINNERS-PER-PRIZE",
+    "R-BRAND-PER-CARD",
+    "R-BREAKS-SPREAD",
+    "R-HIDDEN-DEFAULTS",
+    "R-INVITES-MAX"
+   ],
+   "combos": 472,
+   "checks": 516,
+   "pass": 516,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "BG-WINNERS",
+   "product": "Bingo",
+   "title": "prize sets x cards x people (real settleAll, 75 numbers)",
+   "dims": "set(2) x cards(2) x people(3)",
+   "rules": [
+    "R-SEAT-ORDER-INDEPENDENT",
+    "R-ORDINALS-CONSECUTIVE",
+    "R-ONE-WINNER-PER-POSITION",
+    "R-ONE-WIN-PER-HOUSE",
+    "R-NO-EXTRA-POSITIONS"
+   ],
+   "combos": 12,
+   "checks": 168,
+   "pass": 168,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "LD-PRICE",
+   "product": "Lucky Draw",
+   "title": "pack x currency (price())",
+   "dims": "pack(8) x currency(2)",
+   "rules": [
+    "R-NOGST-SWITCH",
+    "R-PRICE-TABLE",
+    "R-FREE-10"
+   ],
+   "combos": 16,
+   "checks": 18,
+   "pass": 18,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "LD-SETTINGS",
+   "product": "Lucky Draw",
+   "title": "winners x people allowed x mode x prizes (checkDrawSettings)",
+   "dims": "winners(10) x cap(4) x mode(4) x prizes(4) x rehearsal(2)",
+   "rules": [
+    "R-DRAW-SETTINGS",
+    "R-PRIZES-NOT-MORE-THAN-WINNERS"
+   ],
+   "combos": 1280,
+   "checks": 1598,
+   "pass": 1598,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "LD-DRAW",
+   "product": "Lucky Draw",
+   "title": "entries x winners x order x duplicates (winnersFor rank draw)",
+   "dims": "entries(6) x winners(5) x dup(2) x order(2)",
+   "rules": [
+    "R-WINNERS-COUNT",
+    "R-NOBODY-WINS-TWICE",
+    "R-DETERMINISTIC-ORDER-FREE",
+    "R-WINNERS-ARE-ENTRANTS",
+    "R-BEACON-CHANGES-RESULT",
+    "R-ORDINAL-WORDS"
+   ],
+   "combos": 74,
+   "checks": 266,
+   "pass": 266,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "LD-REG",
+   "product": "Lucky Draw",
+   "title": "registration: cap, closed, duplicate id (rules step())",
+   "dims": "cap(3) x state(4)",
+   "rules": [
+    "R-ENTRY-ONCE-PER-PERSON",
+    "R-ENTRY-CAP",
+    "R-REG-CLOSES-AT-DRAW-TIME"
+   ],
+   "combos": 6,
+   "checks": 15,
+   "pass": 15,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "MN-CONSOLE-CUR",
+   "product": "Console",
+   "title": "visitor country x organizer currency choice; price table",
+   "dims": "country(12) x chosen(8) ; 8 sizes x 2 currencies",
+   "rules": [
+    "R-PRICE-TABLE",
+    "R-8-SIZES",
+    "R-SIZES-IN-MINOR",
+    "R-CUR-IP-AND-SWITCH",
+    "R-CUR-IP-SAME-ACROSS-PRODUCTS"
+   ],
+   "combos": 111,
+   "checks": 112,
+   "pass": 112,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "MN-CANCEL",
+   "product": "Console",
+   "title": "cancel before start -> credit decision; paid in full",
+   "dims": "status(5) x role(2) x cancelledMs(5); paid flags(8)",
+   "rules": [
+    "R-CANCEL-BEFORE-START-ONLY",
+    "R-NO-REFUND-IF-NOT-PAID",
+    "R-CREDIT-SENTENCE",
+    "R-US-NOT-USD"
+   ],
+   "combos": 82,
+   "checks": 84,
+   "pass": 84,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "MN-ITS",
+   "product": "IT Services",
+   "title": "credit pack -> INR paise / US$ cents list",
+   "dims": "pack(8) x currency(2)",
+   "rules": [
+    "R-PRICE-TABLE",
+    "R-NO-GST",
+    "R-MNP-CATALOGUE-PACKS"
+   ],
+   "combos": 8,
+   "checks": 10,
+   "pass": 10,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "MN-MNP-SPEND",
+   "product": "Moneypenny",
+   "title": "credit currency x game currency x enough/short x quote vs start",
+   "dims": "credit-kind(4) x game-currency(2) x amount(2)",
+   "rules": [
+    "R-QUOTE-SAME-CURRENCY-ONLY",
+    "R-START-SAME-CURRENCY-ONLY",
+    "R-WRONG-CURRENCY-LOT-UNTOUCHED",
+    "R-NO-HOLD-WHEN-UNPAID"
+   ],
+   "combos": 16,
+   "checks": 57,
+   "pass": 57,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "MN-MNP-REFUND",
+   "product": "Moneypenny",
+   "title": "cancel paid game -> credit: currency kept, valid 365 days (IST end of day), reuse same currency only",
+   "dims": "lot currency(2) x cancel time(4) x reuse currency(2)",
+   "rules": [
+    "R-REFUND-OK",
+    "R-REFUND-SAME-CURRENCY",
+    "R-REFUND-365-DAYS-IST-END",
+    "R-REUSE-SAME-CURRENCY-ONLY"
+   ],
+   "combos": 16,
+   "checks": 64,
+   "pass": 64,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "MN-MNP-ADMIN",
+   "product": "Moneypenny",
+   "title": "expiry settings bounds (365 default)",
+   "dims": "setting(3)",
+   "rules": [
+    "R-DEFAULT-365",
+    "R-RETURN-EXPIRY-NONZERO"
+   ],
+   "combos": 2,
+   "checks": 2,
+   "pass": 2,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "ST-GST",
+   "product": "Housie+Bingo+Lucky Draw",
+   "title": "GST switch (pricing GST_ON, billing GST_ENABLED) x currency x buyer GSTIN x supplier state x gstOn",
+   "dims": "game(3) x currency(2) x gstin(3) x state(3) x gstOn(2)",
+   "rules": [
+    "R-GST-OFF",
+    "R-NO-GST-ON-USD-AND-WHEN-OFF"
+   ],
+   "combos": 111,
+   "checks": 111,
+   "pass": 111,
+   "fail": 0,
+   "fails": []
+  },
+  {
+   "id": "ST-FREE",
+   "product": "Housie+Bingo+Lucky Draw+Console",
+   "title": "free tier size: DEMO_CAP, FREE_LAUNCH second path, console price list",
+   "dims": "game(4) x source(3)",
+   "rules": [
+    "R-FREE-ONLY-10",
+    "R-FREE-10-SAME-EVERYWHERE"
+   ],
+   "combos": 4,
+   "checks": 4,
+   "pass": 0,
+   "fail": 4,
+   "fails": [
+    {
+     "rule": "R-FREE-ONLY-10",
+     "input": "{\"name\":\"Housie\",\"FREE_CAP\":\"100\"}",
+     "where": "C:/ct/bld-housie1179/apps/edge/src/pay.ts:91",
+     "detail": "FREE_LAUNCH=\"1\" (env, not in any wrangler.toml; live value unchecked) would make games up to FREE_CAP free: that is 100, not 10"
+    },
+    {
+     "rule": "R-FREE-ONLY-10",
+     "input": "{\"name\":\"Bingo\",\"FREE_CAP\":\"100\"}",
+     "where": "C:/Users/Dell/AppData/Local/Temp/claude/s/023858688401/scratchpad/r/corporate-bingo/apps/edge/src/pay.ts:89",
+     "detail": "FREE_LAUNCH=\"1\" (env, not in any wrangler.toml; live value unchecked) would make games up to FREE_CAP free: that is 100, not 10"
+    },
+    {
+     "rule": "R-FREE-ONLY-10",
+     "input": "{\"name\":\"Lucky Draw\",\"FREE_CAP\":\"100\"}",
+     "where": "C:/Users/Dell/AppData/Local/Temp/claude/s/023858688401/scratchpad/r/corporate-luckydraw/apps/edge/src/pay.ts:89",
+     "detail": "FREE_LAUNCH=\"1\" (env, not in any wrangler.toml; live value unchecked) would make games up to FREE_CAP free: that is 100, not 10"
+    },
+    {
+     "rule": "R-FREE-10-SAME-EVERYWHERE",
+     "input": "{\"priceList\":5,\"game\":10}",
+     "where": "C:/Users/Dell/AppData/Local/Temp/claude/s/023858688401/scratchpad/r/corporate-console/tools/prices/price-list.json:6",
+     "detail": "price-list.json says Lucky Draw free = 5, the game gives 10 (file is a test fixture only; no runtime read found)"
+    }
+   ]
+  },
+  {
+   "id": "ST-USDWORD",
+   "product": "All",
+   "title": "the letters USD in human-readable text (organizer, payer, invoice, errors)",
+   "dims": "confirmed text lines (static reading of scan-usd.mjs output)",
+   "rules": [
+    "R-US-DOLLAR-WORD"
+   ],
+   "combos": 9,
+   "checks": 9,
+   "pass": 0,
+   "fail": 9,
+   "fails": [
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "organizer AI assistant reply: (about USD 34)",
+     "where": "bld-housie1179/apps/edge/src/ai-go.ts:71",
+     "detail": "organizer AI assistant reply: (about USD 34)"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "AI manual size list: / USD 34",
+     "where": "bld-housie1179/apps/edge/src/ai-link.ts:140",
+     "detail": "AI manual size list: / USD 34"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "AI manual size list",
+     "where": "corporate-bingo/apps/edge/src/ai-link.ts:123",
+     "detail": "AI manual size list"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "AI manual size list",
+     "where": "corporate-luckydraw/apps/edge/src/ai-link.ts:127",
+     "detail": "AI manual size list"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "payer-facing error when the INR rate is stale",
+     "where": "moneypenny/src/gamepay.js:344",
+     "detail": "payer-facing error when the INR rate is stale"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "same error",
+     "where": "moneypenny/src/gate.js:116",
+     "detail": "same error"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "same error",
+     "where": "moneypenny/src/spend.js:76",
+     "detail": "same error"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "foreign invoice prints 'USD ($)'",
+     "where": "moneypenny/src/invoice/render.js:31",
+     "detail": "foreign invoice prints 'USD ($)'"
+    },
+    {
+     "rule": "R-US-DOLLAR-WORD",
+     "input": "owner report money() prefix",
+     "where": "itservices-site/functions/_report.js:5",
+     "detail": "owner report money() prefix"
+    }
+   ]
+  },
+  {
+   "id": "ST-OPEN",
+   "product": "Housie+Console",
+   "title": "known open gaps (F4, private price on console path, quick-setup occasions, 3-ticket hidden)",
+   "dims": "gap(6)",
+   "rules": [
+    "F4-STATUSOF-UNPAID-FLAG",
+    "R-PRIVATE-PRICE-ON-CONSOLE-PATH",
+    "R-QUICKSETUP-OCCASIONS-3",
+    "R-3-TICKET-PILL-HIDDEN"
+   ],
+   "combos": 4,
+   "checks": 4,
+   "pass": 1,
+   "fail": 3,
+   "fails": [
+    {
+     "rule": "F4-STATUSOF-UNPAID-FLAG",
+     "input": "statusOf fall-through",
+     "where": "C:/ct/bld-housie1179/apps/web/public/pack/zc-flow.js:253",
+     "detail": "absent `unpaid` is read as paid when the page has no organizer key"
+    },
+    {
+     "rule": "R-PRIVATE-PRICE-ON-CONSOLE-PATH",
+     "input": "console-adapter.ts / console-origin.ts",
+     "where": "C:/ct/bld-housie1179/apps/edge/src/console-adapter.ts (no adjustFor); used only at pay.ts:600,661",
+     "detail": "owner private price / Rs 1 payment test applies on Housie's own pay path, not on the console pay path"
+    },
+    {
+     "rule": "R-QUICKSETUP-OCCASIONS-3",
+     "input": "quick setup shows all 7 occasions",
+     "where": "C:/ct/bld-housie1179/apps/web/public/zc.js:1694",
+     "detail": "1.17.9 hid four occasions in step 1 only; quick setup still lists all seven"
+    }
+   ]
+  }
+ ],
+ "prunes": []
+}

@@ -1,0 +1,5 @@
+[07:08:48] phone steps 42 {"PASS":41,"FAIL":1}
+[07:09:29] phone steps 441 {"PASS":425,"FAIL":16}
+[07:10:46] phone steps 804 {"PASS":764,"FAIL":40}
+[07:11:36] phone steps 1222 {"PASS":1165,"FAIL":57}
+[07:11:47] phone steps 1259 {"PASS":1198,"FAIL":61}

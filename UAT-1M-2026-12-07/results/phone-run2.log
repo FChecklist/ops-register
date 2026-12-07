@@ -1,0 +1,19 @@
+[07:28:25] phone steps 42 {"PASS":40,"FAIL":2}
+[07:28:56] phone steps 441 {"PASS":425,"FAIL":16}
+[07:29:32] phone steps 807 {"PASS":769,"FAIL":38}
+[07:29:34] phone steps 831 {"PASS":792,"FAIL":39}
+[07:29:39] phone steps 852 {"PASS":812,"FAIL":40}
+[07:30:02] phone steps 1221 {"PASS":1167,"FAIL":54}
+[07:30:05] phone steps 1241 {"PASS":1187,"FAIL":54}
+[07:30:42] phone steps 1630 {"PASS":1557,"FAIL":73}
+[07:31:02] phone steps 2018 {"PASS":1930,"FAIL":88}
+[07:31:05] phone steps 2039 {"PASS":1951,"FAIL":88}
+[07:31:54] phone steps 2402 {"PASS":2290,"FAIL":112}
+[07:32:46] phone steps 3208 {"PASS":3066,"FAIL":142}
+[07:32:50] phone steps 3237 {"PASS":3094,"FAIL":143}
+[07:33:15] phone steps 3607 {"PASS":3448,"FAIL":159}
+[07:33:58] phone steps 4034 {"PASS":3856,"FAIL":178}
+[07:35:08] phone steps 4820 {"PASS":4606,"FAIL":214}
+[07:35:33] phone steps 5231 {"PASS":4994,"FAIL":237}
+[07:36:45] phone steps 5614 {"PASS":5355,"FAIL":259}
+DONE phone steps 5614 {"PASS":5355,"FAIL":259} phone http_proxy before ':0' after ':0' (unchanged)
