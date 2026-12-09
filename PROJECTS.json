@@ -1,27 +1,286 @@
 {
-  "_note": "Project codes CMPL and PRJX confirmed by the owner (9 Dec 2026). Nothing here is pushed to any product repo by this file.",
-  "projects": [
-    {
-      "project_code": "CMPL",
-      "project_name": "Veridian compliance-tracker (ERP, BOQ, construction, compliance modules)",
-      "type": "webapp",
-      "objective": "Compliance, ERP and construction back-end and screens; serves PROJEXA via /api/v1/projexa/*",
-      "local_path": "C:/ct/e2e-ct (Phase 2 integration worktree: C:/ct/wt-integ)",
-      "github_repo": "FChecklist/compliance-tracker",
-      "live_url": "veridian-compliance-ai (Vercel) - PAUSED by owner; not deployed",
-      "database_config": "DATABASE_URL -> Supabase project pcrjmlpuqsbocqfwoxod (schema compliance, platform)",
-      "channels": "none"
-    },
-    {
-      "project_code": "PRJX",
-      "project_name": "PROJEXA (construction/interior PM product)",
-      "type": "product",
-      "objective": "Project management front-end for construction and interior work; data proxied from CMPL",
-      "local_path": "C:/ct/e2e-pj (Phase 2 integration worktree: C:/ct/wt-integ-pj)",
-      "github_repo": "FChecklist/projexa",
-      "live_url": "projexa-ai.com (Vercel project 'projexa') - PAUSED by owner; not deployed",
-      "database_config": "Auth/tenant: Supabase project evpckeuxgvahguwsaeul",
-      "channels": "none"
-    }
-  ]
+    "_note":  "Project codes CMPL and PRJX confirmed by the owner (9 Dec 2026). Nothing here is pushed to any product repo by this file.",
+    "projects":  [
+                     {
+                         "project_code":  "CMPL",
+                         "project_name":  "Veridian compliance-tracker (ERP, BOQ, construction, compliance modules)",
+                         "type":  "webapp",
+                         "objective":  "Compliance, ERP and construction back-end and screens; serves PROJEXA via /api/v1/projexa/*",
+                         "local_path":  "C:/ct/e2e-ct (Phase 2 integration worktree: C:/ct/wt-integ)",
+                         "github_repo":  "FChecklist/compliance-tracker",
+                         "live_url":  "veridian-compliance-ai (Vercel) - PAUSED by owner; not deployed",
+                         "database_config":  "DATABASE_URL -\u003e Supabase project pcrjmlpuqsbocqfwoxod (schema compliance, platform)",
+                         "channels":  "none"
+                     },
+                     {
+                         "project_code":  "PRJX",
+                         "project_name":  "PROJEXA (construction/interior PM product)",
+                         "type":  "product",
+                         "objective":  "Project management front-end for construction and interior work; data proxied from CMPL",
+                         "local_path":  "C:/ct/e2e-pj (Phase 2 integration worktree: C:/ct/wt-integ-pj)",
+                         "github_repo":  "FChecklist/projexa",
+                         "live_url":  "projexa-ai.com (Vercel project \u0027projexa\u0027) - PAUSED by owner; not deployed",
+                         "database_config":  "Auth/tenant: Supabase project evpckeuxgvahguwsaeul",
+                         "channels":  "none"
+                     }
+                 ],
+    "project_groups":  {
+                           "CORP_TAMBOLA":  {
+                                                "project_name":  "Corporate Tambola group",
+                                                "status":  "needs_confirmation",
+                                                "domains":  [
+                                                                "corporatetambola.com",
+                                                                "home.corporatetambola.com",
+                                                                "console.corporatetambola.com",
+                                                                "bingo.corporatetambola.com",
+                                                                "housie.corporatetambola.com",
+                                                                "luckydraw.corporatetambola.com"
+                                                            ],
+                                                "github_repos":  [
+                                                                     "FChecklist/corporate-tambola",
+                                                                     "FChecklist/corporate-console",
+                                                                     "FChecklist/corporate-home",
+                                                                     "FChecklist/corporate-bingo",
+                                                                     "FChecklist/corporate-luckydraw",
+                                                                     "FChecklist/corporate-luck-by-chance",
+                                                                     "FChecklist/corporate-tic-tac-toe",
+                                                                     "FChecklist/corporate-snakes-and-ladders",
+                                                                     "FChecklist/corporate-game-core",
+                                                                     "FChecklist/corporate-games-site",
+                                                                     "FChecklist/corporate-push",
+                                                                     "FChecklist/Corporate-Games",
+                                                                     "FChecklist/corporate-internal-notes",
+                                                                     "FChecklist/games-testing",
+                                                                     "FChecklist/games-t99-cloud",
+                                                                     "FChecklist/games-ai-gateway",
+                                                                     "FChecklist/cg-journey-tmp"
+                                                                 ],
+                                                "cloudflare_workers":  [
+                                                                           "corporate-console-cron",
+                                                                           "corporate-tambola-cron",
+                                                                           "corporate-luckydraw",
+                                                                           "corporate-games-master-console"
+                                                                       ]
+                                            },
+                           "TOWNHALL":  {
+                                            "project_name":  "Townhall Records group",
+                                            "status":  "needs_confirmation",
+                                            "domains":  [
+                                                            "townhall-records.com",
+                                                            "rwa.townhall-records.com",
+                                                            "hoa.townhall-records.com",
+                                                            "voter-list.townhall-records.com",
+                                                            "attendance.townhall-records.com",
+                                                            "meetings.townhall-records.com",
+                                                            "elections.townhall-records.com"
+                                                        ],
+                                            "github_repos":  [
+                                                                 "FChecklist/townhall-records",
+                                                                 "FChecklist/voter-list",
+                                                                 "FChecklist/attendance",
+                                                                 "FChecklist/meeting",
+                                                                 "FChecklist/election"
+                                                             ],
+                                            "cloudflare_workers":  [
+
+                                                                   ]
+                                        },
+                           "RAJATSIR":  {
+                                            "project_name":  "Rajat Sir",
+                                            "status":  "needs_confirmation",
+                                            "domains":  [
+                                                            "rajatsir.com",
+                                                            "startup.rajatsir.com"
+                                                        ],
+                                            "github_repos":  [
+                                                                 "FChecklist/rajatsir-site",
+                                                                 "FChecklist/startup-coach-site"
+                                                             ],
+                                            "cloudflare_workers":  [
+
+                                                                   ]
+                                        },
+                           "LALKITAB":  {
+                                            "project_name":  "Lal Kitab Horary",
+                                            "status":  "needs_confirmation",
+                                            "domains":  [
+                                                            "lalkitabhorary.com",
+                                                            "astrovastu.lalkitabhorary.com"
+                                                        ],
+                                            "github_repos":  [
+                                                                 "FChecklist/jyotish-engine",
+                                                                 "FChecklist/jyotish-code"
+                                                             ],
+                                            "cloudflare_workers":  [
+
+                                                                   ]
+                                        },
+                           "VERIDIAN":  {
+                                            "project_name":  "Veridian AI OS group",
+                                            "status":  "needs_confirmation",
+                                            "domains":  [
+                                                            "veridian-aios.com",
+                                                            "dpdp.veridian-aios.com"
+                                                        ],
+                                            "github_repos":  [
+                                                                 "FChecklist/veridian-ai-os",
+                                                                 "FChecklist/veridian-dpdp",
+                                                                 "FChecklist/veridian-brain",
+                                                                 "FChecklist/veridian-scripts",
+                                                                 "FChecklist/veridian-ui-kit",
+                                                                 "FChecklist/veridian-bridge",
+                                                                 "FChecklist/claude-control",
+                                                                 "FChecklist/veda-advisors",
+                                                                 "FChecklist/sumeet-spec",
+                                                                 "FChecklist/global-revenue-engine",
+                                                                 "FChecklist/zai-sap-reports-queue",
+                                                                 "FChecklist/infisuite-reverse-engineering",
+                                                                 "FChecklist/odoo-reverse-engineering",
+                                                                 "FChecklist/zoho-reverse-engineering"
+                                                             ],
+                                            "cloudflare_workers":  [
+
+                                                                   ]
+                                        },
+                           "PROJEXA":  {
+                                           "project_name":  "Projexa AI",
+                                           "status":  "needs_confirmation",
+                                           "domains":  [
+                                                           "projexa-ai.com",
+                                                           "projects.projexa-ai.com"
+                                                       ],
+                                           "github_repos":  [
+                                                                "FChecklist/projexa"
+                                                            ],
+                                           "cloudflare_workers":  [
+
+                                                                  ]
+                                       },
+                           "MONEYPENNY":  {
+                                              "project_name":  "MoneyPenny (credits and chats)",
+                                              "status":  "needs_confirmation",
+                                              "domains":  [
+
+                                                          ],
+                                              "github_repos":  [
+                                                                   "FChecklist/moneypenny",
+                                                                   "FChecklist/moneypenny-chat"
+                                                               ],
+                                              "cloudflare_workers":  [
+                                                                         "moneypenny",
+                                                                         "moneypenny-chat"
+                                                                     ]
+                                          },
+                           "IT_SERVICES":  {
+                                               "project_name":  "IT Services by Rajat Agarwal",
+                                               "status":  "needs_confirmation",
+                                               "domains":  [
+
+                                                           ],
+                                               "github_repos":  [
+                                                                    "FChecklist/itservices-site"
+                                                                ],
+                                               "cloudflare_workers":  [
+
+                                                                      ]
+                                           },
+                           "DAILY_MKTG":  {
+                                              "project_name":  "Daily marketing activities",
+                                              "status":  "needs_confirmation",
+                                              "domains":  [
+                                                              "dailymarketingactivities.pages.dev"
+                                                          ],
+                                              "github_repos":  [
+                                                                   "FChecklist/daily-marketing-activities",
+                                                                   "FChecklist/marketing-ledger",
+                                                                   "FChecklist/ledger-reports",
+                                                                   "FChecklist/scheduler"
+                                                               ],
+                                              "cloudflare_workers":  [
+
+                                                                     ]
+                                          },
+                           "UNASSIGNED":  {
+                                              "project_name":  "Not yet assigned to a group",
+                                              "status":  "needs_confirmation",
+                                              "domains":  [
+
+                                                          ],
+                                              "github_repos":  [
+                                                                   "FChecklist/api-hub",
+                                                                   "FChecklist/vastu-draw",
+                                                                   "FChecklist/domain-registry",
+                                                                   "FChecklist/mom-app",
+                                                                   "FChecklist/proof-forge",
+                                                                   "FChecklist/monopoly",
+                                                                   "FChecklist/compliance-tracker",
+                                                                   "FChecklist/ops-register",
+                                                                   "FChecklist/lucifer-site",
+                                                                   "FChecklist/partner-circle"
+                                                               ],
+                                              "cloudflare_workers":  [
+                                                                         "vastu-draw-sync"
+                                                                     ],
+                                              "cloudflare_d1_databases":  [
+                                                                              "attendance-preview",
+                                                                              "attendance",
+                                                                              "dailymarketing",
+                                                                              "moneypenny-chat",
+                                                                              "mom-db",
+                                                                              "jyotish-rules",
+                                                                              "voter-list-preview",
+                                                                              "voter-list",
+                                                                              "site-analytics",
+                                                                              "lucifer-analytics",
+                                                                              "corporate-luckydraw",
+                                                                              "corporate-games-master-console",
+                                                                              "proof-forge",
+                                                                              "rajat-startup-coach-ledger",
+                                                                              "corporate-luck-by-chance",
+                                                                              "corporate-tic-tac-toe",
+                                                                              "corporate-snakes-and-ladders",
+                                                                              "corporate-bingo",
+                                                                              "itservices-payments",
+                                                                              "dpdp-telemetry",
+                                                                              "shobha-telemetry",
+                                                                              "corporate-tambola"
+                                                                          ]
+                                          }
+                       },
+    "supabase_projects":  [
+                              {
+                                  "ref":  "pcrjmlpuqsbocqfwoxod",
+                                  "name":  "verdian-ai",
+                                  "used_by":  "VERIDIAN / CMPL (per CLAUDE.md, env vars DATABASE_URL and NEXT_PUBLIC_SUPABASE_*)"
+                              },
+                              {
+                                  "ref":  "evpckeuxgvahguwsaeul",
+                                  "name":  "projexa",
+                                  "used_by":  "PRJX (auth/tenant)"
+                              }
+                          ],
+    "vercel_projects":  [
+                            {
+                                "id":  "prj_JA9mwUdOfW3SKSxjG4jdPo0R2iVM",
+                                "name":  "projexa"
+                            },
+                            {
+                                "id":  "prj_mRRWcMvhyuxgRZtcfp4ArSzcOvII",
+                                "name":  "veridian-compliance-ai"
+                            }
+                        ],
+    "cloudflare_domains_found":  [
+
+                                 ],
+    "emails":  [
+                   "raajat.agarwal@gmail.com",
+                   "tina@lucifertech.com",
+                   "rajatkamalagarwal@gmail.com",
+                   "rajatoagarwal@gmail.com",
+                   "rajatsiroffice@gmail.com"
+               ],
+    "repos_not_yet_mapped":  [
+
+                             ],
+    "needs_confirmation_notes":  "All groups above are proposed from the seed list and repo names; the owner must confirm each mapping. Cloudflare Pages projects were not inventoried (no CLI or MCP list available in this scan). Payments (razorpay) and per-domain email IDs are not yet linked."
 }
