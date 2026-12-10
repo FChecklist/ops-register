@@ -556,3 +556,6 @@ Open owner items: Lucky Draw tools/legal we/us decision; "within 365 days of pay
 - 7 Dec 2026: MONEYPENNY 0.5.4 LIVE (ab16b62, PR 13 merged eb7af87, 2x PASS A+B). Worker version 6e7d502f-af13-4870-a976-3b531c6855d8; rollback 643d82f3-af8c-4e86-b382-ba18d988be60 (not needed). Read-only signed GET /v1/admin/settings before and after deploy: refund_money_enabled 0, 64 settings, zero diffs. No writes, payments, refunds, test orders or FX refresh. Note: /health shows ok:false only because the FX rate is stale since 4 Dec (pre-existing, U18).
 
 - 7 Dec 2026: Moneypenny 0.5.4 live (refund default off). Handover: HANDOVER-2026-12-07.md
+
+## 10 Dec 2026: Priority 5, 6, 7 audit and 100-step plans
+- Record AUD-P567-2026-12-10-001. Folder audit-reports/2026-12-10/P5-P6-P7/ (AUDIT-REPORT.md, PLAN-P5/P6/P7-100-STEPS.md, HANDOUT). Records-level audit only; code audit not run; no live change.
