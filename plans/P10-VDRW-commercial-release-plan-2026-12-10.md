@@ -149,7 +149,7 @@ Phase 7 — relay and data safety (steps 81–90)
 84. Test a 5 MB drawing through the relay (1 MB parts) — OPEN
 85. Test the 8-socket limit and reconnect — OPEN
 86. Confirm the encryption key is never sent to the server (code read, saved note) — OPEN
-87. Confirm PBKDF2 setting (250k) matches the docs — OPEN
+87. Confirm PBKDF2 setting (250k) matches the docs — PARTIAL (sync.js uses PBKDF2, SHA-256, 250000 iterations, checked 2026-12-11; no document in the repo states the number yet)
 88. Confirm pairing code alphabet excludes 0, O, 1, I — DONE (commercial.test.js in vastu-draw PR 2: alphabet read from sync.js excludes 0, O, 1, I; passes in CI)
 89. Test export and re-import of a drawing on a new device — OPEN
 90. Test that an altered file is refused safely — OPEN

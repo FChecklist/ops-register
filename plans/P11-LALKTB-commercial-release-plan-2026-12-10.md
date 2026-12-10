@@ -84,7 +84,7 @@ Phase 3 — live sites and hosting (steps 27–42)
 32. Register each host and its repo in PROJECTS.json (no duplicate host) — OPEN
 33. Check the DNS records map each host to the right Cloudflare project — OWNER (dashboard)
 34. If a host has no site: decide to build, redirect or drop it — OWNER
-35. Document the hosting map in dossier/lalktb.md — OPEN
+35. Document the hosting map in dossier/lalktb.md — DONE (hosting map added to dossier/lalktb.md section 4a, 2026-12-11)
 36. Check no Jyotish host points at a VDRW project (name clash check) — DONE (no Jyotish host in PROJECTS.json points at a VDRW project; astrovastu host listed under LALKITAB only)
 37. Check the Pages project has no stale preview data — OWNER
 38. Record which pages exist (sitemap, robots) — OPEN
