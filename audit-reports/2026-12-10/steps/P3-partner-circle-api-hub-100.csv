@@ -9,7 +9,7 @@ step,phase,action,status,evidence
 8,Discovery,Map api-hub to brands and services,TODO,api-hub contracts folder
 9,Discovery,Map partner-circle to 7 brand verticals,TODO,PROJECTS.json
 10,Discovery,Record both repos in PROJECTS.json group,TODO,owner decides group (UNASSIGNED now)
-11,Tests,Run partner-circle tests,DONE,"bun test partner-circle: 10 fail, 10 errors; cause No such built-in module node:sqlite (Bun in this laptop lacks node:sqlite) (10 Dec)"
+11,Tests,Run partner-circle tests,DONE,"partner-circle: node --test (repo's own runner): 154 pass, 0 fail (10 Dec). Earlier bun test failures were the wrong runner."
 12,Tests,Run api-hub tests,DONE,"bun test api-hub: 472 pass, 11 fail, 483 tests, 27 files (10 Dec)"
 13,Tests,Record TST rows for both,TODO,record TST rows for partner-circle and api-hub in ops-register tests.csv
 14,Tests,Confirm test count and red tests,DONE,"red tests counted: partner-circle 10, api-hub 11 (10 Dec)"
