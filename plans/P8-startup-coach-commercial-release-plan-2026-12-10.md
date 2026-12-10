@@ -33,6 +33,15 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 - Turnstile widget `rajatsir-one-page` allows only rajat-agarwal-startup-coach.pages.dev, rajatsir.com and www.rajatsir.com. Neither startup.rajatsir.com nor startupcoach.rajatsir.com is allowed: the bot check will fail on those domains until the owner adds them (new GAP, owner action).
 - Pages project domains today: pages.dev, startup.rajatsir.com, www.rajatsir.com. startupcoach.rajatsir.com is not attached (owner DNS + attach).
 
+
+## Audit round 1 (10 Dec 2026, head 4171a9f) and fixes
+
+- **Audit A (correctness): FAIL.** Blocker: footer "Test a payment (₹1)" link on every page. Fixed (79f594c). Majors still open for owner ruling: legal pages promise 365-day deletion but the retention job is not scheduled; state names on market-focus lines (needs an owner ruling against the India-only rule); latent ₹19,999 / 12-step checkout code (closed by PAYMENT_LIVE gate).
+- **Audit B (security and privacy): FAIL.** Blocker: booking had no verified-e-mail session and no bot check, so bots could make the site mail arbitrary addresses. Fixed by the same verified-e-mail gate as checkout, with the form's verify step and three tests (cb7bb09). Also fixed: bot check now runs before rate counters in sign-in (af59a99); doc mailbox names corrected; PRIVACY booking row and processor list corrected (979f5b6 and 979f5b6+).
+- Turnstile widget `rajatsir-one-page` now allows startup.rajatsir.com and startupcoach.rajatsir.com (added by API, owner decision: option a).
+- Still open: enquiry e-mail has no verified-e-mail check (audit B minor); Resend still sends sign-in codes and payment mail (RESEND_API_KEY set in production).
+- Round 2 audits on head 979f5b6 are running. Deploy waits for two PASS on the same head.
+
 ## Steps
 
 | # | Area | Action | Status | Evidence / finding |
