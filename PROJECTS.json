@@ -37,6 +37,7 @@
                      {
                          "project_code":  "LALKTB",
                          "project_name":  "Lal Kitab Horary / Jyotish (LALKITAB group)",
+                                            "privacy_decision_2026_12_10": "Owner decided: jyotish-engine stays PUBLIC. Owner birth details and personal chart results removed from current files (PR 6 and 7 of jyotish-engine, merged 2026-12-10). Git history NOT rewritten; a rewrite needs owner approval.",
                          "type":  "product",
                          "objective":  "Lal Kitab Horary and Jyotish products; group domains per project_groups.LALKITAB",
                          "local_path":  "not yet confirmed (repos jyotish-engine, jyotish-code not on disk)",
