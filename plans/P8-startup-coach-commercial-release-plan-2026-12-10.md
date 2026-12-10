@@ -50,9 +50,12 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 | 2 | 979f5b6 | FAIL: 4 majors (privacy wording, deletion wording, credit promise, checkout code) | PASS (1 major: enquiry purge on visitor path) | purge gated; wording corrected |
 | 3 | 2be4bfa | FAIL: blocker (credit line in version.json) | FAIL: 2 majors (purge on visitor path; Resend and sign-in missing from notice) | credit removed everywhere; guard test; purge moved to owner job; notice names Resend and sign-in |
 | 4 | e043911 | FAIL: 2 majors (overstated automatic deletion; enquiry row) | FAIL: 4 majors (purgeOld; runbook wording; sign-in records no period; enquiry row) | owner-job wording; enquiry row; purgeOld removed; mutation check retargeted |
-| 5 | 43e5cc9 | running | running | sign-in records deleted by owner job (30 / 90 / 2 days); checkout reduced to closed 410 |
+| 5 | 43e5cc9 | FAIL: 1 major (public notice says booking data is deleted by the owner's job, which is not switched on) + minors | PASS (2 majors to fix before BOOKING_MAIL_LIVE=1) | sign-in records deleted by owner job (30 / 90 / 2 days); checkout reduced to closed 410 |
+| 6 | 909cd27 | not yet re-audited | fixes applied: atomic sign-in attempt counter; daily cap of 10 sign-in mails per address | awaiting owner decision on the retention job before re-audit |
 
 **Owner decisions taken 10 Dec 2026:** site address startupcoach.rajatsir.com; booking mail to rajatsiroffice@gmail.com; booking gated on a verified e-mail; Turnstile domains added; credit promise removed (nothing backs it); legacy checkout closed for good; deletion wording "deleted by the owner's retention job"; "simple consulting website" scope (minor audit items accepted as known risks).
+
+**Open owner decision:** switch the booking-data retention job on (RETENTION_LIVE=1, after a dry run) or reword the notice to say deletion is not yet automatic. Audit A cannot pass until this is decided.
 
 **Not yet done:** deploy (waits for two PASS on the same head); DNS for startupcoach.rajatsir.com and Pages attach; mail secrets (BOOKING_MAIL_LIVE stays unset until then).
 
