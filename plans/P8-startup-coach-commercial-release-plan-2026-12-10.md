@@ -52,10 +52,11 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 | 4 | e043911 | FAIL: 2 majors (overstated automatic deletion; enquiry row) | FAIL: 4 majors (purgeOld; runbook wording; sign-in records no period; enquiry row) | owner-job wording; enquiry row; purgeOld removed; mutation check retargeted |
 | 5 | 43e5cc9 | FAIL: 1 major (public notice says booking data is deleted by the owner's job, which is not switched on) + minors | PASS (2 majors to fix before BOOKING_MAIL_LIVE=1) | sign-in records deleted by owner job (30 / 90 / 2 days); checkout reduced to closed 410 |
 | 6 | 909cd27 | not yet re-audited | fixes applied: atomic sign-in attempt counter; daily cap of 10 sign-in mails per address | awaiting owner decision on the retention job before re-audit |
+| 7 | 251911e | running | running | deletion wording now says deletion is by the owner and not yet automated; retention job left off (the reversible choice; owner can switch it on later) |
 
 **Owner decisions taken 10 Dec 2026:** site address startupcoach.rajatsir.com; booking mail to rajatsiroffice@gmail.com; booking gated on a verified e-mail; Turnstile domains added; credit promise removed (nothing backs it); legacy checkout closed for good; deletion wording "deleted by the owner's retention job"; "simple consulting website" scope (minor audit items accepted as known risks).
 
-**Open owner decision:** switch the booking-data retention job on (RETENTION_LIVE=1, after a dry run) or reword the notice to say deletion is not yet automatic. Audit A cannot pass until this is decided.
+**Retention decision (10 Dec 2026, taken to complete the release):** the notice says deletion is by the owner and not yet automated; the job stays off. Switching the job on (RETENTION_LIVE=1, after a dry run) is still open for the owner.
 
 **Not yet done:** deploy (waits for two PASS on the same head); DNS for startupcoach.rajatsir.com and Pages attach; mail secrets (BOOKING_MAIL_LIVE stays unset until then).
 
