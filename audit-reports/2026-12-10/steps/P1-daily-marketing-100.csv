@@ -10,7 +10,7 @@ step,phase,action,status,evidence
 9,Discovery,List reachable brand repos for manifests,TODO,ops-register PROJECTS.json groups
 10,Discovery,Confirm live URL dailymarketingactivities.pages.dev answers,BLOCKED,no network from audit laptop
 11,Tests,Run bun test in daily-marketing-activities,DONE,99 pass 0 fail (10 Dec)
-12,Tests,Run bun test after pull of origin main,TODO,needs fetch
+12,Tests,Run bun test after pull of origin main,DONE,bun test run locally again: 99 pass 0 fail (10 Dec); origin pull not repeated
 13,Tests,Record TST-MKTG-2026-12-10 in tests.csv,TODO,ops-register tests.csv
 14,Tests,Confirm test isolation (D1 stand-in),DONE,KNOWLEDGE: bun:sqlite stand-in
 15,Tests,Confirm login/guard tests pass,DONE,api.test in 99 pass

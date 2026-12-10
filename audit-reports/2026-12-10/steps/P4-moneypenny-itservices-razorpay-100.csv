@@ -9,8 +9,8 @@ step,phase,action,status,evidence
 8,Discovery,Confirm rail ok status live,BLOCKED,no network from audit laptop
 9,Discovery,Read Moneypenny KNOWLEDGE and OWNER-DECISIONS,TODO,repo docs
 10,Discovery,Read IT Services KNOWLEDGE,TODO,repo docs
-11,Tests,Run Moneypenny tests,TODO,repo test folder
-12,Tests,Run IT Services tests,TODO,repo test folder
+11,Tests,Run Moneypenny tests,DONE,"bun test moneypenny: 27 fail, 27 errors; cause No such built-in module node:sqlite (10 Dec)"
+12,Tests,Run IT Services tests,BLOCKED,itservices-site has no package.json or bun test setup locally
 13,Tests,Record TST rows for both,TODO,ops-register tests.csv
 14,Tests,Confirm red tests recorded,TODO,test output
 15,Tests,Confirm no secrets in tests,TODO,scan
