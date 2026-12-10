@@ -5,6 +5,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | File | Class | Purpose (read when) |
 |---|---|---|
 | README.md | CANONICAL | this index |
+| HANDOUT-P8-P9-2026-12-10.md | DOC | Audit + 100-step plans for Priority 8 (PRJX) and 9 (RAJATSIR) + gap plan, 10 Dec 2026 (read when working P8/P9) |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |

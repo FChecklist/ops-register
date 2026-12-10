@@ -386,3 +386,18 @@ HOME-PRICE-2.6.2,"Home 2.6.2: cups must show 100=2,399 / 250=3,499 / 500=4,699 +
 LT-SITE-1,"Redo lucifertech.com (checklist-50 row 52): US HOA audience, Venus/Lucifer story, owner lines 3 Dec, contact tina@lucifertech.com, standalone (no other products/people). Owner wants an impression of a 50+ member team working with HOAs in all 50 states: publish only if true, else word it truthfully",BOSS,in progress,owner confirmed claims true 3 Dec; builder queued (BossLT100),2026-12-03
 P1-CANCEL-CREDIT,Console: return Moneypenny credits when a console-paid game is cancelled before start (owner SOP 5 Dec); wording = owner sentence on all games/console/home,BOSS builder,building,2 audits then deploy,2026-12-05
 P1-REFUND-WORDING,"Align refund/credit wording to the owner sentence on console, Housie (flag on), Bingo, Lucky Draw, home",BOSS,Housie in fix round 3; others with their pay switch,,2026-12-05
+P89-G01,"Two repos may feed Cloudflare Pages project rajat-agarwal-startup-coach; startup-coach-site checkout still at Rs 19,999 vs Rs 1,972 rule. Decide source repo before any deploy",unassigned,OPEN,owner decides source repo,2026-12-10
+P89-G02,"startup.rajatsir.com live version.json says 1.4.0 'built, awaiting audit and deploy' while repo merged 78fbf0a; deploy state unproven",unassigned,OPEN,owner decision + second audit,2026-12-10
+P89-G03,"projects.projexa-ai.com and projexa-ai.com return 503 DEPLOYMENT_PAUSED (Vercel paused); register wording LIVE 0.2.2 is wrong; repo main 0.2.2",unassigned,OPEN,owner keeps pause or approves deploy,2026-12-10
+P89-G04,"PROJEXA repo has no Moneypenny Credits / Moneypenny Chats / Partner Circle / API Hub wiring (grep 0 hits on origin/main)",unassigned,OPEN,owner scope decision,2026-12-10
+P89-G05,"139 mark missing on PROJEXA pages (grep 0 hits)",unassigned,OPEN,apply on changed pages in a branch and PR,2026-12-10
+P89-G06,"RajatSir booking mail OFF; Cloudflare Email Routing onboarding and DMARC/cf-bounce DNS incomplete (RS-LIVE, RS-MAIL-DNS)",owner,OPEN,owner onboards Email Routing,2026-12-10
+P89-G07,"RajatSir pay path for Rs 1,972 not built (RS-2; IT Services PR5 not merged)",owner,OPEN,owner pay route decision,2026-12-10
+P89-G08,"RajatSir retention days and refund wording open (RS-5, RS-6)",owner,OPEN,owner picks days and wording,2026-12-10
+P89-G09,"PROJEXA PR 507 (phase2/integration-pj 6d41a5be) needs two AUDIT PASS on exact head; type-check on integration branch not run (RAM)",unassigned,OPEN,audits then CI typecheck,2026-12-10
+P89-G10,"app_versions rows not written for PRJX or RAJATSIR",unassigned,OPEN,needs owner OK for production write,2026-12-10
+P89-G11,"RajatSir Bangladesh payment route and Bengali/Odia text undefined",owner,OPEN,owner question,2026-12-10
+P89-G12,"RajatSir ledger test month-boundary flake; fix branch fix/ledgerc-month-boundary on origin, merge status unverified",unassigned,OPEN,verify and merge via PR,2026-12-10
+P89-G13,"Social channel handles not registered for PRJX or RAJATSIR",owner,OPEN,owner gives handles,2026-12-10
+P89-G14,"RajatSir privacy ip_hash line missing (RS-11)",unassigned,OPEN,add line after owner OK,2026-12-10
+P89-G15,"Register rows not yet reconciled with 10 Dec findings (handout HANDOUT-P8-P9-2026-12-10.md)",unassigned,OPEN,this PR records them,2026-12-10
