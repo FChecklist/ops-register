@@ -1,6 +1,6 @@
 # Jyotish / Lal Kitab Horary (LALKTB, LALKITAB group) — dossier (written 2026-12-10; update in place)
 
-Words: Built / Audited / Live / Proven. Nothing here is Proven. Commercial release is NOT approved; see plans/P11-LALKTB-commercial-release-plan-2026-12-10.md and checklists/CL-LALKTB.csv.
+Version: 1.1.0 (checklist); engine 0.1.0 proposed. Words: Built / Audited / Live / Proven. Nothing here is Proven. Commercial release is NOT approved; see plans/P11-LALKTB-commercial-release-plan-2026-12-10.md and checklists/CL-LALKTB.csv.
 
 ## 1. Identity (manifest, as far as checked)
 - Name: Lal Kitab Horary / Jyotish. Project code LALKTB (owner confirmed 2026-12-10 per HANDOUT-P10-P11-2026-12-10.md). Group LALKITAB in PROJECTS.json (needs_confirmation).
