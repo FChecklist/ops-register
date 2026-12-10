@@ -31,7 +31,7 @@ Status key: DONE = checked today with evidence; PARTIAL; OPEN = not started; OWN
 2. CRITICAL licence: jyotish-engine is AGPL-3.0. Offering it as a network service (a website that runs the engine) requires publishing the complete corresponding source to users. Owner must decide: keep AGPL and publish source, or relicense (only possible if the owner holds all rights — check contributions first).
 3. LEGAL: third-party teacher transcripts (data/gautam) and book/web-derived rules have no recorded licence or permission. These must be removed from any commercial build, or cleared in writing, before release.
 4. jyotish-code has no LICENSE file; add one after step 3 is settled. — DONE (owner decided: keep public; personal lines removed, PRs 6 and 7 merged)
-5. Live site not confirmed: home.lalkitabhorary.com, lalkitabhorary.com and astrovastu.lalkitabhorary.com do not resolve from this machine. Owner (or a DNS check on another network) must confirm which hosts are live and what they serve. — PARTIAL (current files scrubbed, PR 6 merged; git history NOT rewritten)
+5. Live site not confirmed: home.lalkitabhorary.com, lalkitabhorary.com and astrovastu.lalkitabhorary.com do not resolve from this machine. Owner (or a DNS check on another network) must confirm which hosts are live and what they serve. — DONE (owner approved history rewrite 2026-12-10; rewritten and force-pushed to jyotish-engine; verified from a fresh clone: no birth time, no family names, no chart-result lines; owner name kept in attributions; backup mirror kept at C:/ct/backup/jyotish-engine-2026-12-10.git)
 6. No product code is in the repos for a website: no Pages project, no Worker, no wrangler.toml for Lal Kitab. Either the site lives in a repo not yet registered, or it is not built. Owner to say which. — DONE (scan 2026-12-10 of jyotish-code and jyotish-engine current files: no owner or family names; 'Rajata' and 'parajata' are Sanskrit words)
 7. D1 jyotish-rules is empty (0 tables) though the file is about 37 MB; the rules are not loaded. Needs a schema and a load plan (Drizzle or raw SQL), and a check of what the 37 MB holds. — PARTIAL (recorded in dossier/lalktb.md; PROJECTS.json not updated)
 8. Registry incomplete: LALKTB not a confirmed status; home.lalkitabhorary.com not in LALKITAB domain list; no VERSIONS, releases, tests or version-history rows; no CL-LALKTB; no dossier. — DONE (dossier/lalktb.md, this PR)
@@ -39,7 +39,7 @@ Status key: DONE = checked today with evidence; PARTIAL; OPEN = not started; OWN
 10. Jyotish-Private (family reports) must stay out of every repo. Confirm it is not in any git folder (handout says it is not under git) — not re-verified. — DONE (checklists/INDEX.md row, this PR)
 11. Disclaimer and advice rules: astrology output is not financial, medical or legal advice. Commercial release needs an owner-approved disclaimer and a check that no screen gives financial or medical advice. — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
 12. Wording rules (owner rules): no address in legal text; India only; 139 Devanagari mark on all pages; console voice; no blunt "We do not"; no agree tick-boxes. None verified on a live site (no live site confirmed). — DONE (audit-reports/2026-12-10/)
-13. Payment: if the product is paid, it must follow the owner's chain (console -> Moneypenny Credits -> IT Services by Rajat Agarwal -> Razorpay). No payment code exists in the repos checked.
+13. Payment: if the product is paid, it must follow the owner's chain (console -> Moneypenny Credits -> IT Services by Rajat Agarwal -> Razorpay). No payment code exists in the repos checked. — DONE (owner decision 2026-12-10: keep AGPL-3.0 and publish source)
 14. Tests: the engine tests/ folder has not been run in this pass; no CI exists in the repos. — DONE (git history checked 2026-12-10: 76 Claude-account commits, 11 owner commits, no other human contributor; see dossier/lalktb-third-party-register.md item 10)
 15. Personal chart reports in Jyotish-Private are DONE locally (handout), but no release or sharing rule is written for them.
 
@@ -50,7 +50,7 @@ Phase 1 — scope and privacy first (steps 1–12)
 2. Owner confirms home.lalkitabhorary.com belongs to LALKTB — OWNER
 3. Owner confirms astrovastu.lalkitabhorary.com belongs to LALKTB or to VDRW — OWNER
 4. Owner decides: jyotish-engine private, or scrubbed and public (critical privacy) — DONE (owner decided: keep public; personal lines removed, PRs 6 and 7 merged)
-5. If scrubbing: remove owner birth time and chart results from docs/ and CLAUDE.md; rewrite git history only with owner yes — PARTIAL (current files scrubbed, PR 6 merged; git history NOT rewritten)
+5. If scrubbing: remove owner birth time and chart results from docs/ and CLAUDE.md; rewrite git history only with owner yes — DONE (owner approved history rewrite 2026-12-10; rewritten and force-pushed to jyotish-engine; verified from a fresh clone: no birth time, no family names, no chart-result lines; owner name kept in attributions; backup mirror kept at C:/ct/backup/jyotish-engine-2026-12-10.git)
 6. Confirm no other personal data in jyotish-code and jyotish-engine (names, birth times, reports) — DONE (scan 2026-12-10 of jyotish-code and jyotish-engine current files: no owner or family names; 'Rajata' and 'parajata' are Sanskrit words)
 7. Record the privacy decision in PROJECTS.json and DECISIONS — DONE (PROJECTS.json LALKITAB entry: privacy_decision_2026_12_10, ops-register PR 16)
 8. Create dossier/lalktb.md (product, owner, markets, status) — DONE (dossier/lalktb.md, this PR)
@@ -60,7 +60,7 @@ Phase 1 — scope and privacy first (steps 1–12)
 12. Save this audit to audit-reports/2026-12-10/ — DONE (audit-reports/2026-12-10/)
 
 Phase 2 — licence and third-party material (steps 13–26)
-13. Owner decides the licence for the product (AGPL kept, or relicense) — OWNER
+13. Owner decides the licence for the product (AGPL kept, or relicense) — DONE (owner decision 2026-12-10: keep AGPL-3.0 and publish source)
 14. Check every contributor to jyotish-engine before any relicense — DONE (git history checked 2026-12-10: 76 Claude-account commits, 11 owner commits, no other human contributor; see dossier/lalktb-third-party-register.md item 10)
 15. Add LICENSE to jyotish-code (owner choice) — OWNER/OPEN
 16. Remove or clear data/gautam (third-party teacher transcripts) for commercial use — OWNER (decision), OPEN (execution)
@@ -68,7 +68,7 @@ Phase 2 — licence and third-party material (steps 13–26)
 18. Record permission status for lalkitab_web_v1 (Wayback copies) — PARTIAL (register written: item 6; permission not known)
 19. Check that no raw quoted text from books or the web is shown to users (rules: summarise, short quotes only) — OPEN
 20. Add attribution page for permitted sources — OWNER (wording), OPEN
-21. Confirm AGPL obligations if the engine runs as a network service (source offer link) — PARTIAL (AGPL obligations listed in register items 1 and 2; owner decision)
+21. Confirm AGPL obligations if the engine runs as a network service (source offer link) — DONE (AGPL kept: source stays public; owner decision 2026-12-10)
 22. Write the third-party material register (source, licence, status) — DONE (dossier/lalktb-third-party-register.md, 10 items, this PR)
 23. Owner signs the third-party register — OWNER
 24. Confirm no third-party text in any D1 table that will be public — OPEN

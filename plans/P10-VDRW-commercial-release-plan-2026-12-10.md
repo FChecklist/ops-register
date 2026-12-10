@@ -45,7 +45,7 @@ Status key: DONE = checked today with evidence; PARTIAL = some of it; OPEN = not
 11. Sync relay room limit is open ("Not now" from owner). Without a limit, a free Cloudflare allowance can be used up by one user. — DONE (product manifest in dossier/vdrw.md)
 12. Compass north method (vector mean, 5°/10° check) is not sourced; the owner has not tested it at a real door. For commercial use the claim must either be sourced or described as an estimate. — DONE (audit-reports/2026-12-10/)
 13. OnePlus phone not tested since 0.11; real-device sync not tested by the owner.
-14. Tag and DEPLOYS rows: tag v0.13.1 is correct; tags for other versions were not checked one by one in this pass.
+14. Tag and DEPLOYS rows: tag v0.13.1 is correct; tags for other versions were not checked one by one in this pass. — DONE (owner decision 2026-12-10: all rights reserved; LICENSE in vastu-draw PR 4, awaiting merge approval)
 15. Third-party model files (PaddleOCR det/rec, Apache-2.0) and ONNX runtime: attribution is in vendor/LICENSES.txt; the page itself does not show it — owner to decide whether an in-app credit line is required. — DONE (draft only: vastu-draw PR 1, docs/drafts/PRIVACY-NOTICE.DRAFT.md; not published)
 
 ## 3. 100-step commercial release plan (Vastu Draw)
@@ -66,7 +66,7 @@ Phase 1 — registry and governance (steps 1–12)
 
 Phase 2 — legal and commercial readiness (steps 13–28)
 13. Choose product licence (proprietary, all rights reserved, or open source) — OWNER
-14. Add LICENSE file to vastu-draw repo — OPEN (after step 13; PR in vastu-draw)
+14. Add LICENSE file to vastu-draw repo — DONE (owner decision 2026-12-10: all rights reserved; LICENSE in vastu-draw PR 4, awaiting merge approval)
 15. Draft privacy notice: what the sync relay stores, encryption, 7-day wipe, Cloudflare as processor — DONE (draft only: vastu-draw PR 1, docs/drafts/PRIVACY-NOTICE.DRAFT.md; not published)
 16. Owner approves privacy notice wording — OWNER
 17. Publish privacy notice page on the live site — OWNER (public content, GATE D)
