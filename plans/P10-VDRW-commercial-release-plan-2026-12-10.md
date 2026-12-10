@@ -131,7 +131,7 @@ Phase 5 — devices (steps 59–70)
 70. Record any device bug in pending.csv with an ID — OPEN
 
 Phase 6 — product rules and wording (steps 71–80)
-71. Write the compass method into the dossier with its formula — OPEN
+71. Write the compass method into the dossier with its formula — DONE (dossier/vdrw.md section 7, from engine.js, 2026-12-11)
 72. Owner decides whether the compass estimate needs a sourced rule or a clear "estimate" label — OWNER
 73. Add in-app warning when the two averages differ by more than 10° — OPEN (check if built)
 74. Confirm no remedy or suggestion text appears in any screen — DONE (scan of app source 2026-12-10: no guarantee, remedy, prediction or luck wording in any screen file)
