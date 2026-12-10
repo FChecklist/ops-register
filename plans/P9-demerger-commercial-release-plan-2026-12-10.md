@@ -28,6 +28,13 @@ Owner priority 9 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Audit d
 
 **Commercially ready today?** No. Products 2, 4, 6 and 8 need owner decisions or Projexa discussion first. Product 7 needs a scope inventory before anything is removed.
 
+
+## Research results (10 Dec 2026, read-only)
+
+- **Step 23 (DPDP duplicate): RESOLVED.** `FChecklist/veridian-dpdp` (created from compliance-tracker commit 7ff2f835d, code only) and the `dpdp-app/` folder in compliance-tracker are byte-identical (`diff -rq`: 0 differences). Next decision: keep one copy and remove the other after the owner confirms the canonical repo. Owner action (step 25/29).
+- **Steps 10, 36, 46 (search for game, Townhall and CA/CS code in compliance-tracker and projexa): no hits** from the GitHub code search for `townhall`, `ca-cs`, `CA/CS`, `tambola`, `bingo`. Caveat: GitHub code search indexes only part of a repo, so zero hits is not proof of absence. A full check needs a local grep of a clone (not done here).
+- **Projexa steps (11, 53-56, 67-74, 83, 90):** still BLOCKED. No Projexa work was done.
+
 ## Steps
 
 | # | Area | Action | Status | Evidence / finding |
