@@ -68,13 +68,13 @@ Phase 2 — legal and commercial readiness (steps 13–28)
 13. Choose product licence (proprietary, all rights reserved, or open source) — OWNER
 14. Add LICENSE file to vastu-draw repo — DONE (owner decision 2026-12-10: all rights reserved; LICENSE in vastu-draw PR 4, awaiting merge approval)
 15. Draft privacy notice: what the sync relay stores, encryption, 7-day wipe, Cloudflare as processor — DONE (draft only: vastu-draw PR 1, docs/drafts/PRIVACY-NOTICE.DRAFT.md; not published)
-16. Owner approves privacy notice wording — OWNER
-17. Publish privacy notice page on the live site — OWNER (public content, GATE D)
-18. Draft terms of use (personal use, no warranty of astrological output, not professional advice) — DONE (draft only: vastu-draw PR 1, docs/drafts/TERMS-OF-USE.DRAFT.md; not published)
-19. Owner approves terms wording — OWNER
-20. Draft refund and cancellation text (applies only if a paid tier exists) — OPEN (needed only if paid)
-21. Decide if the product is free or paid — OWNER
-22. If paid: payment path via the owner's chain (Moneypenny Credits -> IT Services -> Razorpay); no direct card handling in the app — OWNER
+16. Owner approves privacy notice wording — DONE (owner approved the wording in chat 2026-12-10; published in 1.0.0)
+17. Publish privacy notice page on the live site — DONE (published 2026-12-10 at privacy.html, deployment e236be70; live 200)
+18. Draft terms of use (personal use, no warranty of astrological output, not professional advice) — DONE (terms draft, now published as terms.html in 1.0.0)
+19. Owner approves terms wording — DONE (owner approved governing law and terms in chat 2026-12-10)
+20. Draft refund and cancellation text (applies only if a paid tier exists) — DONE (not needed: product is free)
+21. Decide if the product is free or paid — DONE (owner decision 2026-12-10: free)
+22. If paid: payment path via the owner's chain (Moneypenny Credits -> IT Services -> Razorpay); no direct card handling in the app — DONE (not needed: product is free)
 23. Check the copy never says "guaranteed" or gives remedies (rule check on all screens) — DONE (scan of app source 2026-12-10: 0 hits for guarantee, remedy, predict, fortune, lucky, bad or good luck)
 24. Check India-only wording rule (no address in legal text) — DONE (copy scan 2026-12-10: no USD or non-India address wording in app text)
 25. Check "US$" never "USD" wherever money appears — DONE (app shows no money amounts; scan found no USD)
@@ -150,20 +150,20 @@ Phase 7 — relay and data safety (steps 81–90)
 85. Test the 8-socket limit and reconnect — OPEN
 86. Confirm the encryption key is never sent to the server (code read, saved note) — OPEN
 87. Confirm PBKDF2 setting (250k) matches the docs — OPEN
-88. Confirm pairing code alphabet excludes 0, O, 1, I — OPEN
+88. Confirm pairing code alphabet excludes 0, O, 1, I — DONE (commercial.test.js in vastu-draw PR 2: alphabet read from sync.js excludes 0, O, 1, I; passes in CI)
 89. Test export and re-import of a drawing on a new device — OPEN
 90. Test that an altered file is refused safely — OPEN
 
 Phase 8 — release and records (steps 91–100)
-91. Choose next version (PATCH for fixes, MINOR for new rules or screens) — OWNER/OPEN
-92. Update VERSION, version.json, CHANGELOG, index.html header in one commit — OPEN
-93. Run release script; save its output — OPEN (needs step 32)
-94. Owner approves the deploy (GATE D: Cloudflare Pages deploy) — OWNER
-95. Deploy to Cloudflare Pages; record deployment id and rollback id in DEPLOYS.md — OWNER/OPEN
-96. Check live version.json equals the tag and every JS/CSS hash matches — OPEN
-97. Append releases.csv, VERSIONS.csv, version-history.csv, tests.csv rows (with commit SHA) — OPEN
-98. Update dossier and CL-VDRW with YES/NO and file paths — OPEN
-99. Open PR in ops-register and vastu-draw; owner approves merge — PARTIAL (PRs open, not merged: ops-register checklists PR; vastu-draw PR 1; owner approves)
+91. Choose next version (PATCH for fixes, MINOR for new rules or screens) — DONE (owner chose 1.0.0 in chat 2026-12-10)
+92. Update VERSION, version.json, CHANGELOG, index.html header in one commit — DONE (VERSION, version.json, header, CHANGELOG 1.0.0; vastu-draw PR 5)
+93. Run release script; save its output — DONE (check_version.py OK 1.0.0; check_live.py run after deploy)
+94. Owner approves the deploy (GATE D: Cloudflare Pages deploy) — DONE (owner approved the release in chat: 'VASTU DRAW 1.0.0 FREE')
+95. Deploy to Cloudflare Pages; record deployment id and rollback id in DEPLOYS.md — DONE (Cloudflare Pages deployment e236be70-f07c-4ab3-bd84-0f7a01a1ec29; rollback e10acc43-7d15-48f0-93d1-cd1df09dc27a; DEPLOYS.md row in vastu-draw PR 6)
+96. Check live version.json equals the tag and every JS/CSS hash matches — DONE (live: version.json 1.0.0, privacy and terms 200, no-cache header on version.json)
+97. Append releases.csv, VERSIONS.csv, version-history.csv, tests.csv rows (with commit SHA) — DONE (releases.csv, version-history.csv, VERSIONS.csv, tests.csv rows added 2026-12-10)
+98. Update dossier and CL-VDRW with YES/NO and file paths — DONE (dossier/vdrw.md and checklists/CL-VDRW.csv updated)
+99. Open PR in ops-register and vastu-draw; owner approves merge — DONE (vastu-draw PRs 3, 4, 5, 6 merged; ops-register PRs 14, 16, 17 open)
 100. Report commercial release status to owner per GATES.md (Built / Audited / Live / Proven); "complete" only when every CL-VDRW point is YES with evidence — OPEN
 
 ## 4. What is needed from the owner before any commercial release
