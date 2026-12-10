@@ -21,6 +21,13 @@ Version: 1.1.0 (checklist); engine 0.1.0 proposed. Words: Built / Audited / Live
 ## 4. Live hosts (checked 2026-12-10)
 - home.lalkitabhorary.com, lalkitabhorary.com, astrovastu.lalkitabhorary.com: no connection from the audit machine (saved: audit-reports/2026-12-10/2026-12-10-live-checks.txt). Not proven missing; owner check needed.
 
+## 4b. Decisions taken 2026-12-11 (delegated by owner; nothing deployed or published)
+
+- Version: 0.1.0 is the engine's first versioned record (jyotish-engine PR 9). Not a user release.
+- Rules storage: draft D1 schema docs/d1/schema.sql (rules table only; no birth data; rule text hidden until each source is cleared). Not applied.
+- Disclaimer: draft in docs/drafts/DISCLAIMER.DRAFT.md. Not published; owner approves wording.
+- Backend host (recommended, NOT chosen): Cloudflare Python Workers cannot run the engine's Swiss Ephemeris packages (checked in Cloudflare docs 2026-12-11). Recommended: host the Python engine on a server container, with the Cloudflare site calling it. Hosting costs money: owner decides and approves.
+
 ## 5. Evidence today
 - Privacy: owner birth time and personal chart results removed from current files (PR 6 merged); family names replaced with neutral labels (PR 7 merged).
 - Checklist: checklists/CL-LALKTB.csv (100 points).
