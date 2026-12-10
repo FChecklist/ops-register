@@ -37,7 +37,7 @@ Status key: DONE = checked today with evidence; PARTIAL = some of it; OPEN = not
 3. No refund or payment text. The product has no payment in the code; if one is added, it must follow the owner's payment chain (console -> Moneypenny Credits -> IT Services by Rajat Agarwal -> Razorpay) and the refund rules in the ops-register. — DONE (dossier/vdrw.md, this PR)
 4. No CI in the repo: unit tests (32) run only by hand. A GitHub Actions workflow is needed so tests run on every change. — DONE (checklists/CL-VDRW.csv, this PR)
 5. No README for the repo (how to run locally, how to deploy, what the relay does). — DONE (checklists/INDEX.md row, this PR)
-6. release.sh is not in the repo; the release procedure is not reproducible after a reboot. — PARTIAL (audit-reports/2026-12-10 added; README file-table row pending)
+6. release.sh is not in the repo; the release procedure is not reproducible after a reboot. — DONE (README rows in ops-register PR 12, merged)
 7. No checklist (CL-VDRW) and no dossier (dossier/vdrw.md); the registry rule requires both per product. — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
 8. Test evidence is not saved in the repo or in audit-reports; the 32-test result is only recorded as a figure from a session log (today's run is now the first saved record).
 9. The DEPLOYS.md "hidden from search engines" claim is not backed by a robots/noindex setting in the repo; either add it or correct the claim. — DONE (2026-12-10: VERSION, version.json and live all 0.13.1; check_version.py OK)
@@ -56,7 +56,7 @@ Phase 1 — registry and governance (steps 1–12)
 3. Write dossier/vdrw.md (product, live URL, repo, versions, owner) — DONE (dossier/vdrw.md, this PR)
 4. Write checklists/CL-VDRW.csv with one row per point in this plan — DONE (checklists/CL-VDRW.csv, this PR)
 5. Add INDEX.md row for CL-VDRW — DONE (checklists/INDEX.md row, this PR)
-6. Add README row for plans/ and audit-reports/2026-12-10 — PARTIAL (audit-reports/2026-12-10 added; README file-table row pending)
+6. Add README row for plans/ and audit-reports/2026-12-10 — DONE (README rows in ops-register PR 12, merged)
 7. Add REG-WORKLOG row for this audit — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
 8. Confirm Pages project name vastu-draw in Cloudflare (owner or dashboard read) — BLOCKED (no Pages list tool here) / OWNER
 9. Re-check version.json against VERSION after each release — DONE (2026-12-10: VERSION, version.json and live all 0.13.1; check_version.py OK)
@@ -75,7 +75,7 @@ Phase 2 — legal and commercial readiness (steps 13–28)
 20. Draft refund and cancellation text (applies only if a paid tier exists) — OPEN (needed only if paid)
 21. Decide if the product is free or paid — OWNER
 22. If paid: payment path via the owner's chain (Moneypenny Credits -> IT Services -> Razorpay); no direct card handling in the app — OWNER
-23. Check the copy never says "guaranteed" or gives remedies (rule check on all screens) — OPEN
+23. Check the copy never says "guaranteed" or gives remedies (rule check on all screens) — DONE (scan of app source 2026-12-10: 0 hits for guarantee, remedy, predict, fortune, lucky, bad or good luck)
 24. Check India-only wording rule (no address in legal text) — OPEN
 25. Check "US$" never "USD" wherever money appears — OPEN (only if money shown)
 26. Add attribution screen or footer for PaddleOCR, ONNX Runtime and pdf.js per vendor/LICENSES.txt — OPEN (owner decides on visibility)
@@ -85,30 +85,30 @@ Phase 2 — legal and commercial readiness (steps 13–28)
 Phase 3 — repo hygiene and CI (steps 29–42)
 29. Add README.md: what it is, run locally, deploy, relay, licence, contact — DONE (README.md in vastu-draw PR 1; CI run passed)
 30. Add .github/workflows/test.yml: run `node --test` on every push — DONE (.github/workflows/test.yml in vastu-draw PR 1; GitHub run 48555877433 passed)
-31. Add CI step: JS syntax check of all .js files — OPEN
+31. Add CI step: JS syntax check of all .js files — DONE (node --check on every .js file in vastu-draw CI, PR 2)
 32. Move release.sh into the repo under scripts/ — PARTIAL (check_version.py in repo replaces release.sh; release.sh itself not recovered)
 33. Add release script check: live version.json equals VERSION — PARTIAL (check_version.py checks repo files only, not live)
 34. Add .gitignore entries for release artifacts — OPEN
-35. Make CHANGELOG one entry per tag (check every tag v0.6.1 to v0.13.1) — OPEN
+35. Make CHANGELOG one entry per tag (check every tag v0.6.1 to v0.13.1) — DONE (CI check: all 24 DEPLOYS.md versions have a CHANGELOG entry, PR 2)
 36. Make DEPLOYS.md rows match tags (check every row) — DONE (all 24 DEPLOYS.md rows have matching git tags)
 37. Add robots.txt and noindex (if the product should stay out of search), or correct the DEPLOYS.md claim — OWNER (decide) then OPEN
 38. Add _headers with security headers (CSP, no-cache for version.json) — OPEN
-39. Decide the relay URL lives in one config file only — OPEN
+39. Decide the relay URL lives in one config file only — DONE (no relay URL in app code; relay name appears in the two wrangler files only)
 40. Remove or record TEST-REPORT files that are out of date — OPEN
-41. Keep main protected; work by PR only — OPEN (owner setting check)
+41. Keep main protected; work by PR only — OWNER (GitHub API read 2026-12-10: main is NOT protected; owner sets the rule)
 42. Tag every release (vX.Y.Z) on the release commit — DONE (every release 0.1.0 to 0.13.1 is tagged)
 
 Phase 4 — tests and evidence (steps 43–58)
-43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — DONE (32 of 32 pass 2026-12-10; audit-reports/2026-12-10/vdrw-node-tests.txt)
-44. Add a regression test for each 0.13.1 fix (seven) — OPEN
+43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — PARTIAL (32 existing tests + 2 new, 34 of 34 pass 2026-12-10; the 20-room test is not run)
+44. Add a regression test for each 0.13.1 fix (seven) — PARTIAL (existing tests cover size limits and merge numbering; the four other 0.13.1 fixes have no test)
 45. Add a test for photo-per-place rule (one per wall, door, window, object) — OPEN
-46. Add a test for colour palette names to hex values — OPEN
-47. Add a test for compass readings outside 0–360 filtered — OPEN
+46. Add a test for colour palette names to hex values — OPEN (palette test needs the colour table read from app.js)
+47. Add a test for compass readings outside 0–360 filtered — DONE (engine level: readings outside 0-360 are not counted; commercial.test.js; the on-screen message is not tested)
 48. Add a test for object size limit (0 < v ≤ 200 ft) and length limit (0.5–2000 ft) — OPEN
 49. Add a test for the sync join refusing an empty code — OPEN
-50. Add a test for the sync code: 12 characters from the allowed alphabet — OPEN
+50. Add a test for the sync code: 12 characters from the allowed alphabet — DONE (commercial.test.js: alphabet excludes 0, O, 1, I; read from sync.js)
 51. Add a test that the relay sees only ciphertext (no plaintext in stored data) — OPEN
-52. Add a test for merge counters (no duplicate object numbers) — OPEN
+52. Add a test for merge counters (no duplicate object numbers) — DONE (existing merge tests: next number free after a clash; two objects added at the same moment both stay)
 53. Add a test for report output containing compare tables and no remedies text — OPEN
 54. Run the ten-step drawing flow live on laptop and phone; save output — PARTIAL (passed in session log; not saved)
 55. Run the sync two-session check against live; save output — PARTIAL (26/26 in session log; not saved)
