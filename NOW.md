@@ -1,5 +1,11 @@
 # Now (read this first on every 30-minute tick)
 
+## STATE 10 Dec 2026: startup.rajatsir.com 1.4.0 DEPLOYED
+- Deployed audited head 067ecc4 to Pages project rajat-agarwal-startup-coach (production). Deployment b7ce5d11. Rollback id 73b301de-69d2-425d-bc92-53cf855d4ff2.
+- Live check passed: checkout 410, booking refused without a verified e-mail, canonical startupcoach.rajatsir.com, 139 mark present.
+- Still open: DNS and Pages custom-domain attach for startupcoach.rajatsir.com (the old startup.rajatsir.com also serves this build); mail secrets (mail stays off); retention job decision (stays off, notice says not yet automated); version.json status text still says 'awaiting audit and deploy' (fix in next release).
+
+
 ## STATE 10 Dec 2026: startup.rajatsir.com 1.4.0 built, NOT deployed
 - Version 1.4.0, date 2026-12-10, change note: see the releases.csv row. Branch release/1.4.0-startupcoach-2026-12-10 at 909cd27 (FChecklist/rajatsir-site).
 - Audits: round 5 audit A FAIL (1 major: retention job wording, owner decision pending), audit B PASS (2 majors fixed in 909cd27). Round 6 not run.
