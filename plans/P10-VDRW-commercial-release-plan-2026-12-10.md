@@ -83,8 +83,8 @@ Phase 2 — legal and commercial readiness (steps 13–28)
 28. Confirm personal data policy: no owner or family data in the repo (scan repeated before release) — DONE (personal-data scan of vastu-draw 2026-12-10: no owner or family names)
 
 Phase 3 — repo hygiene and CI (steps 29–42)
-29. Add README.md: what it is, run locally, deploy, relay, licence, contact — DONE (README.md in vastu-draw PR 1)
-30. Add .github/workflows/test.yml: run `node --test` on every push — DONE (.github/workflows/test.yml in vastu-draw PR 1; first GitHub run pending)
+29. Add README.md: what it is, run locally, deploy, relay, licence, contact — DONE (README.md in vastu-draw PR 1; CI run passed)
+30. Add .github/workflows/test.yml: run `node --test` on every push — DONE (.github/workflows/test.yml in vastu-draw PR 1; GitHub run 48555877433 passed)
 31. Add CI step: JS syntax check of all .js files — OPEN
 32. Move release.sh into the repo under scripts/ — PARTIAL (check_version.py in repo replaces release.sh; release.sh itself not recovered)
 33. Add release script check: live version.json equals VERSION — PARTIAL (check_version.py checks repo files only, not live)
