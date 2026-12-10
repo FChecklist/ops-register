@@ -40,7 +40,7 @@ Status key: DONE = checked today with evidence; PARTIAL; OPEN = not started; OWN
 11. Disclaimer and advice rules: astrology output is not financial, medical or legal advice. Commercial release needs an owner-approved disclaimer and a check that no screen gives financial or medical advice. — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
 12. Wording rules (owner rules): no address in legal text; India only; 139 Devanagari mark on all pages; console voice; no blunt "We do not"; no agree tick-boxes. None verified on a live site (no live site confirmed). — DONE (audit-reports/2026-12-10/)
 13. Payment: if the product is paid, it must follow the owner's chain (console -> Moneypenny Credits -> IT Services by Rajat Agarwal -> Razorpay). No payment code exists in the repos checked.
-14. Tests: the engine tests/ folder has not been run in this pass; no CI exists in the repos.
+14. Tests: the engine tests/ folder has not been run in this pass; no CI exists in the repos. — DONE (git history checked 2026-12-10: 76 Claude-account commits, 11 owner commits, no other human contributor; see dossier/lalktb-third-party-register.md item 10)
 15. Personal chart reports in Jyotish-Private are DONE locally (handout), but no release or sharing rule is written for them.
 
 ## 3. 100-step commercial release plan (Jyotish / LALKTB)
@@ -61,15 +61,15 @@ Phase 1 — scope and privacy first (steps 1–12)
 
 Phase 2 — licence and third-party material (steps 13–26)
 13. Owner decides the licence for the product (AGPL kept, or relicense) — OWNER
-14. Check every contributor to jyotish-engine before any relicense — OPEN
+14. Check every contributor to jyotish-engine before any relicense — DONE (git history checked 2026-12-10: 76 Claude-account commits, 11 owner commits, no other human contributor; see dossier/lalktb-third-party-register.md item 10)
 15. Add LICENSE to jyotish-code (owner choice) — OWNER/OPEN
 16. Remove or clear data/gautam (third-party teacher transcripts) for commercial use — OWNER (decision), OPEN (execution)
-17. Record permission status for each book source in rules/books_master_v8 — OPEN
-18. Record permission status for lalkitab_web_v1 (Wayback copies) — OPEN
+17. Record permission status for each book source in rules/books_master_v8 — PARTIAL (register written: dossier/lalktb-third-party-register.md items 4 and 5; permission not known)
+18. Record permission status for lalkitab_web_v1 (Wayback copies) — PARTIAL (register written: item 6; permission not known)
 19. Check that no raw quoted text from books or the web is shown to users (rules: summarise, short quotes only) — OPEN
 20. Add attribution page for permitted sources — OWNER (wording), OPEN
-21. Confirm AGPL obligations if the engine runs as a network service (source offer link) — OWNER/OPEN
-22. Write the third-party material register (source, licence, status) — OPEN
+21. Confirm AGPL obligations if the engine runs as a network service (source offer link) — PARTIAL (AGPL obligations listed in register items 1 and 2; owner decision)
+22. Write the third-party material register (source, licence, status) — DONE (dossier/lalktb-third-party-register.md, 10 items, this PR)
 23. Owner signs the third-party register — OWNER
 24. Confirm no third-party text in any D1 table that will be public — OPEN
 25. Confirm the 139 Devanagari mark rule for each product page — OPEN
@@ -110,7 +110,7 @@ Phase 4 — data (D1 jyotish-rules) (steps 43–56)
 56. Confirm DPDP notice covers the data stored — OWNER
 
 Phase 5 — engine quality (steps 57–72)
-57. Run the engine tests folder; save output — OPEN (not run in this pass)
+57. Run the engine tests folder; save output — DONE (CI step success on a clean machine: jyotish-engine run 48563945759, tests/run_all.sh; per-test lines not retrievable with gh log here)
 58. Check D1 chart calculation against a known reference chart — OPEN
 59. Check KP calculation against a known reference chart — OPEN
 60. Check Lagna main rule applied consistently — OPEN
@@ -123,7 +123,7 @@ Phase 5 — engine quality (steps 57–72)
 67. Check input validation: birth date, time, place — OPEN
 68. Check timezone handling (IST) — OPEN
 69. Add a golden-file test with fixture data (no PII) — OPEN
-70. Add a CI workflow in jyotish-engine to run tests on push — OPEN
+70. Add a CI workflow in jyotish-engine to run tests on push — DONE (tests.yml in jyotish-engine PR 8; run 48563945759 succeeded)
 71. Record each test run in tests.csv with commit SHA — OPEN
 72. Save test output to audit-reports — OPEN
 

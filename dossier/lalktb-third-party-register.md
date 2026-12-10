@@ -1,0 +1,18 @@
+# LALKTB — third-party and licence register (written 2026-12-10; owner decisions marked)
+
+Purpose: every outside source, package or dataset the Jyotish / Lal Kitab products depend on, and what is known about its licence or permission. "Not recorded" means no written permission or licence is in the repos. Nothing here is legal advice; the owner decides with counsel.
+
+| # | Item | Where it is used | What is known (checked 2026-12-10) | Status | Owner decision |
+|---|---|---|---|---|---|
+| 1 | PyJHora (package `jhora`) | imported at runtime by 8 core modules: core/charts.py, dasha.py, panchang.py, ashtakavarga.py, personal.py, report.py, strength.py, transit.py | Repo docs (docs/DECISIONS.md:5, docs/OPEN_QUESTIONS.md:7) record it as AGPL-3.0. Not a declared dependency: no requirements file in the repo. | OPEN: confirm licence from the package itself; add a declared dependency | Keep AGPL and publish source, or change the calculation layer |
+| 2 | Swiss Ephemeris via `pyswisseph` | core/houses.py, house_signs.py, influence.py and others | Repo docs record AGPL or commercial licence (docs/OPEN_QUESTIONS.md:7). Commercial use in a closed product may need a paid licence from the Swiss Ephemeris licensor. | OWNER | Buy a commercial licence, or keep AGPL |
+| 3 | Gautam teacher transcripts | data/gautam/ (31 files in jyotish-engine, public) | Third-party teacher's spoken material, transcribed (Hindi and English). Permission: not recorded. | OWNER | Remove for commercial use, or get written permission |
+| 4 | Rule sources (books and scans) | jyotish-code/rules/*.jsonl: 39,174 rows, 8,713 distinct source labels. Top labels include: archive.org scan of B.M. Gosvami Lal Kitab (1,157 rows, plus 627 for the 1952 English edition); Asli Prachin Lal Kitab (750, plus 425); Ravana Samhita ed. Shivakant Jha (628); Ravana Samhita aur Jyotish ke Sunhari Siddhant (622); Lal Kitab Farman 1939 (431) | Copyright status and permission: not recorded for any label. Some labels may be old public-domain texts; that has to be checked per work. | OWNER/OPEN | Per-work licence check; drop works without clearance |
+| 5 | Rule rows with no source label | jyotish-code/rules/*.jsonl | 12,926 rows have an empty `source` field, so their origin cannot be shown. | OPEN | Source them or drop them |
+| 6 | lalkitab.com web-derived rules | rules/lalkitab_web_v1.jsonl (519 rows); docs/LALKITAB_COM_HOUSE_REMEDIES_SUMMARY.md | Taken from Wayback copies of the public website. Terms of the site and permission: not recorded. | OWNER | Clearance, or re-write from own sources |
+| 7 | Gautam website copy and Astro-Vastu sources | docs/ASTRO_VASTU_SOURCE_COMPARISON_2026-11-19.md, docs/HOUSE_RULES_SOURCES_2026-11-19.md | Notes comparing public pages; no raw copy in repo per commit "no raw data in repo". Permission: not recorded. | OPEN | Check before any text is shown to users |
+| 8 | Owner and family chart data | jyotish-engine (current files) | Personal data removed from current files (PRs 6 and 7 merged). Git history NOT rewritten. | OWNER | Approve history rewrite and force-push, or accept old values in history |
+| 9 | Rule count mismatch | README of jyotish-code says 24,171 rules; files hold 39,174 rows | Unresolved: the README is out of date or some rows are duplicates. | OPEN | Owner to say which count is correct; de-duplicate before release |
+| 10 | Contributors (code) | jyotish-engine git history | 76 commits by the Claude account, 11 by the owner's GitHub accounts, no other human contributor in the local history. | DONE (checked) | Owner to confirm the copyright position of AI-written code before relicensing |
+
+Related: plans/P11-LALKTB-commercial-release-plan-2026-12-10.md (steps 13 to 26) and checklists/CL-LALKTB.csv.
