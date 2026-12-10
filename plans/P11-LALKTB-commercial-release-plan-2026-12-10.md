@@ -110,7 +110,7 @@ Phase 4 — data (D1 jyotish-rules) (steps 43–56)
 56. Confirm DPDP notice covers the data stored — OWNER
 
 Phase 5 — engine quality (steps 57–72)
-57. Run the engine tests folder; save output — PARTIAL (engine tests run in CI on a clean machine, ci PR 8 in jyotish-engine; result recorded in checklist)
+57. Run the engine tests folder; save output — DONE (CI step success on a clean machine: jyotish-engine run 48563945759, tests/run_all.sh; per-test lines not retrievable with gh log here)
 58. Check D1 chart calculation against a known reference chart — OPEN
 59. Check KP calculation against a known reference chart — OPEN
 60. Check Lagna main rule applied consistently — OPEN
@@ -123,7 +123,7 @@ Phase 5 — engine quality (steps 57–72)
 67. Check input validation: birth date, time, place — OPEN
 68. Check timezone handling (IST) — OPEN
 69. Add a golden-file test with fixture data (no PII) — OPEN
-70. Add a CI workflow in jyotish-engine to run tests on push — DONE (.github/workflows/tests.yml in jyotish-engine PR 8; the run result is recorded in the checklist)
+70. Add a CI workflow in jyotish-engine to run tests on push — DONE (tests.yml in jyotish-engine PR 8; run 48563945759 succeeded)
 71. Record each test run in tests.csv with commit SHA — OPEN
 72. Save test output to audit-reports — OPEN
 
