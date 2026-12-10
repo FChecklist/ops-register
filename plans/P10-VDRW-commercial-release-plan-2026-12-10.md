@@ -134,7 +134,7 @@ Phase 6 — product rules and wording (steps 71–80)
 71. Write the compass method into the dossier with its formula — OPEN
 72. Owner decides whether the compass estimate needs a sourced rule or a clear "estimate" label — OWNER
 73. Add in-app warning when the two averages differ by more than 10° — OPEN (check if built)
-74. Confirm no remedy or suggestion text appears in any screen — OPEN
+74. Confirm no remedy or suggestion text appears in any screen — DONE (scan of app source 2026-12-10: no guarantee, remedy, prediction or luck wording in any screen file)
 75. Confirm only the astrologer report contains analysis — OPEN
 76. Owner reviews Before / Suggested / After labels — OWNER
 77. Confirm the Before lock message is clear to a non-technical user — OPEN

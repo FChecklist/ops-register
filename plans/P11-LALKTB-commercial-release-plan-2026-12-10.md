@@ -90,7 +90,7 @@ Phase 3 — live sites and hosting (steps 27–42)
 38. Record which pages exist (sitemap, robots) — OPEN
 39. Confirm analytics and UTM on landing pages (rule) — OPEN
 40. Confirm the domain registry and renewal date — OWNER
-41. Save hosting evidence to audit-reports — OPEN
+41. Save hosting evidence to audit-reports — DONE (hosting evidence saved 2026-12-10: audit-reports/2026-12-10/2026-12-10-live-checks.txt)
 42. Confirm no duplicate repo or domain between JYOTISH and LALKITAB — DONE (no JYOTISH code in PROJECTS.json; no duplicate repo or domain found)
 
 Phase 4 — data (D1 jyotish-rules) (steps 43–56)
