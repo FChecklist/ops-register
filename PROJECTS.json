@@ -27,7 +27,7 @@
     "project_groups":  {
                            "CORP_TAMBOLA":  {
                                                 "project_name":  "Corporate Tambola group",
-                                                "status":  "needs_confirmation",
+                                                "status":  "confirmed",
                                                 "domains":  [
                                                                 "corporatetambola.com",
                                                                 "home.corporatetambola.com",
@@ -64,7 +64,7 @@
                                             },
                            "TOWNHALL":  {
                                             "project_name":  "Townhall Records group",
-                                            "status":  "needs_confirmation",
+                                            "status":  "confirmed",
                                             "domains":  [
                                                             "townhall-records.com",
                                                             "rwa.townhall-records.com",
@@ -117,7 +117,7 @@
                                         },
                            "VERIDIAN":  {
                                             "project_name":  "Veridian AI OS group",
-                                            "status":  "needs_confirmation",
+                                            "status":  "confirmed",
                                             "domains":  [
                                                             "veridian-aios.com",
                                                             "dpdp.veridian-aios.com"
