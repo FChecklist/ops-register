@@ -43,3 +43,10 @@ The 69 PASS_RECORD rows have proof fields filled in. Before they keep the CLOSED
 - Read-only. No DB write, no status change, no test run, no deploy.
 - Based on the register row fields. Did not open each test file or re-run each CI job.
 - The two dropped rows (R-C12, R-C17) are excluded from the 111 closure target; the owner dropped them on 7 Dec 2026.
+
+## 6. Action taken 10 Dec 2026 (owner: "zero real customers, you can make any change")
+- Backup created: `platform.sumeet_requirements_backup_20261210` (40 rows, copied before the change).
+- The 40 failing rows set to `closure_state = 'OPEN'`, status text prefixed with the demotion reason and the prior status kept after it. Nothing deleted.
+- Resulting state in `platform.sumeet_requirements`: CLOSED 69, OPEN 40, NOT_TESTABLE 2 (total 111).
+- The 69 CLOSED rows are still unverified against R74-RULING-03 (no test re-run in this pass). Next step: re-run each one's named test on its recorded SHA in CI.
+- Rollback: `update platform.sumeet_requirements s set closure_state=b.closure_state, status=b.status from platform.sumeet_requirements_backup_20261210 b where s.id=b.id;`
