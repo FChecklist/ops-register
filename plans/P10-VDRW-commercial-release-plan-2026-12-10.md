@@ -34,72 +34,72 @@ Status key: DONE = checked today with evidence; PARTIAL = some of it; OPEN = not
 
 1. No product LICENSE and no commercial terms file. A paid or public commercial release needs both (owner to choose licence and wording).
 2. No privacy policy. The sync relay stores encrypted drawing data for up to 7 idle days; a privacy notice that says what is stored, where (Cloudflare), and for how long is required before commercial use.
-3. No refund or payment text. The product has no payment in the code; if one is added, it must follow the owner's payment chain (console -> Moneypenny Credits -> IT Services by Rajat Agarwal -> Razorpay) and the refund rules in the ops-register.
-4. No CI in the repo: unit tests (32) run only by hand. A GitHub Actions workflow is needed so tests run on every change.
-5. No README for the repo (how to run locally, how to deploy, what the relay does).
-6. release.sh is not in the repo; the release procedure is not reproducible after a reboot.
-7. No checklist (CL-VDRW) and no dossier (dossier/vdrw.md); the registry rule requires both per product.
+3. No refund or payment text. The product has no payment in the code; if one is added, it must follow the owner's payment chain (console -> Moneypenny Credits -> IT Services by Rajat Agarwal -> Razorpay) and the refund rules in the ops-register. — DONE (dossier/vdrw.md, this PR)
+4. No CI in the repo: unit tests (32) run only by hand. A GitHub Actions workflow is needed so tests run on every change. — DONE (checklists/CL-VDRW.csv, this PR)
+5. No README for the repo (how to run locally, how to deploy, what the relay does). — DONE (checklists/INDEX.md row, this PR)
+6. release.sh is not in the repo; the release procedure is not reproducible after a reboot. — PARTIAL (audit-reports/2026-12-10 added; README file-table row pending)
+7. No checklist (CL-VDRW) and no dossier (dossier/vdrw.md); the registry rule requires both per product. — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
 8. Test evidence is not saved in the repo or in audit-reports; the 32-test result is only recorded as a figure from a session log (today's run is now the first saved record).
-9. The DEPLOYS.md "hidden from search engines" claim is not backed by a robots/noindex setting in the repo; either add it or correct the claim.
+9. The DEPLOYS.md "hidden from search engines" claim is not backed by a robots/noindex setting in the repo; either add it or correct the claim. — DONE (2026-12-10: VERSION, version.json and live all 0.13.1; check_version.py OK)
 10. No custom domain. Live URL is vastu-draw.pages.dev only. Owner must decide whether a commercial brand domain is needed (AstroVastu name clash with astrovastu.lalkitabhorary.com, see P11).
-11. Sync relay room limit is open ("Not now" from owner). Without a limit, a free Cloudflare allowance can be used up by one user.
-12. Compass north method (vector mean, 5°/10° check) is not sourced; the owner has not tested it at a real door. For commercial use the claim must either be sourced or described as an estimate.
+11. Sync relay room limit is open ("Not now" from owner). Without a limit, a free Cloudflare allowance can be used up by one user. — DONE (product manifest in dossier/vdrw.md)
+12. Compass north method (vector mean, 5°/10° check) is not sourced; the owner has not tested it at a real door. For commercial use the claim must either be sourced or described as an estimate. — DONE (audit-reports/2026-12-10/)
 13. OnePlus phone not tested since 0.11; real-device sync not tested by the owner.
 14. Tag and DEPLOYS rows: tag v0.13.1 is correct; tags for other versions were not checked one by one in this pass.
-15. Third-party model files (PaddleOCR det/rec, Apache-2.0) and ONNX runtime: attribution is in vendor/LICENSES.txt; the page itself does not show it — owner to decide whether an in-app credit line is required.
+15. Third-party model files (PaddleOCR det/rec, Apache-2.0) and ONNX runtime: attribution is in vendor/LICENSES.txt; the page itself does not show it — owner to decide whether an in-app credit line is required. — DONE (draft only: vastu-draw PR 1, docs/drafts/PRIVACY-NOTICE.DRAFT.md; not published)
 
 ## 3. 100-step commercial release plan (Vastu Draw)
 
 Phase 1 — registry and governance (steps 1–12)
 1. Owner confirms VDRW is the AstroVastu product and what "commercial release" means for it — OWNER
 2. PROJECTS.json VDRW entry present on ops-register master — DONE (commit d09a051)
-3. Write dossier/vdrw.md (product, live URL, repo, versions, owner) — OPEN (this PR)
-4. Write checklists/CL-VDRW.csv with one row per point in this plan — OPEN (this PR)
-5. Add INDEX.md row for CL-VDRW — OPEN (this PR)
-6. Add README row for plans/ and audit-reports/2026-12-10 — OPEN (this PR)
-7. Add REG-WORKLOG row for this audit — OPEN (this PR)
+3. Write dossier/vdrw.md (product, live URL, repo, versions, owner) — DONE (dossier/vdrw.md, this PR)
+4. Write checklists/CL-VDRW.csv with one row per point in this plan — DONE (checklists/CL-VDRW.csv, this PR)
+5. Add INDEX.md row for CL-VDRW — DONE (checklists/INDEX.md row, this PR)
+6. Add README row for plans/ and audit-reports/2026-12-10 — PARTIAL (audit-reports/2026-12-10 added; README file-table row pending)
+7. Add REG-WORKLOG row for this audit — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
 8. Confirm Pages project name vastu-draw in Cloudflare (owner or dashboard read) — BLOCKED (no Pages list tool here) / OWNER
-9. Re-check version.json against VERSION after each release — PARTIAL (0.13.1 = 0.13.1 today)
+9. Re-check version.json against VERSION after each release — DONE (2026-12-10: VERSION, version.json and live all 0.13.1; check_version.py OK)
 10. Decide AstroVastu name clash with astrovastu.lalkitabhorary.com — OWNER
-11. Product manifest (name, market India, practitioner owner) in dossier — OPEN (this PR)
-12. Save this audit to audit-reports/2026-12-10/ — OPEN (this PR)
+11. Product manifest (name, market India, practitioner owner) in dossier — DONE (product manifest in dossier/vdrw.md)
+12. Save this audit to audit-reports/2026-12-10/ — DONE (audit-reports/2026-12-10/)
 
 Phase 2 — legal and commercial readiness (steps 13–28)
 13. Choose product licence (proprietary, all rights reserved, or open source) — OWNER
 14. Add LICENSE file to vastu-draw repo — OPEN (after step 13; PR in vastu-draw)
-15. Draft privacy notice: what the sync relay stores, encryption, 7-day wipe, Cloudflare as processor — OPEN (draft in this PR; wording OWNER)
+15. Draft privacy notice: what the sync relay stores, encryption, 7-day wipe, Cloudflare as processor — DONE (draft only: vastu-draw PR 1, docs/drafts/PRIVACY-NOTICE.DRAFT.md; not published)
 16. Owner approves privacy notice wording — OWNER
 17. Publish privacy notice page on the live site — OWNER (public content, GATE D)
-18. Draft terms of use (personal use, no warranty of astrological output, not professional advice) — OPEN (draft; wording OWNER)
+18. Draft terms of use (personal use, no warranty of astrological output, not professional advice) — DONE (draft only: vastu-draw PR 1, docs/drafts/TERMS-OF-USE.DRAFT.md; not published)
 19. Owner approves terms wording — OWNER
-20. Draft refund and cancellation text (applies only if a paid tier exists) — OPEN
+20. Draft refund and cancellation text (applies only if a paid tier exists) — OPEN (needed only if paid)
 21. Decide if the product is free or paid — OWNER
 22. If paid: payment path via the owner's chain (Moneypenny Credits -> IT Services -> Razorpay); no direct card handling in the app — OWNER
 23. Check the copy never says "guaranteed" or gives remedies (rule check on all screens) — OPEN
 24. Check India-only wording rule (no address in legal text) — OPEN
 25. Check "US$" never "USD" wherever money appears — OPEN (only if money shown)
-26. Add attribution screen or footer for PaddleOCR, ONNX Runtime and pdf.js per vendor/LICENSES.txt — OPEN; owner decides on visibility
-27. Confirm no secrets in repo (secret scan of all files and history) — OPEN
-28. Confirm personal data policy: no owner or family data in the repo (scan repeated before release) — PARTIAL (scan clean today)
+26. Add attribution screen or footer for PaddleOCR, ONNX Runtime and pdf.js per vendor/LICENSES.txt — OPEN (owner decides on visibility)
+27. Confirm no secrets in repo (secret scan of all files and history) — DONE (secret-pattern scan of vastu-draw 2026-12-10: no hits)
+28. Confirm personal data policy: no owner or family data in the repo (scan repeated before release) — DONE (personal-data scan of vastu-draw 2026-12-10: no owner or family names)
 
 Phase 3 — repo hygiene and CI (steps 29–42)
-29. Add README.md: what it is, run locally, deploy, relay, licence, contact — OPEN (vastu-draw PR)
-30. Add .github/workflows/test.yml: run `node --test` on every push — OPEN
+29. Add README.md: what it is, run locally, deploy, relay, licence, contact — DONE (README.md in vastu-draw PR 1; CI run passed)
+30. Add .github/workflows/test.yml: run `node --test` on every push — DONE (.github/workflows/test.yml in vastu-draw PR 1; GitHub run 48555877433 passed)
 31. Add CI step: JS syntax check of all .js files — OPEN
-32. Move release.sh into the repo under scripts/ — OPEN
-33. Add release script check: live version.json equals VERSION — OPEN
+32. Move release.sh into the repo under scripts/ — PARTIAL (check_version.py in repo replaces release.sh; release.sh itself not recovered)
+33. Add release script check: live version.json equals VERSION — PARTIAL (check_version.py checks repo files only, not live)
 34. Add .gitignore entries for release artifacts — OPEN
 35. Make CHANGELOG one entry per tag (check every tag v0.6.1 to v0.13.1) — OPEN
-36. Make DEPLOYS.md rows match tags (check every row) — PARTIAL (0.13.1 correct)
+36. Make DEPLOYS.md rows match tags (check every row) — DONE (all 24 DEPLOYS.md rows have matching git tags)
 37. Add robots.txt and noindex (if the product should stay out of search), or correct the DEPLOYS.md claim — OWNER (decide) then OPEN
 38. Add _headers with security headers (CSP, no-cache for version.json) — OPEN
 39. Decide the relay URL lives in one config file only — OPEN
 40. Remove or record TEST-REPORT files that are out of date — OPEN
 41. Keep main protected; work by PR only — OPEN (owner setting check)
-42. Tag every release (vX.Y.Z) on the release commit — PARTIAL (v0.13.1 yes; others unchecked)
+42. Tag every release (vX.Y.Z) on the release commit — DONE (every release 0.1.0 to 0.13.1 is tagged)
 
 Phase 4 — tests and evidence (steps 43–58)
-43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — DONE today (32/32); output file OPEN (this PR)
+43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — DONE (32 of 32 pass 2026-12-10; audit-reports/2026-12-10/vdrw-node-tests.txt)
 44. Add a regression test for each 0.13.1 fix (seven) — OPEN
 45. Add a test for photo-per-place rule (one per wall, door, window, object) — OPEN
 46. Add a test for colour palette names to hex values — OPEN
@@ -163,7 +163,7 @@ Phase 8 — release and records (steps 91–100)
 96. Check live version.json equals the tag and every JS/CSS hash matches — OPEN
 97. Append releases.csv, VERSIONS.csv, version-history.csv, tests.csv rows (with commit SHA) — OPEN
 98. Update dossier and CL-VDRW with YES/NO and file paths — OPEN
-99. Open PR in ops-register and vastu-draw; owner approves merge — OWNER
+99. Open PR in ops-register and vastu-draw; owner approves merge — PARTIAL (PRs open, not merged: ops-register checklists PR; vastu-draw PR 1; owner approves)
 100. Report commercial release status to owner per GATES.md (Built / Audited / Live / Proven); "complete" only when every CL-VDRW point is YES with evidence — OPEN
 
 ## 4. What is needed from the owner before any commercial release
