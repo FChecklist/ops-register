@@ -160,3 +160,21 @@ Record: AUD-P5-CRP-2026-12-10. Code group CORP_TAMBOLA (owner-approved 10 Dec, P
 
 ## Not complete
 This plan is not a commercial release. P5 cannot be released until: the Housie and Bingo fixes are audited (two PASS each) and deployed with rollback ids recorded; the 139, "Coming soon", and agree-box checks pass on live pages; the five owner walks are done; and the owner gives yes. None of these are done yet.
+
+## Progress update, 10 Dec 2026 (later pass)
+Changed from the table above. Nothing deployed.
+| # | Was | Now | Evidence |
+|---|---|---|---|
+| 18 | OPEN | IN REVIEW | Fix on PR 62 head b4f6d09 (1.17.12). Audit A PASS; Audit B items 1-10 YES; CI on b4f6d09 see AUDIT-PR62-RE-2026-12-10 (updated below) |
+| 46 | VERIFY | DONE | Failing regression test in apps/edge/test/claim-hold-keep-all-1-17-12.test.ts; 7 pass locally |
+| 47 | VERIFY | DONE | 1.17.12 in package.json and releases.json; CHANGELOG entry |
+| 48, 49 | OPEN | DONE | Audit A (adversarial) PASS; Audit B YES on items 1-10 for head b4f6d09 (see audit record) |
+| 50 | OPEN | OPEN (value known) | Rollback id for the deploy: 5958a622 (live 1.17.11) |
+| 51 | OPEN | OWNER | Deploy needs owner go-ahead; not given |
+| 22 | OPEN | OPEN (fix in PR 62 cap, not the pill) | 3-ticket pill hiding not yet done |
+| 71 | PARTIAL | DONE | docs/KNOWLEDGE.md present in corporate-bingo, corporate-luckydraw, corporate-console, corporate-home; corporate-tambola has docs/KNOWLEDGE/ folder |
+| 35, 79 | OPEN | OPEN (conflict) | corporate-console/public/gamesbar.js line 19 says Lucky Draw note "Coming soon, ask for it" while corporate-home says Lucky Draw is live. Live console gamesbar grep for "Coming soon" returned no match on 10 Dec, so the live state is unconfirmed; owner/console fix needed |
+| 23 | OPEN | OPEN | "Keep calling all numbers" still in corporate-tambola apps/web/public/zc.js; not checked whether it renders |
+| 66 | OPEN | OPEN | Home open PRs (4) not triaged |
+| 81 | PARTIAL | PARTIAL | CI on PR 62 head c25dec4 and b4f6d09 read; tests.csv row not yet written |
+Still open and not doable without the owner or a device: owner walks 85-90, OnePlus check 91, live legal-link and 139 checks 77-78 (not run this pass), Lucky Draw and console default-branch decisions 62 and 67, Housie 27-PR and Bingo 11-PR triage 56 and 61, Bingo claim-pause fix 57-59.

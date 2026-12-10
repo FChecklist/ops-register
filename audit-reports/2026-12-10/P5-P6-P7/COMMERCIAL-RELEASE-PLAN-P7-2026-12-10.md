@@ -153,3 +153,14 @@ DONE = checked this pass with evidence. VERIFY = registry or repo says done, not
 
 ## Not complete
 P7 is not a commercial release. Before release: the public copy must be resynced or archived (owner yes); the Rs/rupee and retention rulings must be made; the wording and 139 checks must pass on live pages; console.veridian-aios.com must answer or be confirmed as out of scope; owner walks 1-3 done; and the owner gives yes.
+
+## Progress update, 10 Dec 2026 (later pass)
+Nothing deployed.
+| # | Was | Now | Evidence |
+|---|---|---|---|
+| 57 | OPEN | OPEN (confirmed missing) | No KNOWLEDGE.md at dpdp-app root or docs/KNOWLEDGE* in compliance-tracker dpdp-app |
+| 13 | OPEN | OPEN | PR 2219 still not read |
+| 31 | OWNER | OWNER | Conflict confirmed: CHANGELOG 0.2.3 uses rupee sign in e-mails; plan says Rs |
+| 64-65 | OWNER / PARTIAL | PARTIAL | veridian-dpdp PR #4 (resync) exists, not audited |
+| 88 | NOT-RUN | NOT-RUN | |
+Still open: code audits 16-45 (not run), owner walks 79-81, device check 82, PR triage 94, retention ruling 42/58, Moneypenny mount plan 53.

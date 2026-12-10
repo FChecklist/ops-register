@@ -150,3 +150,16 @@ DONE = checked this pass with evidence. VERIFY = registry or repo says done, not
 
 ## Not complete
 P6 is not a commercial release. Before release: voter-list must be reachable and its version confirmed; PR 26 (I agree box) audited and deployed with a rollback id; the Erase wording ruling made; the payment key hash removed from public files (rotation waits for owner); and owner walks 1-4 done with the owner's yes.
+
+## Progress update, 10 Dec 2026 (later pass)
+Nothing deployed. No owner walk or DNS change made.
+| # | Was | Now | Evidence |
+|---|---|---|---|
+| 30 | DONE (found) | DONE (found) | Tick-box agree flow still in townhall-records apps/api/public/assets/desk.js; fix in PR 26 not yet audited |
+| 34 | DONE (found) | DONE (found) | Key hash committed in docs/payments/0013_townhall_site.sql and scripts/make-site-key.ts (values not copied). Owner: do not rotate now |
+| 40 | NOT-RUN | NOT-RUN | election repo unreachable from this pass |
+| 49 | OPEN | OPEN | PR 26 exists; no audit run on its head yet |
+| 50 | OPEN | OPEN | Audits on PR 26 not run in this pass |
+| 55 | OWNER | OWNER | DNS fix for voter-list hyphen host needs owner yes |
+| 76 | PARTIAL | PARTIAL | voter-list.townhall-records.com still did not answer (HTTP 000) on the last check |
+Still open: steps 2-5 (checklist corrections), 11, 16-28 code audits (not run: RAM and no device), 36-37 live admin checks, 46-48 key-hash removal (needs audit; rotation waits for owner), 79-83 owner walks and device checks.
