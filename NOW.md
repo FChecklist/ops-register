@@ -1,5 +1,11 @@
 # Now (read this first on every 30-minute tick)
 
+## STATE 10 Dec 2026: compliance-tracker instruction trim + owner priorities 8 and 9
+- Done: CLAUDE.md items 8-11 and AGENTS.md rules 6, 9-13 trimmed; full history in compliance-tracker docs/. PR #2228 open on compliance-tracker (not merged). Rule 11 claim registered in ai-os/boss/ACTIVE-CLAIMS.yaml (eb2996db4). Registry row added to releases.csv (this PR).
+- Local, outside any repo: ~/.claude/settings.json gained "autoCompactEnabled": false. Unverified for this Claude Code version.
+- Owner priorities 8 and 9 (memory boss-priorities-and-ram-protocol-2026-10-29): P8 startupcoach.rajatsir.com (repo FChecklist/rajatsir-site); P9 demerger of the products from projexa and compliance-tracker. NOT STARTED. Both change live sites or repo structure, so each needs a scoped plan and owner go-ahead before any deploy.
+
+
 Owner, 2 Dec 2026 early hours: "keep working as per the plan and complete everything. update your 30 minute scheduler".
 Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Update this file after every step.
 
