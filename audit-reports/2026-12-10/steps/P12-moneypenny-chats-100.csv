@@ -3,8 +3,8 @@ step,phase,action,status,evidence
 2,Discovery,Confirm registry name FChecklist/moneypenny-chat,DONE,PROJECTS.json MONEYPENNY
 3,Discovery,Confirm Worker name moneypenny-chat,DONE,PROJECTS.json cloudflare_workers
 4,Discovery,Confirm D1 moneypenny-chat exists in registry,DONE,PROJECTS.json UNASSIGNED
-5,Discovery,Clone moneypenny-chat (read-only) for audit,TODO,git clone to scratch
-6,Discovery,Read chat README and KNOWLEDGE,TODO,cloned repo
+5,Discovery,Clone moneypenny-chat (read-only) for audit,DONE,"cloned moneypenny-chat read-only to C:/ct/_scratch/moneypenny-chat; head eadca04 (25 Nov, Initial commit)"
+6,Discovery,Read chat README and KNOWLEDGE,DONE,README read: repo holds only README.md (2 lines); no chat code exists yet
 7,Discovery,Record chat head commit,TODO,cloned repo
 8,Discovery,Confirm Moneypenny Chats is help bot (owner rule),DONE,memory moneypenny-chat host/organizer help bot
 9,Discovery,"Confirm owner rule: one chat engine, one wallet",DONE,memory moneypenny-common-chat-and-wallet
