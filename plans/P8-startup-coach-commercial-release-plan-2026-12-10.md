@@ -42,6 +42,20 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 - Still open: enquiry e-mail has no verified-e-mail check (audit B minor); Resend still sends sign-in codes and payment mail (RESEND_API_KEY set in production).
 - Round 2 audits on head 979f5b6 are running. Deploy waits for two PASS on the same head.
 
+
+## Audit rounds 2-4 and current head (10 Dec 2026)
+
+| Round | Head | Audit A (correctness) | Audit B (security, privacy) | Fixes that followed |
+|---|---|---|---|---|
+| 2 | 979f5b6 | FAIL: 4 majors (privacy wording, deletion wording, credit promise, checkout code) | PASS (1 major: enquiry purge on visitor path) | purge gated; wording corrected |
+| 3 | 2be4bfa | FAIL: blocker (credit line in version.json) | FAIL: 2 majors (purge on visitor path; Resend and sign-in missing from notice) | credit removed everywhere; guard test; purge moved to owner job; notice names Resend and sign-in |
+| 4 | e043911 | FAIL: 2 majors (overstated automatic deletion; enquiry row) | FAIL: 4 majors (purgeOld; runbook wording; sign-in records no period; enquiry row) | owner-job wording; enquiry row; purgeOld removed; mutation check retargeted |
+| 5 | 43e5cc9 | running | running | sign-in records deleted by owner job (30 / 90 / 2 days); checkout reduced to closed 410 |
+
+**Owner decisions taken 10 Dec 2026:** site address startupcoach.rajatsir.com; booking mail to rajatsiroffice@gmail.com; booking gated on a verified e-mail; Turnstile domains added; credit promise removed (nothing backs it); legacy checkout closed for good; deletion wording "deleted by the owner's retention job"; "simple consulting website" scope (minor audit items accepted as known risks).
+
+**Not yet done:** deploy (waits for two PASS on the same head); DNS for startupcoach.rajatsir.com and Pages attach; mail secrets (BOOKING_MAIL_LIVE stays unset until then).
+
 ## Steps
 
 | # | Area | Action | Status | Evidence / finding |
