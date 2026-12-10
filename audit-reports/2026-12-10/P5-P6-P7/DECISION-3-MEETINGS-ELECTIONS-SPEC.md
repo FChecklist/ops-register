@@ -21,3 +21,7 @@ Milestones (each its own PR, failing test first, two audits on the exact head, r
 - M5 deploy meetings.townhall-records.com and elections.townhall-records.com only after owner yes and a DNS decision (DNS is external: owner yes).
 
 Not done in this turn: M1 owner review, M2 onward. Nothing deployed. No DNS change.
+
+## Owner approval (10 Dec 2026)
+- M1 spec APPROVED by owner. Next milestone: M2 meeting gateway (create, invite, agenda, minutes; market field US or IN; failing test first; two audits before any deploy).
+- M2 not started in code yet. No deploy, no DNS change.
