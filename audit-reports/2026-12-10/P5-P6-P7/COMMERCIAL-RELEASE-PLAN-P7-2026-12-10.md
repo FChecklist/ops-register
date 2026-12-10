@@ -164,3 +164,17 @@ Nothing deployed.
 | 64-65 | OWNER / PARTIAL | PARTIAL | veridian-dpdp PR #4 (resync) exists, not audited |
 | 88 | NOT-RUN | NOT-RUN | |
 Still open: code audits 16-45 (not run), owner walks 79-81, device check 82, PR triage 94, retention ruling 42/58, Moneypenny mount plan 53.
+
+## Progress update, 10 Dec 2026 (step pass 2): static audit of compliance-tracker dpdp-app source
+| # | Now | Evidence |
+|---|---|---|
+| 16 | PARTIAL | Route files under src/functions found (one API route file in the static listing); full route-auth table not built |
+| 23 | DONE | No live-looking keys (sk_live, rzp_live, AKIA, private-key blocks) found in source |
+| 25 | DONE (review) | "10 years" appears only as a retention option label in src/components/IcpWeek.tsx (line 19). Not a claim. "uneditable" appears only in tests |
+| 26 | DONE | "Test a payment" appears only in tests and the absence-guard in src/lib/public-surface.mjs |
+| 29 | DONE | No "Ghaziabad" or "gmail.com" in src or public |
+| 30 | DONE | No "Erase" in user-facing text: outcome label reads "Deleted" (src/lib/icp-prove.ts line 45). Matches in guide catalog are input matching |
+| 45 | DONE (review) | "apex" in src/lib/facts.mjs line 56 is a code comment about SEO, not user text |
+| 57 | OPEN (confirmed) | No KNOWLEDGE.md in dpdp-app |
+| 31, 32, 42 | OWNER | Rs vs rupee sign; retention wording; not changed |
+Not run this pass: route auth table (16-21), output audit (21-22), live page checks (76-78), owner walks (79-81), device checks (82).

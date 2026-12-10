@@ -178,3 +178,14 @@ Changed from the table above. Nothing deployed.
 | 66 | OPEN | OPEN | Home open PRs (4) not triaged |
 | 81 | PARTIAL | PARTIAL | CI on PR 62 head c25dec4 and b4f6d09 read; tests.csv row not yet written |
 Still open and not doable without the owner or a device: owner walks 85-90, OnePlus check 91, live legal-link and 139 checks 77-78 (not run this pass), Lucky Draw and console default-branch decisions 62 and 67, Housie 27-PR and Bingo 11-PR triage 56 and 61, Bingo claim-pause fix 57-59.
+
+## Progress update, 10 Dec 2026 (step pass 2)
+| # | Now | Evidence |
+|---|---|---|
+| 56 | DONE (recommendation written; closure needs owner yes) | PR-TRIAGE-P5-GAMES-2026-12-10.md: Housie 28 open: 1 KEEP, 14 CLOSE-CANDIDATE, 11 REVIEW, 2 OWNER (prices PR 39 conflicts with 23 Nov ruling; notify-me shipped dark PR 40) |
+| 61 | DONE (recommendation written) | Bingo 11 open: 1 REVIEW, 9 CLOSE-CANDIDATE, 1 REVIEW (notify-me, OWNER) |
+| 66 | DONE (recommendation written) | Home 4 open: 2 REVIEW, 2 CLOSE-CANDIDATE. Mark 139 PR 9 is one of five identical PRs |
+| 67 | DONE (recommendation written) | Console 7 open: 1 REVIEW, 5 CLOSE-CANDIDATE, 1 OWNER (notify-me shipped dark PR 9) |
+| 35, 79 | OWNER | corporate-console/public/gamesbar.js says Lucky Draw "Coming soon, ask for it"; corporate-home says Lucky Draw is live. Owner to confirm the wording to show. No change made |
+| 95 | PARTIAL | Triage written for all 54 open PRs; keep/close decisions pending owner |
+Still open for P5: the Housie claim-pause audit already done; Bingo claim-pause fix (57-59); owner walks (85-90); device checks (91); live legal and 139 checks (77-78, 80).
