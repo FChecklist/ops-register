@@ -35,6 +35,24 @@ Owner priority 9 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Audit d
 - **Steps 10, 36, 46 (search for game, Townhall and CA/CS code in compliance-tracker and projexa): no hits** from the GitHub code search for `townhall`, `ca-cs`, `CA/CS`, `tambola`, `bingo`. Caveat: GitHub code search indexes only part of a repo, so zero hits is not proof of absence. A full check needs a local grep of a clone (not done here).
 - **Projexa steps (11, 53-56, 67-74, 83, 90):** still BLOCKED. No Projexa work was done.
 
+
+## Owner answers on Projexa (10 Dec 2026, questions asked one at a time)
+
+- **Projexa scope:** keep projexa as it is. No Projexa repo split for now.
+- **Databases (projexa and compliance):** decide after the repo split.
+- **Domains:** decide per domain, one at a time.
+- **Facilities:** not built yet. Its repo is created only when the work starts. Search found no building-management code in projexa (no matching file names or text in src).
+- **Next step:** compliance split only.
+- **Projexa and construction routes in compliance-tracker:** keep for now.
+- **Compliance-only modules to keep:** compliance, documents, notices, tasks.
+
+**Inventory (read-only, compliance-tracker):** API v1 folders: brain, compliance, connectors, construction, documents, erp, notices, openapi.json, platform, pms, projexa, reports, tasks. Projexa routes: 302 files. Construction routes: 36 files.
+
+**Proposed move list, awaiting owner approval before any code is moved:**
+- Move out now: brain, connectors, erp, pms, platform, reports.
+- Keep for now: compliance, documents, notices, tasks, projexa, construction (until Projexa is split).
+- Not moved: anything that Projexa calls (the proxy surface) until the Projexa discussion.
+
 ## Steps
 
 | # | Area | Action | Status | Evidence / finding |
