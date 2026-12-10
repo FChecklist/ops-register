@@ -25,3 +25,8 @@ Not done in this turn: M1 owner review, M2 onward. Nothing deployed. No DNS chan
 ## Owner approval (10 Dec 2026)
 - M1 spec APPROVED by owner. Next milestone: M2 meeting gateway (create, invite, agenda, minutes; market field US or IN; failing test first; two audits before any deploy).
 - M2 not started in code yet. No deploy, no DNS change.
+
+## 10 Dec 2026 status
+- P5 Housie claim-hold fix: corporate-tambola PR 62 (1.17.12), keeps every hold; drift test; NOT deployed (audits pending).
+- M2 meeting gateway: FChecklist/meeting PR (0.1.0), 10 tests pass; NOT deployed.
+- Townhall app box hide: townhall-records PR 26; NOT deployed. DPDP resync: veridian-dpdp PR 4; NOT deployed.
