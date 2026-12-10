@@ -18,6 +18,21 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 
 **Commercially ready today?** No. Release 1.4.0 is built but not deployed, its two independent audits are not recorded as PASS, the test results on the release commit are not re-run, and several owner decisions are open (steps 1, 15, 20, 41, 64, 80, 88-92).
 
+
+## Owner decisions (10 Dec 2026) and what they change
+
+- Step 1 / 88: **site address = startupcoach.rajatsir.com.** Repo branch `release/1.4.0-startupcoach-2026-12-10` (commit 4171a9f) switches canonical, sitemap, llms.txt, version.json and tests to this origin. Still OWNER: DNS for startupcoach.rajatsir.com (BigRock/Cloudflare) and a Pages custom-domain attach; until then the address does not resolve.
+- Step 41 / 89: **booking mail goes to rajatsiroffice@gmail.com** (alert recipient and the booker's Reply-To). Changed in `functions/_lib/cf-mail.ts` and `tests/booking.test.ts`. Note: the Reply-To change extends the decision to the booker's mail; owner to confirm.
+- Step 94: **deploy 1.4.0 approved** by the owner, after two independent audits PASS (steps 72-73).
+
+## New facts found during release work (10 Dec 2026)
+
+- Test run on the release commit: 278 pass, 4 skip (sibling repo proof-forge not present), 0 fail; 282 tests in 17 files. Matches the CHANGELOG claim (step 65 now VERIFIED for this commit).
+- Typecheck clean (tsc --noEmit). Production build passes with the public Turnstile site key (read from the Turnstile widget list; key is public, not a secret).
+- Pages project `rajat-agarwal-startup-coach` production env: PAYMENT_LIVE is NOT set (payment gate closed; step 25 VERIFIED). BOOKING_MAIL_LIVE, CLOUDFLARE_EMAIL_TOKEN, CLOUDFLARE_ACCOUNT_ID are NOT set (mail stays off until owner sets them; steps 37, 39 still OWNER). RESEND_API_KEY IS set (step 38 GAP: still present).
+- Turnstile widget `rajatsir-one-page` allows only rajat-agarwal-startup-coach.pages.dev, rajatsir.com and www.rajatsir.com. Neither startup.rajatsir.com nor startupcoach.rajatsir.com is allowed: the bot check will fail on those domains until the owner adds them (new GAP, owner action).
+- Pages project domains today: pages.dev, startup.rajatsir.com, www.rajatsir.com. startupcoach.rajatsir.com is not attached (owner DNS + attach).
+
 ## Steps
 
 | # | Area | Action | Status | Evidence / finding |
