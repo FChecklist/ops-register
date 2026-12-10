@@ -27,3 +27,16 @@ Result: any seated player can open a claim hold on a number not yet called (hold
 - Consequence: the claim-route check (reject a claim for a number not yet called) only protects games of 500 or fewer. For 10,000-player games the claim route has no effect until owner decides whether big games need claim holds.
 - Suggestion: build the claim-route check for tracked games now; for big games, keep the current rule and load-test at 10,000 (Bingo, Housie) and 100,000 (Lucky Draw) before any change.
 OWNER-NEEDED: (1) Should games above 500 players get claim holds (needs load testing, large risk)? (2) Approve the claim-route build for games of 500 or fewer.
+
+## Build attempt, 10 Dec 2026 (later): findings that change the design
+1. The check already exists: packages/beacon/src/game.ts checkClaims() recomputes each claim (completion index) from the public call log and accepts it only on an exact match. Settlement uses this; the claims route does NOT. So a false claim is stored and opens a hold before anyone checks it.
+2. The call numbers come from public drand quicknet rounds (packages/beacon/src/index.ts fetchRound, signature verified). The server does NOT compute call numbers today (no pickNumber use in apps/edge/src). So an exact check at claim time needs the server to fetch and verify the same drand rounds.
+3. Required for an exact check: fetch drand rounds for the calls made so far (cached per round; drand rounds are immutable once published); compute the log per round (logFrom/pickNumber); call checkClaims at claim time.
+4. Late joiners: settlement counts a late joiner only from their countFrom round (game.ts settleAll). The server has no countFrom source in the claims route, so an exact check could wrongly reject a late joiner's claim.
+5. Failure policy: if drand is unreachable the claim should be refused with a retry code (the phone keeps and resends claims), not accepted unchecked.
+6. Scope: applies only to games of 500 or fewer (CLAIM_TRACKING_MAX_CAP).
+
+## Status
+- NOT built. Stopped on purpose: the change needs the server to verify drand rounds and a late-joiner rule. Building it without an owner decision risks rejecting honest claims in a live game.
+OWNER-NEEDED: approve the design above (server verifies drand rounds with caching, refuses with a retry code when drand is down, and handles late joiners as settlement does). Then I will build it on a branch with tests and audits; no deploy without go-ahead.
+Also: 10,000-player Bingo/Housie and 100,000-player Lucky Draw capacity is NOT verified. Needs a load test before any promise to customers. Not started.
