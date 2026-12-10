@@ -53,6 +53,11 @@ Owner priority 9 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Audit d
 - Keep for now: compliance, documents, notices, tasks, projexa, construction (until Projexa is split).
 - Not moved: anything that Projexa calls (the proxy surface) until the Projexa discussion.
 
+
+## Owner decision: keep what is for Projexa (10 Dec 2026)
+
+Checked read-only: every one of brain, connectors, erp, pms, platform and reports is imported by Projexa-linked code (counts of Projexa-linked files that import each module: brain 11, connectors 3, erp 33, pms 18, platform 8, reports 38). Per the owner's instruction, everything used by the Projexa project stays in compliance-tracker. So the 'move out now' list is EMPTY for now, and the compliance split has nothing safe to move until the Projexa split is decided.
+
 ## Steps
 
 | # | Area | Action | Status | Evidence / finding |
