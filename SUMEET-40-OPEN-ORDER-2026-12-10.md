@@ -29,3 +29,8 @@ Action: owner confirms each real-world action; record the evidence, not a claim.
 - R-30 cites a compliance-tracker test from the projexa repo; proof must run in the repo that holds the test.
 - R-10 closure_commit_sha is a 8-char prefix; replace with the full SHA.
 - R-32 fixed 10 Dec 2026: SHA 28cf473c -> 2ffff2dc (the commit that added the cited test files).
+
+## Wave 1 result (10 Dec 2026, Haiku 5.5, read-only checks, no builds)
+- Restored to CLOSED (17): R-80, R-81, R-82, R-90, EXC-ITEM-03, 04, 06, 10, 11, 12, 17, 18, 19, 22, 23, 27, 28. My earlier demotion matched lowercase "open" inside words such as "re-opened" and "open dispute", plus a stale PARTIAL note on R-90 that its own text says is outdated. Status text restored from the backup table.
+- Still OPEN (1 of Wave 1): R-40. Its own status says END-TO-END BLOCKED BY INFRA: the Env-1 spec fails in every compliance-tracker CI run. Needs an infra fix, not a status edit.
+- Live register after Wave 1: CLOSED 86, OPEN 23, NOT_TESTABLE 2 (total 111).
