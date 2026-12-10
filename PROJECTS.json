@@ -33,6 +33,17 @@
                          "live_url":  "https://vastu-draw.pages.dev (Cloudflare Pages project vastu-draw)",
                          "database_config":  "none on server; drawings and photos stay in the browser; optional sync relay Worker vastu-draw-sync (encrypted, erased after 7 idle days)",
                          "channels":  "none"
+                     },
+                     {
+                         "project_code":  "LALKTB",
+                         "project_name":  "Lal Kitab Horary / Jyotish (LALKITAB group)",
+                         "type":  "product",
+                         "objective":  "Lal Kitab Horary and Jyotish products; group domains per project_groups.LALKITAB",
+                         "local_path":  "not yet confirmed (repos jyotish-engine, jyotish-code not on disk)",
+                         "github_repo":  "FChecklist/jyotish-engine, FChecklist/jyotish-code (per project_groups.LALKITAB; to confirm)",
+                         "live_url":  "lalkitabhorary.com; astrovastu.lalkitabhorary.com (per group; home.lalkitabhorary.com to confirm)",
+                         "database_config":  "not confirmed",
+                         "channels":  "none"
                      }
                  ],
     "project_groups":  {
