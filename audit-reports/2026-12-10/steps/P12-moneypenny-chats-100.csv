@@ -1,0 +1,101 @@
+step,phase,action,status,evidence
+1,Discovery,Confirm moneypenny-chat is not cloned locally,DONE,no C:/ct/moneypenny-chat folder
+2,Discovery,Confirm registry name FChecklist/moneypenny-chat,DONE,PROJECTS.json MONEYPENNY
+3,Discovery,Confirm Worker name moneypenny-chat,DONE,PROJECTS.json cloudflare_workers
+4,Discovery,Confirm D1 moneypenny-chat exists in registry,DONE,PROJECTS.json UNASSIGNED
+5,Discovery,Clone moneypenny-chat (read-only) for audit,TODO,git clone to scratch
+6,Discovery,Read chat README and KNOWLEDGE,TODO,cloned repo
+7,Discovery,Record chat head commit,TODO,cloned repo
+8,Discovery,Confirm Moneypenny Chats is help bot (owner rule),DONE,memory moneypenny-chat host/organizer help bot
+9,Discovery,"Confirm owner rule: one chat engine, one wallet",DONE,memory moneypenny-common-chat-and-wallet
+10,Discovery,"Confirm chat is per website, not per product",DONE,owner directive 3 Dec
+11,Discovery,Confirm chat records prospect exit and return,DONE,memory owner order
+12,Discovery,Confirm live chat URL per site,BLOCKED,no network from audit laptop
+13,Discovery,List websites needing chat (7),DONE,P12 directive list
+14,Discovery,Map each website to a chat persona,TODO,brand config
+15,Discovery,Confirm bot display name in config,TODO,Priorities 9 and 10 note
+16,Discovery,Owner decision: bot display names for P9 and P10,OWNER,directive asks owner input
+17,Discovery,Confirm brand knowledge base per site,TODO,chat repo
+18,Discovery,Confirm knowledge base has no secrets,TODO,scan
+19,Discovery,Confirm knowledge base owner-approved text,OWNER,owner review
+20,Discovery,Confirm embed snippet per site,TODO,chat repo
+21,Discovery,Confirm embed loads once per site,TODO,browser test later
+22,Widget,Confirm widget script source,TODO,chat repo
+23,Widget,Confirm widget does not block page load,TODO,browser test later
+24,Widget,Confirm widget respects cookie choice,TODO,owner rule: decline non-essential
+25,Widget,Confirm no tracking before consent,TODO,privacy rule
+26,Widget,Confirm widget text wording (no blunt no),TODO,owner wording rule
+27,Widget,Confirm widget mobile layout,BLOCKED,needs browser on phone
+28,Widget,Confirm widget accessibility basics,TODO,browser test later
+29,Widget,Confirm widget opens from each site,BLOCKED,needs live sites
+30,API,Confirm chat API routes,TODO,chat repo
+31,API,Confirm auth on chat API,TODO,chat repo
+32,API,Confirm rate limit on chat API,TODO,chat repo
+33,API,Confirm CORS list per site,TODO,chat repo
+34,API,Confirm error responses have no internals,TODO,chat repo
+35,API,Confirm logs have no personal data,TODO,chat repo
+36,API,Confirm session id format,TODO,chat repo
+37,API,Confirm session expiry,TODO,chat repo
+38,API,Confirm test suite runs,TODO,chat repo
+39,API,Record TST rows for chat,TODO,ops-register tests.csv
+40,Lead,Confirm lead capture fields,TODO,chat repo
+41,Lead,Confirm lead data stored in D1,TODO,chat repo
+42,Lead,Confirm lead consent wording,OWNER,owner wording
+43,Lead,Confirm lead export is owner only,TODO,chat repo
+44,Lead,Confirm no lead sent to outside email,TODO,chat repo
+45,Lead,Confirm lead dedupe,TODO,chat repo
+46,Lead,Confirm lead retention period,OWNER,owner decision
+47,Lead,Confirm lead deletion path,TODO,chat repo
+48,Lead,Confirm lead DPDP India-only rule,TODO,owner rule
+49,Lead,Confirm lead not used for marketing sends without consent,OWNER,owner rule
+50,Credits,Confirm chat credit ledger entries,TODO,chat repo
+51,Credits,Confirm credit per chat session,TODO,chat repo
+52,Credits,Confirm credit cost rate,OWNER,owner decision
+53,Credits,Confirm credits come from Moneypenny wallet,TODO,chat repo
+54,Credits,Confirm no charge without owner yes,DONE,owner rule
+55,Credits,Confirm chat credit refund path,TODO,moneypenny refund rule
+56,Credits,Confirm credit balance display,TODO,chat repo
+57,Credits,Confirm low-balance message,TODO,chat repo
+58,Credits,Confirm credit log per site,TODO,chat repo
+59,Credits,Reconcile credit log to Moneypenny ledger,TODO,after deploy
+60,Sessions,Confirm exit and return tracking,TODO,chat repo
+61,Sessions,Confirm exit event recorded,TODO,chat repo
+62,Sessions,Confirm return event recorded,TODO,chat repo
+63,Sessions,Confirm no personal data in session log,TODO,chat repo
+64,Sessions,Confirm session log retention,OWNER,owner decision
+65,Sessions,Confirm session dashboard for owner,TODO,chat repo
+66,Sessions,Confirm chat history not shared across sites,TODO,chat repo
+67,Sessions,Confirm chat history deletion on request,TODO,chat repo
+68,Sessions,Confirm analytics does not leak personal data,TODO,chat repo
+69,Sessions,Confirm analytics site tagging,TODO,chat repo
+70,Sites,Map chat to corporatetambola.com,TODO,site config
+71,Sites,Map chat to townhall-records.com,TODO,site config
+72,Sites,Map chat to veridian-aios.com,TODO,site config
+73,Sites,Map chat to projexa-ai.com,TODO,site config
+74,Sites,Map chat to rajatsir.com,TODO,site config
+75,Sites,Map chat to vastu-draw.pages.dev,TODO,site config
+76,Sites,Map chat to lalkitabhorary.com,TODO,site config
+77,Sites,Confirm no chat on Partner Circle yet,TODO,owner decision
+78,Sites,Confirm each site key separate,TODO,chat config
+79,Sites,Confirm site keys not in repo,TODO,scan
+80,Deploy,Deploy chat preview,OWNER,owner yes needed
+81,Deploy,Verify preview loads on one site,OWNER,after deploy
+82,Deploy,Verify chat answers test question,OWNER,after deploy
+83,Deploy,Verify lead captured,OWNER,after deploy
+84,Deploy,Production rollout one site,OWNER,owner yes needed
+85,Deploy,Production rollout all sites,OWNER,owner yes needed
+86,Deploy,Rollback id recorded,OWNER,after deploy
+87,Deploy,Post-deploy check each site,OWNER,after deploy
+88,Records,Add PROJECTS.json entry for chat,TODO,ops-register branch
+89,Records,Add CHK-CHAT rows,TODO,ops-register
+90,Records,Add audit file for P12,TODO,ops-register
+91,Records,Add releases.csv row when released,OWNER,after deploy
+92,Records,Update NOW.md P12 line,TODO,ops-register
+93,Records,Push ops-register branch update,TODO,PR 8
+94,Records,Owner review P12,OWNER,owner review
+95,Records,Confirm no sends or payments today,DONE,none 10 Dec
+96,Records,P12 next 24 hour queue,TODO,this plan
+97,Records,P12 owner input list,TODO,chat
+98,Records,P12 done criteria,TODO,this plan
+99,Records,P12 rollback plan,TODO,this plan
+100,Records,P12 sign-off,OWNER,owner

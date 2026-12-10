@@ -1,0 +1,101 @@
+step,phase,action,status,evidence
+1,Access,Confirm Outlook COM reaches rajatagarwal@infisuite.com,DONE,PowerShell COM check 10 Dec
+2,Access,"Confirm Outlook inbox count 259, unread 159",DONE,COM check 10 Dec
+3,Access,Confirm Excel tracker path exists,DONE,OneDrive Daily Outreach KAM-Outreach.xlsx
+4,Access,"Confirm tracker sheets KAM, Message, Copilot prompts",DONE,openpyxl read-only
+5,Access,Confirm tracker row count 853,DONE,openpyxl read-only
+6,Access,Confirm no sends made from this laptop,DONE,no send action 10 Dec
+7,Access,Confirm Outlook connector not in Claude session,DONE,connector list checked
+8,Access,Record access method in ops-register,TODO,this plan
+9,Access,Confirm owner mailbox readable without changes,DONE,read-only COM
+10,Access,Set do-not-touch rule for sent items,TODO,owner rule
+11,Inbox,Triage top 15 latest items (read-only),DONE,COM listing 10 Dec
+12,Inbox,Flag Microsoft quarantine notice for owner,TODO,owner to review quarantine
+13,Inbox,Flag BSNL IBS ERP threads (replies),TODO,owner decision needed
+14,Inbox,Flag BSNL meeting summary and follow-up,TODO,owner decision needed
+15,Inbox,Flag KU tender update thread,TODO,owner decision needed
+16,Inbox,Flag 26 Nov payment mail from finance,TODO,owner to review
+17,Inbox,Count bounce notices (not yet classified),TODO,Outlook filter
+18,Inbox,Count unread replies from KAM list,TODO,Outlook filter
+19,Inbox,Mark each thread Hot / Urgent / Follow-up / Noise,TODO,classification
+20,Inbox,Extract action items per thread,TODO,owner summary
+21,Inbox,Check the 159 unread for new BSNL leads,TODO,Outlook filter
+22,Inbox,Check tender deadlines in threads,TODO,owner summary
+23,Inbox,Check no reply sent from automation,TODO,Sent Items check
+24,Inbox,Check junk folder for missed replies,TODO,Outlook junk folder
+25,Inbox,Check Sent Items count for KAM mails,TODO,Outlook Sent Items
+26,Inbox,Compare Sent Items with tracker 788,TODO,reconcile
+27,Inbox,Note any mismatch as ISS-KAM item,TODO,ops-register pending.csv
+28,Excel,Confirm 788 first mails marked sent,DONE,openpyxl count
+29,Excel,Confirm 92 bounced rows,DONE,openpyxl count
+30,Excel,Confirm 18 rows response yes,DONE,openpyxl count
+31,Excel,Confirm 770 rows response no,DONE,openpyxl count
+32,Excel,Confirm 64 duplicates pre-marked not sent,DONE,openpyxl count
+33,Excel,Confirm 1 invalid address pre-marked,DONE,openpyxl count
+34,Excel,Confirm 0 second emails sent,DONE,openpyxl count
+35,Excel,Check 18 yes rows for owner action,TODO,owner review
+36,Excel,Check bounced rows vs Outlook bounce notices,TODO,reconcile
+37,Excel,Record counts in ops-register audit file,DONE,audit file P2 section
+38,Excel,Check no personal data in ops-register output,DONE,counts only recorded
+39,Excel,Check tracker not edited by this session,DONE,read-only open
+40,Excel,Backup tracker copy before any edit,TODO,owner yes needed for any edit
+41,Excel,Check Copilot prompts sheet intact,DONE,sheet read 10 Dec
+42,Excel,Check Message sheet subject matches approved,TODO,tracker Message sheet
+43,Excel,Check CC address in Message sheet,TODO,tracker Message sheet
+44,Automation,"Read flow A design (05:00 IST, 100/day)",DONE,memory outlook-copilot-daily-outreach
+45,Automation,Read flow B design (replies and bounces),DONE,memory outlook-copilot-daily-outreach
+46,Automation,Confirm flow A on or off state,BLOCKED,Power Automate not visible from laptop
+47,Automation,Confirm flow B on or off state,BLOCKED,Power Automate not visible from laptop
+48,Automation,Confirm last run time of flow A,BLOCKED,Power Automate not visible
+49,Automation,Confirm 7 AM stop rule still in flow,BLOCKED,Power Automate not visible
+50,Automation,Confirm CC address unchanged,BLOCKED,Power Automate not visible
+51,Automation,Confirm single approved text in MailBody,TODO,tracker MailBody column
+52,Automation,Check Message sheet matches approved text,TODO,tracker Message sheet
+53,Automation,Owner decision: keep flow A on or off,OWNER,owner decision
+54,Automation,Check flow B writes to correct row,BLOCKED,Power Automate not visible
+55,Automation,Check flow errors list,BLOCKED,Power Automate not visible
+56,Automation,Set alert if flow fails,OWNER,needs owner yes
+57,Automation,Document flow IDs in ops-register,TODO,memory IDs
+58,Automation,Confirm flow owner is work account,TODO,owner confirm
+59,Automation,Confirm no secrets in flow notes,TODO,review
+60,Automation,Confirm flow timezone IST,BLOCKED,Power Automate not visible
+61,Daily,Build 06:00-08:00 IST checklist for Infisuite,TODO,this plan
+62,Daily,Build next-24h action queue,TODO,this plan
+63,Daily,List outbound mails awaiting owner approval,TODO,none queued
+64,Daily,Owner briefing: 3 lines on inbox,TODO,chat at 06:00
+65,Daily,Owner briefing: KAM counts,DONE,audit file
+66,Daily,Record daily check in ops-register,TODO,NOW.md line
+67,Daily,Keep KAM separate from product reports,DONE,owner rule (memory)
+68,Daily,No KAM mail to real list from Claude,DONE,owner rule (memory)
+69,Daily,Test mails only to owner Gmail,DONE,owner rule (memory)
+70,Daily,Review daily with owner,OWNER,owner review
+71,Daily,Weekly reconcile of tracker vs Sent Items,TODO,weekly
+72,Daily,Weekly bounce rate report,TODO,weekly
+73,Daily,Weekly reply rate report,TODO,weekly
+74,Reply,Draft reply template for stop request,TODO,owner approval before any send
+75,Reply,Draft reply template for bounce,TODO,owner approval before any send
+76,Reply,Draft reply template for yes response,TODO,owner approval before any send
+77,Reply,List 18 yes contacts for owner,TODO,owner review
+78,Reply,Confirm stop list honoured,TODO,tracker check
+79,Reply,Confirm bounced addresses not retried,TODO,tracker check
+80,Reply,Confirm no unsubscribe promise in text,TODO,owner review
+81,Reply,Confirm no personal data in logs,TODO,ops-register rule
+82,Reply,Confirm sender is rajatagarwal only,DONE,tracker + memory
+83,Reply,Confirm CC address unchanged,BLOCKED,flow not visible
+84,Reply,Owner approves each reply text,OWNER,per-send approval
+85,Reply,Send reply only after owner yes,OWNER,per-send approval
+86,Reply,Record each reply in tracker after send,OWNER,after approved send
+87,Reply,Never send to real list from Claude,DONE,owner rule
+88,Reply,Escalate complaints to owner same day,TODO,owner rule
+89,Reply,Escalate legal or tender threads to owner,TODO,owner rule
+90,Reply,Keep bounce list out of sends,TODO,tracker rule
+91,Reply,Record reply intent tag in tracker notes,TODO,tracker column
+92,Reply,Check no duplicate mail to same address,TODO,tracker rule
+93,Reply,Confirm 6-month lock logic on KAM tracker,TODO,owner rule
+94,Reply,Archive resolved threads (no delete),OWNER,owner yes
+95,Reply,Sign-off: P2 status to owner,TODO,chat
+96,Reply,Owner approves tender follow-up wording,OWNER,per-send approval
+97,Reply,Owner approves partnership follow-up wording,OWNER,per-send approval
+98,Daily,Confirm morning checklist ready by 08:00 IST,TODO,daily
+99,Daily,Record P2 status line in NOW.md,TODO,ops-register
+100,Daily,Push P2 status to ops-register PR,TODO,this branch
