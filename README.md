@@ -5,6 +5,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | File | Class | Purpose (read when) |
 |---|---|---|
 | README.md | CANONICAL | this index |
+| HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |

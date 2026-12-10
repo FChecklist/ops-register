@@ -22,6 +22,17 @@
                          "live_url":  "projexa-ai.com (Vercel project \u0027projexa\u0027) - PAUSED by owner; not deployed",
                          "database_config":  "Auth/tenant: Supabase project evpckeuxgvahguwsaeul",
                          "channels":  "none"
+                     },
+                     {
+                         "project_code":  "VDRW",
+                         "project_name":  "Vastu Draw (room-by-room Vastu drawing app; AstroVastu brand)",
+                         "type":  "webapp",
+                         "objective":  "Draw or upload a house plan, place objects and photos, set North by compass, produce the astrologer report; runs in the browser",
+                         "local_path":  "C:/ct/ct/vastu-mockup",
+                         "github_repo":  "FChecklist/vastu-draw",
+                         "live_url":  "https://vastu-draw.pages.dev (Cloudflare Pages project vastu-draw)",
+                         "database_config":  "none on server; drawings and photos stay in the browser; optional sync relay Worker vastu-draw-sync (encrypted, erased after 7 idle days)",
+                         "channels":  "none"
                      }
                  ],
     "project_groups":  {
