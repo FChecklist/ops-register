@@ -1,5 +1,18 @@
 # Now (read this first on every 30-minute tick)
 
+## STATE 10 Dec 2026: startup.rajatsir.com 1.4.0 DEPLOYED
+- Deployed audited head 067ecc4 to Pages project rajat-agarwal-startup-coach (production). Deployment b7ce5d11. Rollback id 73b301de-69d2-425d-bc92-53cf855d4ff2.
+- Live check passed: checkout 410, booking refused without a verified e-mail, canonical startupcoach.rajatsir.com, 139 mark present.
+- DNS done (10 Dec 2026): CNAME startupcoach.rajatsir.com -> rajat-agarwal-startup-coach.pages.dev (proxied, zone rajatsir.com). Pages custom domain attached. https://startupcoach.rajatsir.com serves 1.4.0; checkout 410; canonical startupcoach.
+- Still open: mail secrets and Cloudflare Email Sending for rajatsir.com (mail stays off); retention job decision (stays off, notice says not yet automated); version.json status text still says 'awaiting audit and deploy' (fix in next release).
+
+
+## STATE 10 Dec 2026: startup.rajatsir.com 1.4.0 built, NOT deployed
+- Version 1.4.0, date 2026-12-10, change note: see the releases.csv row. Branch release/1.4.0-startupcoach-2026-12-10 at 909cd27 (FChecklist/rajatsir-site).
+- Audits: round 5 audit A FAIL (1 major: retention job wording, owner decision pending), audit B PASS (2 majors fixed in 909cd27). Round 6 not run.
+- Blocked on: owner decision on the booking-data retention job (switch RETENTION_LIVE on, or reword the notice); DNS and Pages attach for startupcoach.rajatsir.com; mail secrets (mail stays off).
+
+
 Owner, 2 Dec 2026 early hours: "keep working as per the plan and complete everything. update your 30 minute scheduler".
 Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Update this file after every step.
 
