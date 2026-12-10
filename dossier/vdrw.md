@@ -1,6 +1,6 @@
 # Vastu Draw (VDRW, AstroVastu brand) — dossier (written 2026-12-10; update in place after every release)
 
-Words: Built / Audited / Live / Proven. Nothing here is Proven. Commercial release is NOT approved; see plans/P10-VDRW-commercial-release-plan-2026-12-10.md and checklists/CL-VDRW.csv.
+Version: 1.1.0 (checklist), app 0.13.1. Words: Built / Audited / Live / Proven. Nothing here is Proven. Commercial release is NOT approved; see plans/P10-VDRW-commercial-release-plan-2026-12-10.md and checklists/CL-VDRW.csv.
 
 ## 1. Identity (manifest)
 - Name: Vastu Draw (room-by-room Vastu drawing app; AstroVastu brand). Project code VDRW.
