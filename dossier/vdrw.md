@@ -1,0 +1,40 @@
+# Vastu Draw (VDRW, AstroVastu brand) — dossier (written 2026-12-10; update in place after every release)
+
+Words: Built / Audited / Live / Proven. Nothing here is Proven. Commercial release is NOT approved; see plans/P10-VDRW-commercial-release-plan-2026-12-10.md and checklists/CL-VDRW.csv.
+
+## 1. Identity (manifest)
+- Name: Vastu Draw (room-by-room Vastu drawing app; AstroVastu brand). Project code VDRW.
+- Market: India (owner's practice). Owner: practitioner (owner).
+- Live URL: https://vastu-draw.pages.dev (Cloudflare Pages project `vastu-draw`). No custom domain yet.
+- Repo: FChecklist/vastu-draw (PUBLIC). Default branch main. Latest code commit 2cce009 "0.13.1"; tag v0.13.1.
+- Database: none on the server. Drawings and photos stay on the device.
+- Sync relay: Cloudflare Worker `vastu-draw-sync` (created 2026-12-08), code in the repo under sync-relay/. Encrypted on device; relay keeps only encrypted data and erases after 7 idle days (CHANGELOG 0.12.0).
+
+## 2. Versions (checked 2026-12-10)
+| Place | Value |
+|---|---|
+| VERSION (repo) | 0.13.1 |
+| version.json (repo and live) | app 0.13.1, drawFormat 2, database 0 |
+| CHANGELOG top entry | 0.13.1 (2026-12-08) |
+| DEPLOYS.md | 24 rows, 0.1.0 to 0.13.1, each with deployment and rollback ID; every row has a git tag |
+| Live | GET https://vastu-draw.pages.dev/version.json = 0.13.1 (2026-12-10) |
+
+## 3. Evidence today (2026-12-10)
+- node --test: 32 of 32 pass. Saved: audit-reports/2026-12-10/2026-12-10-vdrw-node-tests.txt
+- python check_version.py: OK 0.13.1. Saved: audit-reports/2026-12-10/2026-12-10-vdrw-version-check.txt
+- Secret-pattern scan of the repo: no hits. Personal-data scan: no owner or family names.
+- Live: https://vastu-draw.pages.dev/ returns 200. Saved: audit-reports/2026-12-10/2026-12-10-live-checks.txt
+
+## 4. Open in the repo (PRs, not merged)
+- FChecklist/vastu-draw PR 1 (docs/commercial-prep-2026-12-10): CI workflow (node --test and check_version.py), README, DRAFT privacy notice and DRAFT terms in docs/drafts/. Drafts are not linked from the app and not published.
+
+## 5. Not decided / not done (owner or later)
+- Product licence (none in repo).
+- Privacy notice and terms: drafts only; wording, contact, price and governing law are owner decisions.
+- Search indexing: DEPLOYS.md says "hidden from search engines", but no robots or noindex setting exists in the repo. Owner to decide and fix or correct the claim.
+- Sync relay room limit (owner said "Not now").
+- Compass north method (vector mean, 5/10 degree check) is not sourced; not tested at a real door.
+- OnePlus phone test and owner real-device sync not run since 0.11 / 0.13.
+
+## 6. Owner needed before any commercial release
+Licence; privacy and terms wording; free or paid (VERSIONING.md: 1.0.0 is the first paid release); search indexing; relay limit; device tests; deploy approval (GATE D). Nothing is deployed by this dossier.

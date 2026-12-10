@@ -1,0 +1,40 @@
+✔ a closed rectangle is one room with its centre in the middle (15.1276ms)
+✔ rough hand lines are straightened and the ends joined (1.5825ms)
+✔ an inner wall makes two rooms and splits the walls it touches (1.4715ms)
+✔ crossing walls are cut into four rooms (1.6419ms)
+✔ an L-shaped home has the right area and centre of gravity (3.2546ms)
+✔ an open shape gives no room and no centre (0.7543ms)
+✔ a wall with a free end does not disturb the room (0.8314ms)
+✔ deleting the wall between two rooms makes them one (1.0866ms)
+✔ a separate room drawn inside a room is not counted twice (1.5007ms)
+✔ names stay with their room (14.4236ms)
+✔ a corner dropped on another corner joins them (1.1271ms)
+✔ a counted-out balcony moves the centre (1.1942ms)
+✔ the closing wall of a rough rectangle is straight too (0.5323ms)
+✔ a door stays in place when its wall is cut by a new wall (1.5029ms)
+✔ zones and gates follow north (0.582ms)
+✔ area shares add up to the floor and are even for a square (2.6535ms)
+✔ a courtyard standing inside the house can be left out (2.2361ms)
+✔ compass: averages go round the circle (1.5168ms)
+✔ changes to different things are both kept (9.3093ms)
+✔ two objects added at the same moment both stay (3.508ms)
+✔ a delete is kept, and the same value changed twice takes the other device (1.5043ms)
+✔ the next new number is free after a clash (1.2143ms)
+✔ sizes survive misread inch marks (8.4997ms)
+✔ half-read or impossible sizes are left out (0.8692ms)
+✔ typed lengths (3.3675ms)
+✔ room names with the spellings found on plans (3.5391ms)
+✔ a double line is a wall and the size is found from a drawn room (79.0333ms)
+✔ CAD file: lines, closed polyline, text and units (3.7601ms)
+✔ sizes without inches and in millimetres (0.7633ms)
+✔ room names found in houses and factories (1.0637ms)
+✔ CAD blocks, arcs, special characters and print layout (1.615ms)
+✔ slanted CAD lines become walls, after turning and cropping (4.1829ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 542.2385

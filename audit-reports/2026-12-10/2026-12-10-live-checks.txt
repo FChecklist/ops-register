@@ -1,0 +1,15 @@
+# Live checks, 2026-12-10 (read-only, from the audit machine)
+
+## Vastu Draw
+GET https://vastu-draw.pages.dev/ -> 200
+GET https://vastu-draw.pages.dev/version.json -> {"app":"0.13.1","drawFormat":2,"database":0}
+
+## Cloudflare (read-only API, 2026-12-10)
+Workers listed: vastu-draw-sync (created 2026-12-08), corporate-console-cron, moneypenny-chat, moneypenny, corporate-tambola-cron. No Lal Kitab Worker listed.
+D1 jyotish-rules: production, created 2026-11-14, reports 0 tables, file size about 37 MB.
+D1 search 'vastu': no database.
+
+## Lal Kitab hosts (DNS from audit machine)
+GET https://home.lalkitabhorary.com/ -> 000 (000 = no connection)
+GET https://lalkitabhorary.com/ -> 000 (000 = no connection)
+GET https://astrovastu.lalkitabhorary.com/ -> 000 (000 = no connection)

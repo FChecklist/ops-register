@@ -6,6 +6,13 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 |---|---|---|
 | README.md | CANONICAL | this index |
 | HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
+| plans/P10-VDRW-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 10 (Vastu Draw) audit and 100-step commercial release plan |
+| plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 11 (Jyotish / Lal Kitab) audit and 100-step commercial release plan |
+| checklists/CL-VDRW.csv | CANONICAL | 100 checklist points, Vastu Draw commercial release |
+| checklists/CL-LALKTB.csv | CANONICAL | 100 checklist points, Jyotish / Lal Kitab commercial release |
+| dossier/vdrw.md | CANONICAL | Vastu Draw dossier (manifest, versions, evidence) |
+| dossier/lalktb.md | CANONICAL | Jyotish / Lal Kitab dossier (repos, Cloudflare, hosts, evidence) |
+| audit-reports/2026-12-10/ | EVIDENCE | Test output, version check and live checks for 2026-12-10 |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
