@@ -1,0 +1,101 @@
+step,phase,action,status,evidence
+1,Discovery,Confirm partner-circle repo local at C:/ct/partner-circle,DONE,git head 80168fc
+2,Discovery,Confirm partner-circle version 1.0.6,DONE,version.json
+3,Discovery,Confirm Pages name partner-circle in wrangler.toml,DONE,wrangler.toml
+4,Discovery,Confirm live slug partner-circle.pages.dev,BLOCKED,no network from audit laptop
+5,Discovery,Confirm api-hub repo local at C:/ct/api-hub,DONE,git head ca44a48
+6,Discovery,Read api-hub README and contract folder,DONE,repo listing
+7,Discovery,"Confirm api-hub is internal backend, not public product",DONE,owner directive
+8,Discovery,Map api-hub to brands and services,TODO,api-hub contracts folder
+9,Discovery,Map partner-circle to 7 brand verticals,TODO,PROJECTS.json
+10,Discovery,Record both repos in PROJECTS.json group,TODO,owner decides group (UNASSIGNED now)
+11,Tests,Run partner-circle tests,DONE,"bun test partner-circle: 10 fail, 10 errors; cause No such built-in module node:sqlite (Bun in this laptop lacks node:sqlite) (10 Dec)"
+12,Tests,Run api-hub tests,DONE,"bun test api-hub: 472 pass, 11 fail, 483 tests, 27 files (10 Dec)"
+13,Tests,Record TST rows for both,TODO,record TST rows for partner-circle and api-hub in ops-register tests.csv
+14,Tests,Confirm test count and red tests,DONE,"red tests counted: partner-circle 10, api-hub 11 (10 Dec)"
+15,Tests,Confirm no real credentials in tests,TODO,scan
+16,Attribution,Confirm referral link generation exists,TODO,partner-circle source
+17,Attribution,Confirm attribution on purchase path,TODO,partner-circle source
+18,Attribution,Confirm attribution across brands,TODO,api-hub contract
+19,Attribution,Confirm commission calc formula,TODO,partner-circle source
+20,Attribution,Confirm payout ledger location,TODO,partner-circle source
+21,Attribution,Confirm payout needs owner approval,OWNER,owner rule: money needs yes
+22,Attribution,Confirm no payout executed here,DONE,no money action 10 Dec
+23,Attribution,Confirm D1 binding for partner ledger,TODO,wrangler.toml
+24,Attribution,Confirm D1 schema versioned,TODO,migrations folder
+25,API Hub,Confirm auth/SSO approach,TODO,api-hub source
+26,API Hub,Confirm Moneypenny credits wiring,TODO,api-hub source
+27,API Hub,Confirm Moneypenny chats wiring,TODO,api-hub source
+28,API Hub,Confirm Razorpay webhook route,TODO,api-hub source
+29,API Hub,Confirm webhook signature check,TODO,api-hub source
+30,API Hub,Confirm rate limits documented,TODO,api-hub docs
+31,API Hub,Confirm OpenAPI spec version,TODO,api-hub contract
+32,API Hub,Confirm version in openapi matches repo,TODO,api-hub contract
+33,API Hub,Confirm no secrets committed,TODO,scan
+34,API Hub,Confirm env var names documented,TODO,api-hub docs
+35,API Hub,Partner link generation API,TODO,design
+36,API Hub,Partner attribution API,TODO,design
+37,API Hub,Partner commission API,TODO,design
+38,Brands,Connect partner-circle to GAMES (corporatetambola),TODO,design
+39,Brands,Connect partner-circle to TOWNHALL,TODO,design
+40,Brands,Connect partner-circle to DPDP,TODO,design
+41,Brands,Connect partner-circle to PROJECTS,TODO,design
+42,Brands,Connect partner-circle to STARTUP (rajatsir),TODO,design
+43,Brands,Connect partner-circle to ASTROVASTU,TODO,design
+44,Brands,Connect partner-circle to JYOTISH,TODO,design
+45,Brands,Confirm each brand API key scope,TODO,api-hub
+46,Brands,Owner decision: partner tiers,OWNER,owner decision
+47,Brands,Owner decision: commission rate,OWNER,owner decision
+48,Brands,Owner decision: payout schedule,OWNER,owner decision
+49,Brands,Owner decision: payout method,OWNER,owner decision
+50,Partners,List existing partners,TODO,partner-circle data
+51,Partners,Check duplicate partners,TODO,data check
+52,Partners,Check partner KYC status,TODO,owner rule
+53,Partners,No personal data in repo,TODO,scan
+54,Partners,Partner onboarding form design,TODO,partner-circle
+55,Partners,Partner onboarding form test,TODO,test
+56,Partners,Partner terms page,TODO,owner review
+57,Partners,Partner terms wording check (no blunt no-refund),TODO,owner wording rule
+58,Partners,Partner privacy notice check,TODO,owner review
+59,Partners,Partner email sender decision,OWNER,owner decision
+60,Deploy,Deploy partner-circle preview,OWNER,owner yes needed
+61,Deploy,Deploy api-hub preview,OWNER,owner yes needed
+62,Deploy,Verify preview 200,OWNER,after deploy
+63,Deploy,Verify auth blocks anonymous,OWNER,after deploy
+64,Deploy,Verify rate limit,OWNER,after deploy
+65,Deploy,Production deploy,OWNER,owner yes needed
+66,Deploy,Rollback id recorded,OWNER,after deploy
+67,Deploy,Post-deploy check,OWNER,after deploy
+68,Deploy,Release record in releases.csv,OWNER,after deploy
+69,Deploy,Version record in VERSIONS.csv,OWNER,after deploy
+70,Records,Update PROJECTS.json for partner-circle,TODO,ops-register branch
+71,Records,Update PROJECTS.json for api-hub,TODO,ops-register branch
+72,Records,Add CHK-PARTNER rows,TODO,ops-register
+73,Records,Add CHK-APIHUB rows,TODO,ops-register
+74,Records,Add audit file for partner,TODO,ops-register
+75,Records,Add audit file for api-hub,TODO,ops-register
+76,Records,Write KNOWLEDGE for partner-circle,TODO,repo
+77,Records,Write KNOWLEDGE for api-hub,TODO,repo
+78,Records,CHANGELOG entry for partner-circle,TODO,repo
+79,Records,CHANGELOG entry for api-hub,TODO,repo
+80,Records,"Triple-sync version: registry, repo, DB",OWNER,after deploy
+81,Records,Push ops-register branch update,TODO,PR 8
+82,Records,Owner review of P3 status,OWNER,owner review
+83,Records,Close P3 with live evidence,BLOCKED,needs live access
+84,Records,Refresh NOW.md P3 line,TODO,ops-register
+85,Records,Refresh GATES.md for P3,TODO,ops-register
+86,Records,Confirm no secrets in ops-register,TODO,scan
+87,Records,Confirm no DB writes done today,DONE,none 10 Dec
+88,Records,Confirm no payments done today,DONE,none 10 Dec
+89,Records,Confirm no deploys done today,DONE,none 10 Dec
+90,Records,Confirm no sends done today,DONE,none 10 Dec
+91,Records,Next 24 hour queue for P3,TODO,this plan
+92,Records,Owner input list for P3,TODO,chat
+93,Records,Schedule P3 review,OWNER,owner
+94,Records,P3 done-criteria written,TODO,this plan
+95,Records,P3 rollback plan written,TODO,this plan
+96,Records,P3 owner gates listed,TODO,this plan
+97,Records,P3 risk register,TODO,this plan
+98,Records,P3 dependency list (API Hub first),TODO,this plan
+99,Records,P3 device allocation (Node 1/2/3),TODO,DEVICE_TOPOLOGY
+100,Records,P3 session lock recorded,TODO,SESSION_LOCKS.json

@@ -1,0 +1,101 @@
+step,phase,action,status,evidence
+1,Discovery,Confirm moneypenny repo local at C:/ct/moneypenny,DONE,git head 393e466
+2,Discovery,Confirm live Moneypenny version from NOW.md (0.5.4),DONE,NOW.md 7 Dec
+3,Discovery,Confirm live Worker version id recorded,DONE,NOW.md rollback 643d82f3
+4,Discovery,Confirm itservices-site repo local,DONE,git head cf8c18a
+5,Discovery,Confirm IT Services live version 0.3.0,DONE,NOW.md 7 Dec
+6,Discovery,Confirm FX rate stale since 4 Dec,DONE,NOW.md open item 2
+7,Discovery,Confirm Moneypenny /health live check,BLOCKED,no network from audit laptop
+8,Discovery,Confirm rail ok status live,BLOCKED,no network from audit laptop
+9,Discovery,Read Moneypenny KNOWLEDGE and OWNER-DECISIONS,DONE,"read Moneypenny KNOWLEDGE.md and OWNER-DECISIONS.md (10 Dec hourly check-in): 8 open decisions, defaults listed"
+10,Discovery,Read IT Services KNOWLEDGE,TODO,repo docs
+11,Tests,Run Moneypenny tests,DONE,"bun test moneypenny: 27 fail, 27 errors; cause No such built-in module node:sqlite (10 Dec)"
+12,Tests,Run IT Services tests,BLOCKED,itservices-site has no package.json or bun test setup locally
+13,Tests,Record TST rows for both,TODO,ops-register tests.csv
+14,Tests,Confirm red tests recorded,TODO,test output
+15,Tests,Confirm no secrets in tests,TODO,scan
+16,Ledger,Confirm credit lot model,TODO,moneypenny source
+17,Ledger,Confirm credit spend endpoint,TODO,moneypenny source
+18,Ledger,Confirm refund = Moneypenny credit 365 days,DONE,memory payment-sop-refund-credit
+19,Ledger,Confirm no money back to card rule,DONE,NOW.md owner decision a
+20,Ledger,Owner decision: refund_money_enabled off,OWNER,NOW.md decision a
+21,Ledger,Confirm refund flag default value,TODO,moneypenny config
+22,Ledger,Confirm invoice numbering rule ITS/IN ITS/EX,TODO,INVOICE-SPEC.md
+23,Ledger,Confirm MPC transaction id per game,TODO,INVOICE-SPEC.md
+24,Ledger,Confirm foreign invoice shows INR equivalent,TODO,INVOICE-SPEC.md
+25,Ledger,Confirm no GST line yet (owner undecided),TODO,INVOICE-SPEC.md
+26,Ledger,Owner decision: GST line,OWNER,owner undecided
+27,Ledger,Confirm USD wording: US$ or exempt,OWNER,NOW.md decision e
+28,Ledger,Confirm ledger integrity check,TODO,D1 query design
+29,Ledger,Confirm no double-spend in credit lots,TODO,moneypenny tests
+30,Ledger,Confirm lot expiry rule (365 days),TODO,moneypenny source
+31,Razorpay,Confirm Razorpay webhook route,TODO,itservices/moneypenny source
+32,Razorpay,Confirm webhook signature verified,TODO,source
+33,Razorpay,Confirm order to payment reconciliation,TODO,source
+34,Razorpay,Confirm live payment proven,BLOCKED,owner real payment test not done
+35,Razorpay,Owner runs Rs 1 test payment,OWNER,owner action
+36,Razorpay,Confirm payment shows IT Services payee,TODO,partner.html wording
+37,Razorpay,Owner decision: payee wording (Razorpay to IT Services),OWNER,NOW.md decision d
+38,Razorpay,"Confirm Razorpay hosts in CSP (built, not released)",TODO,NOW.md open item
+39,Razorpay,Owner decision: CSP release,OWNER,owner held 1.6.6 plan
+40,Razorpay,Confirm payment capture logged in D1,TODO,source
+41,Razorpay,Confirm failed payment path,TODO,source
+42,Razorpay,Confirm refund path tests,TODO,source
+43,Razorpay,Confirm webhook retry handling,TODO,source
+44,IT Services,Confirm IT Services payee name,DONE,owner rule: IT Services by Rajat Agarwal
+45,IT Services,Confirm India only wording on pages,TODO,itservices-site
+46,IT Services,Confirm Devanagari 139 mark,TODO,owner rule
+47,IT Services,Confirm US$ path live (unproven),BLOCKED,needs first real payment
+48,IT Services,Confirm credit order endpoint,TODO,itservices-site
+49,IT Services,Confirm site key rotation plan,TODO,KNOWLEDGE
+50,IT Services,Confirm no secrets in repo,TODO,scan
+51,IT Services,Confirm rollback id 78019549 (0.2.2),DONE,NOW.md
+52,IT Services,Confirm rollback id for 0.3.0,DONE,NOW.md 78019549
+53,IT Services,Confirm invoice engine status,TODO,INVOICE-SPEC.md
+54,Invoices,Confirm invoice series ITS/IN,TODO,INVOICE-SPEC.md
+55,Invoices,Confirm invoice series ITS/EX,TODO,INVOICE-SPEC.md
+56,Invoices,Confirm gapless numbering,TODO,INVOICE-SPEC.md
+57,Invoices,Confirm email delivery to buyer,TODO,source
+58,Invoices,Confirm invoice PDF approved layout,DONE,invoice-design approved HTML
+59,Invoices,Confirm invoice lists Razorpay txn,TODO,source
+60,Invoices,Confirm invoice lists credit statement,TODO,source
+61,Invoices,Owner decision: invoice wording USD vs US$,OWNER,NOW.md decision e
+62,Invoices,Confirm no invoice sent in test to real list,DONE,no send 10 Dec
+63,Invoices,Confirm invoice test to owner only,OWNER,owner yes needed
+64,Products,Confirm product price list (8 sizes Tambola),TODO,moneypenny catalogue
+65,Products,Confirm Rs 1 test pack restored after test,OWNER,owner test step
+66,Products,Confirm Housie price list (250 = 5100 credits),TODO,NOW.md
+67,Products,Confirm FX refresh schedule,TODO,moneypenny config
+68,Products,Owner decision: refresh stale FX now,OWNER,NOW.md decision b
+69,Products,Confirm each product site key set,TODO,moneypenny config
+70,Products,Confirm IT Services site key active,DONE,NOW.md step 8 go-live
+71,Products,Confirm console 0.4.15 uses Moneypenny spend,TODO,console source
+72,Products,Confirm Bingo/Lucky Draw credit path,TODO,product sources
+73,Products,Confirm Housie credit path,TODO,product sources
+74,Ops,Confirm secrets only in Cloudflare secrets,TODO,config review
+75,Ops,Confirm no secret in ops-register,TODO,scan
+76,Ops,Confirm owner key folder not in repo,TODO,scan
+77,Ops,Confirm outbox scheduler step 9,BLOCKED,needs RECONCILE_KEY (not on laptop)
+78,Ops,Confirm 7-day watcher exists,BLOCKED,NOW.md G14 open
+79,Ops,Confirm monitoring named,BLOCKED,NOW.md G14 open
+80,Ops,Confirm rollback ids recorded,DONE,NOW.md table
+81,Ops,Confirm FX stale alert,TODO,design
+82,Ops,Confirm /health alert,TODO,design
+83,Ops,Confirm payment alert,TODO,design
+84,Ops,Confirm refund alert,TODO,design
+85,Ops,Confirm daily ledger reconcile,TODO,design
+86,Ops,Weekly ledger reconcile report,TODO,design
+87,Records,Update PROJECTS.json MONEYPENNY status,TODO,ops-register branch
+88,Records,Update PROJECTS.json IT_SERVICES status,TODO,ops-register branch
+89,Records,Add CHK-MNP rows,TODO,ops-register
+90,Records,Add CHK-ITS rows,TODO,ops-register
+91,Records,Add audit file P4 status,TODO,ops-register
+92,Records,Update version-history for both,TODO,ops-register
+93,Records,Confirm VERSIONS.csv rows match live,TODO,ops-register
+94,Records,Confirm NOW.md P4 line,TODO,ops-register
+95,Records,Push ops-register branch update,TODO,PR 8
+96,Records,Owner review P4,OWNER,owner review
+97,Records,Confirm no payments executed today,DONE,none 10 Dec
+98,Records,Confirm no refunds executed today,DONE,none 10 Dec
+99,Records,Confirm no deploys today,DONE,none 10 Dec
+100,Records,P4 sign-off,OWNER,owner

@@ -1,0 +1,101 @@
+step,phase,action,status,evidence
+1,Discovery,Confirm repo head c8db87b and clean tree,DONE,git log/status in C:/ct/daily-marketing-activities
+2,Discovery,Read KNOWLEDGE.md (v0.4.0 state),DONE,KNOWLEDGE.md read 10 Dec
+3,Discovery,Confirm D1 binding dailymarketing id in wrangler.toml,DONE,wrangler.toml line database_id
+4,Discovery,Confirm Pages project name and output dir,DONE,wrangler.toml name=dailymarketingactivities
+5,Discovery,Confirm no deployment exists (NOT deployed per KNOWLEDGE),DONE,KNOWLEDGE header v0.2.1 NOT deployed
+6,Discovery,Confirm DAILY_TASKS list (17 tasks),DONE,functions/_lib/rules.js lines 105-123
+7,Discovery,Flag missing DAILY_MARKETING_RULES.md,DONE,audit file P1 section
+8,Discovery,Record registry name DAILY_MKTG vs repo name,DONE,PROJECTS.json
+9,Discovery,List reachable brand repos for manifests,TODO,ops-register PROJECTS.json groups
+10,Discovery,Confirm live URL dailymarketingactivities.pages.dev answers,BLOCKED,no network from audit laptop
+11,Tests,Run bun test in daily-marketing-activities,DONE,99 pass 0 fail (10 Dec)
+12,Tests,Run bun test after pull of origin main,DONE,bun test run locally again: 99 pass 0 fail (10 Dec); origin pull not repeated
+13,Tests,Record TST-MKTG-2026-12-10 in tests.csv,TODO,ops-register tests.csv
+14,Tests,Confirm test isolation (D1 stand-in),DONE,KNOWLEDGE: bun:sqlite stand-in
+15,Tests,Confirm login/guard tests pass,DONE,api.test in 99 pass
+16,Tests,"Confirm rules tests pass (no my/we/our, one url)",DONE,rules.test in 99 pass
+17,Tests,Confirm sender dry-run tests pass,DONE,test/sender.test.js in 99 pass
+18,Tests,Run wrangler migrations --local,BLOCKED,needs wrangler installed; KNOWLEDGE audit gap
+19,Tests,Confirm migration 0002 applies locally,BLOCKED,same as above
+20,Tests,Confirm seed file parses,TODO,seed/0001_registry_seed.sql
+21,Schema,Confirm contacts table columns match KNOWLEDGE,TODO,migrations/0001_init.sql
+22,Schema,Confirm sends table reservation rule,TODO,migrations/0001_init.sql
+23,Schema,Confirm replies table human/bounce/auto/stop,TODO,migrations/0001_init.sql
+24,Schema,"Confirm activities unique key (day, key)",TODO,migrations/0001_init.sql
+25,Schema,Confirm videos/blogs/posts tables exist,TODO,migrations/0001_init.sql
+26,Schema,Confirm registry v2 tables (0002),TODO,migrations/0002_registry.sql
+27,Schema,Confirm no secrets in seed,TODO,seed/0001_registry_seed.sql scan
+28,Schema,Confirm soft-delete columns present,TODO,migrations/0002_registry.sql
+29,Schema,Confirm schema_version rows,TODO,KNOWLEDGE says hand-maintained
+30,Schema,Record schema review in CHK-MKTG,TODO,ops-register checklists
+31,Rules,Confirm 6-month lock rule (canSend),DONE,KNOWLEDGE rules table + api.test
+32,Rules,Confirm stop-reply rule is permanent,DONE,KNOWLEDGE rules table + api.test
+33,Rules,Confirm bounce never re-sent,DONE,KNOWLEDGE rules table + api.test
+34,Rules,Confirm no unsubscribe line in mails,DONE,validateMail in rules.test
+35,Rules,Confirm lucifertech text only for tina,DONE,validateMail in rules.test
+36,Rules,Confirm owner name never in mail body,DONE,validateMail in rules.test
+37,Rules,Confirm login required on every route,DONE,router.guard + api.test
+38,Rules,Confirm 401/503/429 paths tested,DONE,api.test
+39,Rules,Confirm secrets refused in JSON bodies,DONE,KNOWLEDGE v0.2.1
+40,Rules,Confirm owner rule list is current,TODO,owner to confirm 27 Nov rules still hold
+41,Today,Register 10 Dec find tasks (4),BLOCKED,no contact source in this session
+42,Today,Register 10 Dec send tasks (4),OWNER,SEND_ENABLED off; sender not deployed
+43,Today,Register 10 Dec video tasks (4),OWNER,publish needs owner yes
+44,Today,Register 10 Dec blog tasks (4),OWNER,publish needs owner yes
+45,Today,Register 10 Dec social posts (12 target),OWNER,post needs owner yes
+46,Today,Write today's status in activities table,TODO,needs deployed D1
+47,Today,Write today's status to ops-register,TODO,this plan + DAILY note
+48,Today,Log failures first in activity_runs,TODO,needs deployed D1
+49,Today,Compute today's completion %,TODO,needs deployed D1
+50,Today,Carry unfinished tasks with rollover_count+1,TODO,needs deployed D1
+51,Today,Escalate rollover >=2 to HIGH PRIORITY,TODO,needs deployed D1
+52,Today,Confirm UTC date vs IST day boundary,TODO,KNOWLEDGE known limit
+53,Today,Owner briefing line for today,TODO,ops-register NOW.md
+54,Today,Confirm no external mail sent today,DONE,no send run executed 10 Dec
+55,Today,Confirm no post published today,DONE,no post executed 10 Dec
+56,Today,Confirm no payment touched today,DONE,no payment action 10 Dec
+57,Today,Confirm no deploy today,DONE,none executed 10 Dec
+58,Today,Confirm daily cap 50/day respected,TODO,sender.js DAILY_CAP
+59,Sync,Create .marketing/brand-manifest.json template,TODO,owner gave commit yes; create in brand repo branch
+60,Sync,Map brand code HOA to hoa.townhall-records.com,TODO,PROJECTS.json
+61,Sync,Map brand code RWA to rwa.townhall-records.com,TODO,PROJECTS.json
+62,Sync,Map brand code HOUSIE to housie.corporatetambola.com,TODO,PROJECTS.json
+63,Sync,Map brand code BINGO to bingo.corporatetambola.com,TODO,PROJECTS.json
+64,Sync,Map brand code DPDP to dpdp.veridian-aios.com,TODO,PROJECTS.json
+65,Sync,Map brand code PROJECTS to projects.projexa-ai.com,TODO,PROJECTS.json
+66,Sync,Map brand code STARTUP to startup.rajatsir.com,TODO,PROJECTS.json
+67,Sync,Map brand code ASTROVASTU to vastu-draw.pages.dev,TODO,PROJECTS.json
+68,Sync,Map brand code JYOTISH to lalkitabhorary.com,TODO,PROJECTS.json
+69,Sync,Flag DNS mismatch list (no new domains),TODO,ops-register
+70,Sync,Check each live URL returns 200 (read-only),BLOCKED,no network from audit laptop
+71,Sync,Schedule 06:00 and 18:00 IST drift check,OWNER,needs deployed scheduler
+72,Sync,Dual-DB mirror design written,TODO,brand_marketing_logs schema
+73,Sync,Dual-DB mirror applied to dailymarketing,OWNER,schema change needs yes
+74,Sync,Dual-DB mirror applied to brand DBs,OWNER,schema change needs yes
+75,Sync,sync_id format SYNC-<BRAND>-YYYYMMDD-<SEQ> documented,TODO,ops-register
+76,Sync,Row-parity SELECT script written,TODO,scripts/
+77,Sync,Row-parity SELECT run,OWNER,needs deployed DBs
+78,Sync,Fatigue guard design (last 7 days),TODO,KNOWLEDGE + design note
+79,Sync,Reply intent tags (Lead/Partnership/Support/Complaint/Spam),TODO,classify.js exists (heuristic)
+80,Sync,Draft reply gate (external send approval),TODO,owner approval flow
+81,Sync,Workers AI 80% neuron cap written,TODO,config
+82,Sync,Auto-prune worktrees >7 days (report only),TODO,ops-register tools
+83,Sync,Archive sessions >48 hours (report only),TODO,ops-register tools
+84,Sync,KNOWLEDGE.md updated for today,TODO,daily-marketing-activities repo branch
+85,Sync,CHANGELOG entry for plan,TODO,daily-marketing-activities repo branch
+86,Sync,Version bump decision (PATCH/MINOR),TODO,version.json
+87,Deploy,Generate OWNER_TOKEN (owner only),OWNER,KNOWLEDGE deploy step 1
+88,Deploy,Apply migrations to remote D1,OWNER,KNOWLEDGE deploy step 2
+89,Deploy,Set OWNER_TOKEN Pages secret,OWNER,KNOWLEDGE deploy step 3
+90,Deploy,Deploy public folder to Pages,OWNER,KNOWLEDGE deploy step 4
+91,Deploy,Verify / redirects to login,OWNER,KNOWLEDGE deploy step 5
+92,Deploy,Verify /api/summary 401 without cookie,OWNER,KNOWLEDGE deploy step 5
+93,Deploy,Run seed on remote D1,OWNER,KNOWLEDGE v0.2.0
+94,Deploy,Take D1 export before import,OWNER,KNOWLEDGE rollback
+95,Deploy,Run contact import (chunked),OWNER,needs separate owner approval
+96,Deploy,Enable SEND_ENABLED,OWNER,needs separate owner approval
+97,Deploy,Set SENDER_CONFIG for lisa and jia,OWNER,owner must set sender addresses
+98,Deploy,Post-deploy HTTP 200 check,OWNER,after deploy
+99,Records,Add tests.csv row for today's run,TODO,ops-register
+100,Records,Add checklist CHK-MKTG rows,TODO,ops-register
