@@ -58,6 +58,14 @@ Owner priority 9 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Audit d
 
 Checked read-only: every one of brain, connectors, erp, pms, platform and reports is imported by Projexa-linked code (counts of Projexa-linked files that import each module: brain 11, connectors 3, erp 33, pms 18, platform 8, reports 38). Per the owner's instruction, everything used by the Projexa project stays in compliance-tracker. So the 'move out now' list is EMPTY for now, and the compliance split has nothing safe to move until the Projexa split is decided.
 
+
+## My decisions (10 Dec 2026, owner: 'decide yourself')
+
+- **Compliance split: paused.** The move-out list is empty, because every candidate module is used by Projexa-linked code. Nothing moves until the Projexa split is decided.
+- **Projexa release with Sumeet's 111 requirements: NOT released.** Status per the 7 Dec report: 0 of 109 in-scope requirements verified live; 98 have a test file on main; 8 contradictions between the register and the 30 Aug audit.
+- **First fix made:** `FChecklist/projexa` PR #509 (branch fix/projects-create-name-validation): POST /api/projects refuses a non-text or blank name with 400 (live 500 found on 7 Dec). Four unit tests pass. Not merged.
+- **Next steps (from the 7 Dec report, in order):** merge and audit PR #509; find the BOQ create path live; re-test the 8 contradictions live; live-check rows 20-111; publish the count (checklist 8.3).
+
 ## Steps
 
 | # | Area | Action | Status | Evidence / finding |
