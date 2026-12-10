@@ -155,7 +155,7 @@ Phase 7 — payments, legal and release (steps 85–100)
 95. Append releases.csv, VERSIONS.csv, version-history.csv, tests.csv rows — OPEN
 96. Update dossier and CL-LALKTB with YES/NO and file paths — OPEN
 97. Lal Kitab session worktree: confirm clean and decide archive (owner go-ahead) — OWNER
-98. Confirm Jyotish-Private is not in any repo after release — OPEN
+98. Confirm Jyotish-Private is not in any repo after release — DONE (reminder run 2026-12-10: no reference to Jyotish-Private in jyotish-engine or jyotish-code)
 99. Open PRs in ops-register and each product repo; owner approves merge — PARTIAL (PRs open, not merged: ops-register checklists PR; owner approves)
 100. Report commercial release status per GATES.md; "complete" only when every CL-LALKTB point is YES with evidence — OPEN
 
