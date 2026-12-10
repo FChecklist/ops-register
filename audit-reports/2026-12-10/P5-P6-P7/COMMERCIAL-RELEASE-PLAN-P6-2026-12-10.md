@@ -163,3 +163,15 @@ Nothing deployed. No owner walk or DNS change made.
 | 55 | OWNER | OWNER | DNS fix for voter-list hyphen host needs owner yes |
 | 76 | PARTIAL | PARTIAL | voter-list.townhall-records.com still did not answer (HTTP 000) on the last check |
 Still open: steps 2-5 (checklist corrections), 11, 16-28 code audits (not run: RAM and no device), 36-37 live admin checks, 46-48 key-hash removal (needs audit; rotation waits for owner), 79-83 owner walks and device checks.
+
+## Hourly check-in, 10 Dec 2026 (IST): steps 2-5 and live checks
+| # | Now | Evidence |
+|---|---|---|
+| 1 | DONE (re-run) | Live: attendance 0.20.1, hoa 0.8.0, rwa 0.8.0 (200). voter-list.townhall-records.com still no answer (HTTP 000) |
+| 2 | OWNER | Hyphen host still unreachable. DNS or Pages domain change needs owner yes |
+| 3 | DONE | attendance is live at 0.20.1; CL-TOWNHALL-04 corrected to Live |
+| 4 | DONE | CL-TOWNHALL-01 corrected to show the host is unreachable on 10 Dec (version 0.27.0 per registry) |
+| 5 | DONE | CL-TOWNHALL-07 version corrected to live 0.8.0 (was 0.4.0) |
+| 76 | PARTIAL | attendance, hoa, rwa live; voter-list not |
+Changed file: checklists/CL-TOWNHALL.csv (4 rows). Point text for CL-TOWNHALL-07 still reads 0.4.0; the next_action column says to correct it.
+OWNER-NEEDED: DNS or Pages custom domain for voter-list.townhall-records.com. Question for the owner: "Shall I fix the voter-list hyphen host (DNS or Pages domain), or park it?"
