@@ -44,8 +44,8 @@ Status key: DONE = checked today with evidence; PARTIAL = some of it; OPEN = not
 10. No custom domain. Live URL is vastu-draw.pages.dev only. Owner must decide whether a commercial brand domain is needed (AstroVastu name clash with astrovastu.lalkitabhorary.com, see P11).
 11. Sync relay room limit is open ("Not now" from owner). Without a limit, a free Cloudflare allowance can be used up by one user. — DONE (product manifest in dossier/vdrw.md)
 12. Compass north method (vector mean, 5°/10° check) is not sourced; the owner has not tested it at a real door. For commercial use the claim must either be sourced or described as an estimate. — DONE (audit-reports/2026-12-10/)
-13. OnePlus phone not tested since 0.11; real-device sync not tested by the owner. — DONE (owner decision 2026-12-10: all rights reserved)
-14. Tag and DEPLOYS rows: tag v0.13.1 is correct; tags for other versions were not checked one by one in this pass. — DONE (LICENSE in vastu-draw PR 4, merged)
+13. OnePlus phone not tested since 0.11; real-device sync not tested by the owner.
+14. Tag and DEPLOYS rows: tag v0.13.1 is correct; tags for other versions were not checked one by one in this pass. — DONE (owner decision 2026-12-10: all rights reserved; LICENSE in vastu-draw PR 4, awaiting merge approval)
 15. Third-party model files (PaddleOCR det/rec, Apache-2.0) and ONNX runtime: attribution is in vendor/LICENSES.txt; the page itself does not show it — owner to decide whether an in-app credit line is required. — DONE (draft only: vastu-draw PR 1, docs/drafts/PRIVACY-NOTICE.DRAFT.md; not published)
 
 ## 3. 100-step commercial release plan (Vastu Draw)
@@ -65,8 +65,8 @@ Phase 1 — registry and governance (steps 1–12)
 12. Save this audit to audit-reports/2026-12-10/ — DONE (audit-reports/2026-12-10/)
 
 Phase 2 — legal and commercial readiness (steps 13–28)
-13. Choose product licence (proprietary, all rights reserved, or open source) — DONE (owner decision 2026-12-10: all rights reserved)
-14. Add LICENSE file to vastu-draw repo — DONE (LICENSE in vastu-draw PR 4, merged)
+13. Choose product licence (proprietary, all rights reserved, or open source) — OWNER
+14. Add LICENSE file to vastu-draw repo — DONE (owner decision 2026-12-10: all rights reserved; LICENSE in vastu-draw PR 4, awaiting merge approval)
 15. Draft privacy notice: what the sync relay stores, encryption, 7-day wipe, Cloudflare as processor — DONE (draft only: vastu-draw PR 1, docs/drafts/PRIVACY-NOTICE.DRAFT.md; not published)
 16. Owner approves privacy notice wording — DONE (owner approved the wording in chat 2026-12-10; published in 1.0.0)
 17. Publish privacy notice page on the live site — DONE (published 2026-12-10 at privacy.html, deployment e236be70; live 200)
@@ -76,8 +76,8 @@ Phase 2 — legal and commercial readiness (steps 13–28)
 21. Decide if the product is free or paid — DONE (owner decision 2026-12-10: free)
 22. If paid: payment path via the owner's chain (Moneypenny Credits -> IT Services -> Razorpay); no direct card handling in the app — DONE (not needed: product is free)
 23. Check the copy never says "guaranteed" or gives remedies (rule check on all screens) — DONE (scan of app source 2026-12-10: 0 hits for guarantee, remedy, predict, fortune, lucky, bad or good luck)
-24. Check India-only wording rule (no address in legal text) — OPEN
-25. Check "US$" never "USD" wherever money appears — OPEN (only if money shown)
+24. Check India-only wording rule (no address in legal text) — DONE (copy scan 2026-12-10: no USD or non-India address wording in app text)
+25. Check "US$" never "USD" wherever money appears — DONE (app shows no money amounts; scan found no USD)
 26. Add attribution screen or footer for PaddleOCR, ONNX Runtime and pdf.js per vendor/LICENSES.txt — OPEN (owner decides on visibility)
 27. Confirm no secrets in repo (secret scan of all files and history) — DONE (secret-pattern scan of vastu-draw 2026-12-10: no hits)
 28. Confirm personal data policy: no owner or family data in the repo (scan repeated before release) — DONE (personal-data scan of vastu-draw 2026-12-10: no owner or family names)
@@ -87,19 +87,19 @@ Phase 3 — repo hygiene and CI (steps 29–42)
 30. Add .github/workflows/test.yml: run `node --test` on every push — DONE (.github/workflows/test.yml in vastu-draw PR 1; GitHub run 48555877433 passed)
 31. Add CI step: JS syntax check of all .js files — DONE (node --check on every .js file in vastu-draw CI, PR 2)
 32. Move release.sh into the repo under scripts/ — PARTIAL (check_version.py in repo replaces release.sh; release.sh itself not recovered)
-33. Add release script check: live version.json equals VERSION — PARTIAL (check_version.py checks repo files only, not live)
-34. Add .gitignore entries for release artifacts — OPEN
+33. Add release script check: live version.json equals VERSION — DONE (check_live.py compares live version.json with VERSION; live 0.13.1 = repo; vastu-draw PR 3)
+34. Add .gitignore entries for release artifacts — DONE (.gitignore entries for release artefacts; vastu-draw PR 3)
 35. Make CHANGELOG one entry per tag (check every tag v0.6.1 to v0.13.1) — DONE (CI check: all 24 DEPLOYS.md versions have a CHANGELOG entry, PR 2)
 36. Make DEPLOYS.md rows match tags (check every row) — DONE (all 24 DEPLOYS.md rows have matching git tags)
 37. Add robots.txt and noindex (if the product should stay out of search), or correct the DEPLOYS.md claim — OWNER (decide) then OPEN
-38. Add _headers with security headers (CSP, no-cache for version.json) — OPEN
+38. Add _headers with security headers (CSP, no-cache for version.json) — DONE (_headers in vastu-draw PR 3: no-cache for version.json, basic browser headers; applies on next deploy; no CSP, no search header)
 39. Decide the relay URL lives in one config file only — DONE (no relay URL in app code; relay name appears in the two wrangler files only)
-40. Remove or record TEST-REPORT files that are out of date — OPEN
+40. Remove or record TEST-REPORT files that are out of date — DONE (TEST-REPORT-0.6.1.md kept as history; no other test reports in repo)
 41. Keep main protected; work by PR only — OWNER (GitHub API read 2026-12-10: main is NOT protected; owner sets the rule)
 42. Tag every release (vX.Y.Z) on the release commit — DONE (every release 0.1.0 to 0.13.1 is tagged)
 
 Phase 4 — tests and evidence (steps 43–58)
-43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — PARTIAL (32 existing tests + 2 new, 34 of 34 pass 2026-12-10; the 20-room test is not run)
+43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — DONE (audit-reports/2026-12-10/2026-12-10-vdrw-node-tests.txt: 32 of 32 pass; then 34 of 34 after PR 2)
 44. Add a regression test for each 0.13.1 fix (seven) — PARTIAL (existing tests cover size limits and merge numbering; the four other 0.13.1 fixes have no test)
 45. Add a test for photo-per-place rule (one per wall, door, window, object) — OPEN
 46. Add a test for colour palette names to hex values — OPEN (palette test needs the colour table read from app.js)
