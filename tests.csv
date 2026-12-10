@@ -34,3 +34,5 @@ vastu-draw.pages.dev,"unit (reader, engine, merge)",32,2026-12-08,2cce009bad6e,P
 vastu-draw.pages.dev,"ten steps laptop and phone",1,2026-12-08,2cce009bad6e,PASS (live),audit-reports/2026-12-09/vdrw-0.13.1-tests.md
 vastu-draw.pages.dev,"sync two browser sessions",26,2026-12-08,2cce009bad6e,PASS 26 / FAIL 0 (live),audit-reports/2026-12-09/vdrw-0.13.1-tests.md
 vastu-draw.pages.dev,"compare laptop and phone",35,2026-12-08,2cce009bad6e,PASS 35 / FAIL 0 (live),audit-reports/2026-12-09/vdrw-0.13.1-tests.md
+vastu-draw.pages.dev,"unit (node --test, commercial prep)",34 (32 + 2 new),2026-12-10,fde640bc8,PASS,audit-reports/2026-12-10/2026-12-10-vdrw-node-tests.txt (32 of 32 at 7856416; 34 of 34 at fde640bc8 per CI)
+jyotish-engine (LALKTB),CI clean-machine run (tests/run_all.sh),not retrievable by gh log,2026-12-10,e9a8bb5ec,"PASS (CI step success, run 48563945759)",audit-reports/2026-12-10/ (per-test lines not retrievable)
