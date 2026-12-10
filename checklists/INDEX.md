@@ -33,7 +33,7 @@ For owner rulings (CL-RULES-*): Live = ruling in force and seen; Built = ruling 
 | CL-PLATFORM | Platform: Cloudflare, domains, Vercel, keys, repos, ops-register itself | checklists/CL-PLATFORM.csv | 12 | 1 | 0 | 2 | 0 | 8 | 1 | 2026-12-02 | BOSS (owner needed on 4) |
 | CL-RULES-WORDS | Owner rulings: words, names, address, 139 mark, tone | checklists/CL-RULES-WORDS.csv | 15 | 12 | 0 | 3 | 0 | 0 | 0 | 2026-12-02 | BOSS (owner needed on 1) |
 | CL-RULES-MONEY-PROCESS | Owner rulings: prices, payments, audits, mail, process, status words | checklists/CL-RULES-MONEY-PROCESS.csv | 15 | 4 | 0 | 10 | 0 | 1 | 0 | 2026-12-02 | BOSS (owner needed on 3) |
-| CL-VDRW | Vastu Draw / AstroVastu (vastu-draw.pages.dev): commercial release checklist, 100 points from plans/P10-VDRW-commercial-release-plan-2026-12-10.md | checklists/CL-VDRW.csv | 100 | 23 | 0 | 0 | 0 | 55 | 22 | 2026-12-10 | owner (licence, privacy/terms wording, price, deploy) |
+| CL-VDRW | Vastu Draw / AstroVastu (vastu-draw.pages.dev): commercial release checklist, 100 points from plans/P10-VDRW-commercial-release-plan-2026-12-10.md | checklists/CL-VDRW.csv | 100 | 40 | 0 | 0 | 0 | 47 | 13 | 2026-12-10 | owner (licence, privacy/terms wording, price, deploy) |
 | CL-LALKTB | Jyotish / Lal Kitab Horary (LALKITAB group, code LALKTB): commercial release checklist, 100 points from plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | checklists/CL-LALKTB.csv | 100 | 9 | 0 | 0 | 0 | 57 | 34 | 2026-12-10 | owner (licence, third-party material, hosts, data, deploy) |
 | TOTAL | | | 210 | 43 | 3 | 62 | 0 | 91 | 11 | | |
 
