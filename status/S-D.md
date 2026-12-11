@@ -48,3 +48,17 @@ OWNER-NEEDED:
 5. jyotish-engine PRs #1–5: merge/fix/close per the recommendations above.
 6. Whether to ask GitHub support to purge old commits containing the removed personal data.
 Blockers: LALKTB host and cost need the owner; device tests need the owner.
+
+## H02 11 Dec 08:35 IST
+Done (coordinator approvals, pasted 11 Dec, each checked first):
+- ops-register #32 merged (no CI on docs-only change).
+- vastu-draw #7 merged after branch update and CI pass (tests 48616577248 and 48700402060 pass).
+- jyotish-engine #9 merged after CI pass (tests 48621838520 and 48621862174 pass).
+- ops-register #24, #25, #27, #29: already merged before this run (closing them was refused by GitHub). Nothing to close.
+- Purge request drafted: audit-reports/2026-12-11/S-D/purge-request-draft.md. NOT sent; the coordinator sends it.
+- jyotish-engine PRs #1–#5 (recommendations from H01): not merged, not closed. #2 passes CI but conflicts with main; needs a rebase first. #1, #3, #5: fixes needed. #4: hold.
+- Hosting: recommended option A (server container) noted; nothing bought. Ask before buying.
+Next: Vastu Draw build step (medium effort): regression test for one 0.13.1 fix (plan step 44), on a branch with a PR; rebase jyotish-engine #2.
+OWNER-NEEDED: device test script to be run by owner; hosting cost confirmation (option A); D1 schema approval; disclaimer wording and India-only line; relay room limit.
+Blockers: jyotish-engine #2 conflict (needs rebase; a code change, so I'll do it next, not merge).
+Counts: VDRW YES 50 / TODO 36 / OWNER 14. LALKTB YES 24 / TODO 43 / OWNER 33.
