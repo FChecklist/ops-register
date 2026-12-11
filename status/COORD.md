@@ -236,3 +236,6 @@ Sessions in force: S-A2 (P1-4,12), S-B2 (Games, Townhall, DPDP), S-C2 (Projexa, 
 
 ## R23 11 Dec 19:38 IST
 Plan section 14 holds the current state. Released: Vastu Draw 1.0.1 only. Projexa audits D3 PASS, CI and G2 outstanding. Counts unchanged on the status branches since 19:15; agents working. One fetch from GitHub failed.
+
+## R24 11 Dec 20:07 IST (gate 21:00 at risk)
+Released: Vastu Draw 1.0.1 only (live version checked). Projexa: CI Test FAILED on #514, S-C2 asked; owner answer on older findings pending. Games: payments stay on; refund wording pending; full tests running on partner. Branch checklists stale (S-B 19:15, S-C2 17:44): both asked to push. GitHub fetch failed once.
