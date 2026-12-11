@@ -139,3 +139,9 @@ Counts: DONE 15 | TODO 9 | BLOCKED 2 (network; #2228) | OWNER 1
 - P8 100-step YES/NO: the full list is in the handout section 3 (origin registry/p8-p9-audit-2026-12-10). Not written here: this session has not yet read section 3 in full.
 Next: read handout section 3 and write YES/NO with evidence; start R-50 on a branch if the register row needs no owner; R-40 needs a CI owner.
 OWNER-NEEDED: confirm whether R-93 to R-100 should wait for #507's two audits (recommended: yes).
+
+## PR #507 audits (head 6d41a5bec), owner asked for two independent audits
+
+- Audit B (security, data, migrations): PASS, with two majors to fix or accept before any merge. (1) src/app/api/schedule/tasks/[id]/route.ts PATCH: requireAuth only, no role gate, raw body forwarded; the new code writes milestoneId through it. (2) src/app/api/milestones/[id]/route.ts forwards the body unvalidated; no length cap on the name; validation is upstream in VERIDIAN (not checked). Minors: milestone-to-project ownership not checked on the server; Edit button shown to every role; CHANGELOG names internal IDs (no secrets). No migrations, no secrets, no money-path change in the 20 files.
+- Audit A (correctness, tests): running, verdict pending.
+- This is NOT an approval to merge or deploy. Merge and deploy need the owner's yes.
