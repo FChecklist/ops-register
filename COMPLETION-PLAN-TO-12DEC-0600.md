@@ -162,3 +162,6 @@ RajatSir releases without moving payments to IT Services (later list). Vastu his
 
 ## 30. 22:37 IST
 Projexa CI: only the attendance-sheet timeout fails. Plan change: audit Games heads without waiting for full suites; ask owner to restart the partner laptop.
+
+## 31. Bingo Terms version (11 Dec 22:49 IST)
+Owner: "Yes, keep it". Terms version unchanged; section 8 wording changes under the same version; note the date in the CHANGELOG.
