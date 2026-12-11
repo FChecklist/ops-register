@@ -165,3 +165,16 @@ Projexa CI: only the attendance-sheet timeout fails. Plan change: audit Games he
 
 ## 31. Bingo Terms version (11 Dec 22:49 IST)
 Owner: "Yes, keep it". Terms version unchanged; section 8 wording changes under the same version; note the date in the CHANGELOG.
+
+## 32. Owner delegation, 11 Dec ~23:20 IST
+
+Owner, verbatim: "UPDATE THIS IN YOUR SCHDULER ALSO" and "i give you approval to choose the recommended option on my behalf and keep working so that all 6 (GAMES, TOWNHALL, DPDP, PROJECTS, RAJATSIR, VASTU DRAW) gets completed END TO END WITH ALL 100 steps COMPLETED and get released".
+
+Read as: take the recommended option on open questions; release under the existing gates (tests, two audits PASS on the exact commit, rollback id first, live check after). Supersedes section 20 (Projexa hold). Not covered: payments, keys, secrets, DNS, live DB writes, mail, deletions, paid services, and marking a step done without evidence.
+
+Done now:
+- ops-register #43 and vastu-draw #13 merged.
+- FChecklist/vastu-draw made private (was public, 0 forks, no GitHub Pages). Live site version.json still 1.0.2.
+- Partner laptop: stopped a leftover e2e Next server (C:\work\ct-e2e, PID 7488, started 8 Dec) instead of restarting; free RAM 1.04 -> 1.97 GB.
+- Townhall: mask officials' names in the two public data links (signed log unchanged) passed to S-B2.
+- RELEASE CHECK cron replaced (job 01fa1792) with this instruction.
