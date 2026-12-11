@@ -165,3 +165,11 @@ Next: 14:30 RAM check; the 14:00 gap list is S-B's and S-C's; the Games needs li
 OWNER-NEEDED (not acted on): KAM flow run history; release or keep the 33 locks on failed reservations; 10-row HOA pilot batch.
 Blockers: none.
 Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (paused, no change)
+
+## H14 11 Dec 15:26 IST (Get-Date)
+Done: RAM check: 0.97 GB free on M1 (down from 1.87 GB). No new requests in the lock file since 13:26 (GRANT to S-B's replica run still open; S-B to add DONE). Below 1.5 GB, so no new heavy job may start on M1.
+Doing: nothing new (support scope only).
+Next: 16:00 check; the 18:00 gate is S-B's and S-C's.
+OWNER-NEEDED (not acted on): KAM flow run history; release or keep the 33 locks on failed reservations; 10-row HOA pilot batch.
+Blockers: none.
+Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (paused, no change)
