@@ -50,3 +50,12 @@ Next steps: CI and audits result for 82fc31e; PR 5 and Townhall PR 26 listing; t
 ## Correction (11 Dec 2026, Get-Date)
 - The hourly update above was headed "08:2x IST". The correct time from Get-Date at that point was 08:06 IST. The Bash `date` command in this environment printed a different clock (02:36) and is not used for IST. Use Get-Date only.
 - Earlier entries in commit 11d129a and 2ce6b11 that used Bash `date` for IST are unreliable and are superseded by this file.
+
+## Hourly update, 11 Dec 2026, 08:12 IST (Get-Date)
+- Bingo 1.8.7: head 82fc31e failed CI (two version-pinned tests). Fixed on ba86860 (footer text and test expectations; no code change). Audit A PASS, Audit B PASS on ba86860. CI on ba86860: running.
+- Rollback recorded before deploy: 119ee236-c13d-42ad-8cb7-5f19eac943f9 (ops-register audit-reports/2026-12-11/S-B/DEPLOY-PRE-RECORD-BINGO-1.8.7.md).
+- Asked the coordinator (message 8216c183): approval names 82fc31e, deploy would be ba86860. Waiting for yes or no. No deploy until CI green and the answer is yes.
+- Townhall PR 26 (townhall-records): OPEN, head 0f365f6, mergeable. Not deployed.
+- ops-register PR 5: GitHub said CONFLICTING; a local merge check against main is clean (merge-tree exit 0). GitHub status may be stale; recheck.
+- Phase B step 26 (Bingo route auth) done (commit ef1065f era; file audit-reports/2026-12-11/S-B/P5-PHASEB-PROGRESS.md).
+- OWNER-NEEDED (unchanged): Townhall key rotation; DPDP internal files (not approved to publish); refused-claim message change (not approved).
