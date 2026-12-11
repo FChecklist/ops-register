@@ -191,3 +191,9 @@ Projexa outbox fix needs a server role for "PM or above"; no mapping exists in c
 
 Owner, verbatim: "go ahead, release when audits pass and you take decision."
 Applies under the section 32 gates (tests, two audits PASS on the exact head, rollback id first, live check after). Relayed to S-B2. S-C2 was waiting on the user in its own chat (needs_input), so it was not messaged; the owner is asked to answer it there.
+
+## 36. Choices at 00:40 IST (under sections 32 and 35)
+
+- Projexa: release the web app (PR 507, candidate bd654f66 / merge 1888198d) with the edge function left at v24. Accepted gap: the edge has no PM gate on percentage changes until the owner redeploys the edge (owner step, needs Supabase deploy access; too large for the connector). Same as live today. Open items also listed: outbox path, v1 schedule route, role mapping (manager and above, branch only).
+- RajatSir: docs merge into release/1.4.0-startupcoach-2026-12-10 (no main branch). Deploy waits for the public Turnstile site key (owner copies it from the Cloudflare widget rajatsir-one-page). Test e9a0fa1: 196 run, 194 pass, 2 skipped, 0 fail.
+- Games: Console 70aec41 passed both audits (CI on PR 30 failing on release-list checks, under repair). Bingo and Housie under fix round. K3 row kept under the same Terms version.
