@@ -81,3 +81,6 @@ PR #37 asks for an ops-register version bump when merged. RAM free 0.8 GB.
 | S-D | nothing | 11:07 | waiting on owner (approvals, devices) |
 
 No message sent. RAM free 0.4 GB, which blocks heavy local jobs.
+
+## 11 Dec: ARC Loans (separate session)
+One-slide ecosystem delivered to the owner's Downloads folder; recorded in PROJECTS.json as ARC_LOANS (needs confirmation). Open: confirm the four support players, car company role, legal check on money flow.
