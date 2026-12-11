@@ -210,3 +210,6 @@ Gate 18:00 (fixes in PRs): LATE for Games, Townhall, DPDP, Projexa; Vastu fix re
 | Projexa | NO | 3 (0) | audits A3, B3 FAIL; owner: edge deploy, older risks |
 | Vastu Draw | NO | 20 (0) | owner: sync option |
 | RajatSir | live 1.4.0 | 9 (0) | status text fix testing; one real booking |
+
+## 11 Dec 18:11 IST: archive and ownership
+Sessions in force: S-A2 (P1-4,12), S-B2 (Games, Townhall, DPDP), S-C2 (Projexa, RajatSir), S-D2 (Vastu Draw, then Jyotish). Owner approved option A for Vastu Draw (sync 'not available yet'). Finished older runs archived at the owner's request.
