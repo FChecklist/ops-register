@@ -386,3 +386,9 @@ HOME-PRICE-2.6.2,"Home 2.6.2: cups must show 100=2,399 / 250=3,499 / 500=4,699 +
 LT-SITE-1,"Redo lucifertech.com (checklist-50 row 52): US HOA audience, Venus/Lucifer story, owner lines 3 Dec, contact tina@lucifertech.com, standalone (no other products/people). Owner wants an impression of a 50+ member team working with HOAs in all 50 states: publish only if true, else word it truthfully",BOSS,in progress,owner confirmed claims true 3 Dec; builder queued (BossLT100),2026-12-03
 P1-CANCEL-CREDIT,Console: return Moneypenny credits when a console-paid game is cancelled before start (owner SOP 5 Dec); wording = owner sentence on all games/console/home,BOSS builder,building,2 audits then deploy,2026-12-05
 P1-REFUND-WORDING,"Align refund/credit wording to the owner sentence on console, Housie (flag on), Bingo, Lucky Draw, home",BOSS,Housie in fix round 3; others with their pay switch,,2026-12-05
+DPDP-P1-RETENTION,Retention period for consent records and email logs (owner said forever; Act s.8(7) requires a finite period). Owner to choose.,S-B,open-owner,owner decision (flag 7),2026-12-11
+DPDP-P1-PROCESSOR-CONTRACT,"Processor contract between each company (fiduciary) and us (processor), s.8(2). Owner decision and template.",S-B,open-owner,owner decision (flag 5),2026-12-11
+DPDP-P1-STORAGE-STATEMENT,"What we store (consent records, email logs), where, and disclosure text. Owner said we store no information; not accurate for this module.",S-B,open-owner,owner decision (flag 8),2026-12-11
+DPDP-P1-EMPLOYEE-BASIS,Employees: consent or notice-only route.,S-B,open-owner,owner decision (flag 1),2026-12-11
+DPDP-P1-CHILD-CONSENT,Verifiable parental consent method for under-18 (s.9): design needed.,S-B,open-design,owner direction needed,2026-12-11
+DPDP-P1-SPEC-SIGNOFF,Phase 1 spec in veridian-dpdp PR 5 (draft). Owner sign-off; close misplaced compliance-tracker PR 2231.,S-B,open-owner,owner sign-off,2026-12-11
