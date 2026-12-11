@@ -129,3 +129,11 @@ OWNER-NEEDED now:
 a. Housie PR 39: close it and open a clean prices-only PR? (or do you want the full rebase?)
 b. Deploy PR 63 (start in future) after CI and two audits?
 c. Townhall first launch order (apps/api): still needed before any deploy.
+
+## Hourly update, 11 Dec 2026, 11:21 IST (Get-Date)
+Section 7.1 check first: PR 63 (corporate-tambola, start-in-future) OPEN, head 1062404, CI FAILED. Other open Housie PRs not mine (34-41 etc.). Nothing of mine redone.
+- PR 63 CI failed in each-file: 19 test files fail. Cause: many tests create games with a past start time as fixtures, and the settings path blocks a manual-start game that is waiting past its time (designed flow). This is a product decision, not a one-line fix.
+- Decision needed (OWNER-NEEDED): (a) keep the rule for CREATE only and drop the settings check, then fix the fixtures (test work, several hours); or (b) keep both and update ~19 test files to future starts; or (c) drop PR 63. I will not merge or deploy it.
+- PR 39 still open (conflicts). Waiting for your choice on close and re-open with prices only.
+- Platform capacity run: REQUEST in ram-lock.txt; waiting for S-A grant.
+Next OPEN steps (no owner needed): Housie steps 18-25 (route audit), P6 phase B input audit, P7 phase B route auth.

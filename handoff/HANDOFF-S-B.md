@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 10:45 IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 11:21 IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -63,3 +63,9 @@
 - Not done: Housie PR 39 (conflicts in 20+ files; needs owner choice). Capacity platform run (waiting for RAM grant).
 - Next: audits on PR 63 when CI is green; Housie steps 18-25; P6 input audit; P7 phase B.
 - OWNER-NEEDED: PR 39 approach; deploy PR 63; Townhall launch order.
+
+## Update 11:21 IST
+- PR 63 (start-in-future): CI FAILED in 19 test files (fixtures use past starts; settings path blocks a waiting manual-start game). Not merged. OWNER chooses (a), (b) or (c).
+- PR 39 still conflicting; owner chooses close and re-open with prices only.
+- Capacity platform run: waiting for S-A grant (REQUEST in ram-lock.txt).
+- Next: Housie steps 18-25, P6 input audit, P7 phase B route auth.
