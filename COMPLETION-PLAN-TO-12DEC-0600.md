@@ -159,3 +159,6 @@ Vastu Draw 1.0.2 released (live check passed). Projexa #514 d34371b3 CI pending.
 
 ## 29. Owner: "Yes to both" (11 Dec)
 RajatSir releases without moving payments to IT Services (later list). Vastu history left as is; checked afterwards: vastu-draw is PUBLIC, so the old mobile number is publicly readable in history (owner told). No history rewrite.
+
+## 30. 22:37 IST
+Projexa CI: only the attendance-sheet timeout fails. Plan change: audit Games heads without waiting for full suites; ask owner to restart the partner laptop.

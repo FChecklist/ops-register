@@ -258,3 +258,6 @@ Live versions unchanged; 100-step counts unchanged. CI Test FAIL on Projexa #514
 
 ### 22:07 IST release check
 Vastu Draw 1.0.2 live (privacy page has no mobile number; merged 22:05 IST, before both auditors recorded the final commit 0a2dfa7; difference from audited 715e8ff is one DEPLOYS.md line). Registry rows for 1.0.2 pending from S-D2. Others unchanged. #514 d34371b3 CI Test and Offline e2e pending. Flow chart session running.
+
+### 22:37 IST release check
+Live versions unchanged. #514 d34371b3: one failure, AttendanceSheetClient 5s timeout (known flake), 8017 pass; Offline e2e pass. Partner bun install stalls and low RAM (M1 0.73 GB) block full suites for Games and Townhall; S-B2 told to audit Games heads now. S-C2 waiting on owner in its own chat.
