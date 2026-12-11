@@ -1,1 +1,47 @@
-# Status S-A, 24-hour run to 12 Dec 2026 05:59 IST
+# S-A status (priorities 1, 2, 3, 4, 12) - 11 Dec 2026
+
+## 0. Start checks
+- Read the coordination plan (sections 0, 1, 2, 6): YES (`C:\ct\wt-coord\SESSIONS-24H-2026-12-11.md`).
+- Time from the system clock (IST): YES, 02:25 IST on 11 Dec at start.
+- Own worktree: YES (`C:\ct\_wt_S-A`, branch `status/S-A-2026-12-11`); shared checkout not switched.
+- Project codes from PROJECTS.json: YES for ops-register and daily marketing; api-hub and Moneypenny are not in the confirmed list (UNASSIGNED / MONEYPENNY needs_confirmation).
+- RAM lock: `C:\ct\_coord\ram-lock.txt` exists (header only, no requests). No heavy job was started by S-A in this turn.
+
+## 1. Self-audit of the last 24 hours (YES/NO with evidence)
+| # | Question | Answer | Evidence |
+|---|---|---|---|
+| 1 | Every "done" claim has a commit, PR or test output | NO | Plan CSVs mark several rows DONE from reads (e.g. P2 Outlook count, P1 test run). Counts are recorded, but rows like "Confirm no sends done today" are negatives with no log. |
+| 2 | Every code change tested, tests pass on final commit | NO | api-hub 9a5bdd6: 483/483 with GATEWAY_DIR set (evidence in tests.csv row). Moneypenny PR #16 (297ab2a): 408/408. partner-circle: 154/154 on 80168fc (no change). Daily marketing 99/99 on c8db87b. The api-hub commit `9a5bdd6` is the final one and was tested; the NO is for the earlier "regenerated" claim before the last fix. |
+| 3 | Version, CHANGELOG and registry rows updated and matching live /version.json | NO | api-hub: no version bump or CHANGELOG entry for the converter/manifest change. Moneypenny PR #16: test-only, no version/CHANGELOG. dailymarketingactivities 0.4.0 redeploy: registry row added; live version.json not fetched by me. |
+| 4 | Everything pushed | YES (with one exception) | api-hub `fix/mnp-quote-route-card` pushed at 9a5bdd6. ops-register branches pushed. Exception: `C:\ct\_scratch` contains clones (games-ai-gateway, moneypenny-chat) that are not repo work. |
+| 5 | Open PRs of mine green, mergeable, one-line purpose | NO | ops-register #26, #28, #30: docs-only, merge state not checked this turn. api-hub #3 is NOT a draft (I wrongly described it as one); it contains the converter change and the test marker update. Its CI state was not checked. |
+| 6 | Deployed, sent or written live? | YES (approved) | dailymarketingactivities Pages production redeploy 0899053f on 10 Dec, owner approved the deploy steps in chat; rollback d94d0c39 recorded in ops-register. Owner-set OWNER_TOKEN secret (value kept in a private file, not in any repo). |
+| 7 | Secret or personal data in a public repo | NO (not verified) | I did not scan the repos. The OWNER_TOKEN file is in `C:\ct\_keep\dma-backups\` (not in a repo). Partner-circle/moneypenny test scans were fixed, not run against the full history. |
+| 8 | "Blocked" or "owner" steps truly blocked | NO | Some OWNER steps are now done (dailymarketing deploy steps 1-6 approved and run). Those rows still say OWNER in the plan. Moved back to DONE: see plan update below. |
+
+Every NO becomes first work:
+- Add the api-hub version bump and CHANGELOG entry (own branch).
+- Check CI and merge state of ops-register #26, #28, #30, #31 and api-hub #3.
+- Scan the public repos I touched for secrets (read-only).
+- Update the dailymarketing plan rows for the deploy steps.
+
+## 2. Work so far (this session)
+- api-hub: converter regenerated from Moneypenny master 5a4930f; AI key only where ai_read; game quote excluded; invoice-by-id read and excluded; stale gateway marker updated. Suite 483/483 with GATEWAY_DIR. Commit 9a5bdd6.
+- dailymarketingactivities: production redeploy 0899053f (approved). Rollback d94d0c39.
+- Moneypenny PR #16: test-only fix (skip .claude worktree and .wrangler cache). Merged by owner approval.
+
+## 3. Next steps (P1 > P2 > P3 > P4 > P12)
+1. P1 design item: brand sync (manifest, live-page check, mirrored D1 log, one sync_id) - design + CREATE TABLE IF NOT EXISTS migration on a branch; no live apply.
+2. P2: summarise rajatagarwal@infisuite.com (read only); tracker read only; drafts only, no sends.
+3. P3: api-hub open items (version bump, CHANGELOG, PR state).
+4. P4: Moneypenny/IT Services repo read-only checks.
+5. P12: moneypenny-chat README only; design note.
+
+## Hourly log
+## H01 11 Dec 02:25 IST
+Done: audit (section 1), status file, branch created from origin/coord/sessions-24h-2026-12-11.
+Doing: coordinator message with audit summary; then P1 design.
+Next: api-hub version bump and CHANGELOG (own branch).
+OWNER-NEEDED: confirm Google account spellings (PROJECTS.json has rajatoagarwal@gmail.com; today's note says rajatogarwal@gmail.com). Confirm SEND_ENABLED is not 1 in production and what triggered the 4 Dec send run. Provide the contact file for the 50-a-day finds. Confirm whether KAM flow A is on. Merge decisions: api-hub #3, ops-register #26, #28, #30.
+Blockers: no network to live sites; M2 not reachable from this session.
+Counts: DONE n/a (plan files on PR #8 branch lineage; S-A counts to be refreshed next hour) | TODO n/a | BLOCKED n/a | OWNER n/a
