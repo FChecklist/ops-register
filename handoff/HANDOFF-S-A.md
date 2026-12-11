@@ -13,6 +13,10 @@
 - Hourly update: status/S-A.md and this handoff file, pushed on status/S-A-2026-12-11. No ops-register version row for an hourly update.
 - Api-hub tests need GATEWAY_DIR set to a games-ai-gateway checkout.
 
+## Update 08:4x IST
+- P1 brand map done read-only (PR #35). ASTROVASTU endpoint needs owner.
+- Totals recounted in status/S-A.md (H04).
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.

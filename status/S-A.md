@@ -70,3 +70,18 @@ Next: write the design on a branch in the dailymarketingactivities repo, with a 
 OWNER-NEEDED: (1) turn SEND_ENABLED off until the contact rows are reviewed? (2) approve saving the new contact rows to the marketing database? (3) what triggered the 4 Dec send run? (4) confirm the KAM flow is on.
 Blockers: network to GitHub dropped at times; no network to live sites.
 Counts: unchanged from H02 (plan rows not recounted this hour).
+
+## H04 11 Dec 08:4x IST (time from Get-Date at the write; coordinator note: no activity since 08:29)
+Done: P1 brand map from PROJECTS.json, read-only: 8 of 9 map rows DONE (PR FChecklist/ops-register#35, branch docs/S-A-p1-brand-map-2026-12-11). ASTROVASTU left TODO: PROJECTS.json has astrovastu.lalkitabhorary.com, the directive names vastu-draw.pages.dev (not in PROJECTS.json).
+Recount (plan CSVs on master, 11 Dec):
+| P | DONE | TODO | BLOCKED | OWNER | total |
+|---|---|---|---|---|---|
+| P1 | 35 | 40 | 5 | 20 | 100 |
+| P2 | 28 | 54 | 9 | 9 | 100 |
+| P3 | 16 | 63 | 2 | 19 | 100 |
+| P4 | 20 | 60 | 8 | 12 | 100 |
+| P12 | 11 | 68 | 3 | 18 | 100 |
+Doing: P1 brand-sync design (no owner needed for the design; no live apply).
+Next: PR #35 for coordinator review; then P2 read-only.
+OWNER-NEEDED: SEND_ENABLED off until contacts are reviewed? Approve saving new contact rows? Trigger of 4 Dec send run? KAM flow on? Which endpoint is ASTROVASTU (vastu-draw.pages.dev or astrovastu.lalkitabhorary.com)?
+Blockers: none that stop P1 design or P2 read-only work.
