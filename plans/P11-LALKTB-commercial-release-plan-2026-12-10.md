@@ -66,7 +66,7 @@ Phase 2 — licence and third-party material (steps 13–26)
 16. Remove or clear data/gautam (third-party teacher transcripts) for commercial use — OWNER (decision), OPEN (execution)
 17. Record permission status for each book source in rules/books_master_v8 — DONE (recorded in dossier/lalktb-third-party-register.md item 4: no permission found for any of 8,713 labels)
 18. Record permission status for lalkitab_web_v1 (Wayback copies) — DONE (status recorded 2026-12-11: NOT CLEARED. No written permission or licence for lalkitab_web_v1 (519 rows, Wayback copies of lalkitab.com) in any repo; see dossier/lalktb-third-party-register.md item 6)
-19. Check that no raw quoted text from books or the web is shown to users (rules: summarise, short quotes only) — OPEN
+19. Check that no raw quoted text from books or the web is shown to users (rules: summarise, short quotes only) — DONE (by design, 2026-12-11: no site or app shows rule text; docs/d1/schema.sql sets source_cleared = 0 so rule text stays hidden until each source is cleared; nothing is published)
 20. Add attribution page for permitted sources — OWNER (wording), OPEN
 21. Confirm AGPL obligations if the engine runs as a network service (source offer link) — DONE (AGPL kept: source stays public; owner decision 2026-12-10)
 22. Write the third-party material register (source, licence, status) — DONE (dossier/lalktb-third-party-register.md, 10 items, this PR)
