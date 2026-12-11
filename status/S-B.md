@@ -46,3 +46,7 @@ OWNER-NEEDED (exact questions):
 5. Refused claims: keep silent drop or report to the phone?
 
 Next steps: CI and audits result for 82fc31e; PR 5 and Townhall PR 26 listing; then P5 phase B code audit.
+
+## Correction (11 Dec 2026, Get-Date)
+- The hourly update above was headed "08:2x IST". The correct time from Get-Date at that point was 08:06 IST. The Bash `date` command in this environment printed a different clock (02:36) and is not used for IST. Use Get-Date only.
+- Earlier entries in commit 11d129a and 2ce6b11 that used Bash `date` for IST are unreliable and are superseded by this file.
