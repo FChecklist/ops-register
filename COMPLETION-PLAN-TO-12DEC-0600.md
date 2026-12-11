@@ -101,3 +101,6 @@ Order: Games, Projexa, DPDP, Townhall, RajatSir, Vastu Draw. Next time gate 21:0
 
 Sessions: S-A2 local_4f2c813f (P1-4,12, RAM master), S-B2 local_9c616993, S-C2 local_80e6a02c, S-D2 local_f979aacb (phone tester). Machines: section 13.
 Owner approvals recorded: sections 5 (release authority), 10 (Projexa), 12 (F1). Vastu option A given in chat.
+
+## 15. Games prices (11 Dec 19:48 IST)
+Asked: should the Games prices and Razorpay mention stay visible for this release? Owner: "Keep them". Payments stay off; no working pay or checkout action allowed.
