@@ -40,6 +40,12 @@
 - Open PRs of mine: #35 (P1 map), #37 (VDRW registry).
 - P2 recount failed (network); redo next hour.
 
+## Update (11 Dec late morning)
+- Merged ops-register #35 and #37. Findings in #42.
+- KAM: stopped 1 Dec in Outlook. Owner to check the cloud run history.
+- 164 failed rows = 117 contacts; 33 locked. Decision pending.
+- Contact batch approved; pilot (10 rows) proposed.
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.

@@ -130,3 +130,13 @@ Doing: nothing new that needs a merge, deploy or send.
 Next: recount P1-P12 from master when the network is back; re-check RAM at 11:39.
 OWNER-NEEDED: why the KAM flow has not sent since 1 Dec (run history or screenshot); what to do with the 164 failed send reservations; approve merging PR #37 and PR #35; approve the new contact batch for saving.
 Blockers: GitHub connection dropped at 11:26 (fetch failed).
+
+## H10 11 Dec 11:4x IST (Get-Date at write)
+Owner answers applied:
+1. KAM: no KAM mail since 1 Dec 16:15 in Outlook Sent Items; no bounces or replies in the Inbox since 1 Dec. Flow reported on, but not sending. Needs the cloud run history. Findings in ops-register PR #42.
+2. 164 failed reservations: 164 failed send rows over 117 contacts. 33 contacts still locked for 6 months; 131 rows are on contacts still marked new. Decision needed: release or keep the locks (database write).
+3. Merged: ops-register PR #35 and PR #37.
+4. New contacts approved. Research not started; staging file is empty. Proposed pilot: 10 verified HOA USA rows, each with a source URL, before the full 50.
+Also: ops-register PR #42 holds the findings (docs only).
+OWNER-NEEDED: KAM flow run history (screenshot or export); release or keep the 33 locks; start the 10-row pilot.
+Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (no change this hour; recount from master pending)
