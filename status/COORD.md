@@ -111,3 +111,14 @@ Owner: 'Yes, release them' (limits recorded in COMPLETION-PLAN-TO-12DEC-0600.md 
 | Vastu Draw | NO (live 1.0.0) | 35 of 44 at 12:30; fixes in PR 9 under audit | audits, owner |
 | RajatSir | live 1.4.0, booking journey unproven | 60 of 69 marked | one real free booking |
 Gate 14:00 (gap lists): S-B, S-C, S-D delivered. Gate 18:00 at risk: most steps NOT CHECKED.
+
+## R11 11 Dec 13:37 IST
+| Product | Released | R1 steps not yet YES (change) | Blocking |
+|---|---|---|---|
+| Games | NO | 55 of 63 (0) | owner browser-walk OK; checks |
+| Townhall | NO | 60 of 63 (0) | owner navigation/pricing |
+| DPDP | NO | 62 of 63 (0) | owner a/b/c: 28 tests fail |
+| Projexa | NO | 37 of 38 (0) | S-C session failed again at 13:35 |
+| Vastu Draw | NO | not recounted (evidence 20 of 100 PASS) | audits; S-D asked |
+| RajatSir | live 1.4.0 | 60 of 69 (0) | one real booking |
+No step movement. Plan change: S-C needs compaction or handover; checks need to be run, not just listed.
