@@ -116,3 +116,16 @@ OWNER-NEEDED (unchanged, plus new):
 3. Platform capacity run: RAM grant and replica.
 4. Townhall: is the open event-create route protected enough (Turnstile and rate limits) before launch?
 5. Townhall PR 26 merge yes or no; Townhall launch order (first production deploy).
+
+## Hourly update, 11 Dec 2026, 10:45 IST (Get-Date)
+Owner decisions acted on:
+1. Housie start-in-the-future rule: DONE on branch fix/start-in-future-2026-12-11, PR 63 (corporate-tambola). Create and change refuse a past start (400, start-in-past). 2 tests pass. CI running. NOT deployed (deploy needs owner go). Section 7.1: no open PR of mine duplicated.
+2. Housie PR 39 merge: NOT merged. GitHub refused: conflicting in 20+ files (ai-link.ts, big.js, board.js, releases.json, tests). A conflict resolution changes game code and needs its own audits. Recommended: close PR 39 and open a small clean PR with only the approved prices (2,999 / 4,999 / 7,499) on current master. OWNER-NEEDED: which? (I will not close it without yes.)
+3. Platform capacity run: REQUEST written to C:\ct\_coord\ram-lock.txt (10:45 IST). Not run until S-A grants it. Plan: HTTP stack replica with synthetic players in CI or M2.
+4. Townhall open event create: CHECKED: 5 creates per IP per hour, Turnstile check, mail quota (apps/api/src/handler.ts). Protected.
+5. Townhall PR 26 merged (3d678c5): the I-agree tick box is hidden. No deploy (the Townhall app is not launched).
+Records: ops-register P6 and S-B folders; handoff updated.
+OWNER-NEEDED now:
+a. Housie PR 39: close it and open a clean prices-only PR? (or do you want the full rebase?)
+b. Deploy PR 63 (start in future) after CI and two audits?
+c. Townhall first launch order (apps/api): still needed before any deploy.

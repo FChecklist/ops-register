@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 10:21 IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 10:45 IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -57,3 +57,9 @@
 - Open question: POST /api/events (open event creation) abuse controls before launch.
 - Next: Housie steps 18-25; P6 phase B input audit; P7 phase B.
 - OWNER-NEEDED: Housie start-in-the-future rule; merge PR 39; platform capacity run; Townhall event-create protection; Townhall PR 26 and launch order.
+
+## Update 10:45 IST
+- Completed: Townhall PR 26 MERGED (3d678c5, no deploy). Housie start-in-future rule on PR 63 (CI running; no deploy). Townhall event-create protection verified (rate limit, Turnstile, mail quota). Capacity run REQUEST filed (ram-lock.txt).
+- Not done: Housie PR 39 (conflicts in 20+ files; needs owner choice). Capacity platform run (waiting for RAM grant).
+- Next: audits on PR 63 when CI is green; Housie steps 18-25; P6 input audit; P7 phase B.
+- OWNER-NEEDED: PR 39 approach; deploy PR 63; Townhall launch order.
