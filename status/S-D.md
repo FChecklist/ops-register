@@ -138,3 +138,12 @@ Next: after owner decisions, re-check the open list. Candidate needing no device
 OWNER-NEEDED: merge vastu-draw #8, ops-register #38, #39; D1 option (existing `rules` table or new table name); privacy decision on vc_person / owner_* rows and on personal.py HOME coordinates; hosting cost check before any deploy; which "yes" and "ok approved" refer to; phone internet or laptop-only test.
 Blockers: none that stop work.
 Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.
+
+## H12 11 Dec 12:07 IST
+Done: PR check (ops #14 merged; open mine: #38, #39, #40; vastu #8 mine; engine #1–5 other sessions). Open on master: VDRW 35, LALKTB 39.
+Done: user asked for GitHub ops-register updates: ops-register PR #40 adds the 11 Dec S-D work to REG-WORKLOG.csv (PR merges, palette test, timezone check, D1 read-only check) and the OnePlus device results file.
+Doing: nothing else this hour.
+Next: after owner decisions, re-check the list. No safe non-owner step found this hour beyond register updates.
+OWNER-NEEDED: merge ops #38, #39, #40; vastu-draw #8; D1 option (existing `rules` table or a new table name); privacy on vc_person and owner_* rows and on personal.py HOME coordinates; hosting cost check (Cloudflare Containers) before any deploy; which "yes" and "ok approved" refer to; phone internet or laptop-only test.
+Blockers: none that stop work.
+Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33 (68 partial, in #39).
