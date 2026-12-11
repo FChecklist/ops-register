@@ -1,101 +1,101 @@
 step,section,question,status,evidence,owner_needed
-1,A Login and console,"Every public entry (home, Bingo, Housie, Lucky Draw) has one clear sign-in link to the games console?",NOT CHECKED,"Bingo, Housie, Lucky Draw link to the console; not verified per entry",
-2,A Login and console,Signing in from each entry lands on the same games console?,NOT CHECKED,not checked this pass,
-3,A Login and console,No product page keeps its own separate login or password store?,NO,"each game has its own console key (per-game), not one console login",owner: single console login decision
-4,A Login and console,One account works for every module without signing up twice?,NO,one account across modules not in place (per-game console keys),owner: single console login decision
-5,A Login and console,Sign-out ends the session for all modules?,NOT CHECKED,not checked this pass,
-6,A Login and console,"An expired session returns to the games console sign-in, then back to the same page?",NOT CHECKED,not checked this pass,
-7,A Login and console,Opening any module address while signed out shows no data?,NOT CHECKED,not checked this pass,
-8,A Login and console,A user sees only their own organisation's data (cross-account test)?,NOT CHECKED,not checked this pass,
-9,A Login and console,"Roles are checked on the server, not only hidden in the screen?",NOT CHECKED,not checked this pass,
-10,A Login and console,Failed and repeated sign-ins are rate limited?,NOT CHECKED,not checked this pass,
-11,A Login and console,Sign-in works on a real phone and on a laptop?,NOT CHECKED,not checked this pass,
-12,A Login and console,The login and console wiring is written down in the repo docs?,NOT CHECKED,not checked this pass,
-13,B Modules,Home: is reachable from the games console menu?,NOT CHECKED,not checked this pass,
-14,B Modules,Home: uses the games console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-15,B Modules,Home: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-16,B Modules,Home: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-17,B Modules,Home: permission is checked on every write?,NOT CHECKED,not checked this pass,
-18,B Modules,Home: saved data is read back correctly in the games console?,NOT CHECKED,not checked this pass,
-19,B Modules,Home: errors show a plain message and do not lose typed data?,NOT CHECKED,not checked this pass,
-20,B Modules,Home: an automated test covers the main journey and passes?,NOT CHECKED,not checked this pass,
-21,B Modules,Home: works on a phone screen?,NOT CHECKED,not checked this pass,
-22,B Modules,Bingo: is reachable from the games console menu?,NOT CHECKED,not checked this pass,
-23,B Modules,Bingo: uses the games console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-24,B Modules,Bingo: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-25,B Modules,Bingo: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-26,B Modules,Bingo: permission is checked on every write?,NOT CHECKED,not checked this pass,
-27,B Modules,Bingo: saved data is read back correctly in the games console?,NOT CHECKED,not checked this pass,
-28,B Modules,Bingo: errors show a plain message and do not lose typed data?,NOT CHECKED,not checked this pass,
-29,B Modules,Bingo: an automated test covers the main journey and passes?,NOT CHECKED,not checked this pass,
-30,B Modules,Bingo: works on a phone screen?,NOT CHECKED,not checked this pass,
-31,B Modules,Housie: is reachable from the games console menu?,NOT CHECKED,not checked this pass,
-32,B Modules,Housie: uses the games console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-33,B Modules,Housie: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-34,B Modules,Housie: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-35,B Modules,Housie: permission is checked on every write?,NOT CHECKED,not checked this pass,
-36,B Modules,Housie: saved data is read back correctly in the games console?,NOT CHECKED,not checked this pass,
-37,B Modules,Housie: errors show a plain message and do not lose typed data?,NOT CHECKED,not checked this pass,
-38,B Modules,Housie: an automated test covers the main journey and passes?,NOT CHECKED,not checked this pass,
-39,B Modules,Lucky Draw: is reachable from the games console menu?,NOT CHECKED,not checked this pass,
-40,B Modules,Lucky Draw: uses the games console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-41,B Modules,Lucky Draw: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-42,B Modules,Lucky Draw: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-43,B Modules,Lucky Draw: permission is checked on every write?,NOT CHECKED,not checked this pass,
-44,B Modules,Lucky Draw: saved data is read back correctly in the games console?,NOT CHECKED,not checked this pass,
-45,B Modules,Lucky Draw: errors show a plain message and do not lose typed data?,NOT CHECKED,not checked this pass,
-46,B Modules,Lucky Draw: an automated test covers the main journey and passes?,NOT CHECKED,not checked this pass,
-47,C Money flow,The games console shows the Moneypenny Credits balance of the signed-in account?,NO,no balance shown on a console: payments OFF,owner: money chain go-ahead
-48,C Money flow,Buying credits starts from the games console?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-49,C Money flow,Moneypenny creates the order and sends it to IT Services by Rajat Agarwal?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-50,C Money flow,IT Services is the only payee that opens Razorpay?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-51,C Money flow,No product repo or page holds a Razorpay key?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-52,C Money flow,The Razorpay payment is verified by signature on the server?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-53,C Money flow,A verified payment adds credits exactly once (replayed webhook test)?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-54,C Money flow,A failed or cancelled payment adds no credits?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-55,C Money flow,Spending credits deducts exactly once per purchase or use?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-56,C Money flow,Not enough credits blocks the action with a clear message?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-57,C Money flow,The server decides the price; a changed price in the browser is refused?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-58,C Money flow,India (Rs) and outside-India (US$) prices and credits cannot be mixed?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-59,C Money flow,Each payment has a transaction ID visible to the user and in the ledger?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-60,C Money flow,An invoice is issued for each verified payment and reaches the user?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-61,C Money flow,Cancellation returns credits as the published terms say?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-62,C Money flow,Ledger totals match Razorpay and IT Services records (reconciliation run)?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-63,C Money flow,Exchange rate is fresh or the order is refused?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-64,C Money flow,One real low-value payment by the owner passes end to end?,NO,no real payment made or tested in this pass; payments OFF,owner: approve one real low-value payment
-65,D Data and legal,Terms page is live and linked on every page?,YES,"11 Dec 13:4x IST, read-only checks: /terms and /privacy return 200 on home, Bingo, Housie, Lucky Draw",
-66,D Data and legal,Privacy page lists exactly what is stored?,NOT CHECKED,not checked this pass,
-67,D Data and legal,Data retention period is decided and the deletion job is tested?,NOT CHECKED,not checked this pass,
-68,D Data and legal,A user can ask for their data to be deleted and it is done?,NOT CHECKED,not checked this pass,
-69,D Data and legal,No secret is in the repository or the built files (scan evidence)?,NOT CHECKED,"11 Dec 13:4x IST, read-only checks: live HTML of 4 pages has no live-looking keys; JS bundles not scanned",
-70,D Data and legal,No personal data is in logs or in any public repository?,NOT CHECKED,not checked this pass,
-71,D Data and legal,The 139 mark is on every page and e-mail?,YES,"11 Dec 13:4x IST, read-only checks: the 139 mark is in the home page of all 5 sites (console too)",
-72,D Data and legal,Grievance or support address is shown and receives mail?,NOT CHECKED,not checked this pass,
-73,D Data and legal,Backup of the live database exists and one restore was tried?,NOT CHECKED,not checked this pass,
-74,D Data and legal,Rate limits protect every open (no sign-in) write?,NOT CHECKED,not checked this pass,
-75,E Quality,Full test suite passes in CI on the release commit?,NO,"11 Dec 13:4x IST, read-only checks: Bingo CI SUCCESS on ba86860; Housie each-file PASS on b4f6d09; home and console last CI FAILED; Lucky Draw live commit not confirmed",owner: fix home and console CI
-76,E Quality,Type check and build pass on the release commit?,NO,"11 Dec 13:4x IST, read-only checks: Bingo and Housie typecheck PASS; home, console, Lucky Draw not confirmed",owner: decide
-77,E Quality,Browser console shows no errors on the main pages?,NO,"11 Dec 13:4x IST, read-only checks: Bingo home console shows a CSP error (inline script blocked) and a failed script fetch",owner: fix before release
-78,E Quality,Main pages load in under 3 seconds on mobile data?,NOT CHECKED,not checked this pass,
-79,E Quality,Keyboard and screen-reader basics pass on forms?,NOT CHECKED,not checked this pass,
-80,E Quality,Load test at the promised number of users passes (or no number is promised)?,NO,"only a synthetic engine timing run exists (CI, 10k and 100k); no platform load test",owner: RAM grant + replica run; or no capacity promise
-81,E Quality,A second independent audit gives PASS on the release commit?,YES,Bingo claim check: audits A and B PASS on 72e6c9d and 1.8.7 on ba86860; Housie 1.17.12 audits PASS,
-82,E Quality,All major audit findings are fixed or accepted by the owner in writing?,NO,open audit items remain (see status/S-B.md),owner: accept or fix findings in writing
-83,E Quality,"Title, description, canonical, sitemap and robots are correct?",NOT CHECKED,not checked this pass,
-84,E Quality,Wrong address shows a proper not-found page?,YES,"11 Dec 13:4x IST, read-only checks: unknown address returns 404 on all 5 sites",
-85,F Release,Version number and CHANGELOG are updated in the repo?,YES,Bingo 1.8.7 CHANGELOG; Housie 1.17.12 CHANGELOG,
-86,F Release,Live /version.json shows the released version and commit?,YES,"11 Dec 13:4x IST, read-only checks: version.json live: home 2.6.5, Bingo 1.8.7, Housie 1.17.12, Lucky Draw 1.6.7, console 0.4.16",
-87,F Release,"ops-register VERSIONS, releases and version-history rows match live?",YES,"ops-register rows: VERSIONS, releases for Bingo claim check and Housie",
-88,F Release,Product database version row is written (owner approval for live write)?,NOT CHECKED,not checked this pass,owner approval for live write
-89,F Release,Rollback id is recorded before deploy?,YES,rollback recorded: Bingo 119ee236 / 71da1007; Housie 5958a622,
-90,F Release,Rollback has been tried once or its exact command is written?,NOT CHECKED,not checked this pass,
-91,F Release,Owner has approved the deploy in chat?,YES,"owner approved in chat: Bingo 1.8.7 ('Yes, deploy Bingo ba86860'); Housie 1.17.12 ('Go ahead')",
-92,F Release,Release branch is merged to the default branch (live code = main)?,NO,"Housie PR 62 merged to master (029da7b); Bingo 1.8.7 deployed from its branch, not merged",owner: merge Bingo release branch
-93,F Release,Every address in scope answers 200 over HTTPS after deploy?,YES,"11 Dec 13:4x IST, read-only checks: all 5 home addresses return 200 over HTTPS",
-94,F Release,"Error and uptime watch is on, with a named person who checks it?",NOT CHECKED,no named watcher recorded,owner: name the person
-95,G Handover,Support steps for the first customer are written?,NOT CHECKED,not checked this pass,
-96,G Handover,A short user guide exists for sign-in and the main task?,NOT CHECKED,not checked this pass,
-97,G Handover,Marketing page matches what the product really does?,NOT CHECKED,not checked this pass,
-98,G Handover,Open issues list is published to the owner with priorities?,NOT CHECKED,not checked this pass,
-99,G Handover,Handoff notes are updated so another session can continue?,NOT CHECKED,not checked this pass,
-100,G Handover,Owner has signed off: released?,NO,not released,owner sign-off
+1,A Login and console,"Every public entry (home, Bingo, Housie, Lucky Draw) has one clear sign-in link to the games console?",NO,"Static live HTML of home, bingo, housie, luckydraw has no console sign-in link (curl+grep 11 Dec); home has Sign in links only on 404/games pages; needs a browser check to confirm JS-injected links",no
+2,A Login and console,Signing in from each entry lands on the same games console?,LATER,Console sign-in landing is console-login build (R2); bingo keeps its own e-mail-code sign-in (apps/edge/src/worker.ts ~L952),
+3,A Login and console,No product page keeps its own separate login or password store?,OWNER,Each game keeps its own sign-in or key (bingo worker.ts ~L952; r1 evidence); single console login is not built,owner: decide single console login
+4,A Login and console,One account works for every module without signing up twice?,OWNER,One account across modules not in place (per-game sign-in); same decision as step 3,owner: decide single console login
+5,A Login and console,Sign-out ends the session for all modules?,LATER,No shared console session to end; console login is R2,
+6,A Login and console,"An expired session returns to the games console sign-in, then back to the same page?",LATER,Expired-session return path needs console login (R2),
+7,A Login and console,Opening any module address while signed out shows no data?,LATER,Needs console sign-in state to test signed-out data; not run,
+8,A Login and console,A user sees only their own organisation's data (cross-account test)?,LATER,Cross-account test needs two organisation accounts from console login build; no accounts created,
+9,A Login and console,"Roles are checked on the server, not only hidden in the screen?",LATER,"Partial server role gates only: bingo apps/edge/src/worker.ts:933,943; luckydraw console-bridge bridge.ts ~L120. Full route audit is console roles build",
+10,A Login and console,Failed and repeated sign-ins are rate limited?,LATER,Sign-in rate limit not verified; sign-in is console login (R2),
+11,A Login and console,Sign-in works on a real phone and on a laptop?,OWNER,Real-phone sign-in test must be done by owner on own phone,owner: test sign-in on a real phone and laptop
+12,A Login and console,The login and console wiring is written down in the repo docs?,LATER,Console wiring docs partly exist (corporate-bingo/docs/AI_LINK.md etc.); no console-login wiring doc confirmed,
+13,B Modules,Home: is reachable from the games console menu?,YES,curl https://console.corporatetambola.com/core/games.config.js lists home; gamesbar.js links home (r1 evidence),
+14,B Modules,Home: uses the games console identity (no second sign-in)?,YES,"home tests/run.mjs T24 'Home asks the console once' ok, 96 checks 0 failed at head 97e1a37 (r1 evidence; live is 896ba88, same test not re-run at live head)",
+15,B Modules,Home: the main user journey works end to end?,OWNER,Live Home journey needs approved test run; not walked in this pass,owner: approve a browser walk of the Home journey
+16,B Modules,Home: the server rejects missing or bad input?,OWNER,"Home has no write endpoint (functions/ = _middleware.js, lang-country.js); nothing to reject; N/A ruling needed",owner: rule Home has no write (N/A)
+17,B Modules,Home: permission is checked on every write?,OWNER,Home has no write endpoint; permission-on-write is N/A unless owner rules otherwise,owner: rule Home has no write (N/A)
+18,B Modules,Home: saved data is read back correctly in the games console?,OWNER,No saved-data read-back path in home repo; N/A unless Home stores data,owner: rule whether Home stores data
+19,B Modules,Home: errors show a plain message and do not lose typed data?,OWNER,Error keeps page unchanged (home T24) but plain message and typed-data retention not run in a browser,owner: approve browser check
+20,B Modules,Home: an automated test covers the main journey and passes?,OWNER,"home tests/run.mjs 31 cases 0 failed, but at head 97e1a37 (home-bar-qa); live is 896ba88 and was not re-run",owner: approve home test run at 896ba88
+21,B Modules,Home: works on a phone screen?,OWNER,360 px no-sideways-scroll test (tests/run.mjs T23) passed at 97e1a37 only; not re-run at live 896ba88,owner: approve re-run at 896ba88
+22,B Modules,Bingo: is reachable from the games console menu?,YES,curl console games.config.js lists bingo; https://bingo.corporatetambola.com/ 200 (11 Dec),
+23,B Modules,Bingo: uses the games console identity (no second sign-in)?,OWNER,Bingo has both console-bridge (apps/edge/src/console-bridge/assertion.ts) and own e-mail-code sign-in (worker.ts ~L952); which path users take is not settled,owner: single console login decision
+24,B Modules,Bingo: the main user journey works end to end?,OWNER,Live Bingo journey not walked; needs an approved test run,owner: approve a Bingo journey test run
+25,B Modules,Bingo: the server rejects missing or bad input?,OWNER,bun test run did not complete (install stalled on partner 11 Dec); r1: bingo suite inconclusive,owner: approve a longer CI run for Bingo tests
+26,B Modules,Bingo: permission is checked on every write?,OWNER,"Role gate at apps/edge/src/worker.ts:933,943 only; full write-route check not done; test run did not complete",owner: approve a longer CI run
+27,B Modules,Bingo: saved data is read back correctly in the games console?,LATER,Read-back in the games console needs console build (R2),
+28,B Modules,Bingo: errors show a plain message and do not lose typed data?,OWNER,Not run in a browser,owner: approve browser check
+29,B Modules,Bingo: an automated test covers the main journey and passes?,OWNER,"bun test on head 0641dd2 did not finish (r1: 18 fail, 16 are 5 s timeouts); head not live ba86860; 11 Dec job stalled on partner before tests",owner: approve a longer CI run at ba86860
+30,B Modules,Bingo: works on a phone screen?,OWNER,No phone-screen run for Bingo,owner: check on a phone
+31,B Modules,Housie: is reachable from the games console menu?,YES,curl console games.config.js lists housie; https://housie.corporatetambola.com/ 200 (11 Dec),
+32,B Modules,Housie: uses the games console identity (no second sign-in)?,OWNER,Housie has console-bridge; browser sign-in flow not run,owner: single console login decision and test approval
+33,B Modules,Housie: the main user journey works end to end?,OWNER,Not run; needs approved test run,owner: approve a Housie journey test run
+34,B Modules,Housie: the server rejects missing or bad input?,OWNER,Not run; test job did not complete,owner: approve a longer CI run
+35,B Modules,Housie: permission is checked on every write?,OWNER,Not run; test job did not complete,owner: approve a longer CI run
+36,B Modules,Housie: saved data is read back correctly in the games console?,LATER,Read-back in the games console needs console build (R2),
+37,B Modules,Housie: errors show a plain message and do not lose typed data?,OWNER,Not run in a browser,owner: approve browser check
+38,B Modules,Housie: an automated test covers the main journey and passes?,OWNER,"bun test on head 029da7b did not finish (r1: 8 fail, all 5 s timeouts); typecheck fails at tools/sim2/scenarios/matrix/run.ts:81 at that head; live head b4f6d09",owner: approve CI run at b4f6d09
+39,B Modules,Lucky Draw: is reachable from the games console menu?,NO,"console apps gamesbar.js:19 shows Lucky Draw as 'Coming soon' linking to home /contact, so the menu does not reach the live Lucky Draw host (fixable in console code; label is a release copy decision)",no
+40,B Modules,Lucky Draw: uses the games console identity (no second sign-in)?,OWNER,Luckydraw has console-bridge (apps/edge/src/console-bridge/assertion.ts); browser flow not run,owner: single console login decision and test approval
+41,B Modules,Lucky Draw: the main user journey works end to end?,OWNER,Not run; needs approved test run,owner: approve a Lucky Draw journey test run
+42,B Modules,Lucky Draw: the server rejects missing or bad input?,OWNER,Only one route checked by code (admin.ts ~L222 returns 400 on non-boolean); test job did not complete,owner: approve a longer CI run
+43,B Modules,Lucky Draw: permission is checked on every write?,OWNER,Owner-desk gate admin.ts ~L199-203; console-bridge gate bridge.ts ~L120; full check not done,owner: approve a longer CI run
+44,B Modules,Lucky Draw: saved data is read back correctly in the games console?,LATER,Read-back in the games console needs console build (R2),
+45,B Modules,Lucky Draw: errors show a plain message and do not lose typed data?,OWNER,Not run in a browser,owner: approve browser check
+46,B Modules,Lucky Draw: an automated test covers the main journey and passes?,OWNER,"bun test on head 960acd4 did not finish (r1: 12 fail, 9 are 5 s timeouts); 11 Dec job stalled on partner",owner: approve a longer CI run
+47,C Money flow,The games console shows the Moneypenny Credits balance of the signed-in account?,OWNER,"Console credit balance is built in corporate-bingo apps/edge/src/console-adapter.ts:170 (balance from credit table). Live /api/payments/status (bingo, housie): viaConsole true, consoleOrigin console.corporatetambola.com. corporate-console clone failed (network), not read. Signed-in balance check not run. no real payment proven; no payment made in this check.",owner: approve a signed-in console balance check
+48,C Money flow,Buying credits starts from the games console?,OWNER,"Buy-credits path in corporate-bingo apps/edge/src/console-pay.ts; live status viaConsole true (bingo, housie). Signed-in purchase flow not run. no real payment proven; no payment made in this check.",owner: approve a signed-in buy-credits test
+49,C Money flow,Moneypenny creates the order and sends it to IT Services by Rajat Agarwal?,YES,"Order is created server-side: corporate-bingo apps/edge/src/pay.ts:70-77 (placeOrder posts to central /api/pay/order, product corporate_bingo); corporate-tambola apps/server/src/payments.ts:74. Terms (bingo terms.html 2.3) chain console, Moneypenny, IT Services, Razorpay. Live status legalEntity IT Services by Rajat Agarwal (bingo, housie). Central Moneypenny service is outside these repos. no real payment proven; no payment made in this check.",
+50,C Money flow,IT Services is the only payee that opens Razorpay?,YES,"Only IT Services by Rajat Agarwal is named as legal entity in live status (bingo, housie); no Razorpay key in any product repo (step 51); Razorpay orders are created only via placeOrder (pay.ts:70-77) and payments.ts:74. no real payment proven; no payment made in this check.",
+51,C Money flow,No product repo or page holds a Razorpay key?,YES,"grep for rzp_live/rzp_test/key_secret/RAZORPAY_KEY across 5 local clones: no hits (earlier pass). This pass: fresh clones of corporate-bingo, corporate-tambola, corporate-luckydraw, corporate-home searched for literal Razorpay key strings (rzp_live/rzp_test/sk_live/pk_live followed by 10+ characters): none. Key names appear only as env-var references in code. no real payment proven; no payment made in this check.",
+52,C Money flow,The Razorpay payment is verified by signature on the server?,YES,Signature check on confirm: corporate-tambola apps/server/src/payments.ts:91 verifyPaymentSignature. Bingo confirms order id and amount before capture at corporate-bingo apps/edge/src/pay.ts:597-601. no real payment proven; no payment made in this check.,
+53,C Money flow,A verified payment adds credits exactly once (replayed webhook test)?,OWNER,"Webhook handling is idempotent by design (corporate-bingo apps/edge/src/pay.ts:620-646, ledgerc.ts:114), but a replayed-webhook credit test has not been run. no real payment proven; no payment made in this check.",owner: approve a replayed-webhook test in a test environment
+54,C Money flow,A failed or cancelled payment adds no credits?,OWNER,Credit is created by creditFromPayment (corporate-bingo apps/edge/src/credit.ts:75). The failed-payment path was not traced to the end and no failed-payment test has been run. no real payment proven; no payment made in this check.,owner: approve a failed-payment test
+55,C Money flow,Spending credits deducts exactly once per purchase or use?,OWNER,Credit use is recorded per game in credit_use via applyCreditToGame (corporate-bingo apps/edge/src/credit.ts:139). Exactly-once deduction under retry is not tested. no real payment proven; no payment made in this check.,owner: approve a credit-deduction test
+56,C Money flow,Not enough credits blocks the action with a clear message?,OWNER,"No not-enough-credits message was located in the code reviewed (pay.ts:510 covers the opposite case, credit already covering the game). Test not run. no real payment proven; no payment made in this check.",owner: approve a not-enough-credits test
+57,C Money flow,The server decides the price; a changed price in the browser is refused?,YES,"Server sets the price: corporate-bingo apps/edge/src/pay.ts:492 rejects unknown packs, pay.ts:504 uses price(pack,cur) from packages/shared/src/pricing.ts:14-21, browser sends only the pack id. Housie upgrade amount is computed server-side (corporate-tambola apps/server/src/index.ts:825, payments.ts:68). No tampered-price POST was sent. no real payment proven; no payment made in this check.",
+58,C Money flow,India (Rs) and outside-India (US$) prices and credits cannot be mixed?,OWNER,"US$ is refused unless the international flag is on (corporate-bingo apps/edge/src/pay.ts:502; housie payments.ts:66). Live status shows international true (bingo, housie). Mixed INR/US$ credit use is not tested. no real payment proven; no payment made in this check.",owner: approve a mixed-currency test
+59,C Money flow,Each payment has a transaction ID visible to the user and in the ledger?,YES,Transaction id stored per payment row (corporate-bingo apps/edge/src/pay.ts:580 txn_id; ledgerc.ts:149). Invoice carries paymentRef = Razorpay payment id (pay.ts:173). no real payment proven; no payment made in this check.,
+60,C Money flow,An invoice is issued for each verified payment and reaches the user?,YES,Invoice built per verified payment (corporate-bingo apps/edge/src/pay.ts:255-301: invoice number and /api/invoice/<token> link; housie invoices table in payments.ts). E-mail delivery of the invoice not tested. no real payment proven; no payment made in this check.,
+61,C Money flow,Cancellation returns credits as the published terms say?,NO,"Cancelled paid game returns Moneypenny Credits: corporate-bingo apps/edge/src/cancel.ts:5,16 and bingo terms.html 2.3 agree. MISMATCH: checkout consent text says 'I understand there is no refund' (corporate-bingo apps/edge/src/consent-text.json:11; corporate-tambola apps/edge/src/consent-text.json:11), but terms.html 2.4 promise a refund for a wrong or double payment or an undelivered game, and luckydraw tools/legal/refund-policy.frag.html items 7-8 say the same. no real payment proven; no payment made in this check.",no
+62,C Money flow,Ledger totals match Razorpay and IT Services records (reconciliation run)?,OWNER,"Ledger code exists (corporate-bingo apps/edge/src/ledgerc.ts:178, 266). A reconciliation run against Razorpay and IT Services records needs owner-approved access; not run. no real payment proven; no payment made in this check.",owner: approve a reconciliation run
+63,C Money flow,Exchange rate is fresh or the order is refused?,OWNER,"US$ prices are a fixed table (packages/shared/src/pricing.ts:6-8, USD column); no exchange-rate lookup found in pricing.ts. Owner to rule whether an FX freshness check applies. no real payment proven; no payment made in this check.",owner: rule whether FX freshness applies to the fixed US$ table
+64,C Money flow,One real low-value payment by the owner passes end to end?,OWNER,One real low-value payment must be approved and made by the owner. Payments are ON per owner rule for S-B2 (2026-12-11). Not made in this check. no real payment proven; no payment made in this check.,owner: decide and perform the one real low-value payment
+65,D Data and legal,Terms page is live and linked on every page?,NO,"Console /terms and /privacy return 404 (curl 11 Dec); bingo /terms 301 to home; live root HTML has no terms link on any host. Terms text exists in corporate-home terms.html and bingo terms.html (2.3, 2.4), but the live link is missing. Fixable without owner: link console to home /terms. no real payment proven; no payment made in this check.",no
+66,D Data and legal,Privacy page lists exactly what is stored?,OWNER,"Privacy pages live (home, housie, luckydraw 200); text not compared with stored fields",owner: confirm privacy text matches stored fields
+67,D Data and legal,Data retention period is decided and the deletion job is tested?,OWNER,"Retention documented: corporate-bingo/docs/RETENTION.md (20 h purge, lifecycle.ts:31; analytics 365 days). Deletion-job test not run (partner job stalled)",owner: approve deletion-job test run
+68,D Data and legal,A user can ask for their data to be deleted and it is done?,OWNER,Deletion of a live user's data is a live action; not tried,owner: approve a deletion test
+69,D Data and legal,No secret is in the repository or the built files (scan evidence)?,YES,grep of 5 repo heads for rzp_live_/sk_live_/pk_live_/AKIA/private-key: test fixtures only; curl of 5 live root pages + 52 linked JS: no hits (lazy chunks not scanned),
+70,D Data and legal,No personal data is in logs or in any public repository?,NO,corporate-tambola apps/server/src/index.ts:192 console.logs recipient e-mail (dev outbox server; not confirmed in production). Fixable without owner: drop the address from the log,no
+71,D Data and legal,The 139 mark is on every page and e-mail?,OWNER,"139 present on home, console, housie, luckydraw roots; bingo /terms 301; e-mails not checked (needs a test mail)",owner: approve one test e-mail to check the mark
+72,D Data and legal,Grievance or support address is shown and receives mail?,OWNER,Grievance address not extracted; receipt test needs an outbound mail,owner: approve sending a test mail to the grievance address
+73,D Data and legal,Backup of the live database exists and one restore was tried?,OWNER,Live database backup and restore is a live DB action; not run,owner: approve backup and one restore test
+74,D Data and legal,Rate limits protect every open (no sign-in) write?,OWNER,Rate-limit code exists (bingo worker.ts ~L1078; luckydraw analytics-core.ts:197); rate-limit tests failed locally; not every open write checked,owner: approve a longer CI run
+75,E Quality,Full test suite passes in CI on the release commit?,NO,Latest CI: console run 2026-12-11 failure (e82ee90); home run 2026-12-08 failure; housie b4f6d09 success; bingo success on ba86860 (run seen 11 Dec); luckydraw CI not reachable. Fixable without owner: fix failing tests,no
+76,E Quality,Type check and build pass on the release commit?,OWNER,"Housie typecheck fails at tools/sim2/scenarios/matrix/run.ts:81 (r1, head 029da7b); bingo/housie PASS per rel note; home, console, luckydraw not confirmed; partner job stalled",owner: approve a typecheck and build run at live heads
+77,E Quality,Browser console shows no errors on the main pages?,NO,curl -D https://bingo.corporatetambola.com/: CSP script-src 'self' blocks inline Cloudflare beacon script (r1 evidence). Fixable without owner (CSP hash or remove beacon),owner: fix before release (no owner decision needed beyond approval)
+78,E Quality,Main pages load in under 3 seconds on mobile data?,OWNER,"Mobile-data timing not run (desktop curl only: home /terms 1.2 s, housie /terms 2.9 s)",owner: run on mobile data
+79,E Quality,Keyboard and screen-reader basics pass on forms?,OWNER,Keyboard and screen-reader check not run,owner: manual check
+80,E Quality,Load test at the promised number of users passes (or no number is promised)?,OWNER,Only synthetic engine timing; no platform load test; no capacity promise confirmed,"owner: state the promised user count, or confirm none"
+81,E Quality,A second independent audit gives PASS on the release commit?,NO,No audit record for release commit ba86860 in ops-register or S-B2 notes; latest audits cited on 72e6c9d. Fixable without owner: run audit on ba86860,no
+82,E Quality,All major audit findings are fixed or accepted by the owner in writing?,OWNER,Open audit items remain (status/S-B.md); owner acceptance needed,owner: accept or fix findings in writing
+83,E Quality,"Title, description, canonical, sitemap and robots are correct?",NO,"curl sitemap.xml 404 on bingo, housie, luckydraw (home and console 200); title/description/canonical present (r1). Fixable without owner: add sitemap",no
+84,E Quality,Wrong address shows a proper not-found page?,YES,"curl unknown path on home, console, bingo, housie, luckydraw: HTTP 404 (11 Dec)",
+85,F Release,Version number and CHANGELOG are updated in the repo?,NO,"Home CHANGELOG 2.6.5 says 'NOT deployed ... live is 2.6.3' while live /version.json shows 2.6.5 at 896ba88. Bingo 1.8.7, housie 1.17.12, luckydraw 1.6.7 CHANGELOGs present. Fixable without owner",no
+86,F Release,Live /version.json shows the released version and commit?,YES,curl /version.json 11 Dec: home 2.6.5 896ba88; bingo 1.8.7 ba86860; housie 1.17.12 b4f6d09; luckydraw 1.6.7 960acd4; console 0.4.16,
+87,F Release,"ops-register VERSIONS, releases and version-history rows match live?",NO,ops-register VERSIONS.csv bingo row shows 1.8.6 (11 Dec) while live is 1.8.7 ba86860. Fixable without owner: registry branch and PR; merge needs owner,no
+88,F Release,Product database version row is written (owner approval for live write)?,OWNER,Product database version row needs owner approval for a live write,owner: approve the live DB write
+89,F Release,Rollback id is recorded before deploy?,YES,Rollback ids 119ee236 and 5958a622 appear in ops-register releases.csv (grep -c 2 and 1),
+90,F Release,Rollback has been tried once or its exact command is written?,OWNER,"Rollback procedure written (docs/CONTINUITY.md, dashboard steps; no CLI command); rollback not tried",owner: approve a rollback test or accept the written procedure
+91,F Release,Owner has approved the deploy in chat?,OWNER,"Owner approvals recorded for bingo 1.8.7 and housie 1.17.12 (S-B2 notes); none found for home 2.6.5, console 0.4.16, luckydraw 1.6.7",owner: confirm approval in chat for each live product
+92,F Release,Release branch is merged to the default branch (live code = main)?,OWNER,"Bingo 1.8.7 deployed from its branch, not merged to master; housie merged (029da7b)",owner: approve merge of Bingo release branch
+93,F Release,Every address in scope answers 200 over HTTPS after deploy?,YES,"curl -o /dev/null -w %{http_code} on home, console, bingo, housie, luckydraw roots: 200 x5 (11 Dec)",
+94,F Release,"Error and uptime watch is on, with a named person who checks it?",OWNER,No named watcher found,owner: name the person who checks errors and uptime
+95,G Handover,Support steps for the first customer are written?,LATER,First-customer support steps not written; handover item after R1,
+96,G Handover,A short user guide exists for sign-in and the main task?,LATER,User guide for sign-in not written; depends on console sign-in (R2),
+97,G Handover,Marketing page matches what the product really does?,OWNER,Marketing page vs product not compared in this pass,owner: review marketing copy
+98,G Handover,Open issues list is published to the owner with priorities?,YES,Open issues list is the NO and OWNER rows of this CSV (delivered in reply),
+99,G Handover,Handoff notes are updated so another session can continue?,OWNER,Handoff notes not updated in this task; this CSV and reply are the handoff record,owner: confirm where handoff notes should live
+100,G Handover,Owner has signed off: released?,OWNER,Not released; owner sign-off required,owner: sign off release

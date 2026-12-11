@@ -1,101 +1,101 @@
 step,section,question,status,evidence,owner_needed
-1,A Login and console,"Every public entry (home, HOA, RWA) has one clear sign-in link to the Townhall Records console?",NO,no console; per-event sign-in by email code,owner: console decision
-2,A Login and console,Signing in from each entry lands on the same Townhall Records console?,NOT CHECKED,not checked this pass,
-3,A Login and console,No product page keeps its own separate login or password store?,NO,"per-event sign-in, no shared console account",owner: console decision
-4,A Login and console,One account works for every module without signing up twice?,NO,no single account across modules,owner: console decision
-5,A Login and console,Sign-out ends the session for all modules?,NOT CHECKED,not checked this pass,
-6,A Login and console,"An expired session returns to the Townhall Records console sign-in, then back to the same page?",NOT CHECKED,not checked this pass,
-7,A Login and console,Opening any module address while signed out shows no data?,NOT CHECKED,not checked this pass,
-8,A Login and console,A user sees only their own organisation's data (cross-account test)?,NOT CHECKED,not checked this pass,
-9,A Login and console,"Roles are checked on the server, not only hidden in the screen?",NOT CHECKED,not checked this pass,
-10,A Login and console,Failed and repeated sign-ins are rate limited?,NOT CHECKED,not checked this pass,
-11,A Login and console,Sign-in works on a real phone and on a laptop?,NOT CHECKED,not checked this pass,
-12,A Login and console,The login and console wiring is written down in the repo docs?,NOT CHECKED,not checked this pass,
-13,B Modules,HOA: is reachable from the Townhall Records console menu?,NOT CHECKED,not checked this pass,
-14,B Modules,HOA: uses the Townhall Records console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-15,B Modules,HOA: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-16,B Modules,HOA: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-17,B Modules,HOA: permission is checked on every write?,NOT CHECKED,not checked this pass,
-18,B Modules,HOA: saved data is read back correctly in the Townhall Records console?,NOT CHECKED,not checked this pass,
-19,B Modules,RWA: is reachable from the Townhall Records console menu?,NOT CHECKED,not checked this pass,
-20,B Modules,RWA: uses the Townhall Records console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-21,B Modules,RWA: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-22,B Modules,RWA: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-23,B Modules,RWA: permission is checked on every write?,NOT CHECKED,not checked this pass,
-24,B Modules,RWA: saved data is read back correctly in the Townhall Records console?,NOT CHECKED,not checked this pass,
-25,B Modules,Voter list: is reachable from the Townhall Records console menu?,NOT CHECKED,not checked this pass,
-26,B Modules,Voter list: uses the Townhall Records console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-27,B Modules,Voter list: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-28,B Modules,Voter list: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-29,B Modules,Voter list: permission is checked on every write?,NOT CHECKED,not checked this pass,
-30,B Modules,Voter list: saved data is read back correctly in the Townhall Records console?,NOT CHECKED,not checked this pass,
-31,B Modules,Attendance: is reachable from the Townhall Records console menu?,NOT CHECKED,not checked this pass,
-32,B Modules,Attendance: uses the Townhall Records console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-33,B Modules,Attendance: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-34,B Modules,Attendance: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-35,B Modules,Attendance: permission is checked on every write?,NOT CHECKED,not checked this pass,
-36,B Modules,Attendance: saved data is read back correctly in the Townhall Records console?,NOT CHECKED,not checked this pass,
-37,B Modules,Meetings: is reachable from the Townhall Records console menu?,NOT CHECKED,not checked this pass,
-38,B Modules,Meetings: uses the Townhall Records console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-39,B Modules,Meetings: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-40,B Modules,Meetings: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-41,B Modules,Meetings: permission is checked on every write?,NOT CHECKED,not checked this pass,
-42,B Modules,Elections: is reachable from the Townhall Records console menu?,NOT CHECKED,not checked this pass,
-43,B Modules,Elections: uses the Townhall Records console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
-44,B Modules,Elections: the main user journey works end to end?,NOT CHECKED,not checked this pass,
-45,B Modules,Elections: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
-46,B Modules,Elections: permission is checked on every write?,NOT CHECKED,not checked this pass,
-47,C Money flow,The Townhall Records console shows the Moneypenny Credits balance of the signed-in account?,NO,no balance shown on a console: payments OFF,owner: money chain go-ahead
-48,C Money flow,Buying credits starts from the Townhall Records console?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-49,C Money flow,Moneypenny creates the order and sends it to IT Services by Rajat Agarwal?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-50,C Money flow,IT Services is the only payee that opens Razorpay?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-51,C Money flow,No product repo or page holds a Razorpay key?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-52,C Money flow,The Razorpay payment is verified by signature on the server?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-53,C Money flow,A verified payment adds credits exactly once (replayed webhook test)?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-54,C Money flow,A failed or cancelled payment adds no credits?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-55,C Money flow,Spending credits deducts exactly once per purchase or use?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-56,C Money flow,Not enough credits blocks the action with a clear message?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-57,C Money flow,The server decides the price; a changed price in the browser is refused?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-58,C Money flow,India (Rs) and outside-India (US$) prices and credits cannot be mixed?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-59,C Money flow,Each payment has a transaction ID visible to the user and in the ledger?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-60,C Money flow,An invoice is issued for each verified payment and reaches the user?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-61,C Money flow,Cancellation returns credits as the published terms say?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-62,C Money flow,Ledger totals match Razorpay and IT Services records (reconciliation run)?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-63,C Money flow,Exchange rate is fresh or the order is refused?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
-64,C Money flow,One real low-value payment by the owner passes end to end?,NO,no real payment made or tested in this pass; payments OFF,owner: approve one real low-value payment
-65,D Data and legal,Terms page is live and linked on every page?,YES,"11 Dec 13:4x IST, read-only checks: hoa.townhall-records.com /terms and /privacy return 200; rwa and voter-list not checked",
-66,D Data and legal,Privacy page lists exactly what is stored?,NOT CHECKED,not checked this pass,
-67,D Data and legal,Data retention period is decided and the deletion job is tested?,NOT CHECKED,not checked this pass,
-68,D Data and legal,A user can ask for their data to be deleted and it is done?,NOT CHECKED,not checked this pass,
-69,D Data and legal,No secret is in the repository or the built files (scan evidence)?,NO,"11 Dec 13:4x IST, read-only checks: payment key hash committed in public repo townhall-records (docs/payments/0013_townhall_site.sql, scripts/make-site-key.ts)",owner: key decision (owner said no rotation now)
-70,D Data and legal,No personal data is in logs or in any public repository?,NOT CHECKED,not checked this pass,
-71,D Data and legal,The 139 mark is on every page and e-mail?,YES,"11 Dec 13:4x IST, read-only checks: 139 mark present on hoa and voter-list home pages",
-72,D Data and legal,Grievance or support address is shown and receives mail?,NOT CHECKED,not checked this pass,
-73,D Data and legal,Backup of the live database exists and one restore was tried?,NOT CHECKED,not checked this pass,
-74,D Data and legal,Rate limits protect every open (no sign-in) write?,NOT CHECKED,not checked this pass,
-75,E Quality,Full test suite passes in CI on the release commit?,NO,"11 Dec 13:4x IST, read-only checks: no CI on townhall-records",owner: CI decision
-76,E Quality,Type check and build pass on the release commit?,NOT CHECKED,"11 Dec 13:4x IST, read-only checks: not run",
-77,E Quality,Browser console shows no errors on the main pages?,NOT CHECKED,"11 Dec 13:4x IST, read-only checks: not run",
-78,E Quality,Main pages load in under 3 seconds on mobile data?,NOT CHECKED,not checked this pass,
-79,E Quality,Keyboard and screen-reader basics pass on forms?,NOT CHECKED,not checked this pass,
-80,E Quality,Load test at the promised number of users passes (or no number is promised)?,NO,"only a synthetic engine timing run exists (CI, 10k and 100k); no platform load test",owner: RAM grant + replica run; or no capacity promise
-81,E Quality,A second independent audit gives PASS on the release commit?,YES,PR 26 (I agree box) audits PASS on 0f365f6 (merged 3d678c5); release commit not separately audited,
-82,E Quality,All major audit findings are fixed or accepted by the owner in writing?,NO,open audit items remain (see status/S-B.md),owner: accept or fix findings in writing
-83,E Quality,"Title, description, canonical, sitemap and robots are correct?",NOT CHECKED,not checked this pass,
-84,E Quality,Wrong address shows a proper not-found page?,NO,"11 Dec 13:4x IST, read-only checks: hoa returns 404 for unknown address; voter-list returns 200 for an unknown address",owner: confirm the fix (route change)
-85,F Release,Version number and CHANGELOG are updated in the repo?,YES,"in-app version 0.3.3 in repo (CHANGELOG, version.json)",
-86,F Release,Live /version.json shows the released version and commit?,YES,"11 Dec 13:4x IST, read-only checks: hoa 0.8.0, rwa 0.8.0, voter-list 0.27.2 live; the app (apps/api 0.3.3) is not deployed",
-87,F Release,"ops-register VERSIONS, releases and version-history rows match live?",NOT CHECKED,not checked this pass,
-88,F Release,Product database version row is written (owner approval for live write)?,NOT CHECKED,not checked this pass,owner approval for live write
-89,F Release,Rollback id is recorded before deploy?,NO,"no deploy, no rollback id",owner: launch order
-90,F Release,Rollback has been tried once or its exact command is written?,NOT CHECKED,not checked this pass,
-91,F Release,Owner has approved the deploy in chat?,NO,no owner approval for launch,owner: launch order
-92,F Release,Release branch is merged to the default branch (live code = main)?,YES,"PR 26 merged to townhall-items-2026-11-02 (default branch), 3d678c5",
-93,F Release,Every address in scope answers 200 over HTTPS after deploy?,YES,"11 Dec 13:4x IST, read-only checks: hoa, rwa, voter-list home return 200",
-94,F Release,"Error and uptime watch is on, with a named person who checks it?",NOT CHECKED,no named watcher recorded,owner: name the person
-95,G Handover,Support steps for the first customer are written?,NOT CHECKED,not checked this pass,
-96,G Handover,A short user guide exists for sign-in and the main task?,NOT CHECKED,not checked this pass,
-97,G Handover,Marketing page matches what the product really does?,NOT CHECKED,not checked this pass,
-98,G Handover,Open issues list is published to the owner with priorities?,NOT CHECKED,not checked this pass,
-99,G Handover,Handoff notes are updated so another session can continue?,NOT CHECKED,not checked this pass,
-100,G Handover,Owner has signed off: released?,NO,not released,owner sign-off
+1,A Login and console,"Every public entry (home, HOA, RWA) has one clear sign-in link to the Townhall Records console?",LATER,"Live home, hoa and rwa pages each have one 'Log in' link to https://console.townhall-records.com/ (curl 2026-12-11). Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+2,A Login and console,Signing in from each entry lands on the same Townhall Records console?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+3,A Login and console,No product page keeps its own separate login or password store?,LATER,"No separate password store found in the API; console login itself is post-release-1. Passcode auth is apps/api/src/handler.ts:311-331. Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+4,A Login and console,One account works for every module without signing up twice?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+5,A Login and console,Sign-out ends the session for all modules?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+6,A Login and console,"An expired session returns to the Townhall Records console sign-in, then back to the same page?",LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+7,A Login and console,Opening any module address while signed out shows no data?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+8,A Login and console,A user sees only their own organisation's data (cross-account test)?,LATER,Cross-account test not run in S-B2. Depends on console login (post-release-1).,
+9,A Login and console,"Roles are checked on the server, not only hidden in the screen?",YES,"Server guard: staff() at apps/api/src/handler.ts:129. Script scan of every POST/PUT route in handler.ts (first lines of each body) found a staff(), session, passcode, rate-limit, payByToken or INTERNAL_SECRET guard on each; only the two internal routes use a shared secret (handler.ts:1069, 1497).",
+10,A Login and console,Failed and repeated sign-ins are rate limited?,YES,"Auth routes rate-limited: handler.ts:313 (auth-ip 20 per 600s), 322 and 331 (auth-ip plus auth-event 60 per 600s); fixed-window limiter at core.ts:77-83.",
+11,A Login and console,Sign-in works on a real phone and on a laptop?,OWNER,Needs a real phone and laptop sign-in test. Agent may not install apps on the phone (S-B2 rules); owner to run.,yes
+12,A Login and console,The login and console wiring is written down in the repo docs?,LATER,Login and console wiring is not yet written down in repo docs; console login is post-release-1.,
+13,B Modules,HOA: is reachable from the Townhall Records console menu?,LATER,Console menu not built (post-release-1 console login). Live hoa home links console.townhall-records.com only.,
+14,B Modules,HOA: uses the Townhall Records console identity (no second sign-in)?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+15,B Modules,HOA: the main user journey works end to end?,YES,"Full lifecycle through the API: apps/api/test/lifecycle.test.ts:14-44 (create, roll, votes, tally, public report). Head e282502 passes 19/20 on partner (run 10 failed the privacy scan, see step 70). apps/api 882 pass in 2 of 3 full runs (audit-B2-townhall-e282502.md).",
+16,B Modules,HOA: the server rejects missing or bad input?,YES,"Input checks through str() and validateParam with length and type bounds (apps/api/src/handler.ts, e.g. 925-927, 1009-1015). apps/api tests pass at e282502 (audit-A2-townhall-e282502.md; audit-B2).",
+17,B Modules,HOA: permission is checked on every write?,YES,Route-guard scan (see step 9): every HOA write route in apps/api/src/handler.ts has a server-side guard. 60 staff() call sites (handler.ts:129 helper).,
+18,B Modules,HOA: saved data is read back correctly in the Townhall Records console?,LATER,"Read-back in the console is a post-release-1 feature. Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+19,B Modules,RWA: is reachable from the Townhall Records console menu?,LATER,RWA menu entry in console not built (post-release-1). Live rwa.townhall-records.com links console.townhall-records.com.,
+20,B Modules,RWA: uses the Townhall Records console identity (no second sign-in)?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+21,B Modules,RWA: the main user journey works end to end?,YES,"Same API lifecycle path as HOA (apps/api/test/lifecycle.test.ts; shared engine, event kind set at handler.ts:224). RWA-specific journey not separately tested.",
+22,B Modules,RWA: the server rejects missing or bad input?,YES,Same input validators as HOA (handler.ts str() and validateParam). No RWA-specific test was run.,
+23,B Modules,RWA: permission is checked on every write?,YES,Same route-guard scan as HOA (handler.ts; see step 9). Shared API.,
+24,B Modules,RWA: saved data is read back correctly in the Townhall Records console?,LATER,"Read-back in the console is post-release-1. Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+25,B Modules,Voter list: is reachable from the Townhall Records console menu?,LATER,Console menu not built (post-release-1). Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1.,
+26,B Modules,Voter list: uses the Townhall Records console identity (no second sign-in)?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+27,B Modules,Voter list: the main user journey works end to end?,OWNER,"Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1. Roll routes exist at apps/api/src/handler.ts:383, 419, 436 but no voter-list journey was run.",yes
+28,B Modules,Voter list: the server rejects missing or bad input?,OWNER,Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1. Roll input validation exists in handler.ts:383-436 but was not separately tested.,yes
+29,B Modules,Voter list: permission is checked on every write?,OWNER,Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1. Roll write routes have guards per the handler.ts scan (step 9).,yes
+30,B Modules,Voter list: saved data is read back correctly in the Townhall Records console?,LATER,"Read-back in the console is post-release-1. Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+31,B Modules,Attendance: is reachable from the Townhall Records console menu?,LATER,Console menu not built (post-release-1). Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1.,
+32,B Modules,Attendance: uses the Townhall Records console identity (no second sign-in)?,LATER,"Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+33,B Modules,Attendance: the main user journey works end to end?,OWNER,"Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1. Attendance routes at apps/api/src/handler.ts:963, 983 exist; no journey test run.",yes
+34,B Modules,Attendance: the server rejects missing or bad input?,OWNER,Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1. Not tested.,yes
+35,B Modules,Attendance: permission is checked on every write?,OWNER,Voter list and attendance are separate services per brief; their journey tests are not in this clone. Owner to confirm the repo and scope for release 1. Attendance write routes have guards per the handler.ts scan (step 9).,yes
+36,B Modules,Attendance: saved data is read back correctly in the Townhall Records console?,LATER,"Read-back in the console is post-release-1. Console sign-in is a post-release-1 build (brief). Live console.townhall-records.com returns the Voter List shell (title 'Voter List | Townhall Records', HTTP 200); no sign-in flow to test yet.",
+37,B Modules,Meetings: is reachable from the Townhall Records console menu?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+38,B Modules,Meetings: uses the Townhall Records console identity (no second sign-in)?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+39,B Modules,Meetings: the main user journey works end to end?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+40,B Modules,Meetings: the server rejects missing or bad input?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+41,B Modules,Meetings: permission is checked on every write?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+42,B Modules,Elections: is reachable from the Townhall Records console menu?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+43,B Modules,Elections: uses the Townhall Records console identity (no second sign-in)?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+44,B Modules,Elections: the main user journey works end to end?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+45,B Modules,Elections: the server rejects missing or bad input?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+46,B Modules,Elections: permission is checked on every write?,LATER,Meetings and elections are a post-release-1 build (brief); not in S-B2 scope.,
+47,C Money flow,The Townhall Records console shows the Moneypenny Credits balance of the signed-in account?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested. Console balance display is post-release-1.,
+48,C Money flow,Buying credits starts from the Townhall Records console?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+49,C Money flow,Moneypenny creates the order and sends it to IT Services by Rajat Agarwal?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested. Moneypenny-to-IT Services order flow not built in this repo.,
+50,C Money flow,IT Services is the only payee that opens Razorpay?,LATER,"Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested. Verify call goes to a central service (apps/api/src/payments.ts:3, 53-57). IT Services side is not in this repo.",
+51,C Money flow,No product repo or page holds a Razorpay key?,YES,Grep of the repo at e282502 for rzp_live/rzp_test key literals and key_id assignments: no matches. Razorpay secrets are read only by env-var name (apps/api/src/payments.ts:71 RAZORPAY_WEBHOOK_SECRET).,
+52,C Money flow,The Razorpay payment is verified by signature on the server?,LATER,"Signature check code exists (apps/api/src/payments.ts:54-57, 71) but payments are post-release-1 and no test run in S-B2.",
+53,C Money flow,A verified payment adds credits exactly once (replayed webhook test)?,LATER,Webhook path reads the event id header (payments.ts:71) but no replayed-webhook test was run. Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+54,C Money flow,A failed or cancelled payment adds no credits?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+55,C Money flow,Spending credits deducts exactly once per purchase or use?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+56,C Money flow,Not enough credits blocks the action with a clear message?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+57,C Money flow,The server decides the price; a changed price in the browser is refused?,LATER,Price table is server-side (packages/engine/src/pricing.ts:9-15) but no refusal test was run. Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+58,C Money flow,India (Rs) and outside-India (US$) prices and credits cannot be mixed?,LATER,Separate IN and WORLD price tables (packages/engine/src/pricing.ts:9-15). Mixing not tested. Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+59,C Money flow,Each payment has a transaction ID visible to the user and in the ledger?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+60,C Money flow,An invoice is issued for each verified payment and reaches the user?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+61,C Money flow,Cancellation returns credits as the published terms say?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested. Cancellation terms need owner wording approval.,
+62,C Money flow,Ledger totals match Razorpay and IT Services records (reconciliation run)?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested.,
+63,C Money flow,Exchange rate is fresh or the order is refused?,LATER,Money flow is a post-release-1 build (brief). Payments are TEST mode only (README.md). Code path noted where relevant; not tested. Exchange-rate freshness check not built.,
+64,C Money flow,One real low-value payment by the owner passes end to end?,OWNER,One real low-value payment by owner. Payments are switched off (README.md: TEST mode only until owner switches on). Owner action.,yes
+65,D Data and legal,Terms page is live and linked on every page?,NO,"Terms link present on site/*.html and on live home, hoa and rwa (curl). Not on every page: 13 app pages lack a /terms link, e.g. apps/api/public/index.html, apps/api/public/pay/index.html, apps/api/public/owner/index.html, apps/api/public/privacy/index.html. Fixable without owner (add the link).",no
+66,D Data and legal,Privacy page lists exactly what is stored?,OWNER,Live /privacy returns 200. Whether it lists exactly what is stored needs an owner wording check.,yes
+67,D Data and legal,Data retention period is decided and the deletion job is tested?,OWNER,Retention period is an owner decision; no decision recorded in repo docs. Deletion job not tested.,yes
+68,D Data and legal,A user can ask for their data to be deleted and it is done?,OWNER,"Erasure path exists: privacy request at apps/api/src/handler.ts:677-683, erase at 702. A real end-to-end deletion test needs owner approval (deletions are owner-only).",yes
+69,D Data and legal,No secret is in the repository or the built files (scan evidence)?,YES,"Secret scan at 3d678c5 (townhall-tests-S-B2.md): sk_, pk_, rzp_, AKIA, PRIVATE KEY, ghp_, xox, AIza, key=value patterns, plus built site and apps/packages/packs. No secret matches. e282502 changes only test and doc files (audit-B2-townhall-e282502.md).",
+70,D Data and legal,No personal data is in logs or in any public repository?,NO,Public report prints officials' names unmasked: packages/engine/src/render.ts:100 (esc(o.name)). Lifecycle test saw forbidden name 'Neha' in public report text once in 20 partner runs at e282502 (apps/api/test/lifecycle.test.ts:42; lifecycle-flake-S-B2.md; partner-lock.txt DONE 19:26). Not fixable without owner decision on officials' names (PR #27 merge waits on it).,yes
+71,D Data and legal,The 139 mark is on every page and e-mail?,NO,"139 mark is on every site/*.html and apps/api/public HTML page, and on live home (one mark139 element). Emails lack it: sendMail at apps/api/src/core.ts:125-128 and no 139 or mark139 string in apps/api/src or packages/engine/src (grep). Fixable without owner.",no
+72,D Data and legal,Grievance or support address is shown and receives mail?,OWNER,Contact and grievance pages exist (site/contact.html; grievance officer endpoint apps/api/src/handler.ts:732). A test message to confirm the mailbox receives mail needs owner action.,yes
+73,D Data and legal,Backup of the live database exists and one restore was tried?,OWNER,No backup or restore evidence. Needs the owner-controlled live database; nothing deployed yet.,yes
+74,D Data and legal,Rate limits protect every open (no sign-in) write?,YES,"Open writes checked: POST /api/events (handler.ts:186, create-ip 5 per 3600s), auth request/lookup/verify (311-331), pay payer (594-595, paylink 20 per 600s), privacy request (677-683, bearer plus limit). Internal routes need INTERNAL_SECRET (1069, 1497). Exception: /api/pay/webhook (930) is not rate-limited but checks the Razorpay signature first (payments.ts:71).",
+75,E Quality,Full test suite passes in CI on the release commit?,NO,"No CI config in the repo (no .github directory in the clone). Full suite was 19/20 on partner at e282502 (run 10 privacy-scan fail, see step 70). Fixing the flake needs the officials-name decision; CI setup is a repo decision.",yes
+76,E Quality,Type check and build pass on the release commit?,NO,Typecheck passes at e282502 (audit-A2 and audit-B2: tsc exit 0). Build fails: package.json:9 check:packs (scripts/build-packs-from-csv.ts --check) exits 2 with 'missing input: lawdata/MASTER-countries.csv' at 3d678c5 (townhall-tests-S-B2.md). Not re-run at e282502. lawdata is an owner-supplied input.,yes
+77,E Quality,Browser console shows no errors on the main pages?,OWNER,"Browser console sweep not run in S-B2. Needs the browser walk, which awaits owner go-ahead.",yes
+78,E Quality,Main pages load in under 3 seconds on mobile data?,OWNER,Load time on mobile data needs a real device on a mobile network. A curl timing on this connection does not prove it. Owner to run.,yes
+79,E Quality,Keyboard and screen-reader basics pass on forms?,OWNER,Keyboard and screen-reader checks need a human tester; not run in S-B2.,yes
+80,E Quality,Load test at the promised number of users passes (or no number is promised)?,YES,"No user-count promise found in site/ or apps/api/public (grep for 'up to N users/members', 'concurrent'). So no load target applies.",
+81,E Quality,A second independent audit gives PASS on the release commit?,YES,"audit-A2-townhall-e282502.md verdict PASS and audit-B2-townhall-e282502.md verdict PASS, both at head e282502. Owner to confirm e282502 is the release commit. B2 has an open Medium (step 82).",
+82,E Quality,All major audit findings are fixed or accepted by the owner in writing?,OWNER,"audit-B2-townhall-e282502.md F1 (Medium, privacy-scan flake, see step 70) is open. Owner must accept it in writing or it must be fixed. Other findings F2-F5 are Low or Info.",yes
+83,E Quality,"Title, description, canonical, sitemap and robots are correct?",YES,"Live home (curl): title 'Townhall Records | Voter list, quorum, meetings and elections...', meta description, canonical https://home.townhall-records.com/ (hoa and rwa also have canonical). robots.txt 200 with Sitemap line; sitemap.xml 200 lists 10 URLs.",
+84,E Quality,Wrong address shows a proper not-found page?,YES,Live https://home.townhall-records.com/this-path-x9 returns HTTP 404 with title 'Page not found | Townhall Records' (curl). hoa /zz-nope returns 404 (townhall-tests-S-B2.md).,
+85,F Release,Version number and CHANGELOG are updated in the repo?,OWNER,PR #27 is tests and docs only; version stays 0.8.0 (apps/api/public/version.json). Whether S-B2 gets a version bump is an owner release decision (CHANGELOG.md 'Unreleased / tests').,yes
+86,F Release,Live /version.json shows the released version and commit?,OWNER,"Live version.json shows 0.8.0 (curl). The released version and commit can only show after deploy, which needs owner approval.",yes
+87,F Release,"ops-register VERSIONS, releases and version-history rows match live?",OWNER,Registry rows are a pull request on ops-register; merge needs owner approval. Not done in S-B2.,yes
+88,F Release,Product database version row is written (owner approval for live write)?,OWNER,Product database version row is a live write; owner approval required. Not done.,yes
+89,F Release,Rollback id is recorded before deploy?,OWNER,Rollback id is recorded at deploy time. No deploy approved.,yes
+90,F Release,Rollback has been tried once or its exact command is written?,OWNER,Rollback test needs a deploy; owner approval required.,yes
+91,F Release,Owner has approved the deploy in chat?,OWNER,No deploy approval in chat yet.,yes
+92,F Release,Release branch is merged to the default branch (live code = main)?,OWNER,PR #27 is OPEN and not merged (townhall-commit2-S-B2.md). Merge waits on owner decision.,yes
+93,F Release,Every address in scope answers 200 over HTTPS after deploy?,OWNER,"Live home, hoa, rwa and strata return 200 now (curl). Post-deploy check awaits the owner-approved deploy.",yes
+94,F Release,"Error and uptime watch is on, with a named person who checks it?",OWNER,No error or uptime watch configured in repo. Needs an owner-named person and tool.,yes
+95,G Handover,Support steps for the first customer are written?,LATER,No first-customer support steps written (no matching doc in docs/). First customer is after release 1.,
+96,G Handover,A short user guide exists for sign-in and the main task?,LATER,No user guide for sign-in or the main task. Console sign-in is post-release-1.,
+97,G Handover,Marketing page matches what the product really does?,NO,"Copy and product price disagree. Site copy: 'from $19' and 'Voter List $19, Attendance $19' (site/pricing.html meta, site/attendance.html:4, site/hoa/arizona.html:4). Product price table: USD 5 per meeting and USD 15 per election (packages/engine/src/pricing.ts:1-6, 9-14). Owner must pick the price; fixable only after that decision.",yes
+98,G Handover,Open issues list is published to the owner with priorities?,OWNER,"Open-issues list exists in S-B2 notes (audit-A2, audit-B2, townhall-tests-S-B2.md) but is not yet published to the owner. Publishing is owner-facing.",yes
+99,G Handover,Handoff notes are updated so another session can continue?,YES,"Handoff: this CSV (REL-TOWNHALL-100-S-B2.csv) plus the evidence notes in the same folder (townhall-tests, townhall-fix, townhall-commit2, audit-A/B/A2/B2, lifecycle-flake).",
+100,G Handover,Owner has signed off: released?,OWNER,Owner sign-off on release. Not given.,yes
