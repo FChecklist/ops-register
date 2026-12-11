@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 08:3x IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 08:4x IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -29,7 +29,7 @@
 
 ## Next step (no owner needed)
 1. Check open PRs before each step (done for this hour).
-2. Phase B: Bingo organizer actions input/logic audit (steps 27-45 of PLAN-P5-100-STEPS.md), then Housie routes.
+2. Phase B: Housie route audit (steps 16-25 of PLAN-P5), then P6 phase B. Bingo steps 27-32 DONE (see P5-PHASEB-PROGRESS.md).
 3. Keep this file and status/S-B.md updated every hour; push both.
 
 ## OWNER-NEEDED (exact questions)

@@ -80,3 +80,8 @@ OWNER-NEEDED:
 5. DPDP PR 4 public list: approve which internal files stay private?
 6. Refused-claim message change: not approved, not started.
 7. Capacity load test (10k and 100k): RAM grant from S-A needed on M2.
+
+## Hourly update, 11 Dec 2026, 08:4x IST (Get-Date)
+- P5 phase B steps 27-32 done (ops-register P5-PHASEB-PROGRESS.md): readers use cleanHolds; old pay routes 410; 139 mark on every page; legal links 200 live. Step 29 (browser output audit) NOT RUN (needs owner walk).
+- Open PRs checked before the steps (section 7.1): no PR of mine changed by these steps; nothing re-done.
+- Next: Housie route audit, then P6 phase B. Owner-only items unchanged (see handoff/HANDOFF-S-B.md).
