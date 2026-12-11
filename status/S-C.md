@@ -145,3 +145,15 @@ OWNER-NEEDED: confirm whether R-93 to R-100 should wait for #507's two audits (r
 - Audit B (security, data, migrations): PASS, with two majors to fix or accept before any merge. (1) src/app/api/schedule/tasks/[id]/route.ts PATCH: requireAuth only, no role gate, raw body forwarded; the new code writes milestoneId through it. (2) src/app/api/milestones/[id]/route.ts forwards the body unvalidated; no length cap on the name; validation is upstream in VERIDIAN (not checked). Minors: milestone-to-project ownership not checked on the server; Edit button shown to every role; CHANGELOG names internal IDs (no secrets). No migrations, no secrets, no money-path change in the 20 files.
 - Audit A (correctness, tests): FAIL, three majors. (1) R-92 pathname sync is untested at its wiring (M24Shell.tsx ~3336-3340); removing the call would not fail any test. (2) R-82 and R-91 are tested only as pure helpers, not at VeriComposer.tsx:376, :189-190, :241-244. (3) Correctness: the toast "Try again" (VeriComposer.tsx:190) re-sends a write immediately, skipping the "check the list first" step the copy asks for; no idempotency key, so a saved write can be duplicated. Minors: TypeError treated as network failure (dispatch-failure.ts:12); version.json releasedAt still 2026-12-01 while package.json and CHANGELOG say 0.3.0 / 2026-12-09; some failure paths untested. Passes: payload assertions in the new tests; no auth, role or money logic changed; no parity golden change needed.
 - This is NOT an approval to merge or deploy. Merge and deploy need the owner's yes.
+
+## H09 11 Dec 2026 (IST): PR 507 majors fixed on a branch; Option A not complete
+
+Done:
+- Fix branch fix/507-majors (f1395a00e), PR projexa #510 into phase2/integration-pj. NOT merged.
+  - Audit B major 1: schedule task PATCH now enforces the FIELD tier (route test added: client_viewer and member refused).
+  - Audit B major 2: milestone PATCH allows only name, targetDate, status, each checked (helper and tests).
+  - Audit A major 3: a failed single write's "Try again" no longer re-sends; it adds the query to the queue for a deliberate send (component test NOT added; open).
+- Tests run: 12 pass (schedule gate, milestone body check, punch-list gate). Full suite not run (RAM).
+- Option A (all 111 Sumeet rows CLOSED with passing tests): NOT complete. Five rows (R-A1, R-A2, R-A3, R-A5, R-A7) are owner actions that code cannot close. R-40 needs a CI fix. Wave 2 and the R-93 to R-100 chain are not built.
+OWNER-NEEDED: merge decision on #510 and #507 (after audits and the composer component test); owner actions for R-A1, R-A2, R-A3, R-A5, R-A7; CI fix for R-40.
+Counts: DONE 17 | TODO many (Option A) | BLOCKED 2 | OWNER 3
