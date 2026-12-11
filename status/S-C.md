@@ -89,3 +89,15 @@ Done:
 - Vercel project state before redeploy: live=false (paused). I did not change any Vercel setting or plan; the coordinator reported an unpause with "free version only".
 OWNER-NEEDED: confirm the signed-in check (test user), or say whether the Vercel unpause is confirmed; the remaining items are unchanged (startup address, retention job).
 Counts: DONE 12 | TODO 8 | BLOCKED 0 | OWNER 3
+
+## H06 11 Dec 2026, 09:35 IST
+
+Done:
+- CI on fix/projects-create-name-validation 5c3a0e35: success (latest run).
+- Open projexa PRs checked (section 7): 508, 507, 506, 502, 500, 492, 469, 324, 251, 249 are unchanged. None duplicates #509 (merged as 5976fa0b).
+- Live check: projects.projexa-ai.com returns 200; POST /api/projects without a session returns 401.
+Doing: nothing that needs a merge, deploy or Vercel change.
+Next: signed-in check of a numeric project name (400) when a test user is provided; PR recommendations (section 4.4) unchanged.
+OWNER-NEEDED: (1) test user for the signed-in check, or skip; (2) startup address: startupcoach.rajatsir.com or startup.rajatsir.com; (3) startup retention job on or off; (4) close #508 (empty diff) and merge compliance-tracker #2228 (docs only), on your yes.
+Blockers: none.
+Counts: DONE 13 | TODO 8 | BLOCKED 0 | OWNER 4

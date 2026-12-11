@@ -29,3 +29,7 @@
 - Redeployed 5976fa0b: dpl_H6dUxNyY21QMiBXiHiQALDASLAR8, READY, on projects.projexa-ai.com. Live: home 200, version.json 200, unsigned POST 401.
 - Rollback: dpl_5ANg9fCu797j1HhzyehSakjXpmLt (1b222982).
 - Next: signed-in check for a numeric name (400); owner items (startup address, retention job).
+
+## Update 11 Dec 2026 09:35 IST
+- CI on 5c3a0e35 green. Projexa live (200; unsigned POST 401). Open projexa PRs unchanged.
+- Next: signed-in numeric-name check (needs test user); owner items unchanged.
