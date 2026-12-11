@@ -239,3 +239,13 @@ Plan section 14 holds the current state. Released: Vastu Draw 1.0.1 only. Projex
 
 ## R24 11 Dec 20:07 IST (gate 21:00 at risk)
 Released: Vastu Draw 1.0.1 only (live version checked). Projexa: CI Test FAILED on #514, S-C2 asked; owner answer on older findings pending. Games: payments stay on; refund wording pending; full tests running on partner. Branch checklists stale (S-B 19:15, S-C2 17:44): both asked to push. GitHub fetch failed once.
+
+## R25 11 Dec 20:37 IST (gate 21:00)
+| Product | Released | yes/no/later/owner (change) | Blocking |
+|---|---|---|---|
+| Games | NO | 17/11/13/59 (yes +7) | audits on wording and console terms; fixes for 11 NO |
+| Projexa | NO | status file unusable (81 NO) | CI green on 62e87c96; audits; owner answer |
+| DPDP | NO | 8/6/64/22 (yes +3) | audits, backup address |
+| Townhall | NO | 16/6/49/29 (yes +9) | owner: names, price, lawdata |
+| RajatSir | live 1.4.0 | 9/18 (0) | booking; waits on Projexa work |
+| Vastu Draw | YES 1.0.1 | 20/16 (0) | phone VPN |

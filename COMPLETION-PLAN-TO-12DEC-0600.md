@@ -110,3 +110,6 @@ Coordinator read live status: bingo, housie, luckydraw mode razorpay, siteMode L
 
 ## 17. Games refund wording (11 Dec 20:36 IST)
 Asked: merge the checkout wording "no refund except as the Terms say"? Owner: "Yes". Normal release rules apply (tests, two audits, rollback, live check). Terms and refund behaviour unchanged. Card refunds for wrong/double charges (per Terms) were raised and not separately answered.
+
+## 18. State change (20:37 IST)
+Projexa CI Test and Offline e2e PASS on 62e87c96. Saved checklists: Games 17 yes/11 no, Townhall 16/6, DPDP 8/6. 21:00 gate will be missed for Games, Projexa, DPDP, Townhall; merge-and-deploy gate 02:00 still open.
