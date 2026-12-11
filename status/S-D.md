@@ -95,3 +95,11 @@ Next: merge decisions by owner: ops-register #34 (supersedes #33) and close #33 
 OWNER-NEEDED: merge #34 (then close #33); device tests; hosting cost (option A); D1 schema; disclaimer wording and India line; relay room limit.
 Blockers: none that stop work.
 Counts (PR #34 branch, the single source): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 27 | TODO 40 | OWNER 33.
+
+## H07 11 Dec 10:12 IST
+Done: checked PR states (ops #14 merged; open: #35 (P1, other session), #31, #15, #10, #9, #7, #5, #3 not mine; vastu-draw none; engine #1–5 other sessions). Listed open steps on master: VDRW 35, LALKTB 40.
+Done: LALKTB 19 closed by design (no site or app shows rule text; source_cleared = 0). ops-register PR #36 (from master).
+Checked and left open: VDRW 32 (release.sh lost; check_version.py and check_live.py are in the repo as replacements; plan says move the file, so it stays PARTIAL until the owner says whether a replacement is enough).
+Next: owner decisions; device tests.
+OWNER-NEEDED: merge #36; device tests; hosting cost (option A); D1 schema; disclaimer wording and India line; relay room limit; whether check_version.py/check_live.py replace release.sh (VDRW 32).
+Counts (master = VDRW source; PR #36 = LALKTB source): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 (with PR #36) | TODO 39 | OWNER 33.
