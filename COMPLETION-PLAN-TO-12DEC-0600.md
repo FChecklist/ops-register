@@ -153,3 +153,6 @@ Owner: "Keep Gmail for now". Accepted for now, not fixed.
 
 ## 27. Lucky Draw refund wording held (11 Dec)
 Owner: "Yes, hold it". No co-host screen now; Lucky Draw wording changes stay out of this release. Later list: co-host accept screen.
+
+## 28. 22:07 IST
+Vastu Draw 1.0.2 released (live check passed). Projexa #514 d34371b3 CI pending. Others unchanged since section 21.
