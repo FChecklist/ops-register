@@ -20,3 +20,7 @@
 2. PR reviews still open: projexa #502, #506, #507, #500, #508; compliance-tracker #2226, #2228 (recommendations in status/S-C.md section 4.4).
 3. Startup: re-run tests on 067ecc4 when S-A grants RAM; then the open steps of the startup plan.
 4. Sumeet rows 20 to 111: needs a signed-in test user.
+
+## Update 11 Dec 2026 08:36 IST
+- Vercel projexa production deployment dpl_8ZGvU6ER1AFY91NERZnDqRg62x2U is still BLOCKED (project paused). Owner must unpause; then redeploy and live-check.
+- Open projexa PRs unchanged (508, 507, 506, 502, 500, 492, 469, 324, 251, 249). None duplicates #509.

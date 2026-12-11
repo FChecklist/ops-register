@@ -69,3 +69,12 @@ Done:
 OWNER-NEEDED: unpause the Vercel project projexa (Vercel settings change). Vercel rules in this repo require the owner's own act; the coordinator approval covers the PR merge and the deploy, not a Vercel setting. After unpause, the BLOCKED deployment needs a redeploy or re-run; then I check the live site.
 Blockers: Projexa not live until the owner unpauses.
 Counts: DONE 10 | TODO 9 | BLOCKED 1 | OWNER 4
+
+## H04 11 Dec 2026, 08:36 IST
+
+Done: checked CI on the fix branch (run 48698648400 on 5c3a0e35 finished green after one re-run of the scan job; PR #509 is merged as 5976fa0b). Checked Vercel: deployment dpl_8ZGvU6ER1AFY91NERZnDqRg62x2U is still BLOCKED, so Projexa is not live. Checked open PRs before any step (section 7): projexa open PRs 508, 507, 506, 502, 500, 492, 469, 324, 251, 249 are all unchanged; none is a redo of #509.
+Doing: nothing that needs a merge, deploy or Vercel change.
+Next: wait for the owner's unpause of the Vercel project, then redeploy and run the live check (POST /api/projects with numeric name must answer 400, signed in). Meanwhile: PR recommendations from section 4.4 (no change since H03).
+OWNER-NEEDED: (1) unpause the Vercel project projexa (owner's own act), then I redeploy; (2) startup address: startupcoach.rajatsir.com or startup.rajatsir.com; (3) startup retention job on or off.
+Blockers: Projexa not live until (1).
+Counts: DONE 11 | TODO 9 | BLOCKED 1 | OWNER 3
