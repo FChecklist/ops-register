@@ -13,3 +13,11 @@
 - 30 (payment OFF; old pay routes 410): worker.ts OWN_ORDER routes return 410 pay-in-console when own pay is not allowed. PASS (code). Live /health not read.
 - 31 (139 mark on every page): all 4 checked pages in apps/web/public carry the Devanagari mark, and no page lacks it. PASS (code). Live about page carries it.
 - 32 (legal links 200): live /terms, /privacy, /refund-policy, /about each return 200 after redirect. PASS (live).
+
+## 11 Dec 2026, 09:2x IST: Housie route audit (S-B), steps 16-17 (route auth and input)
+Evidence: corporate-tambola fix branch head b4f6d09 (live 1.17.12), apps/edge/src/worker.ts, 59 action handlers.
+- 52 guarded by can(a, e) / deny(), or a participant and seat check.
+- go, pause, resume, stop, extend (Start and Pause): control messages verified against the organizer key in publishControl (packages/beacon/src/control.ts line ~538: 403 if the signature does not match). PASS.
+- bogey: checks the participant, the blocked flag, and check-in before writing. PASS.
+- join, leave, seats, results, claims: participant or public by design; claims checks participant and seat. PASS (route level).
+- Step 16 (route list and auth): DONE. Step 17 (input audit of create-game) NOT RUN this hour.
