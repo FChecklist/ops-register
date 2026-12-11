@@ -38,3 +38,11 @@ Version: 1.1.0 (checklist), app 0.13.1. Words: Built / Audited / Live / Proven. 
 
 ## 6. Owner needed before any commercial release
 Licence; privacy and terms wording; free or paid (VERSIONING.md: 1.0.0 is the first paid release); search indexing; relay limit; device tests; deploy approval (GATE D). Nothing is deployed by this dossier.
+
+## 7. Compass method (written 2026-12-11 from engine.js `meanAngle` and `compass`)
+- Input: readings in degrees 0 to 360 taken at the main entrance. Side A = facing INTO the house (several readings); side B = facing OUT (several readings). Readings outside 0 to 360 are not counted.
+- Average of each side is a circular (vector) mean: sum the unit vectors of the readings, take the angle of the sum. It avoids the 359/1 problem of a plain average.
+- Facing into the house = the mean of A and the mean of B turned by 180 degrees (B - 180), averaged again as vectors.
+- Gap = the angle between A and (B - 180). Check on screen: 5 degrees or less = good; more than 5 and up to 10 = read again; more than 10 = move away from iron, wires and phones, then read again.
+- Magnetic declination: an optional number added to the facing (fix). Default 0 (magnetic north).
+- Not sourced to a book or survey. It is an estimate; the product says so. Owner decides wording (see plan step 72).

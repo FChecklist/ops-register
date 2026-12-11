@@ -21,6 +21,16 @@ Version: 1.1.0 (checklist); engine 0.1.0 proposed. Words: Built / Audited / Live
 ## 4. Live hosts (checked 2026-12-10)
 - home.lalkitabhorary.com, lalkitabhorary.com, astrovastu.lalkitabhorary.com: no connection from the audit machine (saved: audit-reports/2026-12-10/2026-12-10-live-checks.txt). Not proven missing; owner check needed.
 
+## 4a. Hosting map (2026-12-11)
+
+| Host | Repo / project | Status checked | Source |
+|---|---|---|---|
+| home.lalkitabhorary.com | not in PROJECTS.json group list; no Pages project found | no connection from audit machine | audit-reports/2026-12-10/2026-12-10-live-checks.txt |
+| lalkitabhorary.com | LALKITAB group; no Pages or Worker found | no connection from audit machine | same |
+| astrovastu.lalkitabhorary.com | LALKITAB group; no Pages or Worker found | no connection from audit machine | same |
+
+Cloudflare Workers on the account (read-only list, 2026-12-10): vastu-draw-sync, corporate-console-cron, moneypenny-chat, moneypenny, corporate-tambola-cron. None serves a Lal Kitab host. Owner to name the Cloudflare project for each host.
+
 ## 5. Evidence today
 - Privacy: owner birth time and personal chart results removed from current files (PR 6 merged); family names replaced with neutral labels (PR 7 merged).
 - Checklist: checklists/CL-LALKTB.csv (100 points).

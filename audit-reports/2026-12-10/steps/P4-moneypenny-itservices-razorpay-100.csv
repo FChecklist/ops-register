@@ -34,7 +34,7 @@ step,phase,action,status,evidence
 33,Razorpay,Confirm order to payment reconciliation,TODO,source
 34,Razorpay,Confirm live payment proven,BLOCKED,owner real payment test not done
 35,Razorpay,Owner runs Rs 1 test payment,OWNER,owner action
-36,Razorpay,Confirm payment shows IT Services payee,TODO,partner.html wording
+36,Razorpay,Confirm payment shows IT Services payee,TODO,"11 Dec read-only grep of itservices-site (html/js/ts/md, source, not dist): no Razorpay payee sentence found; live pages not checked (no network). Still TODO."
 37,Razorpay,Owner decision: payee wording (Razorpay to IT Services),OWNER,NOW.md decision d
 38,Razorpay,"Confirm Razorpay hosts in CSP (built, not released)",TODO,NOW.md open item
 39,Razorpay,Owner decision: CSP release,OWNER,owner held 1.6.6 plan

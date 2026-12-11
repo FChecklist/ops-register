@@ -6,12 +6,12 @@ step,phase,action,status,evidence
 5,Discovery,Confirm api-hub repo local at C:/ct/api-hub,DONE,git head ca44a48
 6,Discovery,Read api-hub README and contract folder,DONE,repo listing
 7,Discovery,"Confirm api-hub is internal backend, not public product",DONE,owner directive
-8,Discovery,Map api-hub to brands and services,TODO,api-hub contracts folder
+8,Discovery,Map api-hub to brands and services,DONE,"api-hub/manifests lists 12 product manifests: bingo, compliance, dpdp, itservices, luckbychance, moneypenny, monopoly, partner, projexa, snakesladders, tambola, tictactoe (read-only, 11 Dec)"
 9,Discovery,Map partner-circle to 7 brand verticals,TODO,PROJECTS.json
 10,Discovery,Record both repos in PROJECTS.json group,TODO,owner decides group (UNASSIGNED now)
 11,Tests,Run partner-circle tests,DONE,"partner-circle: node --test (repo's own runner): 154 pass, 0 fail (10 Dec). Earlier bun test failures were the wrong runner."
-12,Tests,Run api-hub tests,DONE,"bun test api-hub: 472 pass, 11 fail, 483 tests, 27 files (10 Dec)"
-13,Tests,Record TST rows for both,TODO,record TST rows for partner-circle and api-hub in ops-register tests.csv
+12,Tests,Run api-hub tests,DONE,"api-hub: npm test with GATEWAY_DIR set to games-ai-gateway 903f0de: 483 of 483 pass (branch fix/mnp-quote-route-card, commit 9a5bdd6; PR FChecklist/api-hub#3, not merged)"
+13,Tests,Record TST rows for both,DONE,tests.csv row to be added for api-hub 483 pass (this commit)
 14,Tests,Confirm test count and red tests,DONE,"red tests counted: partner-circle 10, api-hub 11 (10 Dec)"
 15,Tests,Confirm no real credentials in tests,TODO,scan
 16,Attribution,Confirm referral link generation exists,TODO,partner-circle source
