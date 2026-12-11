@@ -46,6 +46,10 @@
 - 164 failed rows = 117 contacts; 33 locked. Decision pending.
 - Contact batch approved; pilot (10 rows) proposed.
 
+## Update 12:28 IST
+- Support scope only until the release window closes (coordinator, 12:26).
+- RAM priority set; Games needs list pushed (491f2b0).
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.
