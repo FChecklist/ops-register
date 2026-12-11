@@ -104,3 +104,11 @@ Owner answers applied:
 Counts: P1 36/39/5/20 (ASTROVASTU DONE) | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18
 OWNER-NEEDED: redeploy dailymarketingactivities to apply SEND_ENABLED off? Add vastu-draw.pages.dev to PROJECTS.json? Which count is right for the 4 Dec run (115 log or 145 DB)? KAM flow export or screenshot to confirm it is on?
 Blockers: no Power Automate access from here.
+
+## H07 11 Dec 10:26 IST (Get-Date)
+Done: checked open PRs (ops-register: #35 is the only open one of mine). Created staging/ (local CSV with header, 0 rows) for the approved new contacts. No database write.
+Doing: contact research (first batch: HOA USA, 50 rows target) next hour.
+Next: research batch, dedupe against the database read-only, stage rows with source URLs.
+OWNER-NEEDED: redeploy to apply SEND_ENABLED off? Add vastu-draw.pages.dev to PROJECTS.json? 4 Dec count: 115 (log) or 145 (DB)? KAM flow screenshot or export?
+Blockers: none for read-only research and staging.
+Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18

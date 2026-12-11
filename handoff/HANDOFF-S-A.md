@@ -26,6 +26,9 @@
 - ASTROVASTU = vastu-draw.pages.dev (PR #35).
 - New contact rows approved: research not started yet.
 
+## Update 10:26 IST
+- staging/new-contacts-STAGED-2026-12-11.csv created (0 rows). Research not started.
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.
