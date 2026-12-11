@@ -1,0 +1,42 @@
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 08:3x IST (Get-Date)
+
+## Completed (with evidence)
+- Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
+- Bingo 1.8.7 version label: DEPLOYED. Head ba86860 (CI success; Audit A and B PASS). Pages 725502d1. Rollback 119ee236-c13d-42ad-8cb7-5f19eac943f9. Live /version.json = 1.8.7. Record bb166a2.
+- Housie 1.17.12: live (commit b4f6d09, Pages f83f8569, rollback 5958a622). Done earlier (owner approved).
+- Voter-list hyphen host: DNS CNAME + Pages domain, live 0.27.2 (record 53f9c606b448b4e107234189588e4074; rollback = delete record).
+- Self-audit section 1 (status/S-B.md, commit 32e491d).
+- Section 3 item 2 (honest-claim proof on a replica, via claim-check tests): done.
+- Section 3 item 3 (load-test plan 10k/100k): plan written, NOT run (audit-reports/2026-12-11/S-B/LOAD-TEST-PLAN-10K-100K.md).
+- Section 3 item 4 (Townhall key hash): confirmed still public; rotation steps written, no value copied (TOWNHALL-KEYHASH-ROTATION-STEPS.md).
+- Section 3 item 5 (DPDP PR 4): 26 of 100 files listed as internal (DPDP-PR4-INTERNAL-FILES.md).
+- P5 phase B: step 26 (Bingo route authorisation) and input audit of the claims route: DONE (P5-PHASEB-PROGRESS.md).
+
+## Decisions (made, and why)
+- Refused claims: keep the silent drop; a phone-side message change is NOT approved (owner list).
+- Bingo cap 500 per game on server and phone (matches Housie).
+- Cold-cache first claim accepted (up to 13 retries).
+- Games above 500 players: no claim storage or claim holds (unchanged).
+- The deploy head ba86860 differed from the approved 82fc31e (footer text and test expectations only); owner approved ba86860 in chat.
+
+## Open PRs and branches (checked 08:3x IST; rule 7.1)
+- ops-register PR 5, docs/aud-p567-2026-12-10: OPEN. GitHub said CONFLICTING; local merge against main is clean. Owner decides merge.
+- ops-register PR 31 (coord/sessions-24h): not mine.
+- corporate-bingo PR 26, release/1.8.6: OPEN, Bingo team's PR (not mine). Owner decides.
+- corporate-bingo fix/bingo-claims-and-cap-2026-12-10 (72e6c9d) and fix/bingo-version-1-8-7-2026-12-11 (ba86860): deployed; no PR opened on them.
+- townhall-records PR 26, fix/hide-agree-box-townhall-app-2026-12-10: OPEN, head 0f365f6, audits PASS. Owner decides merge.
+- veridian-dpdp PR 4: OPEN, conflicting, 100 files (not advanced; owner decides the public list).
+
+## Next step (no owner needed)
+1. Check open PRs before each step (done for this hour).
+2. Phase B: Bingo organizer actions input/logic audit (steps 27-45 of PLAN-P5-100-STEPS.md), then Housie routes.
+3. Keep this file and status/S-B.md updated every hour; push both.
+
+## OWNER-NEEDED (exact questions)
+1. Close or keep corporate-bingo PR 26 (release/1.8.6, Bingo team's)?
+2. Merge ops-register PR 5 (records) yes or no?
+3. Merge townhall-records PR 26 (I-agree box hidden; audits PASS on 0f365f6) yes or no?
+4. Townhall payment key rotation yes or no (steps in TOWNHALL-KEYHASH-ROTATION-STEPS.md).
+5. DPDP PR 4: which internal files may be public?
+6. Refused-claim message change: not approved.
+7. Capacity load test: approve RAM grant from S-A for M2 run.
