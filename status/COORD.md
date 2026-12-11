@@ -170,3 +170,6 @@ Two of the four release sessions can no longer run. Handoff files exist on statu
 
 ## R16 11 Dec 16:07 IST
 No change since R15. S-B and S-C failed; S-D no status since 12:47; S-A idle in support scope. Released tonight so far: none newly (RajatSir 1.4.0 live). Waiting for the owner: start two replacement sessions, yes or no.
+
+## R17 11 Dec 16:37 IST
+No change since R15. 18:00 gate (fixes in PRs) cannot be met for Games, Townhall, DPDP, Projexa: no running session. Waiting for owner decision on replacement sessions.
