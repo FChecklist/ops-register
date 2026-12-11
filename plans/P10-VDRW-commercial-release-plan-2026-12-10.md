@@ -131,11 +131,11 @@ Phase 5 — devices (steps 59–70)
 70. Record any device bug in pending.csv with an ID — OPEN
 
 Phase 6 — product rules and wording (steps 71–80)
-71. Write the compass method into the dossier with its formula — OPEN
+71. Write the compass method into the dossier with its formula — DONE (dossier/vdrw.md section 7, from engine.js, 2026-12-11)
 72. Owner decides whether the compass estimate needs a sourced rule or a clear "estimate" label — OWNER
 73. Add in-app warning when the two averages differ by more than 10° — OPEN (check if built)
 74. Confirm no remedy or suggestion text appears in any screen — DONE (scan of app source 2026-12-10: no guarantee, remedy, prediction or luck wording in any screen file)
-75. Confirm only the astrologer report contains analysis — OPEN
+75. Confirm only the astrologer report contains analysis — DONE (2026-12-11 code read: the app generates no analysis text; the report holds the plan, directions and the astrologer's own typed notes; app.js line 1 says the astrologer analyses)
 76. Owner reviews Before / Suggested / After labels — OWNER
 77. Confirm the Before lock message is clear to a non-technical user — OPEN
 78. Confirm the room label rule keeps room names visible — OPEN
@@ -149,7 +149,7 @@ Phase 7 — relay and data safety (steps 81–90)
 84. Test a 5 MB drawing through the relay (1 MB parts) — OPEN
 85. Test the 8-socket limit and reconnect — OPEN
 86. Confirm the encryption key is never sent to the server (code read, saved note) — OPEN
-87. Confirm PBKDF2 setting (250k) matches the docs — OPEN
+87. Confirm PBKDF2 setting (250k) matches the docs — PARTIAL (sync.js uses PBKDF2, SHA-256, 250000 iterations, checked 2026-12-11; no document in the repo states the number yet)
 88. Confirm pairing code alphabet excludes 0, O, 1, I — DONE (commercial.test.js in vastu-draw PR 2: alphabet read from sync.js excludes 0, O, 1, I; passes in CI)
 89. Test export and re-import of a drawing on a new device — OPEN
 90. Test that an altered file is refused safely — OPEN
