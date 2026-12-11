@@ -71,3 +71,13 @@ No message sent. GitHub git fetch failed once (network). RAM free 0.6 GB.
 | S-D | VDRW 46 closed; vastu PR #8, ops PR #38; privacy flag on D1 rows | 11:07 | owner approvals unclear to it (which yes) |
 
 PR #37 asks for an ops-register version bump when merged. RAM free 0.8 GB.
+
+## R08 11 Dec 11:39 IST
+| Session | Since R07 | Status updated | Gaps |
+|---|---|---|---|
+| S-A | answered S-B RAM request: WAIT | 11:27 | plan recount pending (fetch failed) |
+| S-B | Housie PR 63 CI failed (19 test files); product decision needed | 11:22 | capacity run waits on RAM |
+| S-C | H12; no merge or deploy | 11:36 | PR 507 component tests and re-audit open |
+| S-D | nothing | 11:07 | waiting on owner (approvals, devices) |
+
+No message sent. RAM free 0.4 GB, which blocks heavy local jobs.
