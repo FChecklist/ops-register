@@ -122,3 +122,15 @@ Gate 14:00 (gap lists): S-B, S-C, S-D delivered. Gate 18:00 at risk: most steps 
 | Vastu Draw | NO | not recounted (evidence 20 of 100 PASS) | audits; S-D asked |
 | RajatSir | live 1.4.0 | 60 of 69 (0) | one real booking |
 No step movement. Plan change: S-C needs compaction or handover; checks need to be run, not just listed.
+
+## R12 11 Dec 14:07 IST
+Gate 14:00: LATE for all six (lists delivered, most steps NOT CHECKED).
+| Product | Released | R1 steps not yet YES (change) | Blocking |
+|---|---|---|---|
+| Games | NO | 55 of 63 (0) | session checks (nudged), owner |
+| Townhall | NO | 60 of 63 (0) | same |
+| DPDP | NO | 62 of 63 (0) | owner a/b/c |
+| Projexa | NO | 37 of 38 (0) | S-C session dead since 13:35; owner choice pending |
+| Vastu Draw | NO | not recounted | audits (S-D asked) |
+| RajatSir | live 1.4.0 | 60 of 69 (0) | one real booking |
+Plan change: sessions run owner-independent checks first, in a fixed order.

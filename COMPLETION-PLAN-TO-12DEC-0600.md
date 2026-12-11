@@ -52,3 +52,6 @@ Sync rate limit: not answered separately.
 ## 7. Owner on Projexa (11 Dec 12:41 IST)
 "projexa is important to be completed find ways , use partner laptop, projexa have zero customers so everything is development and testing there"
 Partner laptop answered SSH on both addresses at 11 Dec 12:41.
+
+## 8. Change at 14:07 IST
+14:00 gate missed by all six. Order of checks that need no owner: tests and build on the live commit; secret scan; terms, privacy, 139 mark; not-found page; live version and 200s; console errors. Then the rest.
