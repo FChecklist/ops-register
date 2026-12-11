@@ -196,3 +196,6 @@ Owner: migrate all under the coordinator, Haiku 5.5 medium. Running: S-B2 local_
 | Vastu Draw | NO | 20 of 100 (0) | S-D2 auditing |
 | RajatSir | live 1.4.0 | 9 (0) | one real booking |
 All three replacement sessions active.
+
+## 11 Dec 17:42 IST: all priorities under the coordinator
+All priorities moved to sub-sessions of the coordinator on Haiku 5.5 medium: S-A2 (1,2,3,4,12), S-B2 (5,6,7), S-C2 (8,9), S-D2 (10,11). Old four chats: told to stop; archive refused by the app (live work), owner to archive from the sidebar.

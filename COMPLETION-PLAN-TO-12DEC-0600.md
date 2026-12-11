@@ -55,3 +55,12 @@ Partner laptop answered SSH on both addresses at 11 Dec 12:41.
 
 ## 8. Change at 14:07 IST
 14:00 gate missed by all six. Order of checks that need no owner: tests and build on the live commit; secret scan; terms, privacy, 139 mark; not-found page; live version and 200s; console errors. Then the rest.
+
+## 9. Sessions from 11 Dec 17:42 IST (owner order)
+| Session | Id | Work |
+|---|---|---|
+| S-A2 | local_4f2c813f-1a47-4c1e-b509-60b9fbcbd550 | priorities 1, 2, 3, 4, 12; RAM master |
+| S-B2 | local_9c616993-2c10-478e-8383-1579318b2bdc | Games, Townhall, DPDP (100-step lists) |
+| S-C2 | local_80e6a02c-68f7-4df1-8e66-88fe2a370183 | Projexa, RajatSir (100-step lists) |
+| S-D2 | local_f979aacb-a1d9-4632-aea7-b23d0d82de44 | Vastu Draw, then Jyotish |
+The earlier S-A to S-D chats are retired and must not merge or deploy.
