@@ -20,6 +20,12 @@
 ## Update 09:26 IST
 - P2 daily checklist written (status/S-A-P2-daily-checklist.md). Open PRs checked: only #35 is mine.
 
+## Update 09:50 IST
+- SEND_ENABLED secret deleted (sending off in config; a redeploy is needed to be sure).
+- 4 Dec run traced in audit_log (owner-approved, 07:00 UTC).
+- ASTROVASTU = vastu-draw.pages.dev (PR #35).
+- New contact rows approved: research not started yet.
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.

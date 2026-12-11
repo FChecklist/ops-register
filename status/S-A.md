@@ -93,3 +93,14 @@ Next: owner brief lines and counts recorded in the status file.
 OWNER-NEEDED: SEND_ENABLED off until contacts are reviewed? Approve saving new contact rows? Trigger of the 4 Dec send run? KAM flow on? ASTROVASTU endpoint?
 Blockers: none for read-only P2 work.
 Counts: P1 35/40/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (P2 DONE +1 in this checklist; plan CSV on master not yet updated)
+
+## H06 11 Dec 09:50 IST (Get-Date)
+Owner answers applied:
+- SEND_ENABLED turned OFF: Pages secret SEND_ENABLED deleted on dailymarketingactivities (verified: not in secret list). Sender is dry-run without it, but the running deployment may keep the old binding until the next deploy. A redeploy is needed to be sure: OWNER-NEEDED (yes/no).
+- New contact rows: owner approved saving them. Not started: research and saving are next.
+- 4 Dec send run found (audit_log, read-only): owner approved the first sends at 06:40 UTC; sends went out at 07:00 UTC under actor claude-side-session (HOA US 29 lisa, HR India 50 tia, CA/CS 33 jia, RWA 3). The log says 115 first sends; the send table shows 145 ok and 164 failed. The two counts disagree and need owner review. A test send ran at 14:47 UTC.
+- KAM flow on: owner confirms. I cannot see Power Automate from here. The local tracker copy stops at 1 Dec and local Outlook Sent Items stop at 27 Feb, so the cloud copy is the only evidence. Left as OWNER-NEEDED for a screenshot or export.
+- ASTROVASTU = vastu-draw.pages.dev: recorded on PR #35 (branch docs/S-A-p1-brand-map-2026-12-11, commit 4d8998d). Registry update needs owner yes.
+Counts: P1 36/39/5/20 (ASTROVASTU DONE) | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18
+OWNER-NEEDED: redeploy dailymarketingactivities to apply SEND_ENABLED off? Add vastu-draw.pages.dev to PROJECTS.json? Which count is right for the 4 Dec run (115 log or 145 DB)? KAM flow export or screenshot to confirm it is on?
+Blockers: no Power Automate access from here.
