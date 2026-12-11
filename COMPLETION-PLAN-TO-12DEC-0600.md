@@ -68,3 +68,6 @@ The earlier S-A to S-D chats are retired and must not merge or deploy.
 ## 10. Owner approval for Projexa (11 Dec 19:22 IST)
 Asked: release Projexa although one audit says fail; accept for later the unchecked field values, three older duplicate-save problems and live routes not yet checking; deploy the small server function with the release. Owner: "Yes, release Projexa".
 Not covered: any new finding; tests must be green on the exact head.
+
+## 11. Order of completion (11 Dec 19:26 IST, replaces sections 4 and any earlier order)
+1 Games, 2 Projexa, 3 DPDP, 4 Townhall, 5 RajatSir, 6 Vastu Draw (released). DPDP is no longer parked. Partner laptop: Games first, then Projexa.
