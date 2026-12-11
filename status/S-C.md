@@ -78,3 +78,14 @@ Next: wait for the owner's unpause of the Vercel project, then redeploy and run 
 OWNER-NEEDED: (1) unpause the Vercel project projexa (owner's own act), then I redeploy; (2) startup address: startupcoach.rajatsir.com or startup.rajatsir.com; (3) startup retention job on or off.
 Blockers: Projexa not live until (1).
 Counts: DONE 11 | TODO 9 | BLOCKED 1 | OWNER 3
+
+## H05 11 Dec 2026 (IST), Projexa redeploy of 5976fa0b
+
+Done:
+- Redeploy (Vercel, approved in the owner's chat: merge 509 and deploy) of the BLOCKED deployment's commit: new deployment dpl_H6dUxNyY21QMiBXiHiQALDASLAR8, commit 5976fa0b, production. State READY, aliased to projects.projexa-ai.com and projexa-ai.com.
+- Live check: https://projects.projexa-ai.com/ 200, /version.json 200, POST /api/projects without a session 401 (auth runs first, as designed).
+- Not done: the signed-in check that a numeric name returns 400 (needs a signed-in test user).
+- Rollback id (previous production): dpl_5ANg9fCu797j1HhzyehSakjXpmLt (commit 1b222982).
+- Vercel project state before redeploy: live=false (paused). I did not change any Vercel setting or plan; the coordinator reported an unpause with "free version only".
+OWNER-NEEDED: confirm the signed-in check (test user), or say whether the Vercel unpause is confirmed; the remaining items are unchanged (startup address, retention job).
+Counts: DONE 12 | TODO 8 | BLOCKED 0 | OWNER 3

@@ -24,3 +24,8 @@
 ## Update 11 Dec 2026 08:36 IST
 - Vercel projexa production deployment dpl_8ZGvU6ER1AFY91NERZnDqRg62x2U is still BLOCKED (project paused). Owner must unpause; then redeploy and live-check.
 - Open projexa PRs unchanged (508, 507, 506, 502, 500, 492, 469, 324, 251, 249). None duplicates #509.
+
+## Update 11 Dec 2026 (IST), Projexa live
+- Redeployed 5976fa0b: dpl_H6dUxNyY21QMiBXiHiQALDASLAR8, READY, on projects.projexa-ai.com. Live: home 200, version.json 200, unsigned POST 401.
+- Rollback: dpl_5ANg9fCu797j1HhzyehSakjXpmLt (1b222982).
+- Next: signed-in check for a numeric name (400); owner items (startup address, retention job).
