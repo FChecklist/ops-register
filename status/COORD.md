@@ -179,3 +179,6 @@ No change. Owner approved replacement sessions; starting them in C:\ct\ct was re
 
 ## 11 Dec 17:26 IST: replacements
 Owner started two cloud sessions: 'S-B release coordination' (Games, Townhall, DPDP) and 'Projexa and RajatSir release'. Both pointed to the plan and status branches on GitHub; asked to report cloud access limits.
+
+## 11 Dec 17:30 IST: sub-session
+Owner: 'yes, go ahead give them Haiku 5.5 medium'. Started S-D2 (Vastu Draw), local_f979aacb. Old S-D told not to merge or deploy. Failed sessions S-B and S-C not archived: replacements have not pushed status yet.
