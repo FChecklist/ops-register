@@ -180,3 +180,16 @@ Done: #511 merged; #2230 opened; UI-kit decision recorded.
 Next: (a) component tests; (b) re-audit A and B of #507 at the final head before any #507 merge; (c) owner adds PROJEXA_SUPABASE_SERVICE_ROLE_KEY, then re-run Env-1.
 OWNER-NEEDED: add GitHub secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY (UI only, value from the PROJEXA Supabase project); approve #2230; decide #507 merge after audits.
 Counts: DONE 20 | TODO 7 | BLOCKED 1 (R-40 secret) | OWNER 3
+
+## H12 11 Dec 2026, 11:36 IST
+
+Done:
+- CI on 5c3a0e35 (fix/projects-create-name-validation): success.
+- Open projexa PRs before any step: 507, 506, 502, 500, 492, 469, 324, 251, 249. #507 head 9371afc14 (open, with #511 merged in). #509 and #510 and #511 are merged; no duplicate work.
+- Open compliance-tracker PRs: 2230 (R-40 mapping, mine, waits for the owner's secret), 2228 (instruction trim, mine, waiting for the owner's merge decision), 2226, 2220, 2219, 2218, 2216, 2215, 2214, 2206 (other sessions; not touched).
+
+Doing: nothing that needs a merge, deploy or DNS change.
+Next: component tests for R-92 (M24Shell pathname sync), R-82/R-91 (VeriComposer), and the Try again queueing; then re-audit both #507 audits on the final head.
+OWNER-NEEDED: (1) add GitHub secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY (UI only); (2) decide the merge of compliance-tracker #2228 and approve #2230; (3) decide the #507 merge after the re-audits.
+Blockers: none that stop other work.
+Counts: DONE 21 | TODO 6 | BLOCKED 1 (R-40 secret) | OWNER 3
