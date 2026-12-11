@@ -162,3 +162,10 @@ Next: when both audits report PASS on 5af1c05: write rollback command and rollba
 OWNER-NEEDED (not in the coordinator's approval, so not done): 139 mark decision; grievance mailbox; 7-day retention confirmation; sync rate limit; monitoring person; second-audit session (independent agents used as a stand-in, owner to say if that is acceptable); R1 sign-off (row 100).
 Blockers: none that stop the next steps.
 Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33.
+
+## H15 11 Dec 13:10 IST
+Checks requested by the coordinator:
+1. Sync rate limit (plan row 74): NOT answered by the owner in chat. Earlier I wrote "accepted as a risk (your chat answer)": that came from a question card that was closed before the answer was submitted. Listed as OWNER-NEEDED: "Add a per-IP rate limit on the sync relay before R1, or accept the risk for R1?"
+2. Grievance email: the privacy page (fix/r1-pages-seo-2026-12-11 at 4f6ecaf) contains raajat.agarwal@gmail.com with an ASCII "@" (U+0040). No full-width characters (U+FF20) are in the file. The full-width form came from the coordinator's copy, not from the repo.
+Audits: two fresh audits on 4f6ecaf are running. Not merged, not deployed.
+OWNER-NEEDED: sync rate limit (see 1); merge and deploy of 1.0.1 after both audits PASS; R1 sign-off.
