@@ -182,3 +182,7 @@ Done now:
 ## 33. Coordinator choice, 11 Dec ~23:10 IST (under section 32)
 
 Projexa audits found two gaps: Q4 outbox update_task skips the PM gate (fails d34371b3); Q5 v1 route in compliance-tracker lets a member change completionPercentage (fails eaa47b8e4). Chosen: fix the outbox path and create-route range check now; v1 route is a separate backend change (branch only, no deploy). To be stated in the Projexa release request.
+
+## 34. Coordinator choice, 11 Dec night (under section 32)
+
+Projexa outbox fix needs a server role for "PM or above"; no mapping exists in code. Chosen for a BRANCH ONLY: rank manager (3) and above. Not to be merged or deployed until the owner confirms the mapping (a PM whose users.role is below manager would be refused). Not part of the Projexa release; the release request lists both gaps (outbox, v1 schedule route). Local-first is on by default in code.
