@@ -227,3 +227,10 @@ PR check (gh pr view, verified this pass):
 Gaps: Games R1 53 of 63 steps NOT CHECKED (R1-GAP-LIST). Townhall and DPDP gap lists not re-read yet.
 Owner-only (unchanged): Townhall wording; Bingo console option A/B; Housie PR 63 and 39; games browser walk; payment key hash rotation.
 Evidence file (outside repo): side-session-notes/local_053044b8-0313-401d-8fd0-c7175b4783a9/S-B2-gate-status-2026-12-11-1731IST.md
+
+## S-B2 status update, 11 Dec 2026 18:37 IST (pushed; evidence in side-session notes)
+Gate state: Games NOT RELEASED. Townhall NOT RELEASED. DPDP NOT RELEASED. Nothing deployed or merged.
+Games (live + repo, Games R1 walk): 10 YES, 2 NO (77 Bingo inline beacon blocked by CSP; 83 sitemap.xml 404 on bingo/housie/luckydraw), 41 NOT CHECKED. Also: CI home run failed (75 NO); Lucky Draw live in config but "Coming soon" on console bar (conflict). Owner-only, not attempted: 68, 73, 90, 94. Decision needed: 16, 17, 23.
+Townhall: PR 26 merged 3d678c5 = live. Fix PR townhall-records #27 (db4223b, base 3d678c5, targets townhall-items-2026-11-02): typecheck 2 errors -> 0; engine 209/1 -> 210/0 (needs Bun 1.4.4); apps/api 882/0 both. Verifier bundle unchanged (byte-identical). Live footer links unconfirmed. Not yet audited.
+DPDP: live candidate 0b5289a/0b5289a+fixes. Fix PR veridian-dpdp #7 (head 574c3cf, base release/dpdp-0.2.3-base at 0b5289a). Auth mail mark in compliance-tracker PR #2233. dpdp-app bun test 835 pass / 9 fail (was 823/14). Build still fails at tsc: public-surface.test.ts imports a Next.js-host file (OWNER-NEEDED or exclusion per PR). Mark placement and 0.2.6 bump in progress.
+Next gate 21:00: CI green and two audits PASS on each release commit. Start with Townhall (#27) as closest.
