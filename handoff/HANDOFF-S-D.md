@@ -33,3 +33,8 @@ Owner-needed: merge #33 and #34; device tests; hosting cost; D1 schema; disclaim
 Checked the altered-file fix: browser-only (import.js); moved to owner device tests, not a node test.
 Next: LALKTB 18 (record permission status for lalkitab_web_v1 from the third-party register).
 Owner-needed: as in the 08:55 update.
+
+## Update 09:25 IST
+Done: LALKTB 18 (permission NOT CLEARED recorded) and 24 (by design). PR #33 branch updated (fa43ac8).
+Re-check: nothing else is safe without a device, an owner yes, a live host, or a new registry file.
+Next: wait for owner merges (#33, #34), then re-check.

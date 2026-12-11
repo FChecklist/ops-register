@@ -80,3 +80,10 @@ Next: the Lal Kitab plan steps that need only text: LALKTB 18 (permission status
 OWNER-NEEDED: merge ops-register #33 and #34; device tests (including the altered-file check); hosting cost (option A); D1 schema approval; disclaimer wording and India line; relay room limit.
 Blockers: none that stop work.
 Counts: VDRW DONE 50 | TODO 36 | BLOCKED 0 | OWNER 14. LALKTB DONE 24 | TODO 43 | OWNER 33.
+
+## H05 11 Dec 09:25 IST
+Done: LALKTB 18 recorded (permission NOT CLEARED for lalkitab_web_v1); LALKTB 24 closed by design (no public D1 table; source_cleared = 0). Both on PR #33 branch (fa43ac8); CL-LALKTB now 26 YES / 41 open / 33 owner.
+Re-check of open steps (no device, no owner): remaining items are device tests, owner decisions, live host checks (hosts unreachable), D1 load (needs owner), release steps (need owner), and two registry items with no file (REG-WORKLOG absent; release.sh not recoverable). No further non-owner step is safe without a new file or a live check.
+Next: await owner merge of #33 and #34; then re-check the list.
+OWNER-NEEDED: merge #33, #34; device tests; hosting cost; D1 schema; disclaimer wording and India line; relay room limit.
+Counts: VDRW DONE 50 | TODO 36 | OWNER 14. LALKTB DONE 26 | TODO 41 | OWNER 33.
