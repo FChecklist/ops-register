@@ -195,3 +195,11 @@ Open for the new owner session:
 5. Merge and deploy of 1.0.1 and the rollback id (e10acc43) recorded before deploy: owner approval in chat.
 Not done by S-D: no further merges, deploys, DNS, payments, live writes, or deletions.
 Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.
+
+## H18 11 Dec 17:45 IST
+Done: time checked (Get-Date 17:44 IST). Read the two relayed coordinator messages: Vastu Draw release now owned by local_f979aacb-a1d9-4632-aea7-b23d0d82de44; S-D must not merge or deploy vastu-draw PRs #9 or #10. The remote fix/r1-pages-seo-2026-12-11 branch now has three newer commits by that release session (3ca9131, 02b8c98, 67192c4). I did not push or rebase on it.
+Doing: nothing on Vastu Draw. Lal Kitab only.
+Next: no safe non-owner Lal Kitab step found this hour (the open items need the live hosts, a D1 decision, a RAM grant, or an owner decision).
+OWNER-NEEDED: Lal Kitab hosting (option A or B and cost); D1 storage option; disclaimer wording and India line; "C:\\Users\\Dell\\AppData\\Local\\snip\\bin\\snip.exe" run -- next version number; release target. For Vastu Draw, the owner questions now go to the new release session.
+Blockers: none that stop work.
+Counts (master): LALKTB DONE 28 | TODO 39 | OWNER 33. VDRW: owned by the new release session; S-D reports no count change.
