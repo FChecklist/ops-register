@@ -65,7 +65,7 @@ step,phase,action,status,evidence
 64,Sync,Map brand code DPDP to dpdp.veridian-aios.com,DONE,PROJECTS.json group VERIDIAN lists dpdp.veridian-aios.com (11 Dec read-only)
 65,Sync,Map brand code PROJECTS to projects.projexa-ai.com,DONE,PROJECTS.json group PROJEXA lists projects.projexa-ai.com (11 Dec read-only)
 66,Sync,Map brand code STARTUP to startup.rajatsir.com,DONE,PROJECTS.json group RAJATSIR lists startup.rajatsir.com (11 Dec read-only)
-67,Sync,Map brand code ASTROVASTU to vastu-draw.pages.dev,TODO,"PROJECTS.json lists astrovastu.lalkitabhorary.com (group LALKITAB), but the directive names vastu-draw.pages.dev, which is not in PROJECTS.json. Owner to confirm which endpoint is ASTROVASTU."
+67,Sync,Map brand code ASTROVASTU to vastu-draw.pages.dev,DONE,Owner answer 11 Dec: ASTROVASTU is vastu-draw.pages.dev. Not in PROJECTS.json (registry update needs owner yes to add).
 68,Sync,Map brand code JYOTISH to lalkitabhorary.com,DONE,PROJECTS.json group LALKITAB lists lalkitabhorary.com (11 Dec read-only)
 69,Sync,Flag DNS mismatch list (no new domains),TODO,ops-register
 70,Sync,Check each live URL returns 200 (read-only),BLOCKED,no network from audit laptop
