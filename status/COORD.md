@@ -156,3 +156,14 @@ No message sent.
 | Vastu Draw | NO | 20 of 100 (0) | S-D prompt unanswered in its chat |
 | RajatSir | live 1.4.0 | 9 of 69 (0) | one real booking |
 No product moved. 18:00 gate (fixes in PRs) at risk for all.
+
+## R15 11 Dec 15:37 IST
+| Product | Released | Passing (change) | Blocking |
+|---|---|---|---|
+| Games | NO | 10 of 100 (0) | S-B session failed: prompt too long |
+| Townhall | NO | 7 of 100 (0) | same |
+| DPDP | NO | 5 of 100 (0) | same, plus owner a/b/c |
+| Projexa | NO | 1 of 38 (0) | S-C session failed since 13:35 |
+| Vastu Draw | NO | 20 of 100 (0) | S-D prompt unanswered |
+| RajatSir | live 1.4.0 | 9 of 69 (0) | one real booking |
+Two of the four release sessions can no longer run. Handoff files exist on status/S-B-2026-12-11 and status/S-C-2026-12-11. Replacement needs the owner's yes.
