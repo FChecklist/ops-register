@@ -145,3 +145,14 @@ Plan change: sessions run owner-independent checks first, in a fixed order.
 | Vastu Draw | NO | 20 of 100 (0) | S-D waiting for owner input in its chat |
 | RajatSir | live 1.4.0 | 9 of 69 (0) | one real booking |
 No message sent.
+
+## R14 11 Dec 15:07 IST
+| Product | Released | Passing (change since R13) | Blocking |
+|---|---|---|---|
+| Games | NO | 10 of 100 (0) | S-B idle, nudged; owner |
+| Townhall | NO | 7 of 100 (0) | same |
+| DPDP | NO | 5 of 100 (0) | owner a/b/c |
+| Projexa | NO | 1 of 38 (0) | S-C session failed since 13:35; owner choice pending |
+| Vastu Draw | NO | 20 of 100 (0) | S-D prompt unanswered in its chat |
+| RajatSir | live 1.4.0 | 9 of 69 (0) | one real booking |
+No product moved. 18:00 gate (fixes in PRs) at risk for all.
