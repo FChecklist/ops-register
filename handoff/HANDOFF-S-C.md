@@ -1,0 +1,22 @@
+# HANDOFF S-C (priorities 8 and 9), updated 11 Dec 2026 08:30 IST
+
+## Completed
+- Self-audit of the last 24 hours (status/S-C.md section 1).
+- Projexa PR #509 merged to main as 5976fa0b (coordinator approval, pause lifted for this deploy only).
+- CI on the final head 5c3a0e35: all green after one re-run of the browser-bundle scan (Next build font import failed once; unrelated).
+- Startup 1.4.0: audit records of round 8 (A PASS, B PASS, minors only) on 067ecc4; test run 196/0/2 on 1699cde (067ecc4 is docs-only).
+- Compliance-tracker PR #2229 merged earlier (no Vercel deployment since 1 Oct 2026, so nothing deployed).
+- Startup 1.4.0 deployed earlier (Pages b7ce5d11, rollback 73b301de), DNS CNAME for startupcoach.rajatsir.com and Pages attach, Turnstile allow-list. All approved in chat before.
+
+## Decisions (and who made them)
+- Projexa #509 merge: coordinator approval, 11 Dec. Deploy: blocked by Vercel pause, not unpaused by me (Vercel settings need the owner's own act).
+- Rollback for Projexa: dpl_5ANg9fCu797j1HhzyehSakjXpmLt (commit 1b222982).
+- Projexa deployment dpl_8ZGvU6ER1AFY91NERZnDqRg62x2U (commit 5976fa0b): BLOCKED.
+- Startup address: startupcoach.rajatsir.com (owner, 10 Dec) vs startup.rajatsir.com (today's list): OPEN, owner to answer.
+- Startup retention job: OFF; notice says deletion is not yet automated. OPEN, owner.
+
+## Next step
+1. Owner (or coordinator with owner's act): unpause Vercel project projexa, then redeploy dpl_8ZGvU6 (or re-run the build) and check the live site (POST /api/projects with a numeric name must be 400, signed in).
+2. PR reviews still open: projexa #502, #506, #507, #500, #508; compliance-tracker #2226, #2228 (recommendations in status/S-C.md section 4.4).
+3. Startup: re-run tests on 067ecc4 when S-A grants RAM; then the open steps of the startup plan.
+4. Sumeet rows 20 to 111: needs a signed-in test user.
