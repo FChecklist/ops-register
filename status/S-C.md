@@ -28,3 +28,16 @@ Next: projexa PR reviews (#502, #506, #507, #508, #500; compliance-tracker #2226
 OWNER-NEEDED: (1) Projexa #509 merge and the PRJX pause: merge or keep paused? (2) Startup address: startupcoach.rajatsir.com (decided 10 Dec) or startup.rajatsir.com (today's list)? (3) Startup retention job: switch on or keep off?
 Blockers: none that stops work.
 Counts: DONE 8 | TODO 12 | BLOCKED 2 | OWNER 3
+
+## H02 11 Dec 2026, 08:05 IST
+
+Done:
+- projexa #509 CI on 0bfa368: Test job failed with one test, "AttendanceSheetClient -- the sheet itself > P / H / A mark the row the keyboard is in" (5001 ms timeout). Same failure as the previous head, so it is not a one-off. Reproduction needs a local run; free RAM is 865 MB (under the 1.5 GB rule), so it was NOT run locally. CI rerun of the earlier green main run was refused (cannot rerun). Cause: NOT PINNED. The test file already uses explicit timeout 5000 for other waits; this test uses the default. My branch does not change AttendanceSheetClient.
+- Startup 1.4.0 audit of record (recorded now): round 8, head 067ecc4. Audit A (correctness): PASS, minors only. Audit B (security and privacy): PASS, minors only. Both run as independent subagents on the commit; recorded in the ops-register plan on the next push.
+- Startup test run on the release commit: 196 run, 0 fail, 2 skip, on 1699cde. 067ecc4 changes only docs/DEPLOY-RUNBOOK.md. A re-run on 067ecc4 needs a RAM grant from S-A (not requested yet).
+
+Doing: record the startup audit records; prepare the RAM request for the 067ecc4 test run.
+Next: review projexa #502, #506, #507, #508, #500 and compliance-tracker #2226, #2228; keyboard test fix as a branch change (explicit timeout), then re-run CI.
+OWNER-NEEDED: as in H01 (#509 merge vs PRJX pause; startup address; retention job).
+Blockers: RAM for local runs (865 MB free).
+Counts: DONE 9 | TODO 11 | BLOCKED 2 | OWNER 3
