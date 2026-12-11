@@ -129,3 +129,12 @@ Next: after owner merges #8 and #38, re-check the list; candidate: a DOM-free ch
 OWNER-NEEDED: merge vastu-draw #8 and ops-register #38; D1 option (existing `rules` table or new table name); privacy decision on vc_person and owner_* rows; hosting cost check (Cloudflare Containers) before any deploy; which "yes" and "ok approved" refer to; phone internet or laptop-only test for live and sync steps.
 Blockers: none that stop work.
 Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33.
+
+## H11 11 Dec 11:50 IST
+Done: LALKTB 68 (timezone) recorded PARTIAL from code read: engine takes a fixed UTC+5:30 from the caller; no time-zone database; right for IST-only use. ops-register PR #39 (from master); CL-LALKTB 28 YES / 39 open / 33 owner (unchanged count; 68 is still open, partial).
+Flag for owner (privacy): jyotish-engine core/personal.py HOME = Delhi coordinates labelled 'family home' in a public repo. Not changed.
+Doing: nothing else this hour.
+Next: after owner decisions, re-check the open list. Candidate needing no device or owner: none found this hour (VDRW 45 needs a DOM harness; LALKTB 66 needs an engine run, which needs a RAM grant from S-A).
+OWNER-NEEDED: merge vastu-draw #8, ops-register #38, #39; D1 option (existing `rules` table or new table name); privacy decision on vc_person / owner_* rows and on personal.py HOME coordinates; hosting cost check before any deploy; which "yes" and "ok approved" refer to; phone internet or laptop-only test.
+Blockers: none that stop work.
+Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.

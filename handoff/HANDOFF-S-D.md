@@ -56,3 +56,7 @@ Owner-needed: merge #8 and #38; D1 option; privacy rows; hosting cost; which "ye
 ## Update 11:07 IST
 No new safe step this hour: VDRW 45 (photo rule) needs a DOM harness. Candidate next: VDRW 49 if sync.js's join check can be isolated.
 Owner-needed: as in 10:46 update.
+
+## Update 11:50 IST
+LALKTB 68 partial (IST fixed offset). Flag: personal.py HOME coordinates in a public repo (owner decision).
+Next: re-check the list after owner decisions. Two candidates need a harness or a RAM grant (VDRW 45, LALKTB 66).
