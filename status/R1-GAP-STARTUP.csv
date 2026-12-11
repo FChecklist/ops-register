@@ -1,0 +1,101 @@
+step,section,question,R1_needed,status,R1_verdict,evidence,owner_needed
+1,A Login and console,Every public entry (startup / startupcoach / rajatsir.com) has one clear sign-in link to the Startup console?,YES,PARTIAL,NO,startup.rajatsir.com and startupcoach.rajatsir.com answer 200 (11 Dec); one sign-in path not compared with the coach site,
+2,A Login and console,Signing in from each entry lands on the same Startup console?,YES,NOT CHECKED,NO,,
+3,A Login and console,No product page keeps its own separate login or password store?,NO (not R1),NOT CHECKED,N/A for R1,,
+4,A Login and console,One account works for every module without signing up twice?,NO (not R1),NOT CHECKED,N/A for R1,,
+5,A Login and console,Sign-out ends the session for all modules?,NO (not R1),NOT CHECKED,N/A for R1,,
+6,A Login and console,"An expired session returns to the Startup console sign-in, then back to the same page?",NO (not R1),NOT CHECKED,N/A for R1,,
+7,A Login and console,Opening any module address while signed out shows no data?,NO (not R1),NOT CHECKED,N/A for R1,,
+8,A Login and console,A user sees only their own organisation's data (cross-account test)?,NO (not R1),NOT CHECKED,N/A for R1,,
+9,A Login and console,"Roles are checked on the server, not only hidden in the screen?",YES,PARTIAL,NO,Booking verifies the e-mail session on the server (booking.ts 401; tests 36 pass),
+10,A Login and console,Failed and repeated sign-ins are rate limited?,YES,PARTIAL,NO,"Auth rate limits in code: per e-mail, per IP, per day 10 mails; atomic attempt counter (PR review round 5)",
+11,A Login and console,Sign-in works on a real phone and on a laptop?,NO (not R1),NOT CHECKED,N/A for R1,,
+12,A Login and console,The login and console wiring is written down in the repo docs?,NO (not R1),NOT CHECKED,N/A for R1,,
+13,B Modules,Public site: is reachable from the Startup console menu?,NO (not R1),NOT CHECKED,N/A for R1,,
+14,B Modules,Public site: uses the Startup console identity (no second sign-in)?,NO (not R1),NOT CHECKED,N/A for R1,,
+15,B Modules,Public site: the main user journey works end to end?,YES,NOT CHECKED,NO,,
+16,B Modules,Public site: the server rejects missing or bad input?,NO (not R1),NOT CHECKED,N/A for R1,,
+17,B Modules,Public site: permission is checked on every write?,NO (not R1),NOT CHECKED,N/A for R1,,
+18,B Modules,Public site: saved data is read back correctly in the Startup console?,NO (not R1),NOT CHECKED,N/A for R1,,
+19,B Modules,Public site: errors show a plain message and do not lose typed data?,NO (not R1),NOT CHECKED,N/A for R1,,
+20,B Modules,Public site: an automated test covers the main journey and passes?,NO (not R1),NOT CHECKED,N/A for R1,,
+21,B Modules,Public site: works on a phone screen?,NO (not R1),NOT CHECKED,N/A for R1,,
+22,B Modules,Booking: is reachable from the Startup console menu?,YES,NOT CHECKED,NO,,
+23,B Modules,Booking: uses the Startup console identity (no second sign-in)?,NO (not R1),NOT CHECKED,N/A for R1,,
+24,B Modules,Booking: the main user journey works end to end?,YES,PARTIAL,NO,Booking gate tested (verified e-mail); end-to-end not run live,
+25,B Modules,Booking: the server rejects missing or bad input?,YES,YES,YES,booking validation tests pass (booking.test.ts; 422 on bad input),
+26,B Modules,Booking: permission is checked on every write?,YES,PARTIAL,NO,verified-e-mail session checked on the server before any write,
+27,B Modules,Booking: saved data is read back correctly in the Startup console?,YES,NOT CHECKED,NO,,
+28,B Modules,Booking: errors show a plain message and do not lose typed data?,YES,NOT CHECKED,NO,,
+29,B Modules,Booking: an automated test covers the main journey and passes?,YES,YES,YES,"booking test file: 36 pass, 0 fail (1699cde)",
+30,B Modules,Booking: works on a phone screen?,YES,NOT CHECKED,NO,,
+31,B Modules,Booking mail: is reachable from the Startup console menu?,NO (not R1),NOT CHECKED,N/A for R1,,
+32,B Modules,Booking mail: uses the Startup console identity (no second sign-in)?,NO (not R1),NOT CHECKED,N/A for R1,,
+33,B Modules,Booking mail: the main user journey works end to end?,YES,NO,NO,booking mail is OFF: BOOKING_MAIL_LIVE unset in production; Cloudflare Email Sending not onboarded,owner: onboard rajatsir.com for Email Sending and set the secrets
+34,B Modules,Booking mail: the server rejects missing or bad input?,NO (not R1),NOT CHECKED,N/A for R1,,
+35,B Modules,Booking mail: permission is checked on every write?,NO (not R1),NOT CHECKED,N/A for R1,,
+36,B Modules,Booking mail: saved data is read back correctly in the Startup console?,NO (not R1),NOT CHECKED,N/A for R1,,
+37,B Modules,Booking mail: errors show a plain message and do not lose typed data?,NO (not R1),NOT CHECKED,N/A for R1,,
+38,B Modules,Booking mail: an automated test covers the main journey and passes?,NO (not R1),NOT CHECKED,N/A for R1,,
+39,B Modules,Coach site: is reachable from the Startup console menu?,YES,NOT CHECKED,NO,,
+40,B Modules,Coach site: uses the Startup console identity (no second sign-in)?,YES,NOT CHECKED,NO,,
+41,B Modules,Coach site: the main user journey works end to end?,YES,NOT CHECKED,NO,,
+42,B Modules,Coach site: the server rejects missing or bad input?,YES,NOT CHECKED,NO,,
+43,B Modules,Coach site: permission is checked on every write?,YES,NOT CHECKED,NO,,
+44,B Modules,Coach site: saved data is read back correctly in the Startup console?,YES,NOT CHECKED,NO,,
+45,B Modules,Coach site: errors show a plain message and do not lose typed data?,YES,NOT CHECKED,NO,,
+46,B Modules,Coach site: an automated test covers the main journey and passes?,YES,NOT CHECKED,NO,,
+47,C Money flow,The Startup console shows the Moneypenny Credits balance of the signed-in account?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+48,C Money flow,Buying credits starts from the Startup console?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+49,C Money flow,Moneypenny creates the order and sends it to IT Services by Rajat Agarwal?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+50,C Money flow,IT Services is the only payee that opens Razorpay?,YES,NO,NO,"IT Services is the intended only payee; the flow is not built, so no payee path exists",owner: confirm payee setup
+51,C Money flow,No product repo or page holds a Razorpay key?,YES,YES,YES,"Razorpay keys are Pages secrets only, not in git (names only in runbook)",
+52,C Money flow,The Razorpay payment is verified by signature on the server?,YES,PARTIAL,NO,webhook HMAC check is constant-time (audit B round 7); not tested with a live signed event,
+53,C Money flow,A verified payment adds credits exactly once (replayed webhook test)?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+54,C Money flow,A failed or cancelled payment adds no credits?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+55,C Money flow,Spending credits deducts exactly once per purchase or use?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+56,C Money flow,Not enough credits blocks the action with a clear message?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+57,C Money flow,The server decides the price; a changed price in the browser is refused?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+58,C Money flow,India (Rs) and outside-India (US$) prices and credits cannot be mixed?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+59,C Money flow,Each payment has a transaction ID visible to the user and in the ledger?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+60,C Money flow,An invoice is issued for each verified payment and reaches the user?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+61,C Money flow,Cancellation returns credits as the published terms say?,YES,NO,NO,"Moneypenny Credits, IT Services and money flow not built: checkout closed (410); no credits in code",owner: decide the money-flow build order and payee account
+62,C Money flow,Ledger totals match Razorpay and IT Services records (reconciliation run)?,YES,NOT CHECKED,NO,,
+63,C Money flow,Exchange rate is fresh or the order is refused?,YES,NOT CHECKED,NO,,
+64,C Money flow,One real low-value payment by the owner passes end to end?,NO (not R1),OWNER,N/A for R1,,owner: one real low-value payment by the owner (live payment; owner only)
+65,D Data and legal,Terms page is live and linked on every page?,YES,PARTIAL,NO,Terms built (legal/terms.frag.html); link on every page not checked live,
+66,D Data and legal,Privacy page lists exactly what is stored?,YES,PARTIAL,NO,Privacy notice and docs/PRIVACY.md updated 10 Dec; match checked in audits,
+67,D Data and legal,Data retention period is decided and the deletion job is tested?,YES,PARTIAL,NO,deletion job built and tested in code (test/retention.test.js); job is OFF,owner: decide the retention decision (switch on or keep off)
+68,D Data and legal,A user can ask for their data to be deleted and it is done?,YES,NO,NO,no self-service deletion; owner runs the job manually,owner: decide the process for a deletion request
+69,D Data and legal,No secret is in the repository or the built files (scan evidence)?,YES,PARTIAL,NO,no secret values in tracked files (audit B round 7); repo scan not run,
+70,D Data and legal,No personal data is in logs or in any public repository?,NO (not R1),NOT CHECKED,N/A for R1,,
+71,D Data and legal,The 139 mark is on every page and e-mail?,YES,YES,YES,"139 mark present in every built page (dist/*.html, audit A round 8)",
+72,D Data and legal,Grievance or support address is shown and receives mail?,YES,NO,NO,grievance@ mailbox not set up (CHANGELOG: not done),owner: create the grievance mailbox
+73,D Data and legal,Backup of the live database exists and one restore was tried?,NO (not R1),NOT CHECKED,N/A for R1,,
+74,D Data and legal,Rate limits protect every open (no sign-in) write?,YES,YES,YES,rate limits on booking and sign-in writes (tests pass),
+75,E Quality,Full test suite passes in CI on the release commit?,YES,PARTIAL,NO,196 tests pass locally on 1699cde; CI on the release commit 067ecc4 not run (docs-only change since),
+76,E Quality,Type check and build pass on the release commit?,YES,PARTIAL,NO,typecheck exit 0 and build with site key OK locally (1699cde),
+77,E Quality,Browser console shows no errors on the main pages?,NO (not R1),NOT CHECKED,N/A for R1,,
+78,E Quality,Main pages load in under 3 seconds on mobile data?,NO (not R1),NOT CHECKED,N/A for R1,,
+79,E Quality,Keyboard and screen-reader basics pass on forms?,NO (not R1),NOT CHECKED,N/A for R1,,
+80,E Quality,Load test at the promised number of users passes (or no number is promised)?,YES,OWNER,NO,,"owner: state the promised user count, or write that none is promised"
+81,E Quality,A second independent audit gives PASS on the release commit?,YES,PARTIAL,NO,round 8 audits: A PASS and B PASS on 067ecc4 (minors only),
+82,E Quality,All major audit findings are fixed or accepted by the owner in writing?,YES,OWNER,NO,audit minors listed in ops-register plan,owner: accept the minors in writing
+83,E Quality,"Title, description, canonical, sitemap and robots are correct?",YES,PARTIAL,NO,canonical and sitemap: startupcoach.rajatsir.com in dist (checked 10 Dec),
+84,E Quality,Wrong address shows a proper not-found page?,NO (not R1),NOT CHECKED,N/A for R1,,
+85,F Release,Version number and CHANGELOG are updated in the repo?,YES,YES,YES,CHANGELOG 1.4.0 and public/version.json 1.4.0 on the release branch,
+86,F Release,Live /version.json shows the released version and commit?,YES,NO,NO,"live /version.json says 1.4.0 but status ""built, awaiting audit and deploy"" (stale text)",fix in next release
+87,F Release,"ops-register VERSIONS, releases and version-history rows match live?",YES,PARTIAL,NO,registry releases row added (ops-register PR #41); VERSIONS and version-history not updated,
+88,F Release,Product database version row is written (owner approval for live write)?,YES,OWNER,NO,,owner: approve the live database version row
+89,F Release,Rollback id is recorded before deploy?,YES,YES,YES,rollback 73b301de-69d2-425d-bc92-53cf855d4ff2 recorded (10 Dec),
+90,F Release,Rollback has been tried once or its exact command is written?,YES,NOT CHECKED,NO,,
+91,F Release,Owner has approved the deploy in chat?,YES,YES,YES,"owner approved deploy once audits pass (chat, 10 Dec)",
+92,F Release,Release branch is merged to the default branch (live code = main)?,YES,NO,NO,release branch not merged to main (release/1.4.0-startupcoach-2026-12-10),owner: approve merge to main
+93,F Release,Every address in scope answers 200 over HTTPS after deploy?,YES,YES,YES,startupcoach.rajatsir.com/version.json 200 and checkout 410 (11 Dec),
+94,F Release,"Error and uptime watch is on, with a named person who checks it?",YES,OWNER,NO,,owner: name the person who checks errors and uptime
+95,G Handover,Support steps for the first customer are written?,YES,NOT CHECKED,NO,,
+96,G Handover,A short user guide exists for sign-in and the main task?,YES,NOT CHECKED,NO,,
+97,G Handover,Marketing page matches what the product really does?,YES,NOT CHECKED,NO,,
+98,G Handover,Open issues list is published to the owner with priorities?,YES,NOT CHECKED,NO,,
+99,G Handover,Handoff notes are updated so another session can continue?,YES,PARTIAL,NO,status/S-C.md and handoff/HANDOFF-S-C.md on status/S-C-2026-12-11,
+100,G Handover,Owner has signed off: released?,YES,OWNER,NO,,owner: sign off released
