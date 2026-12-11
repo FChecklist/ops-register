@@ -3,9 +3,48 @@
 Owner-needed items are listed in each entry. No merge, deploy, send, payment, DNS, live DB write or deletion done without the owner's yes.
 
 ## H00 11 Dec 07:58 IST
-Done: read coordinator file sections 0, 1, 5, 6; status branch created from origin/coord/sessions-24h-2026-12-11.
-Doing: section 1 self-audit; reconcile ops-register PRs #24, #25, #27, #29.
-Next: one reconcile branch with true counts; then section 5 items 2–4.
-OWNER-NEEDED: see the owner list in the coordinator file (section 5 item 2: device test script to be written).
-Blockers: none yet.
-Counts: DONE 0 | TODO n | BLOCKED n | OWNER n (filled in at H01)
+Done: read coordinator file sections 0, 1, 5, 6; status branch created from origin/coord/sessions-24h-2026-12-11 (pushed d528373).
+Doing: self-audit; reconcile PRs.
+OWNER-NEEDED: none yet.
+Blockers: none.
+
+## H01 11 Dec 08:20 IST
+Done:
+- Reconcile branch reconcile/S-D-2026-12-11 (ops-register PR #32): merges PRs #24, #25, #27, #29 onto current master, no conflicts; checklists regenerated from the reconciled plans. True counts: VDRW 50 YES / 36 open / 14 owner. LALKTB 24 YES / 43 open / 33 owner.
+- Device test script for the owner: audit-reports/2026-12-11/S-D/device-test-script.md (plan steps 54–65, 69).
+- jyotish-engine PRs #1–5 scanned: no personal-data lines in any diff (birth time, family names, chart-result patterns: 0 hits each).
+
+### Self-audit, last 24 h (section 1)
+1. Done claims backed by commit/PR/test output now? PARTLY. The Vastu Draw claims are backed by commits, PRs and CI runs. Lal Kitab counts were wrong on some branches; fixed in PR #32. YES after fix.
+2. Code changes tested, tests pass on final commit? Vastu Draw: 34 of 34 on 52d9f67 (CI runs 48598010685, 48598028557). Engine: CI pass on e9a8bb5ec (PR 8) and on f721c1d (PR 9). YES.
+3. Version, CHANGELOG, registry rows match live? Vastu Draw live /version.json = 1.0.0 = VERSION = CHANGELOG top = registry live row (duplicate 0.13.1 row removed, PR #21 merged). YES. Engine 0.1.0 is not live (PR #9 unmerged): NOT APPLICABLE.
+4. Everything pushed? Branches yes. NO for ops-register master: plan statuses are only on branches until PR #32 merges.
+5. Open PRs green, mergeable, listed with purpose? ops-register #24, #25, #27, #29, #32; vastu-draw #7; jyotish-engine #9. All OPEN and MERGEABLE; CI on vastu #7 and engine #9 pass. YES.
+6. Anything deployed, sent or written live? YES: Vastu Draw 1.0.0 deployment e236be70 (owner approved in chat, rollback e10acc43 recorded); branch protection on vastu-draw main (owner approved in chat); force-push of jyotish-engine history (owner approved in chat, backup mirror at C:/ct/backup/jyotish-engine-2026-12-10.git). Nothing else.
+7. Secret or personal data in a public repo? PARTLY. Current files and rewritten history clean (verified from a fresh clone). Old commits may still be reachable by ID until GitHub support purges them (owner decision). Cloudflare token was used from the environment only; not written to any file.
+8. "Blocked/owner" truly blocked? YES for the items listed below. No step moved back to TODO.
+
+## Section 5, item 3: jyotish-engine PRs (public repo; no personal data in any diff)
+- #1 (+1268, 21 files, v0.1.0 colour remedies engine): needs review. Recommend FIX before merge: it adds a 21-file engine; check against the copyright register (book-derived rules) first.
+- #2 (+619, verified reference charts): recommend MERGE after review; tests and reference data only.
+- #3 (+856, colour rules v0.3.0): recommend FIX: overlaps #1 (both claim colour rules). Merge one, close the other.
+- #4 (+3064, colour + aspect calculator): recommend CLOSE or hold: largest diff; overlaps #3 and #5; needs its own review.
+- #5 (+383, aspect strength): recommend FIX: depends on P4 (Lal Kitab) which is still pending; merge only after P4.
+These are recommendations. Merge, close and fix are owner decisions.
+
+## Section 5, item 4: Lal Kitab hosting options (prices NOT yet verified; OWNER-NEEDED to choose)
+- Option A (recommended): Python engine on a small server container host; Cloudflare Pages site calls it. Cost: a small container plan; price UNVERIFIED, check the provider's page before deciding.
+- Option B: port the calculations to JavaScript or WebAssembly; no server. Cost: developer time for a rewrite plus re-verification against reference charts; no hosting cost. Accuracy UNVERIFIED until re-tested.
+Cloudflare Python Workers cannot run the Swiss Ephemeris packages (Cloudflare docs, checked 11 Dec).
+
+## Counts
+DONE: Vastu 50 / Lal Kitab 24 (YES on checklist) | TODO: Vastu 36 / Lal Kitab 43 | BLOCKED: 14 / 33 (owner) | OWNER-NEEDED: see list.
+
+OWNER-NEEDED:
+1. Merge: ops-register #24, #25, #27, #29 (superseded by #32), #32; vastu-draw #7; jyotish-engine #9. Close #24/#25/#27/#29 after #32.
+2. Vastu Draw device tests (script in audit-reports/2026-12-11/S-D/device-test-script.md) — need your phone and laptop.
+3. Vastu relay room limit (step 82); search: indexing allowed (decided); grievance mailbox (step 77 area).
+4. Lal Kitab: choose option A or B and approve cost; disclaimer wording; D1 schema approval (docs/d1/schema.sql in jyotish-engine #9); next version.
+5. jyotish-engine PRs #1–5: merge/fix/close per the recommendations above.
+6. Whether to ask GitHub support to purge old commits containing the removed personal data.
+Blockers: LALKTB host and cost need the owner; device tests need the owner.
