@@ -112,3 +112,13 @@ Next: research batch, dedupe against the database read-only, stage rows with sou
 OWNER-NEEDED: redeploy to apply SEND_ENABLED off? Add vastu-draw.pages.dev to PROJECTS.json? 4 Dec count: 115 (log) or 145 (DB)? KAM flow screenshot or export?
 Blockers: none for read-only research and staging.
 Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18
+
+## H08 11 Dec 10:45 IST (Get-Date)
+Owner answers applied:
+1. Redeploy done: dailymarketingactivities Production 680903a2 at commit c8db87b (rollback 0899053f). Login gate checked: / redirects to login, /api/summary 401. SEND_ENABLED secret is removed, so sending is off. I did not call the send endpoint to test it.
+2. Vastu Draw added to the registry: PR FChecklist/ops-register#37, VDRW group with vastu-draw.pages.dev (14-line insertion). Coordinator to bump the version.
+3. 4 Dec count DECIDED: the send table counts 145 ok (provider message ids), 164 failed. The audit log's 115 was the owner-approved first-send plan, not the accepted count. Use 145 ok as the sent count; the 164 failed reservations stay open for owner decision.
+4. KAM flow FOUND in Outlook (read only, all folders): Sent Items 30 Nov 100 mails, 1 Dec 85 mails, nothing after 1 Dec 16:15 (Outlook time). The tracker shows 82 on 1 Dec. The flow is reported on, but it has sent nothing for about 9 days. Cause unknown from here (cloud run log needed).
+Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18
+OWNER-NEEDED: Why has the KAM flow not sent since 1 Dec: check the flow run history in Power Automate and send a screenshot or export. Decide what to do with the 164 failed reservations. Approve the registry merge (#37)? Approve the new contact research batch to save?
+Blockers: no Power Automate access from here.

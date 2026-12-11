@@ -29,6 +29,12 @@
 ## Update 10:26 IST
 - staging/new-contacts-STAGED-2026-12-11.csv created (0 rows). Research not started.
 
+## Update 10:45 IST
+- Redeployed marketing site 680903a2 (sending off). Login gate verified.
+- VDRW registry entry: PR #37.
+- 4 Dec sent count decided: 145 ok. 164 failed open.
+- KAM sends stopped 1 Dec 16:15 (Outlook), flow reported on: owner to check run history.
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.
