@@ -122,3 +122,14 @@ Normal release rules apply to both.
 
 ## 20. Projexa held (11 Dec)
 Asked: release Projexa now and fix the task % completion route afterwards? Owner: "No, hold". No merge or deploy. S-C2 may fix the route on its branch and re-audit; releasing needs a new owner approval.
+
+## 21. Current state (11 Dec 21:07 IST, replaces section 14 table)
+| Product | Released | 100 steps yes/no/later/owner | Blocker |
+|---|---|---|---|
+| Games | NO | 17/11/13/59 | owner: refund sentence; S-B2 audits |
+| Projexa | NO (live 0.2.2) | 17/52/19/12 | CI + audits N1/N2 on e01720c1; owner release approval (held) |
+| DPDP | NO | 8/6/64/22 | audits; owner backup address |
+| Townhall | NO | 16/6/49/29 | owner: names, price; S-B2 order |
+| RajatSir | live 1.4.0 | 10/43/38/9 (new classification) | owner booking; Razorpay own-keys conflict |
+| Vastu Draw | YES 1.0.1 | 20/16/- (58 not checked) | phone VPN |
+21:00 gate missed for Games, Projexa, DPDP, Townhall. Plan change: S-B2 does everything not touching the refund wording while the owner decides.

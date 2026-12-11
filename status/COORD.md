@@ -249,3 +249,6 @@ Released: Vastu Draw 1.0.1 only (live version checked). Projexa: CI Test FAILED 
 | Townhall | NO | 16/6/49/29 (yes +9) | owner: names, price, lawdata |
 | RajatSir | live 1.4.0 | 9/18 (0) | booking; waits on Projexa work |
 | Vastu Draw | YES 1.0.1 | 20/16 (0) | phone VPN |
+
+### 21:07 IST release check
+21:00 gate missed (Games, Projexa, DPDP, Townhall). Live versions unchanged. Projexa head e01720c1, route check confirmed in code (route.ts:33-36), CI pending. S-B2 told to proceed on unblocked work. Details: plan section 21.
