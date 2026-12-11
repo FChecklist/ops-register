@@ -107,3 +107,6 @@ Asked: should the Games prices and Razorpay mention stay visible for this releas
 
 ## 16. Game payments (11 Dec 20:00 IST)
 Coordinator read live status: bingo, housie, luckydraw mode razorpay, siteMode LIVE, freeCap 100, via console (the plan wrongly assumed OFF). Asked: should game payments stay switched on for this release? Owner: "Switch them on". No setting changed. No real payment proven yet; the owner's own test payment is still pending. Replaces 'payments stay OFF' for Games only.
+
+## 17. Games refund wording (11 Dec 20:36 IST)
+Asked: merge the checkout wording "no refund except as the Terms say"? Owner: "Yes". Normal release rules apply (tests, two audits, rollback, live check). Terms and refund behaviour unchanged. Card refunds for wrong/double charges (per Terms) were raised and not separately answered.
