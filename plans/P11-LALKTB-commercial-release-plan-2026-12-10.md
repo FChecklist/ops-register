@@ -96,7 +96,7 @@ Phase 3 — live sites and hosting (steps 27–42)
 Phase 4 — data (D1 jyotish-rules) (steps 43–56)
 43. Inspect D1 jyotish-rules: confirm the 37 MB file contents (owner or read-only query) — OWNER/BLOCKED (D1 query tool needs owner approval)
 44. Decide what D1 should hold (rules, engine output or nothing public) — OWNER
-45. Write the schema (CREATE TABLE IF NOT EXISTS) for the chosen tables — OPEN
+45. Write the schema (CREATE TABLE IF NOT EXISTS) for the chosen tables — DONE (draft schema docs/d1/schema.sql in jyotish-engine PR 9; not applied)
 46. Load rules after steps 16–18 are settled — OPEN
 47. Check row counts after load (expect 24,171 if the full set is used) — OPEN
 48. Back up D1 before any write (export) — OPEN
@@ -147,8 +147,8 @@ Phase 7 — payments, legal and release (steps 85–100)
 87. If paid: refund text agrees with the owner's refund rule — OWNER
 88. Privacy notice and terms published on the live host — OWNER (GATE D)
 89. Confirm the registry holds the correct owner and contact for legal notices — OWNER
-90. Choose next version for changed products (PATCH/MINOR/MAJOR) — OPEN
-91. Update version files and CHANGELOG in the product repo — OPEN
+90. Choose next version for changed products (PATCH/MINOR/MAJOR) — DONE (decided 2026-12-11 under owner delegation: 0.1.0, first versioned record, not released)
+91. Update version files and CHANGELOG in the product repo — DONE (VERSION and CHANGELOG 0.1.0 in jyotish-engine PR 9)
 92. Owner approves deploy — OWNER (GATE D)
 93. Deploy; record deployment id and rollback id — OWNER/OPEN
 94. Check live version equals tag and hash of files — OPEN
