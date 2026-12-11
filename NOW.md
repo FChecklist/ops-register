@@ -1,5 +1,13 @@
 # Now (read this first on every 30-minute tick)
 
+## STATE 11 Dec 2026 (S-C, IST): projexa #509 live; PR #507 branch under review; startup 1.4.0 live
+- projexa: #509 merged 5976fa0b and redeployed (dpl_H6dU... READY on projects.projexa-ai.com). Rollback dpl_5ANg9f... (1b222982). Signed-in numeric-name check NOT done (owner: skip; unverified).
+- projexa PR #507 branch (0.3.0 candidate, NOT merged): #510 and #511 merged in; #512 open (R-92 test). Audits A and B re-run needed on the final head before any merge. Composer tests R-82/R-91 open.
+- startup 1.4.0: live (b7ce5d11); address startupcoach.rajatsir.com canonical; retention job OFF; UI-kit veridian-ui-kit stays PUBLIC (owner).
+- compliance-tracker: PR #2230 (R-40 mapping) waits for owner secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY (GitHub UI). PR #2228 (docs) waits for owner merge decision.
+- Owner decisions still open: merge #512/#507 after audits; #2228 merge; add the secret above.
+
+
 Owner, 2 Dec 2026 early hours: "keep working as per the plan and complete everything. update your 30 minute scheduler".
 Plan: PLAN-points-2026-12-01.md (13 points). Doer: session "BOSS all-report". Update this file after every step.
 
