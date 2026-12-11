@@ -182,3 +182,6 @@ Owner started two cloud sessions: 'S-B release coordination' (Games, Townhall, D
 
 ## 11 Dec 17:30 IST: sub-session
 Owner: 'yes, go ahead give them Haiku 5.5 medium'. Started S-D2 (Vastu Draw), local_f979aacb. Old S-D told not to merge or deploy. Failed sessions S-B and S-C not archived: replacements have not pushed status yet.
+
+## 11 Dec 17:33 IST: sub-sessions
+Owner: migrate all under the coordinator, Haiku 5.5 medium. Running: S-B2 local_9c616993 (Games, Townhall, DPDP), S-C2 local_80e6a02c (Projexa, RajatSir), S-D2 local_f979aacb (Vastu Draw). Cloud replacements told to stand down. S-A not migrated: not part of tonight's release, laptop had 1.0 GB free. Nothing archived yet.
