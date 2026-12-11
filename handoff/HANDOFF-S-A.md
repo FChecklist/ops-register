@@ -1,0 +1,25 @@
+# HANDOFF S-A (priorities 1, 2, 3, 4, 12) - 11 Dec 2026, 08:30 IST
+
+## Completed (with evidence)
+- Audit of last 24h: status/S-A.md section 1.
+- Merged (owner approved): ops-register #26, #28, #30; api-hub #3 (483/483 tests with GATEWAY_DIR).
+- Read-only: SEND_ENABLED check (last send 4 Dec 06:59 UTC, nothing since); contact playbooks read (five find tasks).
+- Incident: a push ran from the shared checkout by mistake. Origin heads were checked, unchanged, then branches rebased in own worktrees and merged. No data lost.
+
+## Decisions and constraints
+- No merge, deploy, send, payment, DNS change, live write or deletion without the owner's yes.
+- Plans for P1 to P12 live on master (PR 8 is merged). Do not reopen PR 8.
+- Times from Get-Date only (IST). Bash `date` ignores TZ.
+- Hourly update: status/S-A.md and this handoff file, pushed on status/S-A-2026-12-11. No ops-register version row for an hourly update.
+- Api-hub tests need GATEWAY_DIR set to a games-ai-gateway checkout.
+
+## Next step
+1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
+2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.
+3. Then P2 read-only (mail summary, tracker read); drafts only.
+
+## OWNER-NEEDED
+1. SEND_ENABLED is on in production: turn it off until contact rows are reviewed?
+2. Approve saving the new contact rows to the marketing database?
+3. What triggered the 4 Dec send run?
+4. Is the KAM flow still on?
