@@ -74,3 +74,15 @@ Not covered: any new finding; tests must be green on the exact head.
 
 ## 12. F1 accepted (11 Dec 19:27 IST)
 Asked: release Projexa with the long-title rename problem fixed later? Owner: "Yes, fix later". Covers F1 only; first item on the later list.
+
+## 13. Three machines (11 Dec 19:35 IST, owner: use this machine, partner laptop and OnePlus to complete all 100 steps and release)
+| Machine | Used for | Who |
+|---|---|---|
+| M1 this laptop (about 1 GB free) | sessions, code fixes, audits, merges, deploys, live checks, records. No heavy builds. | all sessions |
+| M2 partner laptop (about 1.5 GB free, reachable 19:34) | test suites, builds, repeat runs. One job at a time, lock C:\ct\_coord\partner-lock.txt | S-B2 and S-C2 |
+| OnePlus (USB, serial ONTK95DII7RCFEBY, seen 19:34) | phone view, main journey walk, not-found page, load time, on public pages | S-D2 only |
+
+Order on every machine: Games, Projexa, DPDP, Townhall, RajatSir, Vastu Draw.
+Phone rules: public pages and test data only; no payment, no message or SMS, no sign-in with the owner's accounts, no app installs.
+
+All 100 steps: every step ends as YES, NO, LATER (needs building after release 1: console login, money flow) or OWNER. 'Complete' means no step left NOT CHECKED; it does not mean LATER work gets built tonight.
