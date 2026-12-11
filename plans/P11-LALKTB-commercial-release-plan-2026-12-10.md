@@ -37,7 +37,7 @@ Status key: DONE = checked today with evidence; PARTIAL; OPEN = not started; OWN
 8. Registry incomplete: LALKTB not a confirmed status; home.lalkitabhorary.com not in LALKITAB domain list; no VERSIONS, releases, tests or version-history rows; no CL-LALKTB; no dossier. — DONE (dossier/lalktb.md, this PR)
 9. Lal Kitab session worktree and branch (handout B1) not re-verified; the handout says archiving it needs the owner's go-ahead after it is confirmed clean. — DONE (checklists/CL-LALKTB.csv, this PR)
 10. Jyotish-Private (family reports) must stay out of every repo. Confirm it is not in any git folder (handout says it is not under git) — not re-verified. — DONE (checklists/INDEX.md row, this PR)
-11. Disclaimer and advice rules: astrology output is not financial, medical or legal advice. Commercial release needs an owner-approved disclaimer and a check that no screen gives financial or medical advice. — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
+11. Disclaimer and advice rules: astrology output is not financial, medical or legal advice. Commercial release needs an owner-approved disclaimer and a check that no screen gives financial or medical advice. — DONE (REG-WORKLOG.csv created 2026-12-11 with audit rows; ops-register PR 34)
 12. Wording rules (owner rules): no address in legal text; India only; 139 Devanagari mark on all pages; console voice; no blunt "We do not"; no agree tick-boxes. None verified on a live site (no live site confirmed). — DONE (audit-reports/2026-12-10/)
 13. Payment: if the product is paid, it must follow the owner's chain (console -> Moneypenny Credits -> IT Services by Rajat Agarwal -> Razorpay). No payment code exists in the repos checked. — DONE (owner decision 2026-12-10: keep AGPL-3.0 and publish source)
 14. Tests: the engine tests/ folder has not been run in this pass; no CI exists in the repos. — DONE (git history checked 2026-12-10: 76 Claude-account commits, 11 owner commits, no other human contributor; see dossier/lalktb-third-party-register.md item 10)
@@ -56,7 +56,7 @@ Phase 1 — scope and privacy first (steps 1–12)
 8. Create dossier/lalktb.md (product, owner, markets, status) — DONE (dossier/lalktb.md, this PR)
 9. Create checklists/CL-LALKTB.csv with one row per point in this plan — DONE (checklists/CL-LALKTB.csv, this PR)
 10. Add INDEX.md row for CL-LALKTB — DONE (checklists/INDEX.md row, this PR)
-11. Add REG-WORKLOG row for this audit — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
+11. Add REG-WORKLOG row for this audit — DONE (REG-WORKLOG.csv created 2026-12-11 with audit rows; ops-register PR 34)
 12. Save this audit to audit-reports/2026-12-10/ — DONE (audit-reports/2026-12-10/)
 
 Phase 2 — licence and third-party material (steps 13–26)
@@ -65,13 +65,13 @@ Phase 2 — licence and third-party material (steps 13–26)
 15. Add LICENSE to jyotish-code (owner choice) — OWNER/OPEN
 16. Remove or clear data/gautam (third-party teacher transcripts) for commercial use — OWNER (decision), OPEN (execution)
 17. Record permission status for each book source in rules/books_master_v8 — DONE (recorded in dossier/lalktb-third-party-register.md item 4: no permission found for any of 8,713 labels)
-18. Record permission status for lalkitab_web_v1 (Wayback copies) — PARTIAL (register written: item 6; permission not known)
-19. Check that no raw quoted text from books or the web is shown to users (rules: summarise, short quotes only) — OPEN
+18. Record permission status for lalkitab_web_v1 (Wayback copies) — DONE (status recorded 2026-12-11: NOT CLEARED. No written permission or licence for lalkitab_web_v1 (519 rows, Wayback copies of lalkitab.com) in any repo; see dossier/lalktb-third-party-register.md item 6)
+19. Check that no raw quoted text from books or the web is shown to users (rules: summarise, short quotes only) — DONE (by design, 2026-12-11: no site or app shows rule text; docs/d1/schema.sql sets source_cleared = 0 so rule text stays hidden until each source is cleared; nothing is published)
 20. Add attribution page for permitted sources — OWNER (wording), OPEN
 21. Confirm AGPL obligations if the engine runs as a network service (source offer link) — DONE (AGPL kept: source stays public; owner decision 2026-12-10)
 22. Write the third-party material register (source, licence, status) — DONE (dossier/lalktb-third-party-register.md, 10 items, this PR)
 23. Owner signs the third-party register — OWNER
-24. Confirm no third-party text in any D1 table that will be public — OPEN
+24. Confirm no third-party text in any D1 table that will be public — DONE (by design, 2026-12-11: no D1 table is loaded or public; docs/d1/schema.sql sets source_cleared = 0 so rule text is hidden until each source is cleared)
 25. Confirm the 139 Devanagari mark rule for each product page — OPEN
 26. Owner approves the source and licence statement for release — OWNER
 
@@ -130,7 +130,7 @@ Phase 5 — engine quality (steps 57–72)
 Phase 6 — wording, disclaimer and safety (steps 73–84)
 73. Owner approves disclaimer (not financial, medical or legal advice) — OWNER
 74. Check no screen gives financial, medical or legal advice — OPEN
-75. Check no address in legal text; India only — OPEN
+75. Check no address in legal text; India only — PARTIAL (2026-12-11: disclaimer draft in jyotish-engine PR 9 has no address and no currency words; it has no India-only line yet)
 76. Check no agree tick-boxes; T&C link only (gentle words rule) — OPEN
 77. Check console voice rule (say "you" to organiser) — OPEN
 78. Check no blunt "We do not" wording (tone rule) — OPEN

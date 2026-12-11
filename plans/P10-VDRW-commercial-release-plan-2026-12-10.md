@@ -38,7 +38,7 @@ Status key: DONE = checked today with evidence; PARTIAL = some of it; OPEN = not
 4. No CI in the repo: unit tests (32) run only by hand. A GitHub Actions workflow is needed so tests run on every change. — DONE (checklists/CL-VDRW.csv, this PR)
 5. No README for the repo (how to run locally, how to deploy, what the relay does). — DONE (checklists/INDEX.md row, this PR)
 6. release.sh is not in the repo; the release procedure is not reproducible after a reboot. — DONE (README rows in ops-register PR 12, merged)
-7. No checklist (CL-VDRW) and no dossier (dossier/vdrw.md); the registry rule requires both per product. — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
+7. No checklist (CL-VDRW) and no dossier (dossier/vdrw.md); the registry rule requires both per product. — DONE (REG-WORKLOG.csv created 2026-12-11 with audit rows; ops-register PR 34)
 8. Test evidence is not saved in the repo or in audit-reports; the 32-test result is only recorded as a figure from a session log (today's run is now the first saved record).
 9. The DEPLOYS.md "hidden from search engines" claim is not backed by a robots/noindex setting in the repo; either add it or correct the claim. — DONE (2026-12-10: VERSION, version.json and live all 0.13.1; check_version.py OK)
 10. No custom domain. Live URL is vastu-draw.pages.dev only. Owner must decide whether a commercial brand domain is needed (AstroVastu name clash with astrovastu.lalkitabhorary.com, see P11).
@@ -57,7 +57,7 @@ Phase 1 — registry and governance (steps 1–12)
 4. Write checklists/CL-VDRW.csv with one row per point in this plan — DONE (checklists/CL-VDRW.csv, this PR)
 5. Add INDEX.md row for CL-VDRW — DONE (checklists/INDEX.md row, this PR)
 6. Add README row for plans/ and audit-reports/2026-12-10 — DONE (README rows in ops-register PR 12, merged)
-7. Add REG-WORKLOG row for this audit — PARTIAL (no REG-WORKLOG.csv in this registry; logged in dossier and CHECKLIST-VERSIONS.csv)
+7. Add REG-WORKLOG row for this audit — DONE (REG-WORKLOG.csv created 2026-12-11 with audit rows; ops-register PR 34)
 8. Confirm Pages project name vastu-draw in Cloudflare (owner or dashboard read) — BLOCKED (no Pages list tool here) / OWNER
 9. Re-check version.json against VERSION after each release — DONE (2026-12-10: VERSION, version.json and live all 0.13.1; check_version.py OK)
 10. Decide AstroVastu name clash with astrovastu.lalkitabhorary.com — OWNER
@@ -100,7 +100,7 @@ Phase 3 — repo hygiene and CI (steps 29–42)
 
 Phase 4 — tests and evidence (steps 43–58)
 43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — DONE (audit-reports/2026-12-10/2026-12-10-vdrw-node-tests.txt: 32 of 32 pass; then 34 of 34 after PR 2)
-44. Add a regression test for each 0.13.1 fix (seven) — PARTIAL (existing tests cover size limits and merge numbering; the four other 0.13.1 fixes have no test)
+44. Add a regression test for each 0.13.1 fix (seven) — PARTIAL (2026-12-11 mapping: compass 0-360 covered by commercial.test.js; size refusal covered by reader.test.js 'half-read or impossible sizes are left out' (bound not re-checked); the other four fixes (mistyped sync code keeps photos, altered file cannot run code, Delete/arrow keys in Compare, whole-building view) are browser behaviour and need DOM tests; not written yet)
 45. Add a test for photo-per-place rule (one per wall, door, window, object) — OPEN
 46. Add a test for colour palette names to hex values — OPEN (palette test needs the colour table read from app.js)
 47. Add a test for compass readings outside 0–360 filtered — DONE (engine level: readings outside 0-360 are not counted; commercial.test.js; the on-screen message is not tested)

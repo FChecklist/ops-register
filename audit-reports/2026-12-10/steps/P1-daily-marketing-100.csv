@@ -58,15 +58,15 @@ step,phase,action,status,evidence
 57,Today,Confirm no deploy today,DONE,none executed 10 Dec
 58,Today,Confirm daily cap 50/day respected,TODO,sender.js DAILY_CAP
 59,Sync,Create .marketing/brand-manifest.json template,TODO,owner gave commit yes; create in brand repo branch
-60,Sync,Map brand code HOA to hoa.townhall-records.com,TODO,PROJECTS.json
-61,Sync,Map brand code RWA to rwa.townhall-records.com,TODO,PROJECTS.json
-62,Sync,Map brand code HOUSIE to housie.corporatetambola.com,TODO,PROJECTS.json
-63,Sync,Map brand code BINGO to bingo.corporatetambola.com,TODO,PROJECTS.json
-64,Sync,Map brand code DPDP to dpdp.veridian-aios.com,TODO,PROJECTS.json
-65,Sync,Map brand code PROJECTS to projects.projexa-ai.com,TODO,PROJECTS.json
-66,Sync,Map brand code STARTUP to startup.rajatsir.com,TODO,PROJECTS.json
-67,Sync,Map brand code ASTROVASTU to vastu-draw.pages.dev,TODO,PROJECTS.json
-68,Sync,Map brand code JYOTISH to lalkitabhorary.com,TODO,PROJECTS.json
+60,Sync,Map brand code HOA to hoa.townhall-records.com,DONE,PROJECTS.json group TOWNHALL lists hoa.townhall-records.com (11 Dec read-only)
+61,Sync,Map brand code RWA to rwa.townhall-records.com,DONE,PROJECTS.json group TOWNHALL lists rwa.townhall-records.com (11 Dec read-only)
+62,Sync,Map brand code HOUSIE to housie.corporatetambola.com,DONE,PROJECTS.json group CORP_TAMBOLA lists housie.corporatetambola.com (11 Dec read-only)
+63,Sync,Map brand code BINGO to bingo.corporatetambola.com,DONE,PROJECTS.json group CORP_TAMBOLA lists bingo.corporatetambola.com (11 Dec read-only)
+64,Sync,Map brand code DPDP to dpdp.veridian-aios.com,DONE,PROJECTS.json group VERIDIAN lists dpdp.veridian-aios.com (11 Dec read-only)
+65,Sync,Map brand code PROJECTS to projects.projexa-ai.com,DONE,PROJECTS.json group PROJEXA lists projects.projexa-ai.com (11 Dec read-only)
+66,Sync,Map brand code STARTUP to startup.rajatsir.com,DONE,PROJECTS.json group RAJATSIR lists startup.rajatsir.com (11 Dec read-only)
+67,Sync,Map brand code ASTROVASTU to vastu-draw.pages.dev,DONE,Owner answer 11 Dec: ASTROVASTU is vastu-draw.pages.dev. Not in PROJECTS.json (registry update needs owner yes to add).
+68,Sync,Map brand code JYOTISH to lalkitabhorary.com,DONE,PROJECTS.json group LALKITAB lists lalkitabhorary.com (11 Dec read-only)
 69,Sync,Flag DNS mismatch list (no new domains),TODO,ops-register
 70,Sync,Check each live URL returns 200 (read-only),BLOCKED,no network from audit laptop
 71,Sync,Schedule 06:00 and 18:00 IST drift check,OWNER,needs deployed scheduler

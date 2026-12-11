@@ -223,16 +223,39 @@
 
                                                                      ]
                                           },
+"VDRW":  {
+                               "project_name":  "Vastu Draw (AstroVastu brand)",
+                               "status":  "owner_confirmed_domain_2026-12-11",
+                               "domains":  [
+                                               "vastu-draw.pages.dev"
+                                           ],
+                               "github_repos":  [
+                                               "FChecklist/vastu-draw"
+                                           ],
+                               "cloudflare_workers":  [
+                                               "vastu-draw-sync"
+                                           ],
+                               "note":  "Owner answer 11 Dec 2026: ASTROVASTU endpoint is vastu-draw.pages.dev. Added by S-A; coordinator bumps the registry version."
+                           },
                            "ARC_LOANS":  {
-                                             "project_name":  "ARC Loans (B2B, API-based tyre finance network)",
-                                             "status":  "needs_confirmation",
-                                             "objective":  "Connect ride-app driver partners, ride apps, NBFCs, tyre companies, tyre dealers and car companies through one API stack. B2B, not B2C.",
-                                             "domains":  [],
-                                             "github_repos":  [],
-                                             "cloudflare_workers":  [],
-                                             "documents":  ["C:/Users/Dell/Downloads/ARC-Tyre-Loans.pptx (owner original)", "C:/Users/Dell/Downloads/ARC-Loans-Ecosystem.pptx (one-slide ecosystem, 11 Dec 2026)"],
-                                             "open_points":  "Players KYC/RC check, EMI collection, credit bureau and insurer are suggestions to confirm. Car company role not defined. Legal check needed on fee and repayment flow."
-                                         },
+    "project_name":  "ARC Loans (B2B, API-based tyre finance network)",
+    "status":  "needs_confirmation",
+    "objective":  "Connect ride-app driver partners, ride apps, NBFCs, tyre companies, tyre dealers and car companies through one API stack. B2B, not B2C.",
+    "domains":  [
+
+                ],
+    "github_repos":  [
+
+                     ],
+    "cloudflare_workers":  [
+
+                           ],
+    "documents":  [
+                      "C:/Users/Dell/Downloads/ARC-Tyre-Loans.pptx (owner original)",
+                      "C:/Users/Dell/Downloads/ARC-Loans-Ecosystem.pptx (one-slide ecosystem, 11 Dec 2026)"
+                  ],
+    "open_points":  "Players KYC/RC check, EMI collection, credit bureau and insurer are suggestions to confirm. Car company role not defined. Legal check needed on fee and repayment flow."
+},
                            "UNASSIGNED":  {
                                               "project_name":  "Not yet assigned to a group",
                                               "status":  "needs_confirmation",
