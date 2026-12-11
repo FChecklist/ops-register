@@ -101,3 +101,15 @@ Next: signed-in check of a numeric project name (400) when a test user is provid
 OWNER-NEEDED: (1) test user for the signed-in check, or skip; (2) startup address: startupcoach.rajatsir.com or startup.rajatsir.com; (3) startup retention job on or off; (4) close #508 (empty diff) and merge compliance-tracker #2228 (docs only), on your yes.
 Blockers: none.
 Counts: DONE 13 | TODO 8 | BLOCKED 0 | OWNER 4
+
+## H07 11 Dec 2026, 09:44 IST (owner answers applied)
+
+Owner answers: (1) skip the signed-in numeric-name check for now, rely on the tests, record it as unverified. (2) Canonical address startupcoach.rajatsir.com; startup.rajatsir.com keeps serving the same site; no DNS change. (3) Retention job stays off. (4) Close projexa #508 and merge compliance-tracker #2228.
+
+Done:
+- projexa #508 closed (empty diff), with a comment citing the owner's yes.
+- compliance-tracker #2228: NOT merged. Approving my own PR is refused by GitHub; the merge is blocked by 13 required status checks that are still "expected" (21 checks pass). I did not bypass them. OWNER-NEEDED: decide whether to merge #2228 with the required checks waived, or to fix the required check names first.
+- Signed-in numeric-name check: skipped as instructed; recorded as unverified. The unit and golden contract tests cover the behaviour.
+
+Counts: DONE 15 | TODO 6 | BLOCKED 1 (#2228 merge) | OWNER 2
+OWNER-NEEDED: (a) #2228 merge: waive the required checks or fix their names; (b) none else.

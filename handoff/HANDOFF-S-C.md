@@ -33,3 +33,7 @@
 ## Update 11 Dec 2026 09:35 IST
 - CI on 5c3a0e35 green. Projexa live (200; unsigned POST 401). Open projexa PRs unchanged.
 - Next: signed-in numeric-name check (needs test user); owner items unchanged.
+
+## Update 11 Dec 2026 09:44 IST (owner answers)
+- Skip signed-in check (unverified). Canonical startupcoach.rajatsir.com; no DNS change. Retention job off.
+- #508 closed. #2228 merge blocked by required checks (expected); owner decision needed.
