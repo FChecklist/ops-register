@@ -85,3 +85,10 @@ OWNER-NEEDED:
 - P5 phase B steps 27-32 done (ops-register P5-PHASEB-PROGRESS.md): readers use cleanHolds; old pay routes 410; 139 mark on every page; legal links 200 live. Step 29 (browser output audit) NOT RUN (needs owner walk).
 - Open PRs checked before the steps (section 7.1): no PR of mine changed by these steps; nothing re-done.
 - Next: Housie route audit, then P6 phase B. Owner-only items unchanged (see handoff/HANDOFF-S-B.md).
+
+## Hourly update, 11 Dec 2026, 09:21 IST (Get-Date)
+- Section 7.1 check before the step: open PRs listed (Housie PR 62 OPEN, PR 39 OPEN not mine, PR 12, 7, 23 not mine). No PR of mine redone.
+- Housie route audit, step 16 DONE (corporate-tambola b4f6d09): 52 of 59 handlers guarded; Start, Pause and Stop checked against the organizer signature; bogey and claims checked against the participant. Step 17 (create-game input audit) NOT RUN.
+- Evidence: ops-register P5-PHASEB-PROGRESS.md (commit pushed).
+- Next: Housie step 17 (input audit), then P6 phase B.
+- OWNER-NEEDED (new): (a) merge Housie PR 62 (1.17.12 is live from its branch head b4f6d09; main does not have it) yes or no? (b) Housie PR 39 (prices 2,999 / 4,999 / 7,499) conflicts with the 23 Nov pricing ruling; not mine: owner to decide.

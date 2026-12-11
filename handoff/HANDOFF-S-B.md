@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 08:4x IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 09:21 IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -40,3 +40,8 @@
 5. DPDP PR 4: which internal files may be public?
 6. Refused-claim message change: not approved.
 7. Capacity load test: approve RAM grant from S-A for M2 run.
+
+## Update 09:21 IST
+- Completed: Housie route auth (step 16). Bingo steps 27-32.
+- Next: Housie step 17 (input audit), then P6 phase B.
+- OWNER-NEEDED added: merge Housie PR 62 (live 1.17.12 is from the branch head); Housie PR 39 pricing conflict (not mine).
