@@ -150,3 +150,12 @@ Reply sent (queued at the coordinator): short answers for Games, Townhall and DP
 Status copies: status/checklists/REL-GAMES-100-S-B.csv, REL-TOWNHALL-100-S-B.csv, REL-DPDP-100-S-B.csv. Coordinator files NOT edited.
 Counts: Games 8 YES / 8 NO / 84 NOT CHECKED. Townhall 3 YES / 13 NO / 84 NOT CHECKED. DPDP 1 YES / 11 NO / 88 NOT CHECKED. Evidence is per row; owner_needed filled where a decision is needed.
 Nothing deployed, merged, paid or written live.
+
+## Hourly update, 11 Dec 2026, 12:29 IST (Get-Date): RELEASE 1 work starts
+Owner approval (via coordinator, 11 Dec): merge and deploy release changes for Games, Townhall, DPDP after tests and two audits pass on the exact commit; rollback first; live check after; no payments, keys, DNS, live writes, mail, deletions, new paid services.
+- R1 gap list pushed (e5bfc4b). R2 design draft pushed (e8cd366). Coordinator informed (message delivered).
+- DPDP: main CI has failed since 21 Nov: src/lib/public-surface.test.ts imports a module path that does not exist in veridian-dpdp (copy is stale). Fix = resync from the source app without internal docs: branch resync/dpdp-app-no-internal-2026-12-10, PR veridian-dpdp #6 opened (draft-equivalent: not merged). CI on PR 6 next.
+- Townhall: R1 needs the paid path closed in code (owner: no key rotation). Not started this hour; next.
+- Games: R1 gap list recorded. Next: per-page walk plan, open PR state.
+- Blocked on owner (not started): Housie PR 63 option (a/b/c); PR 39 approach; ops-register PR 5 merge.
+Next hour: DPDP PR 6 CI and audits; Townhall paid-path closure branch; Games page walk list.
