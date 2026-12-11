@@ -51,3 +51,13 @@ No duplicate work seen in PR list; #33 and #34 are separate S-D reminder PRs. RA
 | S-D | LALKTB 19; ops PR #36 | 10:08 | written times run ahead of the clock |
 
 No message sent. PR #35, #36 open. RAM free 0.4 GB.
+
+## R06 11 Dec 10:39 IST
+| Session | Since R05 | Status updated | Gaps |
+|---|---|---|---|
+| S-A | H07: local staging file for new contacts (0 rows), no DB write | 10:27 | contact research not yet started |
+| S-B | Townhall route authorisation done; PR 62 merge confirmed on GitHub | 10:24 | owner questions |
+| S-C | PR 507 majors fixed on fix/507-majors (projexa #510); #511 awaits owner | 10:36 | component tests open (audit A); R-40 needs a secret |
+| S-D | nothing | 10:08 | reports only owner or device steps left; 35 VDRW and 39 LALKTB open |
+
+No message sent. GitHub git fetch failed once (network). RAM free 0.6 GB.
