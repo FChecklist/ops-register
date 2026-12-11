@@ -176,3 +176,6 @@ No change since R15. 18:00 gate (fixes in PRs) cannot be met for Games, Townhall
 
 ## R18 11 Dec 17:07 IST
 No change. Owner approved replacement sessions; starting them in C:\ct\ct was refused over Remote Control. Waiting: owner creates them in the desktop app, or approves starting them from the coordinator's folder.
+
+## 11 Dec 17:26 IST: replacements
+Owner started two cloud sessions: 'S-B release coordination' (Games, Townhall, DPDP) and 'Projexa and RajatSir release'. Both pointed to the plan and status branches on GitHub; asked to report cloud access limits.
