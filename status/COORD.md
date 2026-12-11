@@ -1,0 +1,13 @@
+# Coordinator (auditor/observer) notes, run to 12 Dec 2026 05:59 IST
+Reviews every 30 minutes (:00 and :30 IST). Read-only unless a session asks, stalls, duplicates, drifts or risks an owner-only action.
+
+## R01 11 Dec 08:28 IST
+| Session | Progress | Status file | Gaps |
+|---|---|---|---|
+| S-A (1,2,3,4,12) | merged ops #26 #28 #30, api-hub #3; SEND_ENABLED checked (last send 4 Dec) | H03 08:26 | step counts not recounted; waiting on owner; no HANDOFF file |
+| S-B (5,6,7) | Bingo 1.8.7 live (version file checked by coordinator 08:2x) | 08:21 | ops PR #5 shows CONFLICTING; no HANDOFF file |
+| S-C (8,9) | startup audits recorded as PASS; PR review table | 07:59 | projexa #509 still open; test rerun on 067ecc4 pending; no HANDOFF file |
+| S-D (10,11) | merged ops #32, vastu #7, engine #9 | 08:14 | opened ops #33 on files #32 just merged: keep one branch; no HANDOFF file |
+
+Duplication risks: separate scheduled sessions "P8 startup coach: hourly reminder" cover the same product as S-C (owner decision: stop them?); ops PR #15 says startup 1.4.0 not deployed, S-C reports it deployed (stale record).
+Spot check: merged PR list on GitHub matches S-A and S-D claims. Other claims not verified.

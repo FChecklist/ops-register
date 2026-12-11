@@ -6,6 +6,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 |---|---|---|
 | README.md | CANONICAL | this index |
 | SESSIONS-24H-2026-12-11.md | CANONICAL (expires 12 Dec 2026 05:59 IST) | shared rules and tasks for the four priority sessions' 24-hour run |
+| status/COORD.md | CANONICAL | coordinator's 30-minute audit notes |
+| handoff/HANDOFF-S-A.md to S-D.md (on each session's status branch) | CANONICAL | each session's resume notes |
 | status/S-A.md, S-B.md, S-C.md, S-D.md | CANONICAL | hourly status of each priority session (each session writes only its own file) |
 | HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
 | plans/P10-VDRW-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 10 (Vastu Draw) audit and 100-step commercial release plan |
