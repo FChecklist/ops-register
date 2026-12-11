@@ -37,7 +37,7 @@ This split is the coordinator's proposal. The owner can overrule it.
 A step that misses its gate is cut from R1 or the product is reported NOT RELEASED. Nothing is called released without a live check.
 
 ## 4. Order of work if sessions compete for time or RAM
-Games, Startup, DPDP, Projexa, Townhall, Vastu Draw.
+Projexa first (owner, 11 Dec), then Games, Startup, DPDP, Townhall, Vastu Draw. Projexa work has first claim on the partner laptop.
 
 ## 5. Always owner only
 Payments, key rotation, secrets, DNS, live database writes, sending mail or posts, deletions. Merge and deploy need the owner's yes: per release, or one standing yes recorded here.
@@ -48,3 +48,7 @@ Limits: only release changes for the six products in this plan; tests pass AND t
 ## 6. Owner answers for Vastu Draw (11 Dec 12:29 IST)
 Asked: grievance mailbox, 7-day retention, who monitors, 139 mark and sync rate limit, device script and sign-off. Owner replied: "1. grievance - raajat.agarwal@gmail.com 2. ok 3. ai - you or the session any time i say 4. yes 139 is mandatory 5. ok".
 Sync rate limit: not answered separately.
+
+## 7. Owner on Projexa (11 Dec 12:41 IST)
+"projexa is important to be completed find ways , use partner laptop, projexa have zero customers so everything is development and testing there"
+Partner laptop answered SSH on both addresses at 11 Dec 12:41.
