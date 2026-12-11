@@ -1,0 +1,25 @@
+# HANDOFF S-D (priorities 10, 11) — updated 11 Dec 2026 08:50 IST
+
+## Completed (verified on GitHub)
+- ops-register #32 merged (reconciled plans and checklists; supersedes #24, #25, #27, #29, which were already merged).
+- vastu-draw #7 merged (search-indexing note; CI pass).
+- jyotish-engine #9 merged (0.1.0 VERSION, CHANGELOG, D1 schema draft not applied, disclaimer draft not published; CI pass).
+- Vastu Draw 1.0.0 live, free (deployment e236be70-f07c-4ab3-bd84-0f7a01a1ec29; rollback e10acc43-7d15-48f0-93d1-cd1df09dc27a).
+- Vastu Draw branch protection on main (owner approved in chat; checks: `test`; no force push, no deletion).
+- jyotish-engine public history rewritten (owner approved); verified from a fresh clone.
+- Purge request drafted at audit-reports/2026-12-11/S-D/purge-request-draft.md (not sent; coordinator sends).
+
+## Decisions (and who decided)
+- Vastu Draw licence: all rights reserved (owner). Price: free (owner). Governing law: India, New Delhi courts (owner). Contact: grievance officer, mobile only (owner).
+- Lal Kitab licence: AGPL-3.0 kept, source public (owner). Version 0.1.0 for the engine, not released (S-D under owner delegation, 11 Dec).
+- Search indexing for Vastu Draw: allowed (owner).
+- Lal Kitab hosting: option A (server container for the Python engine) recommended; NOT chosen, NOT bought. Cloudflare Python Workers cannot run the Swiss Ephemeris packages (checked in Cloudflare docs).
+
+## Next step
+1. Owner: merge ops-register #33 (LALKTB 75 partial, rebuilt on master; counts VDRW 50 YES / LALKTB 24 YES). Nothing else pending in this branch.
+2. Vastu Draw build (medium effort): add one regression test for a 0.13.1 fix (plan step 44), on a new branch and PR; check first that no open PR already does it.
+3. jyotish-engine #2: conflicts with main; needs a rebase by its own session. Not S-D's branch; do not touch without asking.
+4. Owner device test script: audit-reports/2026-12-11/S-D/device-test-script.md (plan steps 54–65, 69).
+
+## Owner-needed (ask in chat; do not do)
+Device tests; hosting cost confirmation (option A); D1 schema approval; disclaimer wording and India-only line; relay room limit; purge request sending (coordinator).
