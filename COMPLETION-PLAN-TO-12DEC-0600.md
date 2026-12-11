@@ -71,3 +71,6 @@ Not covered: any new finding; tests must be green on the exact head.
 
 ## 11. Order of completion (11 Dec 19:26 IST, replaces sections 4 and any earlier order)
 1 Games, 2 Projexa, 3 DPDP, 4 Townhall, 5 RajatSir, 6 Vastu Draw (released). DPDP is no longer parked. Partner laptop: Games first, then Projexa.
+
+## 12. F1 accepted (11 Dec 19:27 IST)
+Asked: release Projexa with the long-title rename problem fixed later? Owner: "Yes, fix later". Covers F1 only; first item on the later list.
