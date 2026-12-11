@@ -59,3 +59,24 @@ Next steps: CI and audits result for 82fc31e; PR 5 and Townhall PR 26 listing; t
 - ops-register PR 5: GitHub said CONFLICTING; a local merge check against main is clean (merge-tree exit 0). GitHub status may be stale; recheck.
 - Phase B step 26 (Bingo route auth) done (commit ef1065f era; file audit-reports/2026-12-11/S-B/P5-PHASEB-PROGRESS.md).
 - OWNER-NEEDED (unchanged): Townhall key rotation; DPDP internal files (not approved to publish); refused-claim message change (not approved).
+
+## Hourly update, 11 Dec 2026, 08:20 IST (Get-Date)
+Done since 08:12:
+- Bingo 1.8.7 DEPLOYED on owner's typed chat approval: head ba86860, Pages deployment 725502d1, rollback 119ee236. Live /version.json = 1.8.7 (commit ba86860c3f46). Footer on /about = "Version 1.8.7". Record: ops-register bb166a2 (audit-reports/2026-12-11/S-B/DEPLOY-RECORD-BINGO-1.8.7.md). Coordinator informed (queued; their session was busy).
+- Section 3 item 1 (Bingo 1.8.7): DONE.
+- Section 3 item 2 (honest claim proof on a replica): claim-check-1-8-7 tests, 5 pass, use the real checkClaims with an honest completion index (accepted), and refuse early and forged claims. Live proof still needs a live game (owner).
+- Section 3 item 3 (load-test plan 10k and 100k): plan written, no run (needs RAM grant from S-A and M2 availability).
+- Section 3 item 4 (Townhall key hash): confirmed still public; rotation steps written, no value copied. Rotation OWNER-NEEDED.
+- Section 3 item 5 (DPDP PR 4): 26 of 100 files look internal; list written. Publishing OWNER-NEEDED (not approved).
+- Section 3 item 6 (P5 -> P6 -> P7 plan steps): P5 phase B step 26 (Bingo route auth) DONE: 27 organizer handlers, 22 guarded by can()/deny(), the other 5 are checked by helpers or are participant-level (see P5-PHASEB-PROGRESS.md).
+
+Next OPEN steps (no owner needed): P5 phase B steps 27-45 (Bingo input/logic/output audit of the claims path and organizer actions), Housie route audit, then P6 phase B.
+
+OWNER-NEEDED:
+1. Bingo PR 26 (release/1.8.6, Bingo team's PR, OPEN): close it, since 1.8.6 and 1.8.7 are live from other branches? Or rebase? (Not mine to decide.)
+2. ops-register PR 5 (docs/aud-p567-2026-12-10): GitHub reported CONFLICTING; local merge against main is clean. Merge the records PR yes or no?
+3. Townhall PR 26 (townhall-records, fix/hide-agree-box-townhall-app-2026-12-10, head 0f365f6, audited PASS): merge yes or no? Deploy of the Townhall app is a separate first-launch decision.
+4. Townhall payment key rotation: yes or no (steps in TOWNHALL-KEYHASH-ROTATION-STEPS.md).
+5. DPDP PR 4 public list: approve which internal files stay private?
+6. Refused-claim message change: not approved, not started.
+7. Capacity load test (10k and 100k): RAM grant from S-A needed on M2.
