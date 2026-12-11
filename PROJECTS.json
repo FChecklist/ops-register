@@ -223,6 +223,20 @@
 
                                                                      ]
                                           },
+"VDRW":  {
+                               "project_name":  "Vastu Draw (AstroVastu brand)",
+                               "status":  "owner_confirmed_domain_2026-12-11",
+                               "domains":  [
+                                               "vastu-draw.pages.dev"
+                                           ],
+                               "github_repos":  [
+                                               "FChecklist/vastu-draw"
+                                           ],
+                               "cloudflare_workers":  [
+                                               "vastu-draw-sync"
+                                           ],
+                               "note":  "Owner answer 11 Dec 2026: ASTROVASTU endpoint is vastu-draw.pages.dev. Added by S-A; coordinator bumps the registry version."
+                           },
                            "UNASSIGNED":  {
                                               "project_name":  "Not yet assigned to a group",
                                               "status":  "needs_confirmation",
