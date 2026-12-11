@@ -173,3 +173,6 @@ No change since R15. S-B and S-C failed; S-D no status since 12:47; S-A idle in 
 
 ## R17 11 Dec 16:37 IST
 No change since R15. 18:00 gate (fixes in PRs) cannot be met for Games, Townhall, DPDP, Projexa: no running session. Waiting for owner decision on replacement sessions.
+
+## R18 11 Dec 17:07 IST
+No change. Owner approved replacement sessions; starting them in C:\ct\ct was refused over Remote Control. Waiting: owner creates them in the desktop app, or approves starting them from the coordinator's folder.
