@@ -150,3 +150,6 @@ Still held: Projexa release.
 
 ## 26. DPDP backup address (11 Dec)
 Owner: "Keep Gmail for now". Accepted for now, not fixed.
+
+## 27. Lucky Draw refund wording held (11 Dec)
+Owner: "Yes, hold it". No co-host screen now; Lucky Draw wording changes stay out of this release. Later list: co-host accept screen.
