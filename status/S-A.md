@@ -1,8 +1,8 @@
-# S-A status (priorities 1, 2, 3, 4, 12) - 11 Dec 2026
+# S-A status (priorities 1, 2, 3, 4, 12) - 11 Dec 2026 (times in IST from Get-Date)
 
 ## 0. Start checks
 - Read the coordination plan (sections 0, 1, 2, 6): YES (`C:\ct\wt-coord\SESSIONS-24H-2026-12-11.md`).
-- Time from the system clock (IST): YES, 02:25 IST on 11 Dec at start.
+- Time from the system clock (IST): NO at first. I wrote 02:25 IST from a Bash `date` call, which ignores TZ. Get-Date (IST) shows 07:56 IST on 11 Dec. Corrected here; the run is still before 05:59 IST on 12 Dec.
 - Own worktree: YES (`C:\ct\_wt_S-A`, branch `status/S-A-2026-12-11`); shared checkout not switched.
 - Project codes from PROJECTS.json: YES for ops-register and daily marketing; api-hub and Moneypenny are not in the confirmed list (UNASSIGNED / MONEYPENNY needs_confirmation).
 - RAM lock: `C:\ct\_coord\ram-lock.txt` exists (header only, no requests). No heavy job was started by S-A in this turn.
@@ -38,8 +38,8 @@ Every NO becomes first work:
 5. P12: moneypenny-chat README only; design note.
 
 ## Hourly log
-## H01 11 Dec 02:25 IST
-Done: audit (section 1), status file, branch created from origin/coord/sessions-24h-2026-12-11.
+## H01 11 Dec 07:56 IST (corrected from 02:25)
+Done: audit (section 1), status file, branch created from origin/coord/sessions-24h-2026-12-11. Time check corrected to Get-Date (IST).
 Doing: coordinator message with audit summary; then P1 design.
 Next: api-hub version bump and CHANGELOG (own branch).
 OWNER-NEEDED: confirm Google account spellings (PROJECTS.json has rajatoagarwal@gmail.com; today's note says rajatogarwal@gmail.com). Confirm SEND_ENABLED is not 1 in production and what triggered the 4 Dec send run. Provide the contact file for the 50-a-day finds. Confirm whether KAM flow A is on. Merge decisions: api-hub #3, ops-register #26, #28, #30.
