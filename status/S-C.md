@@ -41,3 +41,17 @@ Next: review projexa #502, #506, #507, #508, #500 and compliance-tracker #2226, 
 OWNER-NEEDED: as in H01 (#509 merge vs PRJX pause; startup address; retention job).
 Blockers: RAM for local runs (865 MB free).
 Counts: DONE 9 | TODO 11 | BLOCKED 2 | OWNER 3
+
+## 4.4 PR review (read-only, 11 Dec 2026, 08:10 IST)
+
+| PR | State | Size and age | Recommendation | Why |
+|---|---|---|---|---|
+| projexa #502 (Mark 139) | open, not draft, mergeable UNKNOWN | +95/-9, 25 Nov | FIX, then OWNER | Rebase on main, run tests. Projexa is paused, so merge is owner-only. |
+| projexa #506 (0.2.3) | open, mergeable | +590/-60, 4 Dec | HOLD, OWNER-NEEDED | Says "owner deploys". Projexa paused. |
+| projexa #507 (0.3.0 candidate PRJX) | open, "DO NOT MERGE WITHOUT 2 AUDITS" | +502/-17, 9 Dec | HOLD: run 2 audits first | Release candidate, owner decides. |
+| projexa #508 (re-prove Sumeet Wave 3) | open | +0/-0 (0 files changed), 10 Dec | CLOSE (owner confirms) | Empty diff, nothing to merge. |
+| projexa #500 (Sumeet R-24/R-21 tests) | draft, "DO NOT MERGE" | +176/-13, 16 Nov | KEEP as draft; close only on owner yes | Stale (25 days). |
+| compliance-tracker #2226 (0.3.0 CMPL candidate) | open, "DO NOT MERGE WITHOUT 2 AUDITS" | +1689/-199, 9 Dec | HOLD: 2 audits, owner decides | Large release candidate. |
+| compliance-tracker #2228 (instruction trim, mine) | open, mergeable | +142/-88, 10 Dec | MERGE on owner yes | Docs only. Merge is owner-only under the brief. |
+
+Note: merging any of these changes a main branch; nothing was merged or closed in this review.
