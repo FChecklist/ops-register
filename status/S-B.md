@@ -144,3 +144,9 @@ Section 7.1 check first: PR 63 OPEN (head 1062404, CI failed; waiting for owner 
 - DPDP phase 1 (owner answers recorded, pending.csv rows added): owner decisions still open (retention, processor contract, storage statement, employees, child consent, spec sign-off).
 - Next: P7 data layer (src/lib/api, RPC) authorisation review; Housie steps 18-25; P6 input audit.
 - OWNER-NEEDED (unchanged): PR 63 option (a/b/c); PR 39 approach; ops-register PR 5 merge; capacity RAM grant; DPDP decisions above.
+
+## Consultation, 11 Dec 2026 (coordinator request): reply and status copies
+Reply sent (queued at the coordinator): short answers for Games, Townhall and DPDP (single console login NO for all three; money chain NO; real payment NO; top three blockers each).
+Status copies: status/checklists/REL-GAMES-100-S-B.csv, REL-TOWNHALL-100-S-B.csv, REL-DPDP-100-S-B.csv. Coordinator files NOT edited.
+Counts: Games 8 YES / 8 NO / 84 NOT CHECKED. Townhall 3 YES / 13 NO / 84 NOT CHECKED. DPDP 1 YES / 11 NO / 88 NOT CHECKED. Evidence is per row; owner_needed filled where a decision is needed.
+Nothing deployed, merged, paid or written live.

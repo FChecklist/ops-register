@@ -1,0 +1,101 @@
+step,section,question,status,evidence,owner_needed
+1,A Login and console,Every public entry (DPDP site) has one clear sign-in link to the DPDP console?,NO,separate app; no single console,owner: console decision
+2,A Login and console,Signing in from each entry lands on the same DPDP console?,NOT CHECKED,not checked this pass,
+3,A Login and console,No product page keeps its own separate login or password store?,NO,separate sign-in per product,owner: console decision
+4,A Login and console,One account works for every module without signing up twice?,NO,no single account across modules,owner: console decision
+5,A Login and console,Sign-out ends the session for all modules?,NOT CHECKED,not checked this pass,
+6,A Login and console,"An expired session returns to the DPDP console sign-in, then back to the same page?",NOT CHECKED,not checked this pass,
+7,A Login and console,Opening any module address while signed out shows no data?,NOT CHECKED,not checked this pass,
+8,A Login and console,A user sees only their own organisation's data (cross-account test)?,NOT CHECKED,not checked this pass,
+9,A Login and console,"Roles are checked on the server, not only hidden in the screen?",NOT CHECKED,not checked this pass,
+10,A Login and console,Failed and repeated sign-ins are rate limited?,NOT CHECKED,not checked this pass,
+11,A Login and console,Sign-in works on a real phone and on a laptop?,NOT CHECKED,not checked this pass,
+12,A Login and console,The login and console wiring is written down in the repo docs?,NOT CHECKED,not checked this pass,
+13,B Modules,Notice: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+14,B Modules,Notice: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+15,B Modules,Notice: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+16,B Modules,Notice: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+17,B Modules,Notice: permission is checked on every write?,NOT CHECKED,not checked this pass,
+18,B Modules,Consent: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+19,B Modules,Consent: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+20,B Modules,Consent: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+21,B Modules,Consent: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+22,B Modules,Consent: permission is checked on every write?,NOT CHECKED,not checked this pass,
+23,B Modules,Data requests: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+24,B Modules,Data requests: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+25,B Modules,Data requests: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+26,B Modules,Data requests: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+27,B Modules,Grievance: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+28,B Modules,Grievance: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+29,B Modules,Grievance: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+30,B Modules,Grievance: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+31,B Modules,Breach register: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+32,B Modules,Breach register: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+33,B Modules,Breach register: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+34,B Modules,Breach register: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+35,B Modules,Children's consent: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+36,B Modules,Children's consent: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+37,B Modules,Children's consent: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+38,B Modules,Children's consent: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+39,B Modules,Retention and erasure: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+40,B Modules,Retention and erasure: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+41,B Modules,Retention and erasure: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+42,B Modules,Retention and erasure: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+43,B Modules,Audit evidence: is reachable from the DPDP console menu?,NOT CHECKED,not checked this pass,
+44,B Modules,Audit evidence: uses the DPDP console identity (no second sign-in)?,NOT CHECKED,not checked this pass,
+45,B Modules,Audit evidence: the main user journey works end to end?,NOT CHECKED,not checked this pass,
+46,B Modules,Audit evidence: the server rejects missing or bad input?,NOT CHECKED,not checked this pass,
+47,C Money flow,The DPDP console shows the Moneypenny Credits balance of the signed-in account?,NO,no balance shown on a console: payments OFF,owner: money chain go-ahead
+48,C Money flow,Buying credits starts from the DPDP console?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+49,C Money flow,Moneypenny creates the order and sends it to IT Services by Rajat Agarwal?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+50,C Money flow,IT Services is the only payee that opens Razorpay?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+51,C Money flow,No product repo or page holds a Razorpay key?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+52,C Money flow,The Razorpay payment is verified by signature on the server?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+53,C Money flow,A verified payment adds credits exactly once (replayed webhook test)?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+54,C Money flow,A failed or cancelled payment adds no credits?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+55,C Money flow,Spending credits deducts exactly once per purchase or use?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+56,C Money flow,Not enough credits blocks the action with a clear message?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+57,C Money flow,The server decides the price; a changed price in the browser is refused?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+58,C Money flow,India (Rs) and outside-India (US$) prices and credits cannot be mixed?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+59,C Money flow,Each payment has a transaction ID visible to the user and in the ledger?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+60,C Money flow,An invoice is issued for each verified payment and reaches the user?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+61,C Money flow,Cancellation returns credits as the published terms say?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+62,C Money flow,Ledger totals match Razorpay and IT Services records (reconciliation run)?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+63,C Money flow,Exchange rate is fresh or the order is refused?,NOT CHECKED,money chain not checked this pass (payments OFF),owner: money chain decision
+64,C Money flow,One real low-value payment by the owner passes end to end?,NO,no real payment made or tested in this pass; payments OFF,owner: approve one real low-value payment
+65,D Data and legal,Terms page is live and linked on every page?,NOT CHECKED,not checked this pass,
+66,D Data and legal,Privacy page lists exactly what is stored?,NOT CHECKED,not checked this pass,
+67,D Data and legal,Data retention period is decided and the deletion job is tested?,NOT CHECKED,not checked this pass,
+68,D Data and legal,A user can ask for their data to be deleted and it is done?,NOT CHECKED,not checked this pass,
+69,D Data and legal,No secret is in the repository or the built files (scan evidence)?,NOT CHECKED,not scanned this pass; public copy veridian-dpdp stale (wording),
+70,D Data and legal,No personal data is in logs or in any public repository?,NOT CHECKED,not checked this pass,
+71,D Data and legal,The 139 mark is on every page and e-mail?,NOT CHECKED,live changelog says mark on every page (0.2.3); not re-checked,
+72,D Data and legal,Grievance or support address is shown and receives mail?,NOT CHECKED,not checked this pass,
+73,D Data and legal,Backup of the live database exists and one restore was tried?,NOT CHECKED,not checked this pass,
+74,D Data and legal,Rate limits protect every open (no sign-in) write?,NOT CHECKED,not checked this pass,
+75,E Quality,Full test suite passes in CI on the release commit?,NO,last dpdp-app CI run failed (veridian-dpdp),owner: fix CI
+76,E Quality,Type check and build pass on the release commit?,NOT CHECKED,not checked this pass,
+77,E Quality,Browser console shows no errors on the main pages?,NOT CHECKED,not checked this pass,
+78,E Quality,Main pages load in under 3 seconds on mobile data?,NOT CHECKED,not checked this pass,
+79,E Quality,Keyboard and screen-reader basics pass on forms?,NOT CHECKED,not checked this pass,
+80,E Quality,Load test at the promised number of users passes (or no number is promised)?,NO,no load test,owner: decision
+81,E Quality,A second independent audit gives PASS on the release commit?,NO,no independent audit on a release commit,owner: audit decision
+82,E Quality,All major audit findings are fixed or accepted by the owner in writing?,NO,open audit items remain (see status/S-B.md),owner: accept or fix findings in writing
+83,E Quality,"Title, description, canonical, sitemap and robots are correct?",NOT CHECKED,not checked this pass,
+84,E Quality,Wrong address shows a proper not-found page?,NOT CHECKED,not checked this pass,
+85,F Release,Version number and CHANGELOG are updated in the repo?,NOT CHECKED,not checked this pass,
+86,F Release,Live /version.json shows the released version and commit?,YES,live dpdp.veridian-aios.com version 0.2.3 (10 Dec),
+87,F Release,"ops-register VERSIONS, releases and version-history rows match live?",NOT CHECKED,not checked this pass,
+88,F Release,Product database version row is written (owner approval for live write)?,NOT CHECKED,not checked this pass,owner approval for live write
+89,F Release,Rollback id is recorded before deploy?,NOT CHECKED,not checked this pass,
+90,F Release,Rollback has been tried once or its exact command is written?,NOT CHECKED,not checked this pass,
+91,F Release,Owner has approved the deploy in chat?,NOT CHECKED,no release decision recorded,
+92,F Release,Release branch is merged to the default branch (live code = main)?,NO,release branch not merged: DPDP spec PR 5 draft; live code from compliance-tracker dpdp-app,owner: DPDP repo structure decision
+93,F Release,Every address in scope answers 200 over HTTPS after deploy?,NOT CHECKED,dpdp.veridian-aios.com 200; console.veridian-aios.com did not answer (HTTP 000) on 10 Dec,owner: console DNS decision
+94,F Release,"Error and uptime watch is on, with a named person who checks it?",NOT CHECKED,no named watcher recorded,owner: name the person
+95,G Handover,Support steps for the first customer are written?,NOT CHECKED,not checked this pass,
+96,G Handover,A short user guide exists for sign-in and the main task?,NOT CHECKED,not checked this pass,
+97,G Handover,Marketing page matches what the product really does?,NOT CHECKED,not checked this pass,
+98,G Handover,Open issues list is published to the owner with priorities?,NOT CHECKED,not checked this pass,
+99,G Handover,Handoff notes are updated so another session can continue?,NOT CHECKED,not checked this pass,
+100,G Handover,Owner has signed off: released?,NO,not released,owner sign-off
