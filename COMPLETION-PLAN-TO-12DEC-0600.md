@@ -202,3 +202,8 @@ Applies under the section 32 gates (tests, two audits PASS on the exact head, ro
 
 Live: Housie 1.17.14 (55383294, deploy fb156d39, rollback f83f8569). Projexa 0.3.0 (f6a35976, rollback dpl_H6dUxNyY21QMiBXiHiQALDASLAR8; edge stays v24, owner step). Bingo af6aa47: CI green (run 48857809974), auditor B PASS, auditor A pending.
 Later list (from Bingo audit B notes, not blocking): documents.ts:72 still says "keeps no credit" while terms.html says the payment stays as credit; a cached consent.js (zsw.js:11, max-age 3600) could record a K3 hash for a sentence the page never showed for up to an hour; Terms text changed under unchanged version (owner decision recorded). Console: waits for owner pick on release-0-3-0.test.ts (drop 0.3.0 from list, raise cap to 21, or later).
+
+## 38. 04:20 IST: registry records merged (under section 32)
+
+ops-register PRs 45 (Housie 1.17.14), 46 (Bingo audits), 47 (Bingo rollback pre-record), 48 (Bingo 1.8.8 rows) merged by the coordinator, after PR 47 and 48 conflicts with earlier merges were resolved by keeping both sides of appended CSV rows (VERSIONS.csv: Housie 1.17.14 and Bingo 1.8.8 on the two live rows). Deployment ids confirmed in Cloudflare Pages: Housie fb156d39 (5538329), rollback f83f8569 (b4f6d09); Bingo 03370cfe (30d5181), rollback 725502d1 (ba86860).
+Still waiting on the owner (both sessions need_input since ~01:25): home Terms credit wording (corporate-home branch fix/home-terms-2-3-credit-2026-12-11, release 2.6.6, rollback id unverified), console test release-0-3-0 (a/b/c), RajatSir Turnstile site key, Projexa registry rows.
