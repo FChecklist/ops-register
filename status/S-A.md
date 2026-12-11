@@ -208,3 +208,9 @@ OWNER-NEEDED:
 2. Approve a registry PR to fix PROJECTS.json syntax (no content change), or name the owner of that fix.
 Blockers: PROJECTS.json parse fault (above). No other blocker.
 Counts: steps closed this hour 9 (P1-22..27 = 6, P12-5..7 = 3) | TODO n/a (no full recount this hour) | BLOCKED 2 (P1-9, P3-9) | OWNER 2 (above)
+
+## H-A2b 11 Dec 17:58 IST (PROJECTS.json unblocked)
+- Coordinator check: `origin/master` PROJECTS.json (last change 0b521e4) parses as strict UTF-8 JSON (decoded utf-8-sig, 23569 bytes, no BOM). My earlier "parse fault" came from my own stdin pipe, not the file. No syntax-fix PR is needed. Corrected in this file; P1-9 and P3-9 are unblocked.
+- P1-9 (brand repos reachable): DAILY_MKTG group = daily-marketing-activities, marketing-ledger, ledger-reports, scheduler; brand groups CORP_TAMBOLA, TOWNHALL, RAJATSIR, LALKITAB, VERIDIAN, PROJEXA, VDRW, MONEYPENNY, IT_SERVICES listed in project_groups.
+- P3-9 (partner-circle to verticals): partner-circle sits in UNASSIGNED only (not in any brand group). Owner to decide its group (P3-10, owner rule). API hub also UNASSIGNED.
+Counts: steps closed this hour +2 (P1-9, P3-9 mapping read). Blockers: none. OWNER: which moneypenny-chat branch is of record; group for partner-circle.
