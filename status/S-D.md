@@ -203,3 +203,19 @@ Next: no safe non-owner Lal Kitab step found this hour (the open items need the 
 OWNER-NEEDED: Lal Kitab hosting (option A or B and cost); D1 storage option; disclaimer wording and India line; "C:\\Users\\Dell\\AppData\\Local\\snip\\bin\\snip.exe" run -- next version number; release target. For Vastu Draw, the owner questions now go to the new release session.
 Blockers: none that stop work.
 Counts (master): LALKTB DONE 28 | TODO 39 | OWNER 33. VDRW: owned by the new release session; S-D reports no count change.
+
+## S-D2 (Vastu Draw release, takes over from S-D) 11 Dec 2026 IST
+Done:
+- Audits on the release commit: A4 FAIL (two Major, one stale); fixed in 3ca9131, 02b8c98, 67192c4, cfe2570. A5 FAIL (sync relay, owner decision). Option A commit ba23fa6 audited: A6 PASS, B6 PASS.
+- Owner answered in chat: "Yes, option A" (sync shown as not available yet).
+- PR #9 merged at 6c6bcd4 (rollback id e236be70 = live 1.0.0, verified with Pages deployment list).
+- Deployed 1.0.1: first upload cbff1470 (internal folders published; the direct upload ignores .assetsignore), replaced the same day by 9427f933-54f7-4d91-a49b-e20005345c35 with excluded paths removed from the upload folder.
+- Live checks on 9427f933: version.json 1.0.1; /docs/, /project/, /sync-relay/, /.github/ return 404; unknown paths and /r/* return 404; robots and sitemap 200; 139 mark present; footer links present; sync notice served; no /r/ request on load; browser console clean on the home page.
+- Repo record: vastu-draw PR #11 (DEPLOYS row, docs only), not merged (needs owner approval for a repo merge).
+Owner-needed:
+- Approve merge of vastu-draw PR #11 (DEPLOYS record).
+- Confirm the grievance mobile number on privacy.html is meant to be public.
+- Confirm the sync notice wording ("later release") and the privacy sentence about sync.
+- Decide on the sync relay (Worker not reachable from this site; not in 1.0.1).
+Not done: ops-register VERSIONS and releases rows (next on this branch). Jyotish / Lal Kitab starts after this, per the coordinator.
+Blockers: none for Vastu Draw.
