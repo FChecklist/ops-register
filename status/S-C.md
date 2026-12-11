@@ -128,3 +128,14 @@ Blocked (not done):
 Next, when GitHub is reachable: check PR #507 (head, audits, mergeable); then the 100-step YES/NO with evidence; then Sumeet rows R-40, R-50, R-93 to R-100 on branches. No live DB write, merge or deploy without the owner.
 OWNER-NEEDED: none new. Pending from earlier: #2228 merge with required checks (owner decision).
 Counts: DONE 15 | TODO 9 | BLOCKED 2 (network; #2228) | OWNER 1
+
+## H08 addendum, 11 Dec 2026 (network back)
+
+- PR #507 checked first (section 7): OPEN, not draft, MERGEABLE, head 6d41a5bec, branch phase2/integration-pj, +502/-17, updated 9 Dec. Still "DO NOT MERGE WITHOUT 2 AUDITS". Not merged; no rebuild started.
+- Sumeet open rows (origin registry/sumeet-111-audit-2026-12-10, SUMEET-40-OPEN-ORDER-2026-12-10.md):
+  - R-40: BLOCKED BY INFRA. The Env-1 spec fails in every compliance-tracker CI run (the file's own status). Needs a CI fix, not a status edit.
+  - R-50: dashboard expanded. Not started (in the open list, no owner decision read yet).
+  - R-93 to R-100: a dependent chain (R-93 BOQ with 4 variables, then R-94, R-96, R-97, R-98, R-99, R-100). R-94 (timelines and milestones) overlaps PR #507, so this work waits for #507's audits. Not started.
+- P8 100-step YES/NO: the full list is in the handout section 3 (origin registry/p8-p9-audit-2026-12-10). Not written here: this session has not yet read section 3 in full.
+Next: read handout section 3 and write YES/NO with evidence; start R-50 on a branch if the register row needs no owner; R-40 needs a CI owner.
+OWNER-NEEDED: confirm whether R-93 to R-100 should wait for #507's two audits (recommended: yes).
