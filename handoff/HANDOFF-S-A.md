@@ -35,6 +35,11 @@
 - 4 Dec sent count decided: 145 ok. 164 failed open.
 - KAM sends stopped 1 Dec 16:15 (Outlook), flow reported on: owner to check run history.
 
+## Update 11:26 IST
+- RAM master: WAIT given to S-B (M1 0.98 GB free). Re-check at 11:39.
+- Open PRs of mine: #35 (P1 map), #37 (VDRW registry).
+- P2 recount failed (network); redo next hour.
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.
