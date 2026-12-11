@@ -147,3 +147,6 @@ Projexa CI Test fails on 30cdf45d. Plan change: S-B2 runs DPDP and Townhall audi
 Yes: PM required for % on new Projexa task; redeploy edge function with the release (not a release approval); Lucky Draw co-hosts re-accept (only if the re-accept screen works); mask Townhall officials' names; $19 is the Townhall price; remove mobile number from Vastu privacy page; merge vastu-draw #11; stop P8 reminder (done); plain-text Townhall mail accepted for this release; new DPDP backup address (address still to be given).
 Coordinator default, not separately asked as yes/no: DPDP failing tests stay recorded as blocked.
 Still held: Projexa release.
+
+## 26. DPDP backup address (11 Dec)
+Owner: "Keep Gmail for now". Accepted for now, not fixed.
