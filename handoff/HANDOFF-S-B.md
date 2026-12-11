@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 09:21 IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 09:52 IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -45,3 +45,9 @@
 - Completed: Housie route auth (step 16). Bingo steps 27-32.
 - Next: Housie step 17 (input audit), then P6 phase B.
 - OWNER-NEEDED added: merge Housie PR 62 (live 1.17.12 is from the branch head); Housie PR 39 pricing conflict (not mine).
+
+## Update 09:52 IST
+- Completed: Housie step 17 (input audit; finding: start round has no lower limit). Housie PR 62 MERGED (029da7b). Capacity synthetic run in CI (10k, 100k; results in ops-register CAPACITY-SIM-RESULTS-2026-12-11.md). Key rotation: NOT done (owner).
+- Decisions: PR 39 prices approved as prices; not merged (needs "merge PR 39").
+- Next: Housie steps 18-25, P6 phase B. Platform capacity run: needs owner RAM grant and a replica.
+- OWNER-NEEDED: (1) add start-must-be-future to create-game? (2) merge PR 39 yes or no? (3) platform capacity run approval (RAM grant from S-A and replica)?

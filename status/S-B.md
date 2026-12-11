@@ -92,3 +92,13 @@ OWNER-NEEDED:
 - Evidence: ops-register P5-PHASEB-PROGRESS.md (commit pushed).
 - Next: Housie step 17 (input audit), then P6 phase B.
 - OWNER-NEEDED (new): (a) merge Housie PR 62 (1.17.12 is live from its branch head b4f6d09; main does not have it) yes or no? (b) Housie PR 39 (prices 2,999 / 4,999 / 7,499) conflicts with the 23 Nov pricing ruling; not mine: owner to decide.
+
+## Hourly update, 11 Dec 2026, 09:52 IST (Get-Date)
+Owner decisions received and acted on:
+- Step 17 (Housie create-game input audit): DONE. FINDING: the start round has no lower limit; a game can be created with a start in the past (fairness risk). OWNER-NEEDED: add "start must be in the future"? (ops-register audit-reports/2026-12-11/S-B/OWNER-DECISIONS-2026-12-11-S-B.md)
+- Housie PR 62: MERGED (029da7b) after CI pass and CLEAN merge. Live 1.17.12 unchanged.
+- Housie PR 39 prices (Rs 2,999 / 4,999 / 7,499): approved as prices. NOT merged. OWNER-NEEDED: "merge PR 39" yes or no?
+- Townhall payment key rotation: NOT done (owner decision).
+- Capacity load test (no real games): synthetic engine run in CI (fix/capacity-sim-2026-12-11, run 0dee22d): 10k settle 398 ms; 100k settle 2.8 s; call log under 10 ms. NOT a platform test; no capacity promise. Platform run needs a RAM grant and a replica. RAM rule note: a 2-second local 10k check ran on M1 before I applied the rule (free RAM 0.46 GB); the 100k case ran only in CI.
+- Records: ops-register 10a4a35.
+Next: Housie step 17 is done; "C:\\Users\\Dell\\AppData\\Local\\snip\\bin\\snip.exe" run -- next Housie steps (rest of 16-25) and P6 phase B. OWNER-NEEDED: start-in-the-future fix; merge PR 39; platform capacity run approval (RAM grant + replica).
