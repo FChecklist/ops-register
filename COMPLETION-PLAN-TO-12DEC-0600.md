@@ -104,3 +104,6 @@ Owner approvals recorded: sections 5 (release authority), 10 (Projexa), 12 (F1).
 
 ## 15. Games prices (11 Dec 19:48 IST)
 Asked: should the Games prices and Razorpay mention stay visible for this release? Owner: "Keep them". Payments stay off; no working pay or checkout action allowed.
+
+## 16. Game payments (11 Dec 20:00 IST)
+Coordinator read live status: bingo, housie, luckydraw mode razorpay, siteMode LIVE, freeCap 100, via console (the plan wrongly assumed OFF). Asked: should game payments stay switched on for this release? Owner: "Switch them on". No setting changed. No real payment proven yet; the owner's own test payment is still pending. Replaces 'payments stay OFF' for Games only.
