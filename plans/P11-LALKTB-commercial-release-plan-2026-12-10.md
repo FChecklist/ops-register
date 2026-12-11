@@ -130,7 +130,7 @@ Phase 5 — engine quality (steps 57–72)
 Phase 6 — wording, disclaimer and safety (steps 73–84)
 73. Owner approves disclaimer (not financial, medical or legal advice) — OWNER
 74. Check no screen gives financial, medical or legal advice — OPEN
-75. Check no address in legal text; India only — OPEN
+75. Check no address in legal text; India only — PARTIAL (2026-12-11: disclaimer draft in jyotish-engine PR 9 has no address and no currency words; it has no India-only line yet)
 76. Check no agree tick-boxes; T&C link only (gentle words rule) — OPEN
 77. Check console voice rule (say "you" to organiser) — OPEN
 78. Check no blunt "We do not" wording (tone rule) — OPEN
