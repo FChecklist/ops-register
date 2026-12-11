@@ -64,3 +64,7 @@ Partner laptop answered SSH on both addresses at 11 Dec 12:41.
 | S-C2 | local_80e6a02c-68f7-4df1-8e66-88fe2a370183 | Projexa, RajatSir (100-step lists) |
 | S-D2 | local_f979aacb-a1d9-4632-aea7-b23d0d82de44 | Vastu Draw, then Jyotish |
 The earlier S-A to S-D chats are retired and must not merge or deploy.
+
+## 10. Owner approval for Projexa (11 Dec 19:22 IST)
+Asked: release Projexa although one audit says fail; accept for later the unchecked field values, three older duplicate-save problems and live routes not yet checking; deploy the small server function with the release. Owner: "Yes, release Projexa".
+Not covered: any new finding; tests must be green on the exact head.
