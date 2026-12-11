@@ -41,3 +41,13 @@ Duplication risk open: a "P8 startup coach" reminder session is running beside S
 | S-D | nothing | 09:07 | idle about 30 min with open steps: nudged |
 
 No duplicate work seen in PR list; #33 and #34 are separate S-D reminder PRs. RAM free 0.5 GB.
+
+## R05 11 Dec 10:09 IST
+| Session | Since R04 | Status updated | Gaps |
+|---|---|---|---|
+| S-A | SEND_ENABLED secret removed (reports owner approval); 4 Dec run traced (115 log vs 145+164 table) | 09:50 | redeploy needed to apply; KAM unproven |
+| S-B | Housie step 17 (start time not validated); PR 62 merged; synthetic capacity run | 09:53 | ran one 2 s local check without a RAM grant (self-reported) |
+| S-C | PR 507 audit A FAIL (3 majors), B PASS (2 majors) | 10:09 | 100-step marking not done |
+| S-D | LALKTB 19; ops PR #36 | 10:08 | written times run ahead of the clock |
+
+No message sent. PR #35, #36 open. RAM free 0.4 GB.
