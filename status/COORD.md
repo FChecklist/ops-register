@@ -252,3 +252,6 @@ Released: Vastu Draw 1.0.1 only (live version checked). Projexa: CI Test FAILED 
 
 ### 21:07 IST release check
 21:00 gate missed (Games, Projexa, DPDP, Townhall). Live versions unchanged. Projexa head e01720c1, route check confirmed in code (route.ts:33-36), CI pending. S-B2 told to proceed on unblocked work. Details: plan section 21.
+
+### 21:37 IST release check
+Live versions unchanged; 100-step counts unchanged. CI Test FAIL on Projexa #514 30cdf45d (S-C2 told). Games heads untested (S-B2 told; DPDP/Townhall audits to run in parallel). Open owner questions: create-task %, edge redeploy, Lucky Draw consent version.

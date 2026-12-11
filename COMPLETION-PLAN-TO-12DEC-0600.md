@@ -139,3 +139,6 @@ Owner: "option B Require PM instead approved": any % change on /api/schedule/tas
 
 ## 23. Sumeet BOQ and scope items (11 Dec)
 Owner: "Yes, start them": R-93, R-97, R-98 after the task-% fix, on a separate branch. No merge, deploy or live database change. Not part of the current release.
+
+## 24. 21:37 IST
+Projexa CI Test fails on 30cdf45d. Plan change: S-B2 runs DPDP and Townhall audits in parallel with Games.
