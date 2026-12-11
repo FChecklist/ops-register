@@ -174,3 +174,14 @@ Next hour: DPDP PR 6 CI and audits; Townhall paid-path closure branch; Games pag
   (b) remove the tests that need monorepo files (lower coverage; not recommended),
   (c) release Townhall and Games first; DPDP NOT RELEASED by 06:00 with this reason.
 - Recommendation: (c) now, (a) after 06:00 as a separate release.
+
+## Townhall and Games R1 check, 11 Dec 2026 (owner: go ahead with Townhall, then Games)
+TOWNHALL (townhall-records site/, 39 pages):
+- Meetings and Elections are linked from the navigation on every page (about 45 links each), and the pricing page promises payment in Moneypenny Credits ("prices for when Townhall Records opens").
+- R1 needs: unlaunched modules not advertised; no payment promised. Changing the navigation touches 39 pages and existing site tests that assert the product list, sitemap and prices.
+- Price and payment wording is owner-only. Not changed.
+- OWNER-NEEDED: (1) hide Meetings, Elections and Pricing from the navigation for R1? (2) pricing page: hide, or owner rewrites the wording? (3) strata pages (strata.townhall-records.com): include in R1 or not?
+- Not started: no branch, no PR, no deploy yet.
+GAMES (corporate-bingo, corporate-tambola, corporate-luckydraw, corporate-console, corporate-home):
+- R1 needs five pages live and walked, payment off and no page asking for money. Pay scripts (pay.js, paykit.js) exist in Bingo; whether a pay button is visible depends on the payment switch (OFF). Not verified in a browser.
+- OWNER-NEEDED: approve a browser walk of the five pages (no payment, no real data).
