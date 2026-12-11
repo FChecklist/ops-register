@@ -147,3 +147,9 @@ Next: after owner decisions, re-check the list. No safe non-owner step found thi
 OWNER-NEEDED: merge ops #38, #39, #40; vastu-draw #8; D1 option (existing `rules` table or a new table name); privacy on vc_person and owner_* rows and on personal.py HOME coordinates; hosting cost check (Cloudflare Containers) before any deploy; which "yes" and "ok approved" refer to; phone internet or laptop-only test.
 Blockers: none that stop work.
 Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33 (68 partial, in #39).
+
+## H13 11 Dec 12:25 IST
+Done: consultation reply sent to coordinator (login/console: NO; Jyotish: not released; top 3 blockers). REL-VASTUDRAW-100 evidence copy filled where grounded: checklists/REL-VASTUDRAW-100-evidence.csv (PASS 20, NO 16, PARTIAL 6, NOT CHECKED 4; 46 rows filled). No merge, deploy or live write.
+Flag: project/ planning files in vastu-draw name the payment plan (Moneypenny, IT Services, Razorpay); no app code calls them. Privacy page shows the owner's mobile number (owner-approved contact).
+OWNER-NEEDED: sign-in provider and console decision; drawings storage (privacy change); organisation and role model; grievance mailbox; 139 mark on pages; monitoring owner; release sign-off (row 100). Plus earlier: merge vastu-draw #8 and ops #38, #39, #40; D1 option; privacy rows; hosting cost; which "yes" means.
+Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.
