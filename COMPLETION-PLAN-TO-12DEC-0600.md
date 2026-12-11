@@ -44,3 +44,7 @@ Payments, key rotation, secrets, DNS, live database writes, sending mail or post
 
 Standing release authority: GIVEN by the owner, 11 Dec 12:26 IST (11 Dec). Question asked: "May sessions merge and deploy their release changes once tests and two audits pass?" Owner: "Yes, release them".
 Limits: only release changes for the six products in this plan; tests pass AND two independent audits PASS on the exact commit; rollback id recorded before deploy; live check after. Expires 12 Dec 06:00 IST. It does NOT cover payments or switching payments on, key rotation, secrets, DNS, live database writes or migrations, sending mail or posts, deletions, or new paid services.
+
+## 6. Owner answers for Vastu Draw (11 Dec 12:29 IST)
+Asked: grievance mailbox, 7-day retention, who monitors, 139 mark and sync rate limit, device script and sign-off. Owner replied: "1. grievance - raajat.agarwal@gmail.com 2. ok 3. ai - you or the session any time i say 4. yes 139 is mandatory 5. ok".
+Sync rate limit: not answered separately.
