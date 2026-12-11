@@ -178,3 +178,7 @@ Done now:
 - Partner laptop: stopped a leftover e2e Next server (C:\work\ct-e2e, PID 7488, started 8 Dec) instead of restarting; free RAM 1.04 -> 1.97 GB.
 - Townhall: mask officials' names in the two public data links (signed log unchanged) passed to S-B2.
 - RELEASE CHECK cron replaced (job 01fa1792) with this instruction.
+
+## 33. Coordinator choice, 11 Dec ~23:10 IST (under section 32)
+
+Projexa audits found two gaps: Q4 outbox update_task skips the PM gate (fails d34371b3); Q5 v1 route in compliance-tracker lets a member change completionPercentage (fails eaa47b8e4). Chosen: fix the outbox path and create-route range check now; v1 route is a separate backend change (branch only, no deploy). To be stated in the Projexa release request.
