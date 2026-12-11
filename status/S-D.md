@@ -62,3 +62,12 @@ Next: Vastu Draw build step (medium effort): regression test for one 0.13.1 fix 
 OWNER-NEEDED: device test script to be run by owner; hosting cost confirmation (option A); D1 schema approval; disclaimer wording and India-only line; relay room limit.
 Blockers: jyotish-engine #2 conflict (needs rebase; a code change, so I'll do it next, not merge).
 Counts: VDRW YES 50 / TODO 36 / OWNER 14. LALKTB YES 24 / TODO 43 / OWNER 33.
+
+## H03 11 Dec 08:55 IST
+Done: section 1 self-audit recorded at H01 (unchanged). Checked for duplicates first: no open Vastu PR touches the fix tests; ops-register #33 rebuilt on master (LALKTB 75 partial).
+Done: VDRW step 44 mapped to existing tests: 2 of 6 fix areas covered (compass 0–360 in commercial.test.js; size refusal in reader.test.js, bound not re-checked). 4 remaining fixes need DOM tests. Recorded in PR #34 (ops-register), CL-VDRW refreshed (50 YES / 36 open / 14 owner).
+Doing: nothing else this hour.
+Next: write one DOM-free test where the fix can be reached from node (the altered-file refusal in import.js, if its parse function can be called without the page); otherwise log the four DOM tests as owner-run items.
+OWNER-NEEDED: merge ops-register #33 and #34; device test script run by owner; hosting cost (option A); D1 schema approval; disclaimer wording and India line; relay room limit.
+Blockers: none that stop work. jyotish-engine #2 needs its own session to rebase (not S-D).
+Counts: VDRW DONE 50 | TODO 36 | BLOCKED 0 | OWNER 14. LALKTB DONE 24 | TODO 43 | OWNER 33.

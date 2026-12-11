@@ -23,3 +23,8 @@
 
 ## Owner-needed (ask in chat; do not do)
 Device tests; hosting cost confirmation (option A); D1 schema approval; disclaimer wording and India-only line; relay room limit; purge request sending (coordinator).
+
+## Update 08:55 IST
+Completed since 08:50: ops-register #33 rebuilt on master; VDRW step 44 mapping in ops-register #34 (2 of 6 fix areas covered by tests).
+Next step: check whether import.js's altered-file check can run from node; else list as owner device test.
+Owner-needed: merge #33 and #34; device tests; hosting cost; D1 schema; disclaimer wording; relay room limit.
