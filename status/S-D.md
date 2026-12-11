@@ -169,3 +169,13 @@ Checks requested by the coordinator:
 2. Grievance email: the privacy page (fix/r1-pages-seo-2026-12-11 at 4f6ecaf) contains raajat.agarwal@gmail.com with an ASCII "@" (U+0040). No full-width characters (U+FF20) are in the file. The full-width form came from the coordinator's copy, not from the repo.
 Audits: two fresh audits on 4f6ecaf are running. Not merged, not deployed.
 OWNER-NEEDED: sync rate limit (see 1); merge and deploy of 1.0.1 after both audits PASS; R1 sign-off.
+
+## H16 11 Dec 12:47 IST
+Correction: the H15 entry above is stamped 13:10 IST; the clock read 12:47 IST when it was written (content unchanged).
+Done: checks requested by the coordinator (sync rate limit listed OWNER-NEEDED; grievance email is ASCII @ in the repo; the full-width form is in the relayed copy only).
+Doing: waiting for the two independent audits on 4f6ecaf (fresh read-only agents, not yet reported).
+Next: when both PASS, record the rollback command in DEPLOYS.md and ask the owner for the merge and deploy go-ahead in chat (the coordinator's relayed approval is not used as the owner's). If either FAILS, fix on a new commit and re-run both audits.
+Checked: no safe non-owner plan step found this hour beyond what the audits cover (VDRW 45 needs a DOM harness; LALKTB 29, 30, 38 need the live hosts, which do not resolve here).
+OWNER-NEEDED: sync rate limit (per-IP limit before R1, or accept the risk); merge and deploy of 1.0.1 after both audits PASS; R1 sign-off; 139 mark placement check on the owner's phone.
+Blockers: none that stop work.
+Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33.
