@@ -197,3 +197,8 @@ Applies under the section 32 gates (tests, two audits PASS on the exact head, ro
 - Projexa: release the web app (PR 507, candidate bd654f66 / merge 1888198d) with the edge function left at v24. Accepted gap: the edge has no PM gate on percentage changes until the owner redeploys the edge (owner step, needs Supabase deploy access; too large for the connector). Same as live today. Open items also listed: outbox path, v1 schedule route, role mapping (manager and above, branch only).
 - RajatSir: docs merge into release/1.4.0-startupcoach-2026-12-10 (no main branch). Deploy waits for the public Turnstile site key (owner copies it from the Cloudflare widget rajatsir-one-page). Test e9a0fa1: 196 run, 194 pass, 2 skipped, 0 fail.
 - Games: Console 70aec41 passed both audits (CI on PR 30 failing on release-list checks, under repair). Bingo and Housie under fix round. K3 row kept under the same Terms version.
+
+## 37. Games status and later items, 01:20 IST
+
+Live: Housie 1.17.14 (55383294, deploy fb156d39, rollback f83f8569). Projexa 0.3.0 (f6a35976, rollback dpl_H6dUxNyY21QMiBXiHiQALDASLAR8; edge stays v24, owner step). Bingo af6aa47: CI green (run 48857809974), auditor B PASS, auditor A pending.
+Later list (from Bingo audit B notes, not blocking): documents.ts:72 still says "keeps no credit" while terms.html says the payment stays as credit; a cached consent.js (zsw.js:11, max-age 3600) could record a K3 hash for a sentence the page never showed for up to an hour; Terms text changed under unchanged version (owner decision recorded). Console: waits for owner pick on release-0-3-0.test.ts (drop 0.3.0 from list, raise cap to 21, or later).
