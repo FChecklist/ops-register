@@ -47,3 +47,8 @@ Counts: VDRW 51 YES / 35 open / 14 owner; LALKTB 27 YES / 40 open / 33 owner.
 ## Update 10:50 IST
 Done: phone steps 1–3 on OnePlus via adb (local build). #36 merged. D1 schema NOT applied (table name conflict; existing rules table; privacy rows in vc_person / owner_*).
 Owner-needed: pick the D1 option; decide the privacy rows; hosting cost check before deploy; say which "yes" you mean.
+
+## Update 10:46 IST
+Done: VDRW 46 (palette test, vastu-draw PR #8; ops-register PR #38). H08 timestamp corrected to 10:46.
+Next: check VDRW 45 (photo-per-place) readability from code.
+Owner-needed: merge #8 and #38; D1 option; privacy rows; hosting cost; which "yes"; phone internet.
