@@ -61,3 +61,13 @@ No message sent. PR #35, #36 open. RAM free 0.4 GB.
 | S-D | nothing | 10:08 | reports only owner or device steps left; 35 VDRW and 39 LALKTB open |
 
 No message sent. GitHub git fetch failed once (network). RAM free 0.6 GB.
+
+## R07 11 Dec 11:09 IST
+| Session | Since R06 | Status updated | Gaps |
+|---|---|---|---|
+| S-A | redeploy 680903a2 (sending off); registry PR #37; found KAM mails stopped after 1 Dec | 10:45 | RAM request from S-B unanswered: asked |
+| S-B | Townhall PR 26 merged; PR 63 start-time rule; event-create check | 10:45 | PR 39 conflicts |
+| S-C | #511 merged into 507 branch; #2230 opened; UI-kit stays public | 10:44 | component tests and re-audit of 507 open |
+| S-D | VDRW 46 closed; vastu PR #8, ops PR #38; privacy flag on D1 rows | 11:07 | owner approvals unclear to it (which yes) |
+
+PR #37 asks for an ops-register version bump when merged. RAM free 0.8 GB.
