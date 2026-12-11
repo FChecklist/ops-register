@@ -37,7 +37,7 @@ Source rows: checklists/REL-VASTUDRAW-100-evidence.csv (status/S-D branch, commi
 | 99 | Handoff notes updated | YES | status/S-D.md and handoff/HANDOFF-S-D.md hourly. |
 | 100 | Owner signs off released | NO | Owner, after R1. |
 
-Count of R1 rows: 36 rows. YES 11, NO 23, PARTIAL 2.
+Count: 31 table rows covering 44 steps. By row: YES 9, PARTIAL 1, NO 21.
 
 ## B. Non-owner work I can do before 18:00 (branch and PR; no merge)
 1. Terms and privacy links on every page (row 65).
