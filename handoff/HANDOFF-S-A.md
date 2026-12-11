@@ -13,7 +13,7 @@
 - Hourly update: status/S-A.md and this handoff file, pushed on status/S-A-2026-12-11. No ops-register version row for an hourly update.
 - Api-hub tests need GATEWAY_DIR set to a games-ai-gateway checkout.
 
-## Update 08:4x IST
+## Update 09:11 IST
 - P1 brand map done read-only (PR #35). ASTROVASTU endpoint needs owner.
 - Totals recounted in status/S-A.md (H04).
 

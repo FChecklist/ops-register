@@ -71,7 +71,7 @@ OWNER-NEEDED: (1) turn SEND_ENABLED off until the contact rows are reviewed? (2)
 Blockers: network to GitHub dropped at times; no network to live sites.
 Counts: unchanged from H02 (plan rows not recounted this hour).
 
-## H04 11 Dec 08:4x IST (time from Get-Date at the write; coordinator note: no activity since 08:29)
+## H04 11 Dec 09:11 IST (Get-Date; coordinator note: no activity since 08:29)
 Done: P1 brand map from PROJECTS.json, read-only: 8 of 9 map rows DONE (PR FChecklist/ops-register#35, branch docs/S-A-p1-brand-map-2026-12-11). ASTROVASTU left TODO: PROJECTS.json has astrovastu.lalkitabhorary.com, the directive names vastu-draw.pages.dev (not in PROJECTS.json).
 Recount (plan CSVs on master, 11 Dec):
 | P | DONE | TODO | BLOCKED | OWNER | total |
