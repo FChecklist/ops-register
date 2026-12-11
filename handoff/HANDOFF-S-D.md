@@ -43,3 +43,7 @@ Next: wait for owner merges (#33, #34), then re-check.
 Done: REG-WORKLOG.csv (VDRW 7, LALKTB 11). One counts source now: ops-register PR #34 (supersedes #33).
 Next: owner merges #34, then closes #33. Then re-check the open list.
 Counts: VDRW 51 YES / 35 open / 14 owner; LALKTB 27 YES / 40 open / 33 owner.
+
+## Update 10:50 IST
+Done: phone steps 1–3 on OnePlus via adb (local build). #36 merged. D1 schema NOT applied (table name conflict; existing rules table; privacy rows in vc_person / owner_*).
+Owner-needed: pick the D1 option; decide the privacy rows; hosting cost check before deploy; say which "yes" you mean.

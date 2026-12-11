@@ -103,3 +103,11 @@ Checked and left open: VDRW 32 (release.sh lost; check_version.py and check_live
 Next: owner decisions; device tests.
 OWNER-NEEDED: merge #36; device tests; hosting cost (option A); D1 schema; disclaimer wording and India line; relay room limit; whether check_version.py/check_live.py replace release.sh (VDRW 32).
 Counts (master = VDRW source; PR #36 = LALKTB source): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 (with PR #36) | TODO 39 | OWNER 33.
+
+## H08 11 Dec 10:50 IST
+Done: ops-register #36 merged (owner approved in chat). OnePlus (CPH2423) reached over adb: local build served and forwarded; steps 1–3 PASS (device results in audit-reports/2026-12-11/S-D/device-results-2026-12-11.md).
+Done: D1 checked read-only (no write). The approved schema CANNOT be applied as written: jyotish-rules already has a table named `rules` (0 rows, different columns, includes quote_short). CREATE TABLE IF NOT EXISTS would silently do nothing.
+Flag (privacy, owner): the same D1 database holds `vc_person` (4 rows with date, time and place of birth, coordinates) and `owner_house_final` (48 rows). Not read further, not changed, not deleted.
+Doing: nothing that writes to D1.
+OWNER-NEEDED: (1) D1: use the existing `rules` table, or create a new table (name?) with the draft schema; (2) privacy: keep, move or delete the vc_person / owner_* rows; (3) hosting: Cloudflare is the choice; the recommended target is Cloudflare Containers for the Python engine. Cost not checked; I'll check and report before any deploy; (4) "yes" and "ok approved": tell me which item; (5) remaining phone tests need the phone's own internet, or confirm that testing through the laptop is enough.
+Counts: VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.
