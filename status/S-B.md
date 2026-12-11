@@ -214,3 +214,16 @@ Section 7.1 check: no open PR of mine changed by this step. Housie PR 63, PR 39,
 OWNER-NEEDED (new): choose A or B for the Bingo console error; approve the voter-list 404 fix as part of Townhall R1.
 OWNER-NEEDED (unchanged): Townhall navigation and pricing wording, strata scope; DPDP option a/b/c; Housie PR 63 option; PR 39 approach; PR 5 merge; Games browser walk.
 Next hour: retry the voter-list clone; if reachable, branch the 404 fix with a test.
+
+## S-B2 takeover check, 11 Dec 2026 17:31 IST (session S-B2, first pass)
+Verdict: Games, Townhall, DPDP NOT RELEASED. No deploys, merges or code changes in this pass.
+Live checks (curl, redirects followed): bingo version.json 200, version 1.8.7, commit ba86860c3f46; corporatetambola.com/ 200 (to home.); /console/ 404 (R2, not R1); townhall-records / /terms / /privacy 200; unknown path 404; dpdp.veridian-aios.com/ 200, unknown path 404; DPDP home has Privacy Notice and Terms links.
+PR check (gh pr view, verified this pass):
+- townhall-records PR 26 (fix/hide-agree-box-townhall-app-2026-12-10): MERGED 2026-12-11 05:11Z. The handoff's "OPEN" is stale.
+- townhall-records PR 5 (site/townhall-home-2026-11-25): OPEN, not in the handoff.
+- veridian-dpdp PR 4 (resync/dpdp-app-from-compliance-main-2026-12-10): OPEN.
+- veridian-dpdp PR 6 (resync/dpdp-app-no-internal-2026-12-10): OPEN, mergeStateStatus UNSTABLE.
+- corporate-bingo PR 26 (release/1.8.6): OPEN, Bingo team's PR, owner decides.
+Gaps: Games R1 53 of 63 steps NOT CHECKED (R1-GAP-LIST). Townhall and DPDP gap lists not re-read yet.
+Owner-only (unchanged): Townhall wording; Bingo console option A/B; Housie PR 63 and 39; games browser walk; payment key hash rotation.
+Evidence file (outside repo): side-session-notes/local_053044b8-0313-401d-8fd0-c7175b4783a9/S-B2-gate-status-2026-12-11-1731IST.md
