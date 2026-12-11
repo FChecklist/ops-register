@@ -75,3 +75,17 @@
 2. Approve saving the new contact rows to the marketing database?
 3. What triggered the 4 Dec send run?
 4. Is the KAM flow still on?
+
+## Handover to S-A2 (11 Dec 17:49 IST)
+### Completed (with evidence)
+- P1-27 seed/migration secret pattern scan: 0 hits.
+- P1-22..26: migration tables present (0001_init.sql, 0002_registry.sql).
+- P12-5..7: moneypenny-chat `main` = README only; chat code on `cloud/chat-c1-c3-2026-11-25` (b0d886f) and `cloud/chat-fixes-7-2026-11-25` (b25af0b).
+### Decisions and constraints
+- Same as before: no merge, deploy, send, pay, DNS, live write or delete without the owner's yes.
+- RAM master: lock file checked at 17:45 IST, no open request. Free RAM 0.8 GB, so S-A2 runs no heavy job.
+- Times from PowerShell Get-Date or `date -u -d '+330 min'` (IST). Bash `date` without -d ignores TZ.
+### Next step
+1. P1-21 column compare vs KNOWLEDGE (read-only).
+2. Ask coordinator for the PROJECTS.json fix (P1-9, P3-9/10/70/71 depend on it).
+3. Name the moneypenny-chat branch of record (owner) before P12 audit steps 14-70.

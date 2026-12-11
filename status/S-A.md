@@ -189,3 +189,22 @@ Next: 18:00 gate is S-B's and S-C's; keep RAM answers current.
 OWNER-NEEDED (not acted on): KAM flow run history; release or keep the 33 locks on failed reservations; 10-row HOA pilot batch.
 Blockers: none.
 Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (paused, no change)
+
+## H-A2 11 Dec 17:49 IST (takeover by S-A2)
+S-A2 took over priorities 1, 2, 3, 4, 12 from S-A. Own worktree `C:/ct/_wt_S-A2` (detached at origin/status/S-A-2026-12-11). Shared checkout not switched. Plans read from `origin/master` (`audit-reports/2026-12-10/steps/P*.csv`).
+Done (evidence):
+- RAM master (rule 0.5): `C:/ct/_coord/ram-lock.txt` last line 13:26 IST GRANT to S-B; no open REQUEST. Free RAM 0.8 GB at 17:45 IST (Win32_OperatingSystem). S-A2 runs no heavy job.
+- P1-27: secret-pattern scan of `seed/` and `migrations/` in `C:/ct/daily-marketing-activities`: 0 hits (pattern scan only, not a full-history scan).
+- P1-22 to P1-26: tables present in `migrations/0001_init.sql` (contacts, sends, replies with kind human/bounce/auto/stop, activities UNIQUE(day, activity_key), videos, blogs, posts) and `migrations/0002_registry.sql` (schema_version, marketing_activities, rules, rule_versions, timetable, checklists, checklist_items, playbooks, assets, accounts_access, channels, activity_runs).
+- P12-5 to P12-7: `FChecklist/moneypenny-chat` default branch `main` (eadca04 "Initial commit") holds README.md only (129 bytes). Chat code is on branches `cloud/chat-c1-c3-2026-11-25` (b0d886f, PR #1 head) and `cloud/chat-fixes-7-2026-11-25` (b25af0b). KNOWLEDGE.md not on main. Audit must run on the branch of record (owner or coordinator to name it).
+Blocked / not done:
+- P1-21 (contacts columns vs KNOWLEDGE): stays TODO, not compared in this pass.
+- P1-9 and P3-9/10/70/71: `PROJECTS.json` on origin/master does not parse as strict JSON (python json: "Expecting property name", line 31 col 1). Needs a registry fix PR; not changed here.
+- Games help (read-only): no question from S-B reached S-A2 yet. Owner items for Moneypenny and IT Services are in `handoff/S-B-games-payment-needs.md`.
+Open PRs checked: ops-register `gh pr list` open = #1 only (`claude/magical-tesla-eutoh4`, not S-A). Merged S-A PRs #26, #28, #30, #35, #37 (see status above).
+Next: P1-21 schema compare; P2 and P12 TODO steps that need no owner (read-only Outlook/tracker checks need owner's Outlook; not done by S-A2 without access); report PROJECTS.json fault to coordinator.
+OWNER-NEEDED:
+1. Which moneypenny-chat branch is the chat of record (`cloud/chat-c1-c3-2026-11-25` or `cloud/chat-fixes-7-2026-11-25`)?
+2. Approve a registry PR to fix PROJECTS.json syntax (no content change), or name the owner of that fix.
+Blockers: PROJECTS.json parse fault (above). No other blocker.
+Counts: steps closed this hour 9 (P1-22..27 = 6, P12-5..7 = 3) | TODO n/a (no full recount this hour) | BLOCKED 2 (P1-9, P3-9) | OWNER 2 (above)
