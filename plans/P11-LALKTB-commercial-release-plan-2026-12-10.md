@@ -121,7 +121,7 @@ Phase 5 — engine quality (steps 57–72)
 65. Check English and Hindi wording consistent — OPEN
 66. Check report date and time format IST — OPEN
 67. Check input validation: birth date, time, place — OPEN
-68. Check timezone handling (IST) — OPEN
+68. Check timezone handling (IST) — PARTIAL (2026-12-11 code read: the engine takes a fixed UTC+5:30 offset (5.5) from the caller in report.build; no time-zone database. Right for IST-only use. core/personal.py HOME constant (Delhi coordinates, 'family home') is flagged to the owner as possible personal data in a public repo)
 69. Add a golden-file test with fixture data (no PII) — OPEN
 70. Add a CI workflow in jyotish-engine to run tests on push — DONE (tests.yml in jyotish-engine PR 8; run 48563945759 succeeded)
 71. Record each test run in tests.csv with commit SHA — DONE (tests.csv rows for vastu-draw and jyotish-engine CI runs, dated 2026-12-10)
