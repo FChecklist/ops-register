@@ -193,3 +193,15 @@ Next: component tests for R-92 (M24Shell pathname sync), R-82/R-91 (VeriComposer
 OWNER-NEEDED: (1) add GitHub secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY (UI only); (2) decide the merge of compliance-tracker #2228 and approve #2230; (3) decide the #507 merge after the re-audits.
 Blockers: none that stop other work.
 Counts: DONE 21 | TODO 6 | BLOCKED 1 (R-40 secret) | OWNER 3
+
+## H13 11 Dec 2026 (IST): component tests for PR 507
+
+Done:
+- R-92 component test: added to src/components/shell/M24Shell.loaded-chain-reset.test.tsx. It mounts the real shell tree, navigates, and checks the active rail tab. Falsifiability: with the pathname sync disabled, the new test fails; restored, all 4 pass. Branch fix/507-component-tests, projexa PR #512 into phase2/integration-pj. Not merged.
+
+Not done (open, audit A):
+- R-82 and R-91 composer component tests, and the "Try again" queueing test. VeriComposer needs a full chat context (VeriChatProvider with a completed chain) before it can be mounted; no existing test does this. Needs a harness.
+- Re-run of both #507 audits on the final head (after #512 is merged).
+
+OWNER-NEEDED: (1) merge #512 into the #507 branch; (2) the composer harness: proceed, or accept audit A's gap for R-82/R-91 and merge #507 with it recorded as open; (3) add GitHub secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY; (4) decide #2228 and approve #2230.
+Counts: DONE 22 | TODO 6 | BLOCKED 1 | OWNER 4

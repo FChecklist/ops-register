@@ -49,3 +49,6 @@
 ## Update 11 Dec 2026 11:36 IST
 - CI green on 5c3a0e35. #507 head 9371afc14. Open PRs checked; none duplicated.
 - Next: component tests; re-audit #507; owner items unchanged.
+
+## Update 11 Dec 2026 (IST): component tests
+- R-92 test done (#512, falsifiability checked). Composer tests (R-82, R-91, Try again) still open: need a chat-context harness.
