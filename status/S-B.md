@@ -234,3 +234,11 @@ Games (live + repo, Games R1 walk): 10 YES, 2 NO (77 Bingo inline beacon blocked
 Townhall: PR 26 merged 3d678c5 = live. Fix PR townhall-records #27 (db4223b, base 3d678c5, targets townhall-items-2026-11-02): typecheck 2 errors -> 0; engine 209/1 -> 210/0 (needs Bun 1.4.4); apps/api 882/0 both. Verifier bundle unchanged (byte-identical). Live footer links unconfirmed. Not yet audited.
 DPDP: live candidate 0b5289a/0b5289a+fixes. Fix PR veridian-dpdp #7 (head 574c3cf, base release/dpdp-0.2.3-base at 0b5289a). Auth mail mark in compliance-tracker PR #2233. dpdp-app bun test 835 pass / 9 fail (was 823/14). Build still fails at tsc: public-surface.test.ts imports a Next.js-host file (OWNER-NEEDED or exclusion per PR). Mark placement and 0.2.6 bump in progress.
 Next gate 21:00: CI green and two audits PASS on each release commit. Start with Townhall (#27) as closest.
+
+## S-B2 DPDP park, 11 Dec 2026 evening (owner-directed; Games has priority)
+DPDP: NOT RELEASED. Live stays 0.2.3. No merge of veridian-dpdp #7 or compliance-tracker #2235 tonight.
+Audit results recorded (exact heads):
+- veridian-dpdp #7 @ 5301961: audit A FAIL (CI red, 9 failures, missing drizzle/src files; deliberately failing sign-in route check; deleted "edition landings" test; two mark helpers with different rules; test expects withMark139Html while handler calls withMark139HtmlAtTop; version drift 0.2.5/0.2.7/title 0.2.4). Audit B FAIL (same deleted test; CI job 150014350793 red).
+- compliance-tracker #2235 @ 9eaaa33a: audit A PASS (conditional: version and duplicate helper). Audit B FAIL (page mark in public-surface.mjs:171 lacks translate="no" notranslate; unit tests pending). Pre-existing: owner address fragments in release-0-2-2.test.ts:56 deny-list.
+Blockers for DPDP: CI red on #7; missing source folders in the split repo; sign-in mark only verified via compliance-tracker which is not merged; owner decisions (inbound fallback address in wrangler.toml, public-surface exclusion, approved support contact).
+Townhall: see the earlier entries; merge waits on the officials'-name owner decision and the partner-laptop repeats (running).
