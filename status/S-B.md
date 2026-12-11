@@ -27,3 +27,22 @@ Every NO becomes work: items 1 (corrected here), 3 (Bingo version label fix), 5 
 4. Townhall key hash: confirm still present, write rotation steps (owner-needed; do not copy the value).
 5. DPDP PR 4: list internal documents that would become public (owner-needed).
 6. Remaining plan steps P5 -> P6 -> P7, incl. phase B code audit.
+
+## Hourly update, 11 Dec 2026 (IST, 08:2x)
+Done this hour (evidence in brackets):
+- Self-audit section 1 written and pushed (32e491d). Corrected my wrong "window closed 20:50" note.
+- Bingo version label 1.8.7: branch fix/bingo-version-1-8-7-2026-12-11 at 82fc31e (version.json, package.json x2, releases.json, CHANGELOG, KNOWLEDGE). version.test.ts 2 pass. Audit A PASS, Audit B PASS on 82fc31e. CI run 48698525390 started. Deploy: OWNER-NEEDED.
+- DPDP PR 4: 26 of 100 files look internal (ops-register audit-reports/2026-12-11/S-B/DPDP-PR4-INTERNAL-FILES.md). Owner decision.
+- Load-test plan for 10k and 100k written (audit-reports/2026-12-11/S-B/LOAD-TEST-PLAN-10K-100K.md). No run yet: needs RAM grant from S-A.
+- Townhall key hash: confirmed still in public repo (townhall-records, default branch townhall-items-2026-11-02). Rotation steps written, no value copied (audit-reports/2026-12-11/S-B/TOWNHALL-KEYHASH-ROTATION-STEPS.md). Rotation is owner-only.
+- Honest-claim proof on replica: claim-check-1-8-7 tests (5 pass) use real checkClaims with an honest completion index: accepted; early and forged claims refused. Live proof still needs a live game (owner).
+- Reminders: old check-in reminders cancelled; S-B hourly reminders set (2155b171 for 08-23 IST, 24ed87ff for 00-05 IST 12 Dec).
+
+OWNER-NEEDED (exact questions):
+1. Deploy Bingo 1.8.7 version label on top of 72e6c9d? Rollback 71da1007.
+2. Approve the DPDP PR 4 public list (DPDP-PR4-INTERNAL-FILES.md)?
+3. Approve rotation of the Townhall payment key (steps in TOWNHALL-KEYHASH-ROTATION-STEPS.md)?
+4. Approve a RAM grant to run the 10k/100k replica load test?
+5. Refused claims: keep silent drop or report to the phone?
+
+Next steps: CI and audits result for 82fc31e; PR 5 and Townhall PR 26 listing; then P5 phase B code audit.
