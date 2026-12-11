@@ -157,3 +157,17 @@ Done:
 - Option A (all 111 Sumeet rows CLOSED with passing tests): NOT complete. Five rows (R-A1, R-A2, R-A3, R-A5, R-A7) are owner actions that code cannot close. R-40 needs a CI fix. Wave 2 and the R-93 to R-100 chain are not built.
 OWNER-NEEDED: merge decision on #510 and #507 (after audits and the composer component test); owner actions for R-A1, R-A2, R-A3, R-A5, R-A7; CI fix for R-40.
 Counts: DONE 17 | TODO many (Option A) | BLOCKED 2 | OWNER 3
+
+## H10 11 Dec 2026, 10:35 IST
+
+Done:
+- CI on 5c3a0e35 (fix/projects-create-name-validation): success.
+- Open projexa PRs checked before any step: 511, 507, 506, 502, 500, 492, 469, 324, 251, 249. #511 is the schedule-body fix for #507 (new). #509 is merged (5976fa0b); #510 is merged into the #507 branch. No duplicate work.
+- Open compliance-tracker PRs of ours: none (#2228 merged or closed earlier; check on the owner's decision).
+- Projexa live: deployment 5976fa0b (dpl_H6dU...) READY on projects.projexa-ai.com from earlier today (H05).
+
+Doing: nothing that needs a merge, deploy or Vercel change.
+Next: when the owner decides on #507 and #511, re-run the two audits on the final head. Component tests for M24Shell (R-92) and VeriComposer (R-82, R-91, retry) are still open (audit A). R-40 needs the PROJEXA service-role key as a GitHub secret (owner, UI only).
+OWNER-NEEDED: (1) merge #511 into the #507 branch after review; (2) whether to write the component tests now; (3) UI-kit visibility direction (public or private); (4) PROJEXA service-role key secret name for R-40.
+Blockers: none that stop other work.
+Counts: DONE 17 | TODO 8 | BLOCKED 1 (R-40 secret) | OWNER 4
