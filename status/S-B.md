@@ -102,3 +102,17 @@ Owner decisions received and acted on:
 - Capacity load test (no real games): synthetic engine run in CI (fix/capacity-sim-2026-12-11, run 0dee22d): 10k settle 398 ms; 100k settle 2.8 s; call log under 10 ms. NOT a platform test; no capacity promise. Platform run needs a RAM grant and a replica. RAM rule note: a 2-second local 10k check ran on M1 before I applied the rule (free RAM 0.46 GB); the 100k case ran only in CI.
 - Records: ops-register 10a4a35.
 Next: Housie step 17 is done; "C:\\Users\\Dell\\AppData\\Local\\snip\\bin\\snip.exe" run -- next Housie steps (rest of 16-25) and P6 phase B. OWNER-NEEDED: start-in-the-future fix; merge PR 39; platform capacity run approval (RAM grant + replica).
+
+## Hourly update, 11 Dec 2026, 10:21 IST (Get-Date)
+Section 7.1 check first: Townhall open PRs listed (26 mine, audited; 5 and 1 not mine). Nothing redone.
+Done this hour:
+- P6 phase B route authorisation (Townhall apps/api/src/handler.ts, townhall-items-2026-11-02 head f9ca19a): every staff and organizer route is guarded; the owner ledger requires a bearer key; public-by-design routes listed. Record: ops-register audit-reports/2026-12-11/S-B/P6-PHASEB-PROGRESS.md (bc496f5).
+- Open question (abuse, not authorisation): POST /api/events creates an event with no session check. Check Turnstile and rate limits before launch.
+Not done: Townhall input audit; live checks; anything needing the owner.
+Next: Housie steps 18-25; P6 phase B input audit; P7 phase B.
+OWNER-NEEDED (unchanged, plus new):
+1. Add "start must be in the future" to Housie create-game? (fairness)
+2. Merge PR 39 (prices approved as prices; "merge PR 39" needed)?
+3. Platform capacity run: RAM grant and replica.
+4. Townhall: is the open event-create route protected enough (Turnstile and rate limits) before launch?
+5. Townhall PR 26 merge yes or no; Townhall launch order (first production deploy).
