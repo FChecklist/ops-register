@@ -205,3 +205,16 @@ Not done (open, audit A):
 
 OWNER-NEEDED: (1) merge #512 into the #507 branch; (2) the composer harness: proceed, or accept audit A's gap for R-82/R-91 and merge #507 with it recorded as open; (3) add GitHub secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY; (4) decide #2228 and approve #2230.
 Counts: DONE 22 | TODO 6 | BLOCKED 1 | OWNER 4
+
+## H14 11 Dec 2026 (IST), completion push
+
+RAJATSIR (startup 1.4.0): RELEASED. PR #11 merged to master (6cb89eb3e). Tests 196/0 and typecheck 0 on exact commit 067ecc4; audits round 8 PASS on 067ecc4; rollback 73b301de; live checks: 200 on both addresses, checkout 410, booking gate refuses (email-not-verified). Open minor: /version.json status text stale (next release).
+
+PROJEXA (0.3.0 on PR #507): in progress.
+- PR #513 (fix/507-composer-tests, head f5d585ab): R-92 navigation test (#512 commit), mounted VeriComposer tests for R-91 and R-82 (falsifiability checked: re-send injected, test fails; restored), contract for schedule and milestone PATCH (allowed fields; golden and policy regenerated; compliance-tracker edge PR #2232 matches), card-catalogue expectation corrected (Sumeet scoping), main (PR 509) merged in.
+- Audits A and B running on f5d585ab. Then CI on the exact head, then merge #513 into phase2, then #507 into main (base main; deploys projexa), rollback first.
+- Rollback for projexa: dpl_5ANg9fCu797j1HhzyehSakjXpmLt (1b222982) or the current live 5976fa0b deployment.
+
+Other: compliance-tracker #2230 (R-40), #2232 (edge contract) open; #2228 open (owner decision).
+OWNER-NEEDED: see status/R1-OWNER-APPROVALS.md. Standing approval from the coordinator covers merge and deploy of release changes after tests and two audits PASS on the exact commit, rollback first.
+Counts: DONE 26 | TODO 4 | BLOCKED 1 | OWNER 3
