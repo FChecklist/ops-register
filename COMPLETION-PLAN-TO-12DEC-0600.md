@@ -207,3 +207,7 @@ Later list (from Bingo audit B notes, not blocking): documents.ts:72 still says 
 
 ops-register PRs 45 (Housie 1.17.14), 46 (Bingo audits), 47 (Bingo rollback pre-record), 48 (Bingo 1.8.8 rows) merged by the coordinator, after PR 47 and 48 conflicts with earlier merges were resolved by keeping both sides of appended CSV rows (VERSIONS.csv: Housie 1.17.14 and Bingo 1.8.8 on the two live rows). Deployment ids confirmed in Cloudflare Pages: Housie fb156d39 (5538329), rollback f83f8569 (b4f6d09); Bingo 03370cfe (30d5181), rollback 725502d1 (ba86860).
 Still waiting on the owner (both sessions need_input since ~01:25): home Terms credit wording (corporate-home branch fix/home-terms-2-3-credit-2026-12-11, release 2.6.6, rollback id unverified), console test release-0-3-0 (a/b/c), RajatSir Turnstile site key, Projexa registry rows.
+
+## 39. 100-step counts at 04:35 IST (from the sessions' latest status files; NOT rescored after tonight's releases)
+
+Games 17 YES / 11 NO / 13 LATER / 59 OWNER. DPDP 8 / 6 / 64 / 22. Townhall 16 / 6 / 49 / 29. Projexa 17 / 52 / 19 / 12. RajatSir 10 / 43 / 38 / 9. Vastu Draw 20 PASS / 16 NO / 6 PARTIAL / 58 NOT CHECKED. These are unchanged from the earlier counts: no session has rescored its checklist since Housie 1.17.14, Bingo 1.8.8, Projexa 0.3.0 were released. No product has 100 of 100.
