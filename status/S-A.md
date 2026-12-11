@@ -45,3 +45,20 @@ Next: api-hub version bump and CHANGELOG (own branch).
 OWNER-NEEDED: confirm Google account spellings (PROJECTS.json has rajatoagarwal@gmail.com; today's note says rajatogarwal@gmail.com). Confirm SEND_ENABLED is not 1 in production and what triggered the 4 Dec send run. Provide the contact file for the 50-a-day finds. Confirm whether KAM flow A is on. Merge decisions: api-hub #3, ops-register #26, #28, #30.
 Blockers: no network to live sites; M2 not reachable from this session.
 Counts: DONE n/a (plan files on PR #8 branch lineage; S-A counts to be refreshed next hour) | TODO n/a | BLOCKED n/a | OWNER n/a
+
+## H02 11 Dec 08:18 IST
+Done:
+- Owner answers recorded: Google account rajatoagarwal@gmail.com. SEND_ENABLED is on (owner). KAM flow on (owner). Contacts instructions are in the dailymarketingactivities database.
+- Merged (owner approved, CI none configured, mergeable checked): ops-register #26, #28, #30; api-hub #3 (483/483 tests with GATEWAY_DIR).
+- Incident: a shared-checkout push ran from the wrong worktree. Checked: origin heads of docs/hourly-2026-12-11-map and -payee were unchanged (cd18db9, b95727b). Both rebased in own worktrees and merged. No data lost.
+- SEND_ENABLED check (read-only D1): last send 2026-12-04T06:59:04Z, total 1,628 rows, 0 sends since. Nothing changed.
+- Contact instructions read (playbooks table, read-only): five find tasks (HOA USA 50; CA/CS India 100; HR/Admin India 50; placement cells 50; RWA/AOA India 50; plus Bingo HR USA 25, architects UAE 10, Lucifer Australia 20). Steps: public sources, collect name + org + source URL, dedupe, check domain, save as new.
+Doing: P1 brand-sync design (high effort), then P2 mail/Excel read-only.
+Next: write design branch; ask owner for approval to save contact rows.
+OWNER-NEEDED:
+1. SEND_ENABLED is on in production. Nothing has been sent since 4 Dec. Do you want it turned off until the contact rows are reviewed? (I will not change it without your yes.)
+2. Approve saving new contact rows to the dailymarketing database (finds are read-only research until then).
+3. Confirm the 4 Dec send run trigger (unknown from D1).
+4. KAM flow A still on? (owner says on; I cannot see Power Automate.)
+Blockers: no network to live sites; no Outlook write (read only by rule).
+Counts: DONE 27 (P1) / 28 (P2) / 14 (P3) / 20 (P4) / 11 (P12) (from the 24h plan table, not yet recounted) | TODO 48 / 54 / 65 / 60 / 68 | BLOCKED 5 / 9 / 2 / 8 / 3 | OWNER 20 / 9 / 19 / 12 / 18
