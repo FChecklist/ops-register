@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 14:07 IST (Get-Date check)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 14:20 IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -89,3 +89,9 @@
 - Completed: read-only release checks (see status 14:07 section; evidence in status/checklists).
 - Found, no owner decision needed to fix: Bingo console CSP error (inline script); voter-list returns 200 for unknown addresses; home and console CI red; DPDP CI red.
 - Owner items unchanged.
+
+## Update 14:20 IST
+- Completed: Bingo console error diagnosed (Cloudflare injected beacon, not our code). Two options written for the owner.
+- Blocked: voter-list repo unreachable; 404 fix not started.
+- OWNER-NEEDED: Bingo console option A or B; voter-list 404 approval; all earlier owner items.
+- Next: retry voter-list clone; branch the 404 fix if reachable.

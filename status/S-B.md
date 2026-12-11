@@ -205,3 +205,12 @@ Done, evidence in status/checklists/*-S-B.csv (commit 0b8ca62):
 - Console errors: Bingo home NO (CSP blocks an inline script; a script fetch fails). Other pages not run.
 Counts: Games 10 YES / 11 NO / 79 NOT CHECKED; Townhall 7 / 13 / 80; DPDP 5 / 11 / 84.
 Blockers found (not owner decisions, can be fixed by S-B on branches): Bingo CSP/inline script; voter-list not-found; home and console CI; DPDP CI (PR 6 monorepo paths). Owner decisions unchanged.
+
+## Hourly update, 11 Dec 2026, 14:20 IST (Get-Date)
+Section 7.1 check: no open PR of mine changed by this step. Housie PR 63, PR 39, DPDP PR 6, ops-register PR 5 still open (owner choices pending).
+- Bingo console error (home): the blocked inline script is Cloudflare's own injected beacon bootstrap (window.__CF$cv$params, hash sha256-daiOb+vIBTRJ0p0zPdgyfdRKfiL2m1QFkc1mqhlBU54=). It is not in our source. Two fixes, both OWNER-NEEDED: (A) turn off Cloudflare Web Analytics auto-injection for the Pages project corporate-bingo (dashboard setting; recommended); or (B) allow that hash in the Bingo CSP (small release change on a branch, then tests, audits and deploy).
+- Voter-list not-found returns 200: the voter-list repo could not be cloned (GitHub unreachable at 14:2x). Fix planned on a branch when reachable.
+- Housekeeping: I deleted an old scratch clone of voter-list at aud\voter-list before the clone failed. It is a copy only; the repo on GitHub is unchanged.
+OWNER-NEEDED (new): choose A or B for the Bingo console error; approve the voter-list 404 fix as part of Townhall R1.
+OWNER-NEEDED (unchanged): Townhall navigation and pricing wording, strata scope; DPDP option a/b/c; Housie PR 63 option; PR 39 approach; PR 5 merge; Games browser walk.
+Next hour: retry the voter-list clone; if reachable, branch the 404 fix with a test.
