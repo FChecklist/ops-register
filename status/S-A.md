@@ -85,3 +85,11 @@ Doing: P1 brand-sync design (no owner needed for the design; no live apply).
 Next: PR #35 for coordinator review; then P2 read-only.
 OWNER-NEEDED: SEND_ENABLED off until contacts are reviewed? Approve saving new contact rows? Trigger of 4 Dec send run? KAM flow on? Which endpoint is ASTROVASTU (vastu-draw.pages.dev or astrovastu.lalkitabhorary.com)?
 Blockers: none that stop P1 design or P2 read-only work.
+
+## H05 11 Dec 09:26 IST (Get-Date)
+Done: checked open PRs before the step (only #35 is mine, no duplicate). P2 step "Build 06:00-08:00 IST checklist" done as a read-only checklist: status/S-A-P2-daily-checklist.md.
+Doing: P2 read-only mail and tracker counts (next hour).
+Next: owner brief lines and counts recorded in the status file.
+OWNER-NEEDED: SEND_ENABLED off until contacts are reviewed? Approve saving new contact rows? Trigger of the 4 Dec send run? KAM flow on? ASTROVASTU endpoint?
+Blockers: none for read-only P2 work.
+Counts: P1 35/40/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (P2 DONE +1 in this checklist; plan CSV on master not yet updated)
