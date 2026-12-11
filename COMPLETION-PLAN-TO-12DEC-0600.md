@@ -156,3 +156,6 @@ Owner: "Yes, hold it". No co-host screen now; Lucky Draw wording changes stay ou
 
 ## 28. 22:07 IST
 Vastu Draw 1.0.2 released (live check passed). Projexa #514 d34371b3 CI pending. Others unchanged since section 21.
+
+## 29. Owner: "Yes to both" (11 Dec)
+RajatSir releases without moving payments to IT Services (later list). Vastu history left as is; checked afterwards: vastu-draw is PUBLIC, so the old mobile number is publicly readable in history (owner told). No history rewrite.
