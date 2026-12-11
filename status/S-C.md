@@ -171,3 +171,12 @@ Next: when the owner decides on #507 and #511, re-run the two audits on the fina
 OWNER-NEEDED: (1) merge #511 into the #507 branch after review; (2) whether to write the component tests now; (3) UI-kit visibility direction (public or private); (4) PROJEXA service-role key secret name for R-40.
 Blockers: none that stop other work.
 Counts: DONE 17 | TODO 8 | BLOCKED 1 (R-40 secret) | OWNER 4
+
+## H11 11 Dec 2026, 10:50 IST (owner answers applied)
+
+Owner answers: (1) approved: merge #511 into the #507 branch. Done: projexa #511 merged; #507 branch head 9371afc1. (2) yes: write the component tests (R-92 pathname sync; R-82/R-91 composer; Try again queues). Not done yet (next). (3) UI-kit visibility: keep PUBLIC (R-A7 closed by owner decision; no change made). (4) R-40: found the cause and did the code part: compliance-tracker PR #2230 maps the PROJEXA service-role key into the projexa Env-1 step from secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY. The secret value must be added by the owner in the GitHub UI (never via shell or chat).
+
+Done: #511 merged; #2230 opened; UI-kit decision recorded.
+Next: (a) component tests; (b) re-audit A and B of #507 at the final head before any #507 merge; (c) owner adds PROJEXA_SUPABASE_SERVICE_ROLE_KEY, then re-run Env-1.
+OWNER-NEEDED: add GitHub secret PROJEXA_SUPABASE_SERVICE_ROLE_KEY (UI only, value from the PROJEXA Supabase project); approve #2230; decide #507 merge after audits.
+Counts: DONE 20 | TODO 7 | BLOCKED 1 (R-40 secret) | OWNER 3
