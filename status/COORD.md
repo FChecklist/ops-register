@@ -134,3 +134,14 @@ Gate 14:00: LATE for all six (lists delivered, most steps NOT CHECKED).
 | Vastu Draw | NO | not recounted | audits (S-D asked) |
 | RajatSir | live 1.4.0 | 60 of 69 (0) | one real booking |
 Plan change: sessions run owner-independent checks first, in a fixed order.
+
+## R13 11 Dec 14:37 IST
+| Product | Released | Passing (change since R12) | Blocking |
+|---|---|---|---|
+| Games | NO | 10 of 100 (+2), 11 NO | Bingo CSP choice, browser walk |
+| Townhall | NO | 7 of 100 (+4), 13 NO | wording/navigation; voter-list 404 |
+| DPDP | NO | 5 of 100 (+4), 11 NO | owner a/b/c |
+| Projexa | NO | 1 of 38 (0) | S-C session failed; owner choice pending |
+| Vastu Draw | NO | 20 of 100 (0) | S-D waiting for owner input in its chat |
+| RajatSir | live 1.4.0 | 9 of 69 (0) | one real booking |
+No message sent.
