@@ -185,3 +185,14 @@ Owner: 'yes, go ahead give them Haiku 5.5 medium'. Started S-D2 (Vastu Draw), lo
 
 ## 11 Dec 17:33 IST: sub-sessions
 Owner: migrate all under the coordinator, Haiku 5.5 medium. Running: S-B2 local_9c616993 (Games, Townhall, DPDP), S-C2 local_80e6a02c (Projexa, RajatSir), S-D2 local_f979aacb (Vastu Draw). Cloud replacements told to stand down. S-A not migrated: not part of tonight's release, laptop had 1.0 GB free. Nothing archived yet.
+
+## R19 11 Dec 17:37 IST
+| Product | Released | Passing (change) | Blocking |
+|---|---|---|---|
+| Games | NO | 10 of 100 (0) | S-B2 checking |
+| Townhall | NO | 7 of 100 (0) | S-B2; owner wording |
+| DPDP | NO | 5 of 100 (0) | owner: 28 failing tests |
+| Projexa | NO | 3 (+2) | S-C2 auditing #513; owner #2232 |
+| Vastu Draw | NO | 20 of 100 (0) | S-D2 auditing |
+| RajatSir | live 1.4.0 | 9 (0) | one real booking |
+All three replacement sessions active.
