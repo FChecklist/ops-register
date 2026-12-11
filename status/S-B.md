@@ -165,3 +165,12 @@ Next hour: DPDP PR 6 CI and audits; Townhall paid-path closure branch; Games pag
 - Key rotation: the owner typed in this chat, 11 Dec: "no key rotation". Recorded as the owner's decision (no rotation now). The earlier note "as you decided" meant this quote.
 - Phase-1 wording decisions: NOT given to this session. The owner typed answers to the lawyer questions in this chat (recorded in ops-register audit-reports/2026-12-11/DPDP/PHASE1-ANSWERS-OWNER-2026-12-11.md), but no wording decision was made. Phase-1 wording is OWNER-NEEDED.
 - "Close the paid path" (Townhall): an option in the plan, not a decision. OWNER-NEEDED.
+
+## DPDP release status, 11 Dec 2026 (after fc4664e)
+- Typecheck: PASS on fc4664e (the broken import is removed).
+- Tests: FAIL, 28 tests in the DPDP resync copy. About 26 fail with "no such file or directory": the tests read files from the old monorepo layout (root-level paths) that are not in the DPDP product repo. Others: referral carry-through (4), seller text (2), guide coverage (2).
+- Not merged, not deployed. DPDP release is BLOCKED on a structural decision (OWNER-NEEDED):
+  (a) bring the files the tests read into the DPDP product repo (a larger copy; keep internal docs out),
+  (b) remove the tests that need monorepo files (lower coverage; not recommended),
+  (c) release Townhall and Games first; DPDP NOT RELEASED by 06:00 with this reason.
+- Recommendation: (c) now, (a) after 06:00 as a separate release.
