@@ -42,4 +42,5 @@ Games, Startup, DPDP, Projexa, Townhall, Vastu Draw.
 ## 5. Always owner only
 Payments, key rotation, secrets, DNS, live database writes, sending mail or posts, deletions. Merge and deploy need the owner's yes: per release, or one standing yes recorded here.
 
-Standing release authority: NOT GIVEN YET.
+Standing release authority: GIVEN by the owner, 11 Dec 12:26 IST (11 Dec). Question asked: "May sessions merge and deploy their release changes once tests and two audits pass?" Owner: "Yes, release them".
+Limits: only release changes for the six products in this plan; tests pass AND two independent audits PASS on the exact commit; rollback id recorded before deploy; live check after. Expires 12 Dec 06:00 IST. It does NOT cover payments or switching payments on, key rotation, secrets, DNS, live database writes or migrations, sending mail or posts, deletions, or new paid services.

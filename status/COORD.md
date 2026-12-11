@@ -97,3 +97,6 @@ No message sent. S-C also opened ops PR #41. GitHub fetch failed once.
 
 ## 11 Dec: owner decisions and plan
 Vastu Draw: launch without a login console (owner: 'Yes, no console'). Objective: all six released by 06:00 IST 12 Dec; follow COMPLETION-PLAN-TO-12DEC-0600.md gates at every review.
+
+## 11 Dec 12:26 IST: release authority
+Owner: 'Yes, release them' (limits recorded in COMPLETION-PLAN-TO-12DEC-0600.md section 5).
