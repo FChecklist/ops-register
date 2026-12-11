@@ -7,6 +7,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | README.md | CANONICAL | this index |
 | SESSIONS-24H-2026-12-11.md | CANONICAL (expires 12 Dec 2026 05:59 IST) | shared rules and tasks for the four priority sessions' 24-hour run |
 | checklists/REL-GAMES-100.csv, REL-TOWNHALL-100.csv, REL-DPDP-100.csv, REL-PROJEXA-100.csv, REL-VASTUDRAW-100.csv, REL-STARTUP-100.csv | CANONICAL (data) | 100-step YES/NO release checklist per product, owner's target flow of 11 Dec 2026 (Jyotish uses CL-LALKTB.csv) |
+| COMPLETION-PLAN-TO-12DEC-0600.md | CANONICAL (expires 12 Dec 2026 06:00 IST) | completion and release plan for the six products, time gates, owner-only items |
 | status/COORD.md | CANONICAL | coordinator's 30-minute audit notes |
 | handoff/HANDOFF-S-A.md to S-D.md (on each session's status branch) | CANONICAL | each session's resume notes |
 | status/S-A.md, S-B.md, S-C.md, S-D.md | CANONICAL | hourly status of each priority session (each session writes only its own file) |

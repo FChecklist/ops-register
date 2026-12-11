@@ -1,0 +1,45 @@
+# Completion plan: six products, deadline 12 Dec 2026 06:00 IST
+
+Owner order, 11 Dec 2026: "completion of all 6 is the objective to be completed by 0600 IST 12 December 2026".
+Owner decision, 11 Dec: Vastu Draw launches without a login console ("Yes, no console").
+
+## 1. What can and cannot be done by 06:00
+No product has the owner's full design (one console login plus a proven payment chain) today. Building that for all products by 06:00 is not realistic. So the work is split:
+
+- **R1 (due 06:00 IST 12 Dec, all six):** current features working, honest wording, no payment promised that cannot be taken, tested, versioned, recorded, live.
+- **R2 (starts now for Games only, then copied):** one console login and the Moneypenny -> IT Services -> Razorpay chain, switched on only after one real payment by the owner passes.
+
+This split is the coordinator's proposal. The owner can overrule it.
+
+## 2. R1 scope per product
+| Product | Session | R1 means | Not in R1 |
+|---|---|---|---|
+| Games | S-B | all five pages live and walked; free play works; payments stay OFF and no page asks for money it cannot take | single login, paid packs |
+| Townhall | S-B | home, HOA, RWA, voter list, attendance live and correct; unlaunched modules not advertised as available; public key hash rotated or the paid path closed | meetings, elections, console, payment |
+| DPDP | S-B | site live and correct, failed app test run fixed, owner's phase-1 wording decisions applied | console, payment |
+| Projexa | S-C | #507 fixed, two audits PASS, released; open Sumeet rows listed honestly | rows that cannot be proven in time |
+| Startup | S-C | free booking works end to end, both addresses serve it, checkout stays closed | single console, payment |
+| Vastu Draw | S-D | current app, open checks done or listed, device script run | console, accounts |
+| Jyotish (P11) | S-D | not one of the six; keep working, no release promised | release |
+
+## 3. Time gates (IST). Coordinator checks each at the next 30-minute review.
+| By | Every session must have | YES/NO |
+|---|---|---|
+| 14:00 11 Dec | R1 gap list per product: each REL-*-100 step needed for R1 marked YES/NO with evidence; owner items in one list | |
+| 18:00 | all code fixes for R1 on branches with PRs | |
+| 21:00 | CI green; two independent audits PASS on each release commit | |
+| 23:00 | owner approvals collected in one batch | |
+| 02:00 12 Dec | merged and deployed, rollback id recorded first | |
+| 04:00 | live checks: version, main journey, phone view, no console errors | |
+| 05:00 | registry rows, CHANGELOG, handoff, status updated | |
+| 06:00 | coordinator's final report: per product RELEASED or NOT RELEASED with the reason | |
+
+A step that misses its gate is cut from R1 or the product is reported NOT RELEASED. Nothing is called released without a live check.
+
+## 4. Order of work if sessions compete for time or RAM
+Games, Startup, DPDP, Projexa, Townhall, Vastu Draw.
+
+## 5. Always owner only
+Payments, key rotation, secrets, DNS, live database writes, sending mail or posts, deletions. Merge and deploy need the owner's yes: per release, or one standing yes recorded here.
+
+Standing release authority: NOT GIVEN YET.

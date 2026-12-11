@@ -94,3 +94,6 @@ One-slide ecosystem delivered to the owner's Downloads folder; recorded in PROJE
 | S-D | PR #40 (work log) | 12:08 | several small ops PRs open: #38, #39, #40 |
 
 No message sent. S-C also opened ops PR #41. GitHub fetch failed once.
+
+## 11 Dec: owner decisions and plan
+Vastu Draw: launch without a login console (owner: 'Yes, no console'). Objective: all six released by 06:00 IST 12 Dec; follow COMPLETION-PLAN-TO-12DEC-0600.md gates at every review.
