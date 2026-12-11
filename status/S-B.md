@@ -1,1 +1,29 @@
 # Status S-B, 24-hour run to 12 Dec 2026 05:59 IST
+
+Clock: Get-Date at start of this run: 2026-12-11 07:55 IST (Asia/Kolkata). Git and transcript times ending in Z are UTC; all times below are IST.
+
+## 1. Self-audit of the last 24 hours (evidence in brackets)
+1. Every "done" claim backed by a commit, PR or test output that exists now? NO, one claim was wrong: commit 11d129a (ops-register) said "window closed 20:50 IST". The check-in clock was read wrongly; the window was not closed. Corrected below. Other done-claims: YES (commits 72e6c9d, 119ee236, 53f9c606 DNS record, 71da1007 rollback, CI success on 72e6c9d).
+2. Every code change tested, tests passed on the final commit? YES for the Bingo claim check: GitHub CI tests.yml SUCCESS on 72e6c9d (gh run list). Local: claim-check-1-8-7 5 pass, drand-cache-1-8-7 1 pass. Not run locally: worker.test.ts end to end (covered by CI).
+3. Version, CHANGELOG and registry rows match live /version.json? NO. Live https://bingo.corporatetambola.com/version.json says version 1.8.6, commit 72e6c9d86578. The claim check is labelled 1.8.7 in the design notes; CHANGELOG has no 1.8.7 entry. Fix is OPEN (section 3 item 2).
+4. Everything pushed? PARTLY. My commits are on origin (docs/aud-p567-2026-12-10 at 11d129a; fix/bingo-claims-and-cap-2026-12-10 at 72e6c9d). The shared checkout C:\ct\ops-register has 25 uncommitted files from earlier sessions (P1-REVIEW, UAT logs, untracked reports). Not mine to commit or clean; left as they are.
+5. Every open PR of mine green, mergeable and listed? NO, not yet verified. ops-register PR #5 (docs/aud-p567-2026-12-10) to be listed with purpose. Bingo PR 26 (release/1.8.6) is a Bingo team PR, not mine: listed only. Townhall PR 26 (fix/hide-agree-box-townhall-app-2026-12-10) is mine: audited on 0f365f6, PASS on both audits; CI not present in the repo.
+6. Anything deployed, sent or written live? YES. Each with approval and rollback recorded:
+   - Housie 1.17.12, commit b4f6d09, Pages f83f8569. Approved "Go ahead". Rollback 5958a622 (ops-register DEPLOY-PRE-RECORD-HOUSIE-1.17.12).
+   - voter-list hyphen host: Pages custom domain and DNS CNAME 53f9c606b448b4e107234189588e4074. Approved "OK complete it". Rollback: delete record and detach domain.
+   - Bingo claim check, commit 72e6c9d, Pages 119ee236. Approved "You decide and implement". Rollback 71da1007-19e0-4c67-ac5b-55afd6bae724 (DEPLOY-PRE-RECORD-BINGO-CLAIMCHECK-2026-12-11).
+7. Secret or personal data in a public repo? YES, existing, not created by me: a Townhall payment key hash is committed in townhall-records (docs/payments/0013_townhall_site.sql, scripts/make-site-key.ts). Reported; rotation is owner-only. Also: an earlier command printed the Cloudflare API token to a session transcript (not a repo). Owner told to rotate.
+8. Every "blocked" or "owner" step truly blocked? MOSTLY YES. Moved back to TODO: P5 claim-route check design is built (not blocked); P6 voter-list host is done (approved). Still blocked: deploy of the Bingo version label fix (needs a fresh yes); refused-claims policy (owner decision); capacity promise (needs load test, which can be prepared now: moved to TODO).
+
+Every NO becomes work: items 1 (corrected here), 3 (Bingo version label fix), 5 (list PR #5 and confirm Townhall PR 26 state).
+
+## Corrections
+- Commit 11d129a and 2ce6b11 used a clock reading that was wrong. The correct IST start of this run is 2026-12-11 07:55.
+
+## Next steps (section 3 order)
+1. Bingo version label 1.8.7: branch, CHANGELOG, test, two audits. Deploy is owner-needed.
+2. Honest-claim proof on a replica (not live).
+3. Load-test plan for 10k and 100k on a replica. No capacity promise until it passes.
+4. Townhall key hash: confirm still present, write rotation steps (owner-needed; do not copy the value).
+5. DPDP PR 4: list internal documents that would become public (owner-needed).
+6. Remaining plan steps P5 -> P6 -> P7, incl. phase B code audit.
