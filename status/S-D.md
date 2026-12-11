@@ -179,3 +179,19 @@ Checked: no safe non-owner plan step found this hour beyond what the audits cove
 OWNER-NEEDED: sync rate limit (per-IP limit before R1, or accept the risk); merge and deploy of 1.0.1 after both audits PASS; R1 sign-off; 139 mark placement check on the owner's phone.
 Blockers: none that stop work.
 Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33.
+
+## H17 11 Dec 13:45 IST (handover, final for S-D)
+Ownership: per the coordinator (owner's instruction), session local_f979aacb-a1d9-4632-aea7-b23d0d82de44 now owns the Vastu Draw release. S-D does NOT merge or deploy vastu-draw PRs #9 or #10.
+Audit results (read from the audit agents, not re-run):
+- Round on 4f6ecaf (A and B): A failed on the sample page 139 style (fixed in 4687274); B failed on the sample paywall and mobile prompt (fixed by replacing the sample page in dff2ffc).
+- Round on dff2ffc: A failed on "Before is locked" wording (fixed in 3b333ef: "protected"/"Allow changes"); B was stopped before it reported.
+- Round on 3b333ef: A (A7) failed on CHANGELOG accuracy (fixed in 4ba851a); B (B7) reported: wording ready once dates are fixed; sync FAILS: the relay function at sync-relay/pages/functions/r/[[path]].js is not in a root functions/ folder and the root has no wrangler.toml, so a deploy from the root would not include it; live /r/ returns the app page.
+- No audit has PASSED on the final commit 4ba851a. Neither the A nor the B round has run on 4ba851a.
+Open for the new owner session:
+1. Privacy and terms pages say "10 December 2026" for 1.0.1; should say 11 December (B7 item 1).
+2. Grievance email raajat.agarwal@gmail.com on the privacy page: owner has not confirmed it in chat (the coordinator relayed it as unanswered).
+3. Sync relay deploy layout (B7 item 6): fix or release R1 with sync offline. Owner decision.
+4. Two independent audits on the final commit (not yet run on 4ba851a).
+5. Merge and deploy of 1.0.1 and the rollback id (e10acc43) recorded before deploy: owner approval in chat.
+Not done by S-D: no further merges, deploys, DNS, payments, live writes, or deletions.
+Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.
