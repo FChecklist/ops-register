@@ -199,3 +199,14 @@ All three replacement sessions active.
 
 ## 11 Dec 17:42 IST: all priorities under the coordinator
 All priorities moved to sub-sessions of the coordinator on Haiku 5.5 medium: S-A2 (1,2,3,4,12), S-B2 (5,6,7), S-C2 (8,9), S-D2 (10,11). Old four chats: told to stop; archive refused by the app (live work), owner to archive from the sidebar.
+
+## R20 11 Dec 18:07 IST
+Gate 18:00 (fixes in PRs): LATE for Games, Townhall, DPDP, Projexa; Vastu fix ready, owner choice pending.
+| Product | Released | Passing (change) | Blocking |
+|---|---|---|---|
+| Games | NO | 10 of 100 (0) | S-B2 checking |
+| Townhall | NO | 7 (0) | tests failing, fix running; owner wording |
+| DPDP | NO | 5 (0) | tests failing, fix running |
+| Projexa | NO | 3 (0) | audits A3, B3 FAIL; owner: edge deploy, older risks |
+| Vastu Draw | NO | 20 (0) | owner: sync option |
+| RajatSir | live 1.4.0 | 9 (0) | status text fix testing; one real booking |
