@@ -149,3 +149,11 @@ Next: answer RAM requests from S-B and S-C; re-check any Moneypenny / IT Service
 OWNER-NEEDED (unchanged, not acted on): KAM flow run history; release or keep the 33 locks on failed reservations; 10-row HOA pilot batch.
 Blockers: none for the support scope.
 Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (no change; paused)
+
+## H12 11 Dec 13:26 IST (Get-Date)
+Done: RAM re-check (rule 0.5.3). Free RAM on M1 at 13:26: 1.90 GB. GRANT written in ram-lock.txt for S-B's 10:45 platform capacity replica run (it had been WAIT pending a re-check). Logged S-C's rajatsir-r6 install (DONE 12:30) and saw no other open request.
+Doing: support only (paused scope).
+Next: keep RAM answers current; re-check every 30 minutes.
+OWNER-NEEDED (not acted on): KAM flow run history; release or keep the 33 locks on failed reservations; 10-row HOA pilot batch.
+Blockers: none.
+Counts: P1 36/39/5/20 | P2 29/53/9/9 | P3 16/63/2/19 | P4 20/60/8/12 | P12 11/68/3/18 (paused, no change)
