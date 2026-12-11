@@ -119,3 +119,6 @@ Owner answered "YES" to both coordinator questions.
 - Projexa: accept NEW-2, NEW-3 and the AI assignee rule for this release, fix later. NEW-A and NEW-B (% save defects) are fixed before release; if not possible by 02:00, hold and ask again.
 - Games: Housie and Lucky Draw checkout use the same refund sentence as Bingo (changes their current refund wording).
 Normal release rules apply to both.
+
+## 20. Projexa held (11 Dec)
+Asked: release Projexa now and fix the task % completion route afterwards? Owner: "No, hold". No merge or deploy. S-C2 may fix the route on its branch and re-audit; releasing needs a new owner approval.
