@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 13:20 IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 14:07 IST (Get-Date check)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -84,3 +84,8 @@
 - Completed: Games R1 public-page check (no pay buttons; Razorpay only in legal or footer text).
 - Blocked on owner: Townhall navigation, pricing wording, strata scope; DPDP option a/b/c; Housie PR 63 option; PR 39 approach; PR 5 merge; Games browser walk approval.
 - Next: Townhall branch plan (no edits until the owner answers); re-check DPDP PR 6 CI on any new head.
+
+## Update 14:07 IST
+- Completed: read-only release checks (see status 14:07 section; evidence in status/checklists).
+- Found, no owner decision needed to fix: Bingo console CSP error (inline script); voter-list returns 200 for unknown addresses; home and console CI red; DPDP CI red.
+- Owner items unchanged.

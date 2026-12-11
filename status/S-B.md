@@ -193,3 +193,15 @@ Section 7.1 check first: DPDP PR 6 OPEN (head fc4664e, CI red: 28 monorepo-path 
 - OWNER-NEEDED (unchanged): Townhall navigation and pricing wording and strata scope; Games browser walk approval; DPDP option (a/b/c); Housie PR 63 option; PR 39 approach; ops-register PR 5 merge.
 - Partner laptop: S-C has first claim; not needed by S-B this hour.
 Next hour: prepare the Townhall branch plan (no edits until owner answers); re-check DPDP PR 6 CI on any new head.
+
+## 14:07 IST release-check response (coordinator request; read-only, no owner items)
+Done, evidence in status/checklists/*-S-B.csv (commit 0b8ca62):
+- Tests and build on live commits: Bingo (ba86860) CI SUCCESS; Housie (b4f6d09) PASS; home and console last CI FAILED; Lucky Draw live commit not confirmed; Townhall no CI; DPDP main and PR 6 CI FAILED.
+- Secret scan: live HTML of home, Bingo, Housie, DPDP clean; JS bundles not scanned; Townhall repo has the payment key hash (public).
+- Terms and privacy: 200 on home, Bingo, Housie, Lucky Draw, hoa, DPDP.
+- 139 mark: present on the home page of all 5 Games sites, hoa, voter-list, DPDP.
+- Not-found page: 404 on Games and hoa and DPDP; voter-list returns 200 for an unknown address (NO).
+- Live versions and 200s: all sites answer 200 except voter-list not-found; versions read (see status copies).
+- Console errors: Bingo home NO (CSP blocks an inline script; a script fetch fails). Other pages not run.
+Counts: Games 10 YES / 11 NO / 79 NOT CHECKED; Townhall 7 / 13 / 80; DPDP 5 / 11 / 84.
+Blockers found (not owner decisions, can be fixed by S-B on branches): Bingo CSP/inline script; voter-list not-found; home and console CI; DPDP CI (PR 6 monorepo paths). Owner decisions unchanged.
