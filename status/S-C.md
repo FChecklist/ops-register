@@ -55,3 +55,17 @@ Counts: DONE 9 | TODO 11 | BLOCKED 2 | OWNER 3
 | compliance-tracker #2228 (instruction trim, mine) | open, mergeable | +142/-88, 10 Dec | MERGE on owner yes | Docs only. Merge is owner-only under the brief. |
 
 Note: merging any of these changes a main branch; nothing was merged or closed in this review.
+
+## H03 11 Dec 2026 (IST), Projexa #509 merge and deploy
+
+Done:
+- CI on 5c3a0e35: all jobs green after one re-run of "Browser Bundle Service-Role Scan" (first run failed in Next build: Google font import, unrelated; passed on re-run). Test job green.
+- Shipped with #509 (main was 1b222982 = live commit, so only these ship): 9 files: create route, create-project-body helper and test, projexa-api route spec, golden contract (8 changed cases + 2 new), policy.generated.ts, generator script, parity case list, AttendanceSheetClient keyboard test timeout.
+- Rollback id (live before merge): Vercel deployment dpl_5ANg9fCu797j1HhzyehSakjXpmLt (commit 1b222982).
+- Merged #509 to main: squash commit 5976fa0b (coordinator approval, pause lifted for this deploy).
+- Vercel created production deployment dpl_8ZGvU6ER1AFY91NERZnDqRg62x2U for 5976fa0b: state BLOCKED, no reason given.
+- Cause: Vercel project projexa reports live=false (paused on Vercel). The live site is still on 1b222982.
+
+OWNER-NEEDED: unpause the Vercel project projexa (Vercel settings change). Vercel rules in this repo require the owner's own act; the coordinator approval covers the PR merge and the deploy, not a Vercel setting. After unpause, the BLOCKED deployment needs a redeploy or re-run; then I check the live site.
+Blockers: Projexa not live until the owner unpauses.
+Counts: DONE 10 | TODO 9 | BLOCKED 1 | OWNER 4
