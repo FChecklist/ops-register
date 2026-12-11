@@ -276,3 +276,6 @@ corporate-home PR19 head 056f714,2.6.5,home-265-B,FAIL (step 2: README did not s
 corporate-home PR19 head 896ba88,2.6.5,home-265-B2,PASS (all YES),2026-12-06,audit-reports/2026-12-06/home-265-B2.md
 moneypenny PR13 head ab16b62 (0.5.4 refund default 0),0.5.4,mnp054-A (Sonnet falsify),PASS,2026-12-07,audit-reports/2026-12-07/mnp-054-A.md
 moneypenny PR13 head ab16b62 (0.5.4 refund default 0),0.5.4,mnp054-B (Haiku yes/no 13 Q),PASS (all YES),2026-12-07,audit-reports/2026-12-07/mnp-054-B.md
+bingo.corporatetambola.com,PR27 head af6aa47 (1.8.8),"Auditor A (S-B2 audit clone)","IN SCOPE, with one flag: #4 (K3 stored-proof hash change) needs explicit owner sign-off. NOT a literal PASS. Owner decision open.",2026-12-12,audit-reports/2026-12-12/bingo-af6aa47-A.txt
+bingo.corporatetambola.com,PR27 head af6aa47 (1.8.8),"Auditor B (S-B2 audit clone)","IN SCOPE for all behaviour changes (rows 1-8). OUT OF SCOPE list: none. NOT a literal PASS word.",2026-12-12,audit-reports/2026-12-12/bingo-af6aa47-B.txt
+bingo.corporatetambola.com,PR27 re-audit of 03140416 (docs-only diff to af6aa47; NOT af6aa47 itself),"Auditor B (narrow re-audit)","PASS",2026-12-12,audit-reports/2026-12-12/bingo-03140416-reauditB.txt
