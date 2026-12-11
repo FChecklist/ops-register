@@ -86,3 +86,18 @@ Order on every machine: Games, Projexa, DPDP, Townhall, RajatSir, Vastu Draw.
 Phone rules: public pages and test data only; no payment, no message or SMS, no sign-in with the owner's accounts, no app installs.
 
 All 100 steps: every step ends as YES, NO, LATER (needs building after release 1: console login, money flow) or OWNER. 'Complete' means no step left NOT CHECKED; it does not mean LATER work gets built tonight.
+
+## 14. Current state (11 Dec 19:38 IST)
+Order: Games, Projexa, DPDP, Townhall, RajatSir, Vastu Draw. Next time gate 21:00 (tests and two audits per release commit).
+
+| Product | Released | 100 steps: yes / no / not checked | Open work | Waiting on owner |
+|---|---|---|---|---|
+| Games | no new release | 10 / 11 / 79 | S-B2 filling all 100; phone test running | browser walk (earlier question) |
+| Projexa | no (live 0.2.2) | 3 / 3 / 77 | D3 PASS on 751c6b4b; CI #514 Test running; edge audit G2 after | none (release, gaps, F1, edge deploy approved) |
+| DPDP | no (live 0.2.3) | 5 / 11 / 84 | after Projexa; #7, ct #2235 open | backup mail address (public repo) |
+| Townhall | no | 7 / 13 / 80 | #27 held: a name reached a public report in 1 of 20 runs | officials' names masked? menu wording |
+| RajatSir | live 1.4.0, not complete | 9 / 18 / 51 | version text fix; steps after Projexa | one real free booking |
+| Vastu Draw | YES 1.0.1 | 20 / 16 / 58 (checklist behind) | phone check after others; vastu-draw #11 | mobile number on privacy page; merge #11 |
+
+Sessions: S-A2 local_4f2c813f (P1-4,12, RAM master), S-B2 local_9c616993, S-C2 local_80e6a02c, S-D2 local_f979aacb (phone tester). Machines: section 13.
+Owner approvals recorded: sections 5 (release authority), 10 (Projexa), 12 (F1). Vastu option A given in chat.

@@ -409,3 +409,5 @@ ops-register,0.2.2,2026-12-11,"Added ARC Loans (ARC_LOANS, needs confirmation) t
 ops-register,0.2.3,2026-12-11,"Six 100-step YES/NO release checklists (Games, Townhall, DPDP, Projexa, Vastu Draw, Startup) built on the owner's login and payment flows",Owner request of 11 Dec 2026,PR 31,,checklists/
 ops-register,0.2.4,2026-12-11,"Completion plan for six products by 12 Dec 06:00 IST; owner decision: Vastu Draw launches without a login console",Owner order of 11 Dec 2026,PR 31,,COMPLETION-PLAN-TO-12DEC-0600.md
 ops-register,0.2.5,2026-12-11,"All priorities moved to sub-sessions of the coordinator on Haiku 5.5 medium: S-A2 (1,2,3,4,12), S-B2 (5,6,7), S-C2 (8,9), S-D2 (10,11)",Owner order of 11 Dec 2026,PR 31,,COMPLETION-PLAN-TO-12DEC-0600.md
+vastu-draw,1.0.1,2026-12-11,"Sync marked not available; internal files unpublished; legal links and 404",Release 1,vastu-draw#9 6c6bcd4,9427f933,COMPLETION-PLAN-TO-12DEC-0600.md
+ops-register,0.2.6,2026-12-11,"Current state of the six releases, owner approvals, session and three-machine map",Owner request of 11 Dec 2026,PR 31,,COMPLETION-PLAN-TO-12DEC-0600.md
