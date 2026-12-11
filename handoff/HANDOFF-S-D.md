@@ -52,3 +52,7 @@ Owner-needed: pick the D1 option; decide the privacy rows; hosting cost check be
 Done: VDRW 46 (palette test, vastu-draw PR #8; ops-register PR #38). H08 timestamp corrected to 10:46.
 Next: check VDRW 45 (photo-per-place) readability from code.
 Owner-needed: merge #8 and #38; D1 option; privacy rows; hosting cost; which "yes"; phone internet.
+
+## Update 11:07 IST
+No new safe step this hour: VDRW 45 (photo rule) needs a DOM harness. Candidate next: VDRW 49 if sync.js's join check can be isolated.
+Owner-needed: as in 10:46 update.

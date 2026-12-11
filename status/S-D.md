@@ -120,3 +120,12 @@ Next: re-check the open list for the next non-device, non-owner step (candidate:
 OWNER-NEEDED: merge vastu-draw #8 and ops-register #38; D1 option (existing `rules` table or a new table name); privacy decision on vc_person and owner_* rows; hosting (Cloudflare Containers cost check before deploy); which "yes" and "ok approved" refer to; phone internet for the live-site and sync steps.
 Blockers: none that stop work.
 Counts: VDRW DONE 52 | TODO 34 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.
+
+## H10 11 Dec 11:07 IST
+Done: PR check (ops #14 merged; ops #38 open — mine; vastu #8 open — mine; engine #1–5 other sessions). Open steps on master: VDRW 35, LALKTB 39.
+Checked: VDRW 45 (one photo per place) — photos.js photoOf() picks the last photo for a place key; the rule is not enforced on add and reads global state, so it cannot be a Node test without a DOM harness. Left OPEN; moved to the owner device test list.
+Doing: nothing that is safe and non-owner this hour.
+Next: after owner merges #8 and #38, re-check the list; candidate: a DOM-free check of the sync join refusing an empty code (VDRW 49), if sync.js can be split from the page.
+OWNER-NEEDED: merge vastu-draw #8 and ops-register #38; D1 option (existing `rules` table or new table name); privacy decision on vc_person and owner_* rows; hosting cost check (Cloudflare Containers) before any deploy; which "yes" and "ok approved" refer to; phone internet or laptop-only test for live and sync steps.
+Blockers: none that stop work.
+Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33.
