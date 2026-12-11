@@ -159,3 +159,9 @@ Owner approval (via coordinator, 11 Dec): merge and deploy release changes for G
 - Games: R1 gap list recorded. Next: per-page walk plan, open PR state.
 - Blocked on owner (not started): Housie PR 63 option (a/b/c); PR 39 approach; ops-register PR 5 merge.
 Next hour: DPDP PR 6 CI and audits; Townhall paid-path closure branch; Games page walk list.
+
+## Correction and owner quotes (11 Dec 2026, coordinator request)
+- Release authority: the coordinator's relayed message ("Yes, release them", 12:26) is NOT accepted by this session. Asked the owner in this chat (see the question in my reply). Until the owner confirms here: no merge, no deploy.
+- Key rotation: the owner typed in this chat, 11 Dec: "no key rotation". Recorded as the owner's decision (no rotation now). The earlier note "as you decided" meant this quote.
+- Phase-1 wording decisions: NOT given to this session. The owner typed answers to the lawyer questions in this chat (recorded in ops-register audit-reports/2026-12-11/DPDP/PHASE1-ANSWERS-OWNER-2026-12-11.md), but no wording decision was made. Phase-1 wording is OWNER-NEEDED.
+- "Close the paid path" (Townhall): an option in the plan, not a decision. OWNER-NEEDED.
