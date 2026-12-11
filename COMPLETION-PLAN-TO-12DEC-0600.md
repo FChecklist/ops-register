@@ -186,3 +186,8 @@ Projexa audits found two gaps: Q4 outbox update_task skips the PM gate (fails d3
 ## 34. Coordinator choice, 11 Dec night (under section 32)
 
 Projexa outbox fix needs a server role for "PM or above"; no mapping exists in code. Chosen for a BRANCH ONLY: rank manager (3) and above. Not to be merged or deployed until the owner confirms the mapping (a PM whose users.role is below manager would be refused). Not part of the Projexa release; the release request lists both gaps (outbox, v1 schedule route). Local-first is on by default in code.
+
+## 35. Owner go, 11 Dec night (direct, in the coordinator chat)
+
+Owner, verbatim: "go ahead, release when audits pass and you take decision."
+Applies under the section 32 gates (tests, two audits PASS on the exact head, rollback id first, live check after). Relayed to S-B2. S-C2 was waiting on the user in its own chat (needs_input), so it was not messaged; the owner is asked to answer it there.
