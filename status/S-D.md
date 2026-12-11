@@ -153,3 +153,12 @@ Done: consultation reply sent to coordinator (login/console: NO; Jyotish: not re
 Flag: project/ planning files in vastu-draw name the payment plan (Moneypenny, IT Services, Razorpay); no app code calls them. Privacy page shows the owner's mobile number (owner-approved contact).
 OWNER-NEEDED: sign-in provider and console decision; drawings storage (privacy change); organisation and role model; grievance mailbox; 139 mark on pages; monitoring owner; release sign-off (row 100). Plus earlier: merge vastu-draw #8 and ops #38, #39, #40; D1 option; privacy rows; hosting cost; which "yes" means.
 Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 28 | TODO 39 | OWNER 33.
+
+## H14 11 Dec 12:35 IST
+Done: R1 gap list sent to coordinator (status/R1-VASTUDRAW-2026-12-11.md). R1 fixes on branch fix/r1-pages-seo-2026-12-11 (vastu-draw PR #9, commit 5af1c05): privacy and terms links on every page; sample label; robots.txt; sitemap.xml; 404.html; version 1.0.1. node --test 34/34 pass on the branch; check_version OK 1.0.1.
+Done: phone on the 1.0.1 build (local via adb reverse): room trace and step-through to Report PASS. Sync not run (no phone internet).
+Doing: two independent audits on commit 5af1c05, launched as fresh read-only agents (A: code, tests, version, links; B: wording, claims, live status codes, 139 mark). Results pending.
+Next: when both audits report PASS on 5af1c05: write rollback command and rollback id into DEPLOYS.md; request merge and deploy approval per coordinator approval; after deploy run the live checks.
+OWNER-NEEDED (not in the coordinator's approval, so not done): 139 mark decision; grievance mailbox; 7-day retention confirmation; sync rate limit; monitoring person; second-audit session (independent agents used as a stand-in, owner to say if that is acceptable); R1 sign-off (row 100).
+Blockers: none that stop the next steps.
+Counts (master): VDRW DONE 51 | TODO 35 | OWNER 14 (52 with #38). LALKTB DONE 28 | TODO 39 | OWNER 33.
