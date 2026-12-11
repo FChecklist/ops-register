@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 12:29 IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 13:20 IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -79,3 +79,8 @@
 - Completed: R1 gap list (e5bfc4b); R2 design draft (e8cd366); DPDP resync PR veridian-dpdp #6 opened for the main CI break.
 - Next: DPDP PR 6 CI and two audits; Townhall paid-path closure; Games walk list.
 - OWNER-NEEDED: PR 63 option; PR 39 approach; ops-register PR 5 merge.
+
+## Update 13:20 IST
+- Completed: Games R1 public-page check (no pay buttons; Razorpay only in legal or footer text).
+- Blocked on owner: Townhall navigation, pricing wording, strata scope; DPDP option a/b/c; Housie PR 63 option; PR 39 approach; PR 5 merge; Games browser walk approval.
+- Next: Townhall branch plan (no edits until the owner answers); re-check DPDP PR 6 CI on any new head.

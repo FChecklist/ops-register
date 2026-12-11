@@ -185,3 +185,11 @@ TOWNHALL (townhall-records site/, 39 pages):
 GAMES (corporate-bingo, corporate-tambola, corporate-luckydraw, corporate-console, corporate-home):
 - R1 needs five pages live and walked, payment off and no page asking for money. Pay scripts (pay.js, paykit.js) exist in Bingo; whether a pay button is visible depends on the payment switch (OFF). Not verified in a browser.
 - OWNER-NEEDED: approve a browser walk of the five pages (no payment, no real data).
+
+## Hourly update, 11 Dec 2026, 13:20 IST (Get-Date)
+Section 7.1 check first: DPDP PR 6 OPEN (head fc4664e, CI red: 28 monorepo-path tests; owner decision a/b/c pending). Housie PR 63 OPEN (owner choice pending). Housie PR 39 OPEN (owner choice pending). Nothing redone.
+- Games R1 public-page check (read only, no login, no payment): home, bingo, housie, luckydraw, console all HTTP 200. No pay, checkout or buy button in the HTML. "Razorpay" appears only in legal or footer text (home legal line; housie footer style block). Wording is owner-only; flagged, not changed.
+- Townhall and DPDP: decisions pending (owner). No change this hour.
+- OWNER-NEEDED (unchanged): Townhall navigation and pricing wording and strata scope; Games browser walk approval; DPDP option (a/b/c); Housie PR 63 option; PR 39 approach; ops-register PR 5 merge.
+- Partner laptop: S-C has first claim; not needed by S-B this hour.
+Next hour: prepare the Townhall branch plan (no edits until owner answers); re-check DPDP PR 6 CI on any new head.
