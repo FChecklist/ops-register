@@ -136,3 +136,6 @@ Asked: release Projexa now and fix the task % completion route afterwards? Owner
 
 ## 22. Projexa task % on the second route (11 Dec)
 Owner: "option B Require PM instead approved": any % change on /api/schedule/tasks/[id] needs PM or above. Not a release approval; Projexa stays held.
+
+## 23. Sumeet BOQ and scope items (11 Dec)
+Owner: "Yes, start them": R-93, R-97, R-98 after the task-% fix, on a separate branch. No merge, deploy or live database change. Not part of the current release.
