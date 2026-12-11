@@ -133,3 +133,6 @@ Asked: release Projexa now and fix the task % completion route afterwards? Owner
 | RajatSir | live 1.4.0 | 10/43/38/9 (new classification) | owner booking; Razorpay own-keys conflict |
 | Vastu Draw | YES 1.0.1 | 20/16/- (58 not checked) | phone VPN |
 21:00 gate missed for Games, Projexa, DPDP, Townhall. Plan change: S-B2 does everything not touching the refund wording while the owner decides.
+
+## 22. Projexa task % on the second route (11 Dec)
+Owner: "option B Require PM instead approved": any % change on /api/schedule/tasks/[id] needs PM or above. Not a release approval; Projexa stays held.
