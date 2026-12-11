@@ -137,3 +137,10 @@ Section 7.1 check first: PR 63 (corporate-tambola, start-in-future) OPEN, head 1
 - PR 39 still open (conflicts). Waiting for your choice on close and re-open with prices only.
 - Platform capacity run: REQUEST in ram-lock.txt; waiting for S-A grant.
 Next OPEN steps (no owner needed): Housie steps 18-25 (route audit), P6 phase B input audit, P7 phase B route auth.
+
+## Hourly update, 11 Dec 2026, 12:20 IST (Get-Date)
+Section 7.1 check first: PR 63 OPEN (head 1062404, CI failed; waiting for owner choice). PR 39 OPEN (conflicts; waiting for owner choice). ops-register PR 5 OPEN and CONFLICTING (local merge check clean earlier; GitHub stale). Nothing redone.
+- P7 phase B route authorisation (DPDP functions/): done. Record ops-register audit-reports/2026-12-11/S-B/P7-PHASEB-PROGRESS.md. Telemetry report key-checked; AI links token-gated; public ingest by design; no unguarded admin route in functions/.
+- DPDP phase 1 (owner answers recorded, pending.csv rows added): owner decisions still open (retention, processor contract, storage statement, employees, child consent, spec sign-off).
+- Next: P7 data layer (src/lib/api, RPC) authorisation review; Housie steps 18-25; P6 input audit.
+- OWNER-NEEDED (unchanged): PR 63 option (a/b/c); PR 39 approach; ops-register PR 5 merge; capacity RAM grant; DPDP decisions above.

@@ -1,4 +1,4 @@
-# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 11:21 IST (Get-Date)
+# HANDOFF S-B (priorities 5, 6, 7), 11 Dec 2026, last update 12:20 IST (Get-Date)
 
 ## Completed (with evidence)
 - Bingo claim check (1.8.6 then 1.8.7 label): live. Commit 72e6c9d (CI success), claim check deployment 119ee236 (rollback id 71da1007 was the earlier 1.8.5; live before 1.8.7 was 119ee236). Ops-register CHG-P5-20261211-BINGO-CLAIMCHECK (a017f44).
@@ -69,3 +69,8 @@
 - PR 39 still conflicting; owner chooses close and re-open with prices only.
 - Capacity platform run: waiting for S-A grant (REQUEST in ram-lock.txt).
 - Next: Housie steps 18-25, P6 input audit, P7 phase B route auth.
+
+## Update 12:20 IST
+- Completed: P7 phase B route authorisation (DPDP functions/). Record P7-PHASEB-PROGRESS.md.
+- Next: P7 data layer review (src/lib/api, RPC); Housie steps 18-25; P6 input audit.
+- OWNER-NEEDED: PR 63 (a/b/c); PR 39 approach; ops-register PR 5 merge; RAM grant for the capacity run; DPDP decisions (retention, processor contract, storage statement, employees, child consent, spec sign-off).
