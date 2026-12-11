@@ -223,3 +223,13 @@ Sessions in force: S-A2 (P1-4,12), S-B2 (Games, Townhall, DPDP), S-C2 (Projexa, 
 | DPDP | NO | 5 (0) | tests/build failing; PRs #7, ct #2233 open |
 | Projexa | NO | 3 (0) | owner approval of known gaps and edge deploy |
 | RajatSir | live 1.4.0 | 9 (0) | text fix; one real booking |
+
+## R22 11 Dec 19:07 IST (next gate 21:00, at risk)
+| Product | Released | Passing (change) | Blocking |
+|---|---|---|---|
+| Vastu Draw | YES 1.0.1 | released | records PR #11; mobile number |
+| Games | NO | 10 of 100 (0) | checks not run |
+| Townhall | NO | 7 (0) | officials names (owner); test repeats |
+| DPDP | NO | 5 (0) | audits; mail deploy (owner) |
+| Projexa | NO | 3 (0) | owner approval |
+| RajatSir | live 1.4.0 | 9 (0) | one booking |
