@@ -87,3 +87,11 @@ Re-check of open steps (no device, no owner): remaining items are device tests, 
 Next: await owner merge of #33 and #34; then re-check the list.
 OWNER-NEEDED: merge #33, #34; device tests; hosting cost; D1 schema; disclaimer wording and India line; relay room limit.
 Counts: VDRW DONE 50 | TODO 36 | OWNER 14. LALKTB DONE 26 | TODO 41 | OWNER 33.
+
+## H06 11 Dec 10:00 IST
+Done: REG-WORKLOG.csv created (audit work log, 8 rows) on ops-register PR #34 branch; VDRW step 7 and LALKTB step 11 closed (DONE). Counts split between PR #33 and PR #34 branches was found and fixed: PR #34 now holds the union of both sets (commit 0f30b8c). PR #34 supersedes PR #33.
+Doing: nothing else this hour.
+Next: merge decisions by owner: ops-register #34 (supersedes #33) and close #33 after; then re-check the open list.
+OWNER-NEEDED: merge #34 (then close #33); device tests; hosting cost (option A); D1 schema; disclaimer wording and India line; relay room limit.
+Blockers: none that stop work.
+Counts (PR #34 branch, the single source): VDRW DONE 51 | TODO 35 | OWNER 14. LALKTB DONE 27 | TODO 40 | OWNER 33.

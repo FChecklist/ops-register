@@ -38,3 +38,8 @@ Owner-needed: as in the 08:55 update.
 Done: LALKTB 18 (permission NOT CLEARED recorded) and 24 (by design). PR #33 branch updated (fa43ac8).
 Re-check: nothing else is safe without a device, an owner yes, a live host, or a new registry file.
 Next: wait for owner merges (#33, #34), then re-check.
+
+## Update 10:00 IST
+Done: REG-WORKLOG.csv (VDRW 7, LALKTB 11). One counts source now: ops-register PR #34 (supersedes #33).
+Next: owner merges #34, then closes #33. Then re-check the open list.
+Counts: VDRW 51 YES / 35 open / 14 owner; LALKTB 27 YES / 40 open / 33 owner.
