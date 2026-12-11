@@ -100,3 +100,14 @@ Vastu Draw: launch without a login console (owner: 'Yes, no console'). Objective
 
 ## 11 Dec 12:26 IST: release authority
 Owner: 'Yes, release them' (limits recorded in COMPLETION-PLAN-TO-12DEC-0600.md section 5).
+
+## R10 11 Dec 13:07 IST (release check; first with step counts)
+| Product | Released | R1 steps not yet YES | Blocking |
+|---|---|---|---|
+| Games | NO | 55 of 63 | session (checks), owner |
+| Townhall | NO | 60 of 63 | owner (meetings/elections/pricing), session |
+| DPDP | NO | 62 of 63 | session, owner wording |
+| Projexa | NO | 37 of 38 | S-C session stopped: 'Prompt is too long' |
+| Vastu Draw | NO (live 1.0.0) | 35 of 44 at 12:30; fixes in PR 9 under audit | audits, owner |
+| RajatSir | live 1.4.0, booking journey unproven | 60 of 69 marked | one real free booking |
+Gate 14:00 (gap lists): S-B, S-C, S-D delivered. Gate 18:00 at risk: most steps NOT CHECKED.
