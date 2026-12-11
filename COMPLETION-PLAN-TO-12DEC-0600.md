@@ -113,3 +113,9 @@ Asked: merge the checkout wording "no refund except as the Terms say"? Owner: "Y
 
 ## 18. State change (20:37 IST)
 Projexa CI Test and Offline e2e PASS on 62e87c96. Saved checklists: Games 17 yes/11 no, Townhall 16/6, DPDP 8/6. 21:00 gate will be missed for Games, Projexa, DPDP, Townhall; merge-and-deploy gate 02:00 still open.
+
+## 19. Projexa findings and game refund sentence (11 Dec about 20:56 IST)
+Owner answered "YES" to both coordinator questions.
+- Projexa: accept NEW-2, NEW-3 and the AI assignee rule for this release, fix later. NEW-A and NEW-B (% save defects) are fixed before release; if not possible by 02:00, hold and ask again.
+- Games: Housie and Lucky Draw checkout use the same refund sentence as Bingo (changes their current refund wording).
+Normal release rules apply to both.
