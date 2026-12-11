@@ -59,6 +59,9 @@
 ## Update 15:26 IST
 - RAM 0.97 GB free: below the 1.5 GB limit, no new heavy jobs on M1.
 
+## Update 16:26 IST
+- RAM 1.68 GB free. No new requests. Support scope only.
+
 ## Next step
 1. Before each step, check open and merged PRs (rule 7.1) so no work is repeated.
 2. P1: brand-sync design (high effort). Branch in dailymarketingactivities; CREATE TABLE IF NOT EXISTS migration tested locally, no live apply.
