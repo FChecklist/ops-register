@@ -219,3 +219,10 @@ Owner-needed:
 - Decide on the sync relay (Worker not reachable from this site; not in 1.0.1).
 Not done: ops-register VERSIONS and releases rows (next on this branch). Jyotish / Lal Kitab starts after this, per the coordinator.
 Blockers: none for Vastu Draw.
+## H19 11 Dec 18:46 IST
+Done: time checked (Get-Date 18:46 IST). PR check: ops-register #14 merged; vastu-draw #8, #9, #10 open (release session owns #9 and #10); jyotish-engine #1–5 open (earlier sessions). Plan check on master: Lal Kitab 39 open.
+Doing: Lal Kitab only.
+Next: no safe non-owner Lal Kitab step found this hour. The open items need a live host, a D1 decision, a RAM grant, or an owner decision.
+OWNER-NEEDED: Lal Kitab hosting (option A or B, cost); D1 storage option; disclaimer wording and India line; "C:\\Users\\Dell\\AppData\\Local\\snip\\bin\\snip.exe" run -- next version number; release target.
+Blockers: none that stop work.
+Counts (master): LALKTB DONE 28 | TODO 39 | OWNER 33. VDRW: owned by the release session; no S-D change.
