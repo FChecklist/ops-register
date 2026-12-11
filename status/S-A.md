@@ -62,3 +62,11 @@ OWNER-NEEDED:
 4. KAM flow A still on? (owner says on; I cannot see Power Automate.)
 Blockers: no network to live sites; no Outlook write (read only by rule).
 Counts: DONE 27 (P1) / 28 (P2) / 14 (P3) / 20 (P4) / 11 (P12) (from the 24h plan table, not yet recounted) | TODO 48 / 54 / 65 / 60 / 68 | BLOCKED 5 / 9 / 2 / 8 / 3 | OWNER 20 / 9 / 19 / 12 / 18
+
+## H03 11 Dec 08:26 IST
+Done: hourly check. PR 8 (plan branch) was merged earlier; the plans now live on master, so there is no PR 8 branch to push to. Per the coordinator rule (0.6.3), no ops-register version row is added for an hourly update.
+Doing: P1 brand-sync design (high effort), read-only so far.
+Next: write the design on a branch in the dailymarketingactivities repo, with a CREATE TABLE IF NOT EXISTS migration tested locally. No live apply.
+OWNER-NEEDED: (1) turn SEND_ENABLED off until the contact rows are reviewed? (2) approve saving the new contact rows to the marketing database? (3) what triggered the 4 Dec send run? (4) confirm the KAM flow is on.
+Blockers: network to GitHub dropped at times; no network to live sites.
+Counts: unchanged from H02 (plan rows not recounted this hour).
