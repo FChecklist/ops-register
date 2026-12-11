@@ -113,3 +113,18 @@ Done:
 
 Counts: DONE 15 | TODO 6 | BLOCKED 1 (#2228 merge) | OWNER 2
 OWNER-NEEDED: (a) #2228 merge: waive the required checks or fix their names; (b) none else.
+
+## H08 11 Dec 2026, 09:50 IST (coordinator request: P8 100-step checklist and open Sumeet rows)
+
+Done (from local copies only):
+- Read handout section 1 (local copy of registry/p8-p9-audit-2026-12-10 HANDOUT-P8-P9-2026-12-10.md): 5 items DONE for PRJX repo (0.2.0 to 0.2.2 on main, robots/sitemap, noindex on token pages, register rows), 1 IN PROGRESS (PR #507, 0.3.0 Phase 2), the rest PENDING (live state, owner decisions, 139 mark, Moneypenny/Partner Circle/API Hub wiring, app_versions row, SEO checklist 0 of 98).
+- Live state from the handout: projects.projexa-ai.com returned 503 DEPLOYMENT_PAUSED when the handout was written; my own check at 08:30 IST returned 200 after the redeploy of 5976fa0b. The handout is out of date on this point.
+
+Blocked (not done):
+- GitHub unreachable from this machine at 09:50 IST: fetch of ops-register failed, and gh pr view for #507 failed. PR #507 check (required first) NOT done.
+- Sumeet rows R-40, R-50, R-93 to R-100: need the current register (platform.sumeet_requirements) and origin branch registry/sumeet-111-audit-2026-12-10. Not read this hour.
+- Full YES/NO for all 100 steps: not complete; the local copy has section 1 only as read above. Needs origin refresh.
+
+Next, when GitHub is reachable: check PR #507 (head, audits, mergeable); then the 100-step YES/NO with evidence; then Sumeet rows R-40, R-50, R-93 to R-100 on branches. No live DB write, merge or deploy without the owner.
+OWNER-NEEDED: none new. Pending from earlier: #2228 merge with required checks (owner decision).
+Counts: DONE 15 | TODO 9 | BLOCKED 2 (network; #2228) | OWNER 1
