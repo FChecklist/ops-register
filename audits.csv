@@ -295,3 +295,4 @@ rajatsir-site 1.4.2 (history),1.4.2,A5 / B5,A5 FAIL on fb00cca (version text); B
 rajatsir-site 1.4.2 (history),1.4.2,A6 / B6,"FAIL on 961ce49 (rollback line, file count)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
 rajatsir-site 1.4.2 (history),1.4.2,A7 / B7,"FAIL on c135a9c (deploy-id claims, runbook sync)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
 rajatsir-site 1.4.2 (history),1.4.2,A8 / B8,"FAIL on d9291fa (knowledge line, runbook rollback line)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+jyotish-engine (LALKTB),main d9a9d1d (PR #10 merged, v0.1.1),independent subagent (second audit; read-only),DEFECT: 2 files still had /home/claude; loader crashed on bad line or folder; CHANGELOG wrongly said file is in repo; fixed in PR #11 (v0.1.2),2026-12-12,projects/P11/CURRENT_STATUS.md (report C:/ct/_scratch/p11-audit2-d9a9d1d.md is on the S-A2 laptop only)
