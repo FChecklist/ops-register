@@ -92,3 +92,21 @@ Exact choices for the owner:
 Builder recommendation: A for 1, A for 2, A for 3, since the owner's rule was "as similar as possible". This is legal text, so the owner decides.
 
 Next steps once chosen: edit on the Home branch, two fresh audits, CI on the new head, deploy 2.6.6 with rollback 2f1cd871, live check of /terms and the Bingo checkout sentence.
+
+## Owner asks from the Products flowchart gaps (12 Dec 2026)
+
+Rows and one-line asks. Full table: [NEXT_ACTIONS.md](NEXT_ACTIONS.md).
+
+- G13 / G23: Pick the exact checkout consent wording (legal), so it matches Terms 2.4.
+- G06 / G05: Decide single console sign-in (same as steps 3-4 above).
+- G17: Approve a replayed-webhook test in a test environment.
+- G07 / G20: Approve a signed-in Moneypenny balance check.
+- G08: Give the wording for the not-enough-credits message.
+- G09: Approve a credit-deduction retry test.
+- G12: Approve reading the central Moneypenny service (no real payment).
+- G19: Approve one test invoice e-mail.
+- G33: Approve a deletion-job test run.
+- G44: Name the person who watches errors and uptime.
+- G11 / G21: Give the mixed-currency and US$ rule, then approve the test.
+- G30: Approve one test e-mail for the mark.
+- G43: Approve a rollback test or accept the written procedure.
