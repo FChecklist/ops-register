@@ -95,6 +95,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P07/RELEASE_NOTES.md | CANONICAL (new) | P07 release notes: pointer to repo notes and releases.csv rows |
 | projects/P07/BLOCKERS.md | CANONICAL (new) | P07 blockers and owner items |
 | projects/P07/NEXT_ACTIONS.md | CANONICAL (new) | P07 next actions in order |
+| projects/P07/SIGNIN-DEPLOY-PLAN.md | CANONICAL (new) | P07 console sign-in deploy plan: owner steps, release steps, rollback, owner decisions (not executed, 13 Dec 2026) |
+| projects/P07/STEP-CLASSIFICATION.md | CANONICAL (new) | P07 100-step classification: which OWNER and LATER rows a builder can close now, and the blocker for each (13 Dec 2026, no status changed) |
 | projects/P08/PROJECT_PROFILE.md | CANONICAL (new) | P08 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P08/CURRENT_STATUS.md | CANONICAL (new) | P08 status: what is live, built, open or blocked, with evidence |
 | projects/P08/VERSION_HISTORY.md | CANONICAL (new) | P08 version history: pointer to version-history.csv rows (no copy) |
