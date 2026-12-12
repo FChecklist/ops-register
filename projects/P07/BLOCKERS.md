@@ -49,3 +49,24 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 - The file is marked NOT APPLIED and changes no live database by itself. Applying it is a live database write and stays OWNER-ONLY, after a backup.
 - Proof nothing runs it: grep of the whole repo for "0001_console_roles" and "db/console" finds no reference; no CI step, script or migration runner reads db/console.
 - Head under audit: 924c1d8 (PR veridian-dpdp #10).
+
+## DEC-P07-005 (12 Dec 2026): sign-in lock and plus-tag rule
+- Decision (coordinator, owner delegated recommended options):
+  1. Sign-in lock is NOT extended by repeated failures during a lock. Five failures in 15 minutes lock the address for 15 minutes from the failure that trips it. The counter resets when the lock ends. Reason: stops an attacker locking a real user out indefinitely.
+  2. Plus-tags: the RATE LIMIT counts the address with the plus-tag removed, so aliases cannot dodge the limit. The one-time link is still sent to the exact address typed.
+- Implemented on veridian-dpdp PR #12 (feat/p07-console-signin-part2-2026-12-12, head 88b2bbe), tests first. CI pending at time of writing.
+
+## DEC-P07-006 owner asks (12 Dec 2026)
+- **Legal text (owner only, do not edit by agents).** These present-tense sentences say Razorpay takes payments now. The owner decides the wording. Exact sentences (from the live copy of 12 Dec):
+  1. public/terms: "Razorpay (card and UPI payments, in its own payment window through the Razorpay account of IT Services by Rajat Agarwal; we keep its payment reference, never card numbers)"
+  2. public/privacy: "For payments made through Razorpay we keep Razorpay's reference numbers, the payment method, the card network, the last four digits of a card, the bank's name, a masked UPI id and the bank's reference number."
+  3. public/privacy (subprocessor table): "Razorpay: Taking card and UPI payments in its own payment window (through the Razorpay account of IT Services by Rajat Agarwal); it tells us a payment succeeded and its reference."
+  4. public/subprocessors: "Razorpay: Takes card and UPI payments in its own payment window, through the Razorpay account of IT Services by Rajat Agarwal."
+  5. public/contact: "Online payments are processed by our payment partner Razorpay, through the Razorpay account of IT Services by Rajat Agarwal."
+  Also in terms: "a Google mailbox used by our operator to receive mail forwarded from dpdp@veridian-aios..." (see D21: personal mailbox, owner decision).
+- **Firm and institution hero notes** (dpdp-firm, dpdp-institution) still say "₹99 for your first 3 months" without the not-yet label. Owner or coordinator to decide the wording (not changed in 0.2.8).
+
+## BillingPanel "Pay online" when payment is off (verified 12 Dec 2026)
+- Live GET of the payment function returns 405 "POST only", so the switch cannot be read with a GET. A POST would create an order, so it was not sent.
+- In code: the function answers 503 with code not_enabled when keys are missing (supabase/functions/dpdp-pay/index.ts:114); the app maps that to a calm line, "Online payment is not available right now. Please try again in a few minutes, or write to dpdp@... and we will help." (dpdp-app/src/lib/api.ts:662, dpdp-app/src/components/BillingPanel.tsx:211). No raw 503 is shown, so no code change was needed.
+- Still unverified live: what the user sees on the live button. Owner can check once in a browser.

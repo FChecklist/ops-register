@@ -496,8 +496,16 @@ Gaps found in the wiring:
 - On 10 Dec the laptop audit read the tracker once: 853 rows, 788 first mails marked sent, 92 bounced, 18 replies, 0 second emails.
 - The flows were not checked. Whether mail is still going out is unknown from the files here.
 - Mail stopped on 1 Dec according to the brief; this is not confirmed in any file read.
+- Source check 12 Dec 2026: the only written source is the S-A handoff on branch status/S-A-2026-12-11 (HANDOFF-S-A.md), which records "KAM sends stopped 1 Dec 16:15 (Outlook)" and the SEND_ENABLED secret deletion at 09:50 IST on 11 Dec. These are one agent's notes, not logs. Status: UNKNOWN until the owner checks Outlook Sent Items and run history.
 - Nothing has been sent in this pass.
 - No P2 tests or releases are recorded.
 - The owner must: confirm the project code, confirm the mailbox spelling, give tracker access, and check flow run history.
 - Every send needs a separate owner yes.
 - Status: nothing is VERIFIED COMPLETE.
+
+## Template reconciliation (12 Dec 2026)
+Compared with templates/COMPONENT_REGISTER_TEMPLATE.md on master. Material differences, not yet converted:
+- Component IDs: the template wants PROJ-C01 to C24 in one 24-row table; this register uses USB component numbers 01 to 24 in sections.
+- Field set: the template's 17 fields (owner role, input/output IDs, business rule IDs, screen IDs, file paths, test case IDs, evidence, last verified date) differ from this register's 17 fields (purpose, objective, functionality, etc.). Missing here: owner role, screen IDs, test case IDs, last verified date.
+- Target location: the template says docs/technical/COMPONENT_REGISTER.md in the product repo; this copy is in the registry.
+Conversion to the template layout is a follow-up; no facts were changed to fit it.

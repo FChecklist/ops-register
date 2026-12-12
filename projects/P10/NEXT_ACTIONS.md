@@ -27,3 +27,11 @@ Updated 12 Dec 2026. Source for the flowchart rows is the Gaps sheet, portfolio/
 
 - Two-device sync test (V06) and live deletion test (V07): both need the relay deployed.
 - Device tests (CL-VDRW 059–070), grievance email spelling (V17), compass and wording sign-offs (accepted by delegation, recorded in DEC-P10-004).
+
+## Wiring gaps (from the USB registers, once)
+
+1. Unused or unclear files: sync-relay/pages/functions/r/[[path]].js and sync-relay/pages/wrangler.toml are the Pages side of the relay; which Pages project uses them is UNKNOWN (no access). Owner or coordinator to confirm.
+2. Missing tests: import of PDF, image and DXF (no test; flowchart V03); compass 10-degree message (no test; CL-VDRW-073); ten-step walk beyond steps 1 and 2 (CL-VDRW-054); sample page; compare view; area chart; report output (CL-VDRW-053 scans text only).
+3. Missing documents: LOGIC_DOCS (processing logic, business logic, calculations, conditional scenarios, workflow specifications) and a data dictionary. The conditional scenarios are the compass messages.
+4. Per-file last-changed commits are not in FILE_PATH_REGISTER (recorded as approximate). Fix with one git log pass.
+5. Relay Durable Object storage: storage is UNKNOWN until the relay is deployed and read.
