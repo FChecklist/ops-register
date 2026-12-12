@@ -147,3 +147,8 @@ The missing files mean the DB record points at code that is not on main. Each ro
 ## Not implemented (3) and partial items: next work, in order
 - EXC-ITEM-29..31 (META): owner decision needed on what "the software should do all above" means before any code.
 - Partial items R-40, R-50, R-93, R-94, R-95, R-96, R-97, R-98, R-99, R-100, R-B2, R-C16: see the table; the next session takes them one at a time, with a branch, tests and two audits.
+
+## Update 12 Dec 2026 (flowchart gaps)
+
+- Flowchart gap table (38 rows) decided in NEXT_ACTIONS.md. Six closed, one new (rollback procedure in RELEASE_NOTES.md), 14 already tracked, 17 out of scope and listed once in BLOCKERS.md.
+- PR 517 (projexa, test-only AttendanceSheetClient timeout) open; PR 516 (projexa docs) waiting on 517 and a rerun.
