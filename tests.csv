@@ -59,3 +59,6 @@ dpdp.veridian-aios.com (live after deploy),live check,version 0.2.7; health ok; 
 VDRW-1.0.4-audits,audit (read-only),2,2026-12-12,311d800,PASS (two independent audits on the exact commit),audit-reports/2026-12-12/vdrw-live-check.txt
 VDRW-1.0.4-live-check,live read-only,4,2026-12-12,311d800,PASS: version.json 1.0.4; / 200; /privacy 200; /terms 200 (follow redirects),audit-reports/2026-12-12/vdrw-live-check.txt
 VDRW-1.0.4-check-version,script,1,2026-12-12,311d800,PASS: check_version.py OK 1.0.4,audit-reports/2026-12-12/vdrw-live-check.txt
+VDRW-1.0.5-audits,audit (read-only),2,2026-12-12,17ca8e0,PASS (two independent audits on 17ca8e0),audit-reports/2026-12-12/vdrw-live-check.txt
+VDRW-1.0.5-live-check,live read-only,4,2026-12-12,17ca8e0,PASS: version.json 1.0.5; / 200; /privacy 200; /terms 200 (follow redirects),audit-reports/2026-12-12/vdrw-live-check.txt
+VDRW-1.0.5-check-version,script,1,2026-12-12,17ca8e0,PASS: check_version.py OK 1.0.5,audit-reports/2026-12-12/vdrw-live-check.txt
