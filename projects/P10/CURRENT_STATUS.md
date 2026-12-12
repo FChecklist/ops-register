@@ -33,3 +33,7 @@ USB status: NOT STARTED. Evidence: no USB register for this product exists in op
 - Component status (24, exact count from docs/technical/COMPONENT_REGISTER.md): VERIFIED COMPLETE 2 (C08 palette, C23 release); IMPLEMENTED - NOT VERIFIED 16; NOT APPLICABLE 3 (C03, C06, C16); BLOCKED 1 (C15 sync); NOT STARTED 1 (C11 conditional scenarios); IN PROGRESS 1 (C12 workflow).
 - Logic documents (PROCESSING_LOGIC, BUSINESS_LOGIC, CONDITIONAL_SCENARIOS, WORKFLOW_SPECIFICATIONS, CALCULATION_RULES): MISSING. Data dictionary: MISSING. Gap, see NEXT_ACTIONS.
 - Quality gates: GATES.md applies; checklist count 69 of 100 YES with evidence.
+
+## Verified count (12 Dec 2026)
+
+- Checklist CL-VDRW: 70 of 100 YES with evidence (was 69). New: 045 (one photo per place, vastu-draw PR 30). Partial: 054 (CI ten-step walk, PR 31; live device run is owner). Blocked: 051 (relay).
