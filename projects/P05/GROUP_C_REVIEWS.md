@@ -15,3 +15,14 @@ Method: fresh read-only reviewer on corporate-luckydraw head 123df21. Files read
 - Proposed fixes: per-network daily cap on start, unbound checkout, control and claims (same pattern as joinOverLimit); cap or documented exception for /stats/e.
 
 ## Steps 25, 26, 34, 35, 42: not started (Bingo and Housie reviews follow the same method).
+
+## Bingo (commit 5a7b2b5) and Housie (commit 2968f4c): route reviews, 12 Dec 2026
+Method: fresh read-only reviewer, route by route, file:line cited. Not re-read: cancel.ts and clone.ts internals (reopen and clone field checks), Housie's non-main worktrees.
+
+- Step 25 (Bingo: validation on every write): YES. Every route with a body validates its fields (for example worker.ts 677, 1155-1156, 1300, 1525, 1571-1572, 1616, 1689, 1711; rights.ts 65; pay.ts 367). Body-less routes take no input.
+- Step 26 (Bingo: permission on every write): PARTIAL. Missing (pid-only writes): claims (worker.ts 1497), vote (winners.ts 35), over (lifecycle.ts 111), people guest branch (people.ts 140).
+- Step 34 (Housie: validation): YES. Validation at 1398 (join), 1510-1512 (bogey), 1514, 1526, 1558, 1566.
+- Step 35 (Housie: permission on every write): PARTIAL. Missing (pid-only writes): claims (1560), bogey (1514), vote (winners.ts 35), over (lifecycle.ts 117-119), people guest branch (people.ts 138-140).
+- Defect D1 (High, both games): pid-only writes let anyone with a public pid post claims, votes, "over" (and Housie bogey) for that participant. Housie claims decide winners. Fix: require the device hash on these routes, as confirmPrize does (winners.ts 80-82). Needs its own branch, tests, CI, two audits.
+- Defect D2 (Medium, both games): claims, vote and over have only the shared global daily budget (worker.ts 235). A script can exhaust it and block joins. Fix: per-IP cap like joinOverLimit (worker.ts 246-251).
+- Steps 42 and 74 for Bingo and Housie: not closed here (rate-limit verdict is separate).
