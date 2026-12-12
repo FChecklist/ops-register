@@ -76,3 +76,5 @@ console 0.4.17,CI and live checks,4,2026-12-12,d8abc5f,"PASS: CI bun test --isol
 
 "RajatSir 1.4.2 CI (typecheck, build, tests)",ci,1,2026-12-12,131dd62,PASS: all steps success on CI run 48952891287 (includes 3 new S19 tests),https://github.com/FChecklist/rajatsir-site/actions/runs/48952891287
 luckydraw 1.6.7,live check (record only),2,2026-12-12,960acd4b5fa9,PASS: live version.json 1.6.7 commit 960acd4b5fa9; /terms reachable. FAIL-NOTE: clause 2.3 differs from live Housie 2.3 (compare 12 Dec),P05 session notes (this PR)
+jyotish-engine (LALKTB),"CI engine-tests on branch fix/p11-nak-path-2026-12-12 (base main 51a90f3; PR FChecklist/jyotish-engine#10)",not retrievable from gh (2 runs),2026-12-12,26ad09e98,"PASS (both runs success: 48964387189, 48964382707)",projects/P11/CURRENT_STATUS.md
+jyotish-engine (LALKTB),"CI engine-tests on first fix commit 5f23fc5 (superseded by 26ad09e)",not retrievable from gh (2 runs),2026-12-12,5f23fc5e1,"PASS (runs 48964014896, 48963990991)",projects/P11/CURRENT_STATUS.md
