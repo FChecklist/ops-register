@@ -279,3 +279,6 @@ moneypenny PR13 head ab16b62 (0.5.4 refund default 0),0.5.4,mnp054-B (Haiku yes/
 bingo.corporatetambola.com,PR27 head af6aa47 (1.8.8),"Auditor A (S-B2 audit clone)","IN SCOPE, with one flag: #4 (K3 stored-proof hash change) needs explicit owner sign-off. NOT a literal PASS. Owner decision open.",2026-12-12,audit-reports/2026-12-12/bingo-af6aa47-A.txt
 bingo.corporatetambola.com,PR27 head af6aa47 (1.8.8),"Auditor B (S-B2 audit clone)","IN SCOPE for all behaviour changes (rows 1-8). OUT OF SCOPE list: none. NOT a literal PASS word.",2026-12-12,audit-reports/2026-12-12/bingo-af6aa47-B.txt
 bingo.corporatetambola.com,PR27 re-audit of 03140416 (docs-only diff to af6aa47; NOT af6aa47 itself),"Auditor B (narrow re-audit)","PASS",2026-12-12,audit-reports/2026-12-12/bingo-03140416-reauditB.txt
+
+rajatsir-site 1.4.0 release commit e9a0fa1,1.4.0,"M1 (read-only review, earlier session)",PASS,2026-12-11,side-session notes (S-C2 folder): audit-M1-e9a0fa1.md
+rajatsir-site 1.4.0 release commit e9a0fa1,1.4.0,"M2 (read-only review, earlier session)",PASS (conditional on b7ce5d11 being live; checked 12 Dec: yes),2026-12-11,side-session notes (S-C2 folder): audit-M2-e9a0fa1.md
