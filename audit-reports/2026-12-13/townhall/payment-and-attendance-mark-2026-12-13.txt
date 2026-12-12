@@ -1,0 +1,6 @@
+# Payment wording and attendance mark, app hosts, 13 Dec 2026 (read-only GET)
+https://voter-list.townhall-records.com/ code=200 139mark=1 payment_line="Test mode: codes are shown on this page, nothing is emailed and no payment is real."
+https://voterlist.townhall-records.com/ code=200 139mark=1 payment_line="Test mode: codes are shown on this page, nothing is emailed and no payment is real."
+https://console.townhall-records.com/ code=200 139mark=1 payment_line="Test mode: codes are shown on this page, nothing is emailed and no payment is real."
+https://attendance.townhall-records.com/attendance/ code=200 139mark=0 payment_wording=none in served HTML (page is a shell that loads JS)
+Separate repo FChecklist/attendance (main): public/attendance/index.html 139mark=0; public/attend/index.html 139mark=0; public/assets/attendance.js, ui.js, i18n.js, lang/hi.js, attend.js, steps.js: 139mark=0
