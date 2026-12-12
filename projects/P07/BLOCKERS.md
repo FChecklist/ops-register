@@ -83,3 +83,10 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 - Why: the proposed text drops the payment dependency, which is a delivery promise. Owner decides the wording (policy page, owner-only).
 ## Owner decision (12 Dec 2026): does a sign-in request reveal a lock?
 - A person who asks for a link for an address gets "check your e-mail" when the address is free, and an error ("try again in 15 minutes") when it is locked or rate-limited. So a typed address can show whether it has recent failed or repeated link use. Honest options: (a) keep it (current; the lock must be visible to be truthful); (b) always say "check your e-mail" (untruthful when no link is sent; not recommended); (c) owner names another rule. Recommendation: (a), with the wording "try again later" instead of a fixed wait.
+
+## Must-fix before the console sign-in route is mounted (for the mounting PR; coordinator gate required)
+Recorded 12 Dec 2026. Also in veridian-dpdp docs/KNOWN_ISSUES.md.
+1. A failed link send is silent: the service must catch a send failure, write an audit line (`signin_link_failed`, hashed actor, no token) and log it. Today the user is told a link was sent.
+2. The unawaited send must survive the response: keep it alive with the host's `waitUntil` (or equivalent). Otherwise a serverless host can stop it.
+3. Owner to confirm the failure-history retention value used by the store adapter (keeps history long enough for the 15-minute lock and burst window).
+4. Owner to apply db/console/0001 and db/console/0002 (DRAFT, NOT APPLIED) after a backup. Live database write: owner only.
