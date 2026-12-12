@@ -6,6 +6,9 @@ The sources below are on the coordinator branch `coord/sessions-24h-2026-12-11` 
 
 | ID | Date | Decision | Decided by | Source | Status |
 |---|---|---|---|---|---|
+| DEC-P05-001 | 12 Dec 2026 | Console test: drop 0.3.0 from release-0-3-0.test.ts list (option a, recommended). Merge PR 30 and release console 0.4.16 only after tests green, two independent audits PASS on that commit, rollback id recorded first, and live check | Owner delegation DEC-OWN-001 (recommended option) | plan section 38 and 40 | Decided. Not yet done: test edit, tests, audits, release pending |
+| DEC-P05-002 | 12 Dec 2026 | Bingo Terms mismatch: publish prepared wording from corporate-home branch fix/home-terms-2-3-credit-2026-12-11 as Home 2.6.6 (option b, recommended) after tests, two audits and verified rollback id 2f1cd871-e4f3-49bd-8c5d-8d2bc15143f1 (verify in Cloudflare first). Do not roll Bingo back | Owner delegation DEC-OWN-001 (recommended option) | plan section 38 and 40 | Decided. Not yet done: rollback id not yet verified in Cloudflare |
+| DEC-P05-003 | 12 Dec 2026 | Pricing page shows Rs and US$ and a Razorpay mention while payments are OFF: state that payments are not yet live (option c, recommended). Do not switch any payment on | Owner delegation DEC-OWN-001 (recommended option) | plan section 38 | Decided. Not yet done: page change not made |
 | DEC-GOV-001 | 12 Dec 2026 | Authentication and payment rule templates use draft 20 and 23 item lists until the owner's lists are found | Builder session; recommended option | this PR (templates/) | Open: replace when the owner list is confirmed |
 | DEC-GOV-002 | 12 Dec 2026 | Project health: no scores awarded until evidence exists per area | Builder session; recommended option | portfolio/PROJECT_HEALTH.md | Open |
 | DEC-OWN-001 | 11 Dec 2026 | Owner delegates open decisions to the recommended option, release under existing gates; no payments, keys, secrets, DNS, live DB writes, mail, deletions, paid services | Owner | plan section 32 | In force |
@@ -30,8 +33,8 @@ The sources below are on the coordinator branch `coord/sessions-24h-2026-12-11` 
 | DEC-OWN-020 | 3 Dec 2026 | Checklist result column: COMPLETED or PENDING only | Owner | [../GATES.md](../GATES.md) (result rule) | In force |
 
 ## Open decisions (waiting on the owner)
-1. Console test: release-0-3-0.test.ts (a, b or c). Source: plan sections 38, 40.
-2. Home Terms credit wording for Bingo (release 2.6.6). Source: plan sections 38, 40.
+1. Console test: release-0-3-0.test.ts. Decided as DEC-P05-001 (option a). Execution pending.
+2. Home Terms credit wording for Bingo (release 2.6.6). Decided as DEC-P05-002 (option b). Execution pending.
 3. Startup address (see DEC-OWN-015).
 4. Projexa edge redeploy, role mapping, PAUSED state (see [../projects/P08/BLOCKERS.md](../projects/P08/BLOCKERS.md)).
 5. Turnstile site key for RajatSir (see [../projects/P09/BLOCKERS.md](../projects/P09/BLOCKERS.md)).
