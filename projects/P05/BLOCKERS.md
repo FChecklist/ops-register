@@ -104,3 +104,9 @@ Options for the owner (both are Cloudflare zone settings, so only the owner can 
 - **B.** Keep the bot protection and accept the console error. Step 77 stays NO in writing.
 
 Builder recommendation: B until the owner has looked at the trade-off, because option A lowers bot protection.
+
+## Owner decision: Housie money wording discrepancy (12 Dec 2026)
+- Live Housie Terms clause 2.3 (housie.corporatetambola.com/terms) is the source of truth for the cancel and stopped-game wording.
+- The Housie source constant MONEYPENNY_CREDIT_LINE (console-words.ts) differs from that live text.
+- Builder recommendation: keep the live Terms text as the source of truth; align the constant to it in a later Housie release (its own gate, tests and audits).
+- Owner: approve this recommendation, or name another source of truth.
