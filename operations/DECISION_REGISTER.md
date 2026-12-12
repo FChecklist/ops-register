@@ -29,6 +29,9 @@ The sources below are on the coordinator branch `coord/sessions-24h-2026-12-11` 
 | DEC-OWN-019 | 2 Dec 2026 | Status words: only "Proven" may be called "complete" | Checklist index rule (2 Dec 2026); not confirmed as a separate owner ruling | [../checklists/INDEX.md](../checklists/INDEX.md) | In force |
 | DEC-OWN-020 | 3 Dec 2026 | Checklist result column: COMPLETED or PENDING only | Owner | [../GATES.md](../GATES.md) (result rule) | In force |
 
+| DEC-OWN-021 | 12 Dec 2026 | Townhall: officials' names masked on public GET routes and the public report; raw names only for authenticated administrators. Recommended option taken on the owner's delegation. | Owner delegation (plan sections 32, 35) | projects/P06/BLOCKERS.md item 3 | Superseded in detail by DEC-P06-001 |
+| DEC-P06-001 | 12 Dec 2026 | Townhall signed-log decision (owner-delegated recommended option 1): mask officials' names in the public views, the chronology, the public model and the public template; add a visible notice that the signed log keeps the original record; leave the signed log untouched (no re-seal). Why: re-sealing changes the signatures and cannot be undone. Raw names only for authenticated administrators. | Owner delegation (plan sections 32, 35); coordinator choice | projects/P06/BLOCKERS.md item 3 | Decided; code on branch ci/townhall-suite-e0522e8 (c36661e); not released |
+
 ## Open decisions (waiting on the owner)
 1. Console test: release-0-3-0.test.ts (a, b or c). Source: plan sections 38, 40.
 2. Home Terms credit wording for Bingo (release 2.6.6). Source: plan sections 38, 40.
