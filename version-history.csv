@@ -430,3 +430,4 @@ moneypenny,0.5.6,2026-12-12,FX refresh cron every 6 hours (rates only); runtime 
 "home.townhall-records.com (and hoa., rwa., strata.)",0.8.2,2026-12-12,Approved packs on every page; rupee figures on India pages; HOA pages no longer frozen; footers 0.8.2,DEC-P06-011 and DEC-P06-012,townhall-records 1dbb358,fdcc64bd,releases.csv
 luckydraw.corporatetambola.com,1.6.9,2026-12-12,Claims route checks the device always; client sends device; cache cb-game-v37,Step 43 finding (GROUP_C_REVIEWS),corporate-luckydraw e830b3e,6c1a65a6,releases.csv
 vastu-draw.pages.dev,1.0.7,2026-12-12,Open-source notices link live; version 1.0.7,Step 026 evidence,vastu-draw 4a92930,ee4493f1,releases.csv
+"home.townhall-records.com (and hoa., rwa., strata.)",0.8.3,2026-12-13,Wording follow-ups from audit rounds; footers 0.8.3,DEC-P06-013 to 017,townhall-records 80bc6e1,3b7559b9,releases.csv
