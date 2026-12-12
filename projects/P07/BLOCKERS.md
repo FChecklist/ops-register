@@ -43,3 +43,9 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 - R15: try the rollback once, using projects/P07/ROLLBACK.md (dashboard steps).
 - R19: name the person who watches errors and uptime.
 - R20: approve projects/P07/SUPPORT-STEPS.md before the first customer.
+
+## DEC-P07-004 (12 Dec 2026): RLS line accepted in the owner-apply roles file
+- Decision: the row-level-security line in db/console/0001_console_roles.sql stays, as part of the table definition (safe by default). Recommended option, owner delegation; coordinator decision.
+- The file is marked NOT APPLIED and changes no live database by itself. Applying it is a live database write and stays OWNER-ONLY, after a backup.
+- Proof nothing runs it: grep of the whole repo for "0001_console_roles" and "db/console" finds no reference; no CI step, script or migration runner reads db/console.
+- Head under audit: 924c1d8 (PR veridian-dpdp #10).
