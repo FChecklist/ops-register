@@ -160,3 +160,5 @@ The missing files mean the DB record points at code that is not on main. Each ro
 - The partner's small-run failures could not be read (logs had no failure text). CI is the authority, so the partner run is treated as environmental.
 - PR 517 (test-only timeout) green on CI (Test and Offline e2e success), both audits PASS; ready for coordinator merge.
 - USB status line: pending. Waiting for the USB templates to merge before the USB documents start.
+
+USB status: IN PROGRESS. Evidence: constitution, requirements, business rules and test cases exist in open PR [FChecklist/projexa#516](https://github.com/FChecklist/projexa/pull/516) (not merged to main, so not yet linked). Registers COMPONENT, WIRING_MAP, FILE_PATH, SCREEN and TRACEABILITY are MISSING. Checked 12 Dec 2026 in ops-register.

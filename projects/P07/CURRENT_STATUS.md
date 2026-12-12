@@ -24,3 +24,5 @@ Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Sour
 - Audit A (falsify) PASS, Audit B (yes/no) PASS on 924c1d8 (SQL judged as a document; DEC-P07-004).
 - Checklist steps: none marked YES. Steps 1, 2, 4, 5, 8, 11, 12 need UI and server wiring (module 1 part 2).
 - Owner step: apply db/console/0001_console_roles.sql (NOT APPLIED; live DB write).
+
+USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).

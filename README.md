@@ -44,6 +44,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | governance/DEPLOYMENT_POLICY.md | CANONICAL (new, draft) | Who deploys, release steps in order, database steps, rollback |
 | governance/SESSION_CONTINUITY_POLICY.md | CANONICAL (new, draft) | Session start and end protocols, status files, handovers |
 | governance/PRODUCT_DOCS_STANDARD.md | CANONICAL (new, draft) | Documentation standard for each product repo docs/ folder (docs only) |
+| governance/UNIVERSAL_SOFTWARE_BLUEPRINT.md | CANONICAL (new, 12 Dec 2026) | USB standing policy: 24 components in 6 layers, 17 spec fields, 7 status words, gap table (what exists), change impact checklist, DEC-USB-001 |
 | portfolio/PORTFOLIO_INVENTORY.md | CANONICAL (new) | Per-product identity, hosting, versions, docs, tests, gaps, conflicts |
 | portfolio/PROJECT_REGISTRY.md | CANONICAL (new) | Owner priorities mapped to codes, groups and checklists |
 | portfolio/PROJECT_HEALTH.md | CANONICAL (new) | Health score method (owner) and current state: nothing scored yet |
@@ -142,6 +143,12 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | templates/TEST_PLAN_TEMPLATE.md | CANONICAL (new, template) | Template: test plan table |
 | templates/RELEASE_CHECKLIST_TEMPLATE.md | CANONICAL (new, template) | Template: release gates checklist |
 | templates/SESSION_HANDOVER_TEMPLATE.md | CANONICAL (new, template) | Template: session handover file |
+| templates/COMPONENT_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: 24-component register, 17 fields, input and output spec (USB) |
+| templates/WIRING_MAP_TEMPLATE.md | CANONICAL (new, template) | Template: component wiring chain and 8 defect checks (USB) |
+| templates/FILE_PATH_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: file path, env variable name and migration register (USB) |
+| templates/SCREEN_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: screen register and per-screen checks (USB) |
+| templates/TRACEABILITY_MATRIX_TEMPLATE.md | CANONICAL (new, template) | Template: requirement to component to rule to test to result matrix (USB) |
+| templates/LOGIC_DOCS_TEMPLATE.md | CANONICAL (new, template) | Template: one logic file with 6 sections: processing, business logic, business rules links, conditional scenarios, workflows, calculations (USB) |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
