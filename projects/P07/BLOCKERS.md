@@ -73,3 +73,6 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 
 ## Owner ask (0.2.8 refund text, 12 Dec 2026)
 - public/refund/index.html line 66: "The refund goes to the original payment method (UPI, card, net banking…)". Conditional policy text, not a claim that payment works today. Owner decides whether it stays. Exact sentence as above. Legal text: not edited by agents.
+
+## Owner ask (12 Dec 2026): Gmail dot aliases
+- Should the sign-in rate limit and lock treat Gmail dot variants (a.b@gmail.com and ab@gmail.com) as one mailbox, as they already are for plus-tags (DEC-P07-005)? Recommendation: yes. Reply yes, or no, or name another rule.
