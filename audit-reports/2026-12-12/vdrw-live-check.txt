@@ -1,0 +1,29 @@
+P10 Vastu Draw (VDRW) live and repo check, 12 Dec 2026
+Read only. No deploy, no edit to the live site.
+
+Live site https://vastu-draw.pages.dev (curl, read 12 Dec 2026)
+  /                    200  text/html   1660 bytes
+  /privacy.html        308 -> /privacy 200  1927 bytes
+  /terms.html          308 -> /terms 200    1432 bytes
+  /robots.txt          200  Allow: /; Sitemap line
+  /sitemap.xml         200  lists /, /privacy, /terms
+  /version.json        200  {"app":"1.0.2","drawFormat":2,"database":0}
+  /version.json header Cache-Control: no-cache
+  / header             no X-Robots-Tag noindex
+  /_headers            404 (file not served)
+  /LICENSE             200
+  Privacy page: no 10-digit phone number found (mobile number removed)
+
+Repo vastu-draw (FChecklist/vastu-draw, private)
+  main head b5bfa95; VERSION 1.0.2 (matches live)
+  Tags seen: v1.0.0; the 1.0.2 tag is named "1.0.2" (no v prefix) - naming gap to fix at next release
+  CI on main: test workflow SUCCESS (run 48836138061)
+  Branch protection on main: API 403 (private repo, current plan). Owner item.
+  Secret pattern scan of tracked files (AWS key, GitHub token, private key, live Stripe key, api key assignment): no hits.
+
+Merged in this check
+  PR 8  palette.test.js (CL-VDRW-046): MERGED. CI SUCCESS. Two read-only audits PASS.
+  PR 14 docs (CL-VDRW-087, wording): MERGED at head 85f578c. CI SUCCESS. Two read-only audits PASS.
+
+Not done here
+  Phone and laptop device tests (owner). Sync live tests (relay not deployed).
