@@ -361,7 +361,7 @@ Count: VERIFIED COMPLETE 0; IMPLEMENTED - NOT VERIFIED 16; IN PROGRESS 4; BLOCKE
 - Source code file paths: R/functions/_lib/store.js (getActivities); C:/ct/scheduler/README.md.
 - API dependencies: POST /api/send-run; POST /api/activities.
 - Security requirements: owner token needed for any trigger.
-- Error scenarios: scheduled runs failed; cause unknown; no run log in repo.
+- Error scenarios: 10 Dec runs of linkedin-daily-report, daily-metrics-and-errors and email-system-daily-afternoon failed with "Autocompact is thrashing" (context refilled within 3 turns, three times; the error names oversized instruction files as the cause). 9 Dec runs failed with "weekly limit reached". All three succeeded on 11 Dec. Source: scheduled-task run history (list_task_runs), read-only. Also: the 11 Dec afternoon run summary reports tina@ sent 89 with 49 bounced, which conflicts with the "no sends since 4 Dec" note in the S-A handoff; owner to check.
 - Test cases: none.
 - Actual implementation status: BLOCKED.
 - Version history: 2f82bb2 (daily register); b4196c9 (activity_runs table); no scheduler commit for this app found.
@@ -537,3 +537,10 @@ Gaps from the wiring:
 - Sender readiness: lisa and jia have no from address, so live sends are refused for them; tina cannot send through this code at all.
 - Owner items: confirm DAILY_MKTG, sender addresses, the Cloudflare Email REST path, and the brand-sync migration (not applied).
 - Not verified here: live D1 schema, live endpoints, deploy id and rollback id (releases.csv says unverified), login cookie behaviour, Cloudflare Email path, the remote branch feat/v0.4.1-brand-products content, and the cause of the 10 Dec failures.
+
+## Template reconciliation (12 Dec 2026)
+Compared with templates/COMPONENT_REGISTER_TEMPLATE.md on master. Material differences, not yet converted:
+- Component IDs: the template wants PROJ-C01 to C24 in one 24-row table; this register uses USB component numbers 01 to 24 in sections.
+- Field set: the template's 17 fields (owner role, input/output IDs, business rule IDs, screen IDs, file paths, test case IDs, evidence, last verified date) differ from this register's 17 fields (purpose, objective, functionality, etc.). Missing here: owner role, screen IDs, test case IDs, last verified date.
+- Target location: the template says docs/technical/COMPONENT_REGISTER.md in the product repo; this copy is in the registry.
+Conversion to the template layout is a follow-up; no facts were changed to fit it.

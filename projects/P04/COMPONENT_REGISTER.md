@@ -557,5 +557,13 @@ Gaps found by reading the wiring:
 - Stale checklist rows: CL-MONEYPENNY-PAYMENTS-01 says live 0.1.0; CL-ITSERVICES-02 says 0.2.0 live; CL-MONEYPENNY-PAYMENTS-07 says checkout charges old pack amounts. These are older than the CHANGELOGs.
 - Scheduler: mnp `scheduled()` exists but `wrangler.toml` has no cron; registry says a scheduler was set up 5 Dec. Where it lives is UNKNOWN.
 - Cross-layer: security (keys hashed, signed callbacks, fail-closed Hub switch) is in code and tests. Monitoring is only `/health` (no alert in repo). Backup and recovery: no backup code found; mnp `wrangler` rollback ids are in CHANGELOG; the owner must verify them in the Cloudflare dashboard (reg:projects/P04/RELEASE_NOTES.md).
-- Could not verify: live `/health` values, live Worker and Pages versions, live switch state, Razorpay account and mode, webhook health today, secret presence (`ITS_SITE_KEY`, Razorpay keys, `RESEND_API_KEY`), the schedule, owner group codes (BLOCKERS item 4), and the 12 owner S-A items (not in this repo).
+- Live read 12 Dec 2026 (GET only): https://moneypenny.corporatetambola.com/health returned HTTP 200, ok:false, db:true, rail.ok:true, fx.state "stale" as of 2026-12-04. GET /v1/admin/settings without a key returned 401. So the payment switch values (kill_switch and similar) are UNKNOWN; ACCESS REQUIRED: owner admin key.
+- Could not verify: live `/health` values (partly read, see above), live Worker and Pages versions, live switch state, Razorpay account and mode, webhook health today, secret presence (`ITS_SITE_KEY`, Razorpay keys, `RESEND_API_KEY`), the schedule, owner group codes (BLOCKERS item 4), and the 12 owner S-A items (not in this repo).
 - Next owner-needed items: decide the switch state; re-read the webhook path; confirm group codes; one owner-walked payment (BLOCKERS items 1 to 3).
+
+## Template reconciliation (12 Dec 2026)
+Compared with templates/COMPONENT_REGISTER_TEMPLATE.md on master. Material differences, not yet converted:
+- Component IDs: the template wants PROJ-C01 to C24 in one 24-row table; this register uses USB component numbers 01 to 24 in sections.
+- Field set: the template's 17 fields (owner role, input/output IDs, business rule IDs, screen IDs, file paths, test case IDs, evidence, last verified date) differ from this register's 17 fields (purpose, objective, functionality, etc.). Missing here: owner role, screen IDs, test case IDs, last verified date.
+- Target location: the template says docs/technical/COMPONENT_REGISTER.md in the product repo; this copy is in the registry.
+Conversion to the template layout is a follow-up; no facts were changed to fit it.
