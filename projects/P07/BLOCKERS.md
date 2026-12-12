@@ -12,3 +12,8 @@
 | 8 | Rollback ids for live 0.2.3 | UNVERIFIED | Registry says deploy 1b057898, rollback 8a0f420e (also 84a4c821 in CL-DPDP-11). Cannot confirm from here. Owner or Cloudflare Pages check. |
 | 9 | Other owner items in the 100-step count (22) | OWNER-NEEDED | List is not in this repo. |
 | 10 | Failing app tests | RESOLVED on PR #8 (CI green, 941 pass). Real remaining gap: sign-in mail route and compliance-tracker mail code must match the 139 rule in their own repo (compliance-tracker PR #2235 open, not merged). | Merge decision for PR #2235 is an owner decision. |
+
+## Decisions and gate records (12 Dec 2026)
+- **DEC-P07-001 (public documents):** recommended option recorded: no internal documents are published. The /dpa.html legal text and any list of documents to publish stay on the owner list. Source: coordinator message, under the owner's delegation ("choose the recommended option").
+- **Rollback id, verified 12 Dec 2026 read-only** (`wrangler pages deployment list --project-name veridian-dpdp-app`): newest Production deploy is **1b057898-566b-4154-a052-a9037710f855** (main, commit d6c05ae = live 0.2.3). 8a0f420e is the old 0.2.2 deploy and is NOT the rollback.
+- **Release 0.2.7:** deploy the audited head 5fbc0a5 (veridian-dpdp PR #8, on top of PR #7) through the existing workflow dpdp-app-deploy.yml (Cloudflare Pages only; no Supabase edge function deploy; no database write).
