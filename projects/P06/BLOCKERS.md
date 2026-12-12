@@ -9,3 +9,16 @@
 | 5 | Meetings and elections: not built, no DNS | Later (not in release 1) |
 | 6 | Other owner items in the 100-step count (29) | OWNER-NEEDED; list not in this repo |
 | 7 | Repo default branch recorded as a dated feature branch name | UNKNOWN; check |
+
+## Owner one-line asks from the flowchart gaps (12 Dec 2026)
+- T20: switch payments on in test mode, then make one real low-value payment. (OWNER)
+- R23: decide the merge of the release branch into the default branch (default is townhall-items-2026-11-02). (OWNER)
+- R25: name the person and tool for error and uptime watch. (OWNER)
+- T02 / T06: decide when the console sign-in link appears. (OWNER)
+- T11: confirm the meetings and elections launch date (not in release 1). (OWNER)
+- T17: approve a browser walk of voting after release 1. (OWNER)
+- T24: approve the cancellation wording. (OWNER)
+- T30: decide the retention period. (OWNER)
+- R13: confirm which commit the second audit must pass. (OWNER)
+- T03: confirm the two visitor routes for release 1. (OWNER)
+- T28: accept the webhook rate-limit exception, or ask for a limit. (OWNER)
