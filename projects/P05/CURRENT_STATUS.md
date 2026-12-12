@@ -8,9 +8,12 @@ Date: 12 Dec 2026, first status note of this session. Owner for this file: P05 G
 ## Release state
 - Housie 1.17.14: live, recorded in registry.
 - Bingo 1.8.8: live, recorded in registry.
-- Lucky Draw 1.6.7: NOT released. Refund wording is held.
+- Lucky Draw 1.6.7: NOT released. Refund wording is held (strict Housie 2.3 rule to be applied; DEC-P05-010).
 - Console 0.4.16: NOT released. PR 30 is red on tests/release-0-3-0.test.ts (test expects 21 releases, version.json caps at 20).
-- Home 2.6.5 live; 2.6.6 (Terms wording) prepared, not published.
+- Home 2.6.6 IS LIVE (correction, 12 Dec 2026): deployed as Pages deployment bcf62a05 from commit 7e873b1 (tag v2.6.6). Verified: version.json 2.6.6, Open Console present, new Terms text, / /games /pricing /terms 200. Rollback 7b6aebbf (2.6.5 build of 896ba88). Earlier line 'not live' was wrong.
+- Console 0.4.17 LIVE (12 Dec 2026): deployment 3e9a2b54 from commit d8abc5f (tag v0.4.17). Verified: version.json 0.4.17; /terms and /privacy 302 to Home; / /games/ /signin 200. Rollback f9b0b9ac (0.4.16 build of a67c248).
+- Console 0.4.16 was already LIVE from 8 Dec 2026 (the earlier 'not released' note was wrong).
+- corporate-home PR 22 (old branch from 2.6.4): closed as superseded. PR 23 (rebased, head b8b6773 = deployed code + changelog-only commit): open, not merged; coordinator to decide.
 
 ## Decisions taken (recommended options, see DECISION_REGISTER)
 - DEC-P05-001 console test: option a.
