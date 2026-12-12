@@ -11,8 +11,11 @@ docs/
   product/             what the product is, for whom, what it does
   business-rules/      the rules as plain sentences, with rule ids (see templates)
   technical/           architecture, data, integrations, env variable NAMES only
+                       + USB registers: COMPONENT_REGISTER.md, COMPONENT_WIRING_MAP.md,
+                         FILE_PATH_REGISTER.md, SCREEN_REGISTER.md, DATABASE data dictionary
   development/         how to run, build, branch, test locally
   quality/             test plan, test runs, audit notes (links to tests.csv rows)
+                       + REQUIREMENT_TRACEABILITY_MATRIX.md (USB)
   releases/            release notes per version (links to CHANGELOG.md)
 ```
 
@@ -20,11 +23,13 @@ docs/
 | Folder | Put here | Use this template |
 |---|---|---|
 | product/ | constitution, scope, users, journeys | [../templates/PROJECT_CONSTITUTION_TEMPLATE.md](../templates/PROJECT_CONSTITUTION_TEMPLATE.md) |
-| business-rules/ | rule sheets (PROD-, AUTH-, PAY-, USER-, E2E-, SEC-, DATA-, NOTIF- ids) | [../templates/PRODUCT_RULES_TEMPLATE.md](../templates/PRODUCT_RULES_TEMPLATE.md), [../templates/AUTHENTICATION_RULES_TEMPLATE.md](../templates/AUTHENTICATION_RULES_TEMPLATE.md), [../templates/PAYMENT_RULES_TEMPLATE.md](../templates/PAYMENT_RULES_TEMPLATE.md), [../templates/E2E_WORKFLOW_TEMPLATE.md](../templates/E2E_WORKFLOW_TEMPLATE.md) |
-| technical/ | architecture, data owner, integrations, env names | none (free text, short) |
+| business-rules/ | rule sheets (PROD-, AUTH-, PAY-, USER-, E2E-, SEC-, DATA-, NOTIF- ids); USB logic documents (PROCESSING_LOGIC, BUSINESS_LOGIC, BUSINESS_RULES links, CONDITIONAL_SCENARIOS, WORKFLOW_SPECIFICATIONS, CALCULATION_RULES) in one file `LOGIC.md` from [../templates/LOGIC_DOCS_TEMPLATE.md](../templates/LOGIC_DOCS_TEMPLATE.md) | [../templates/PRODUCT_RULES_TEMPLATE.md](../templates/PRODUCT_RULES_TEMPLATE.md), [../templates/AUTHENTICATION_RULES_TEMPLATE.md](../templates/AUTHENTICATION_RULES_TEMPLATE.md), [../templates/PAYMENT_RULES_TEMPLATE.md](../templates/PAYMENT_RULES_TEMPLATE.md), [../templates/E2E_WORKFLOW_TEMPLATE.md](../templates/E2E_WORKFLOW_TEMPLATE.md) |
+| technical/ | architecture, data owner, integrations, env names; USB registers (component, wiring map, file path, screen) from [../templates/COMPONENT_REGISTER_TEMPLATE.md](../templates/COMPONENT_REGISTER_TEMPLATE.md), [../templates/WIRING_MAP_TEMPLATE.md](../templates/WIRING_MAP_TEMPLATE.md), [../templates/FILE_PATH_REGISTER_TEMPLATE.md](../templates/FILE_PATH_REGISTER_TEMPLATE.md), [../templates/SCREEN_REGISTER_TEMPLATE.md](../templates/SCREEN_REGISTER_TEMPLATE.md) | none (free text, short) |
 | development/ | run and build steps, branch and PR rules | none |
-| quality/ | test plan and test log | [../templates/TEST_PLAN_TEMPLATE.md](../templates/TEST_PLAN_TEMPLATE.md) |
+| quality/ | test plan and test log; requirement traceability matrix (USB) | [../templates/TEST_PLAN_TEMPLATE.md](../templates/TEST_PLAN_TEMPLATE.md), [../templates/TRACEABILITY_MATRIX_TEMPLATE.md](../templates/TRACEABILITY_MATRIX_TEMPLATE.md) |
 | releases/ | release notes, rollback ids | [../templates/RELEASE_CHECKLIST_TEMPLATE.md](../templates/RELEASE_CHECKLIST_TEMPLATE.md) |
+
+**USB rule:** the USB files are added only where the document is missing. A document that already passes quality is linked, never rewritten. See [UNIVERSAL_SOFTWARE_BLUEPRINT.md](UNIVERSAL_SOFTWARE_BLUEPRINT.md).
 
 ## 3. Rules for every docs file
 1. Plain English. Short sentences. A non-technical owner must be able to read it.

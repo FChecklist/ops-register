@@ -24,3 +24,5 @@ Next: owner answers in projects/P10/BLOCKERS.md; device tests when owner is read
 
 ## Decisions
 - DEC-P10-001 (12 Dec 2026): privacy wording for sync approved (owner delegated recommended option, via coordinator). Record only; the text is in vastu-draw PR 15.
+
+USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).

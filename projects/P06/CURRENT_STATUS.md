@@ -10,3 +10,5 @@
 | Public key hash in a public repo | Found; **rotation is owner-only**. Rotation steps to be written; do not copy the value. | SESSIONS-24H section 3 step 4 |
 
 Proven: 0 points.
+
+USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).
