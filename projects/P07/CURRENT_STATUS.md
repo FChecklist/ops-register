@@ -1,13 +1,28 @@
-# P07 current status (as of 12 Dec 2026)
+# P07 DPDP current status (as of 12 Dec 2026, about 10:45 IST)
+
+Plain status. "Live" means checked on the live site today. Nothing here is a release.
 
 | Item | Status | Evidence |
 |---|---|---|
-| Live version 0.2.3 | Live | VERSIONS.csv |
-| Source for 0.2.3 | **ACCESS REQUIRED / missing** | plan section 40 |
-| Duplicate repo | `veridian-dpdp` is a copy of the app inside `compliance-tracker` | VERSIONS.csv note; SESSIONS-24H section 3 step 5 |
-| Failed app test run | Blocked: "DPDP failing tests stay recorded as blocked" (coordinator default) | plan section 25 |
-| Backup address | Gmail kept for now (owner, 11 Dec) | plan section 26 |
-| Checklist CL-DPDP | Live 5, Open 9, Built 0, Audited 0, Proven 0 | INDEX |
-| 100-step count | DPDP 8 YES / 6 NO / 64 LATER / 22 OWNER (not rescored) | plan section 39 |
+| Live version | **0.2.3** (live /version.json says 0.2.3, file date 2026-12-03) | GET https://dpdp.veridian-aios.com/version.json, 12 Dec 2026 |
+| 0.2.3 source | **FOUND**. FChecklist/compliance-tracker commit `d6c05ae1352c6332d906dc2edf92276f87a00e00` (dpdp-app 0.2.3, PR #2225, 4 Dec). Contains drizzle/ (679 files), src/app/dpdp (54), sign-in mail route supabase/functions/dpdp-auth-send-email (5). Nothing invented. | `gh api` on the commit; `git ls-tree` on the commit |
+| Live build match | Not proven. A rebuild of veridian-dpdp 0b5289a gives a different bundle hash than the live site. Owner or deploy record needed. | S-B2 notes, 11 Dec |
+| Test run, PR 7 head 5301961 (0.2.7) | CI red. Cause: missing cross-repo files, not product code. | CI run 48794038846 |
+| Fix branch, PR #8 (draft, stacked on PR 7) | ec57a1f: CI step pins compliance-tracker d6c05ae1 and copies the fixtures (never committed). 0c0b0aa: pins the sign-in sender in one test list. **CI green: 941 pass, 0 fail, 61 files.** | run 48933563046 (1 fail, the pin), run 48933690755 (success) |
+| Read-only audit of PR #4 | Done. PR 4 would publish internal docs (docs/icp, docs/eval, OPERATIONS.md, DEPLOY.md, data/*.yaml and more). Owner decides. Nothing changed. | side-session notes: p07-source-recovery-and-pr4-audit.md |
+| Phase B code audit | Automated scan done on 5301961: no real secret pattern in tracked files; personal Gmail (owner-accepted, plan section 26) in 3 tracked files; "Ghaziabad" in one legal-audit doc. Five-point review by two independent auditors on 0c0b0aa: started. | this file; agent reports to follow |
+| Release 0.2.7 | **Not released.** Gates: (1) two audits PASS on exact head 5fbc0a5 (Audit A and B, 12 Dec): **MET**; (2) CI green on 5fbc0a5: 942 pass / 0 fail: **MET**; (3) rollback id recorded and verified: **MET** 1b057898 (verified 12 Dec); (4) public documents: **DEC-P07-001 recorded** (no internal documents published); (5) live check after deploy. | BLOCKERS.md |
+| CL-DPDP checklist | Live 5, Open 9, Built 0, Audited 0, Proven 0 (unchanged; no row changed to YES without evidence) | checklists/CL-DPDP.csv |
+| 100-step count | DPDP 8 YES / 6 NO / 64 LATER / 22 OWNER (not rescored) | coordinator plan section 39 |
 
 Proven: 0 points.
+Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Source of 0.2.3 backend and migrations: FChecklist/compliance-tracker.
+
+## Console module 1, rules part (12 Dec 2026)
+- Merged to veridian-dpdp main: PR #10, merge commit f88dc68 (head 924c1d8). Not reachable from the site; no deploy (dispatch only). Live still 0.2.7.
+- CI on 924c1d8: 963 pass, 0 fail, 62 files (run 48942186610).
+- Audit A (falsify) PASS, Audit B (yes/no) PASS on 924c1d8 (SQL judged as a document; DEC-P07-004).
+- Checklist steps: none marked YES. Steps 1, 2, 4, 5, 8, 11, 12 need UI and server wiring (module 1 part 2).
+- Owner step: apply db/console/0001_console_roles.sql (NOT APPLIED; live DB write).
+
+USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).

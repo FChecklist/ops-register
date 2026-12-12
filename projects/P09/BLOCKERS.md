@@ -1,9 +1,30 @@
-# P09 blockers and owner items
+# P09 blockers and owner asks
 
-| # | Item | Type |
-|---|---|---|
-| 1 | Public Turnstile site key from the Cloudflare widget `rajatsir-one-page` | OWNER-NEEDED (owner copies it; session does not handle the secret side) |
-| 2 | Startup address: `startup.rajatsir.com` or `startupcoach.rajatsir.com` | OWNER-NEEDED (change nothing until answered) |
-| 3 | Two audits and a test run on the release commit not recorded | Open (builder) |
-| 4 | Version state conflict (built vs live 1.4.0) | Open; check live |
-| 5 | Other owner items in the 100-step count (9) | OWNER-NEEDED; list not in this repo |
+Updated 12 Dec 2026 by the P09 session. Each ask is one line. Owner decides; the session does not change secrets, DNS, mail or payments.
+
+| # | Owner ask (one line) | Why | Status |
+|---|---|---|---|
+| B-1 | Confirm checkout stays closed for release 1 (recommended). | S12 | Open |
+| B-2 | Decide the payment keys: recommended is payments only on IT Services. Then move or remove RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET and PAY_SERVICE_KEY from the product's Pages project, per the IT Services rule. | S13, S18 | Open |
+| B-3 | Approve one live free booking run (you make it, not the session). Also decide to keep the own e-mail code sign-in (S04). | S03, S04 | Open |
+| B-4 | Switch BOOKING_MAIL_LIVE on for one test, check one confirmation mail arrives, then say yes or no to keeping it on. | S06, S07 | Open |
+| B-5 | Accept the release-1 process: you read each booking yourself (no read-back page yet). | S09 | Open |
+| B-6 | Accept in writing the open risks: retention job not scheduled (S20), and the earlier audit findings closed as recorded (R10). | R10, S20 | Open |
+| B-7 | Check the privacy notice against the stored fields (names, mobile, e-mail, time). | R02 | Open |
+| B-8 | Approve the merge of the release branch to a default branch (rajatsir-site has none yet). | R20 | Open |
+| B-9 | Name the person and the tool that watch errors and uptime. | R22 | Open |
+| B-10 | Read the offer on the page against the product and confirm the wording. | S02 | Open |
+| B-11 | Test the erase SQL once on a test row (not a real person). | S10 | Open |
+| B-12 | Set the grievance inbox and run one test mail to it. | S22 | Open |
+| B-13 | Turn off the Cloudflare Web Analytics beacon in the dashboard, or accept the one blocked console message (R05). | R05 | Open |
+| B-14 | Test the main pages on phone mobile data and do a manual keyboard and screen-reader check on the forms; confirm no user count is promised. | R06, R07, R08 | Open |
+
+Other items already in this file before 12 Dec: the 100-step owner items (9) are not in this repo.
+| B-15 | Confirm the sender for sign-in codes. Today the sign-in mail is sent from coaching@veridian-aios.com (default in functions/_lib/mail.ts, no MAIL_FROM secret set). Set MAIL_FROM to a rajatsir.com sender, or accept the default. | Sign-in mail brand (docs/technical/COMPONENT_WIRING_MAP.md step 5) | Open |
+| B-16 | Approve this sentence for the privacy notice (RS-11), to be added by the owner-approved patch. Draft: "When you book, we keep your name, mobile number, e-mail address, the purpose you give and the time you choose, for up to 365 days after your discussion. We also keep a one-way code made from your internet address (not the address itself), which changes every day; it is kept with your booking to limit repeated requests." Note: the 365-day deletion job is still off (B-6), so the sentence is only true once the owner switches the job on. | RS-11 (66) | Open |
+| B-17 | Approve or change the two drafts before the site uses them: docs/SUPPORT.md and docs/USER_GUIDE.md (rajatsir-site PR 14). | steps 95, 96 | Open |
+| B-18 | Confirm that the Startup console, Moneypenny credits and payments are not part of this site, so the 60 related steps are NOT APPLICABLE (list in NEXT_ACTIONS step 2). | 81 steps | Open |
+| B-19 | Decide whether the e-mails (sign-in code, booking confirmation, owner alert) carry the 139 mark. Today only the pages do. | 71 | Open |
+| B-20 | Decide whether /version.json should show a commit id. A file cannot name its own commit, so the id would be the previous deployment's commit only. | 86 | Open |
+| B-21 | Accept the apex and www redirects (301 to startup) as meeting "answers 200", or ask for them to serve the page directly. | 93 | Open |
+| B-22 | Decide whether to add an automated end-to-end test of the whole booking journey to CI (the e2e folder exists, not run). | 20, 38, 46 | Open |

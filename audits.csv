@@ -279,3 +279,20 @@ moneypenny PR13 head ab16b62 (0.5.4 refund default 0),0.5.4,mnp054-B (Haiku yes/
 bingo.corporatetambola.com,PR27 head af6aa47 (1.8.8),"Auditor A (S-B2 audit clone)","IN SCOPE, with one flag: #4 (K3 stored-proof hash change) needs explicit owner sign-off. NOT a literal PASS. Owner decision open.",2026-12-12,audit-reports/2026-12-12/bingo-af6aa47-A.txt
 bingo.corporatetambola.com,PR27 head af6aa47 (1.8.8),"Auditor B (S-B2 audit clone)","IN SCOPE for all behaviour changes (rows 1-8). OUT OF SCOPE list: none. NOT a literal PASS word.",2026-12-12,audit-reports/2026-12-12/bingo-af6aa47-B.txt
 bingo.corporatetambola.com,PR27 re-audit of 03140416 (docs-only diff to af6aa47; NOT af6aa47 itself),"Auditor B (narrow re-audit)","PASS",2026-12-12,audit-reports/2026-12-12/bingo-03140416-reauditB.txt
+
+rajatsir-site 1.4.0 release commit e9a0fa1,1.4.0,"M1 (read-only review, earlier session)",PASS,2026-12-11,side-session notes (S-C2 folder): audit-M1-e9a0fa1.md
+rajatsir-site 1.4.0 release commit e9a0fa1,1.4.0,"M2 (read-only review, earlier session)",PASS (conditional on b7ce5d11 being live; checked 12 Dec: yes),2026-12-11,side-session notes (S-C2 folder): audit-M2-e9a0fa1.md
+rajatsir-site 1.4.1 head bfca2fb,1.4.1,M3-A3 (independent read-only audit),PASS,2026-12-12,side-session notes S-C2 / P09 folder (audit reports named by session)
+rajatsir-site 1.4.1 head bfca2fb,1.4.1,M3-B3 (independent read-only audit),PASS,2026-12-12,side-session notes S-C2 / P09 folder (audit reports named by session)
+rajatsir-site 1.4.1 (history),1.4.1,A (independent),FAIL on e4e4b9f: docs and version text; fixed in bfca2fb,2026-12-12,side-session notes P09 folder
+rajatsir-site 1.4.1 (history),1.4.1,B (independent),FAIL on e4e4b9f: version text and test; fixed in bfca2fb,2026-12-12,side-session notes P09 folder
+rajatsir-site 1.4.1 (history),1.4.1,A2 (independent),FAIL on 032a74c: commit reference; fixed in bfca2fb,2026-12-12,side-session notes P09 folder
+rajatsir-site 1.4.1 (history),1.4.1,B2 (independent),FAIL on 032a74c: docs deployment IDs; fixed in bfca2fb,2026-12-12,side-session notes P09 folder
+rajatsir-site 1.4.2 head 131dd62,1.4.2,A9 (independent read-only audit),PASS,2026-12-12,side-session notes (P09 audit reports); CI 48952891287
+rajatsir-site 1.4.2 head 131dd62,1.4.2,B9 (independent read-only audit),PASS,2026-12-12,side-session notes (P09 audit reports); CI 48952891287
+rajatsir-site 1.4.2 (history),1.4.2,A4 / B4,"FAIL on c34a7cc (version text, rollback line)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A5 / B5,A5 FAIL on fb00cca (version text); B5 PASS (superseded),2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A6 / B6,"FAIL on 961ce49 (rollback line, file count)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A7 / B7,"FAIL on c135a9c (deploy-id claims, runbook sync)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A8 / B8,"FAIL on d9291fa (knowledge line, runbook rollback line)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+jyotish-engine (LALKTB),main d9a9d1d (PR #10 merged, v0.1.1),independent subagent (second audit; read-only),DEFECT: 2 files still had /home/claude; loader crashed on bad line or folder; CHANGELOG wrongly said file is in repo; fixed in PR #11 (v0.1.2),2026-12-12,projects/P11/CURRENT_STATUS.md (report C:/ct/_scratch/p11-audit2-d9a9d1d.md is on the S-A2 laptop only)

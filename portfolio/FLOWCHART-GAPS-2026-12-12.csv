@@ -1,0 +1,161 @@
+severity,product,box_id,what_happens,status,gap_and_fix,needs_owner,evidence
+Critical,"1. Games (bingo, housie, lucky draw, console, payments)",G06,One account and one console session for all games?,Missing,Owner decides single console login (R2 build),Y,"Checklist 3 and 4 (OWNER), 5 and 6 (LATER)"
+Critical,"1. Games (bingo, housie, lucky draw, console, payments)",G13,Checkout consent: 'I understand there is no refund',Missing,Change consent text to match terms 2.4; owner confirms wording (legal),Y,Checklist 61 (NO: mismatch)
+Critical,"1. Games (bingo, housie, lucky draw, console, payments)",G17,Credits added exactly once (idempotent webhook design),Partly,Owner approves a replayed-webhook test in a test environment,Y,Checklist 53 (design only)
+Critical,"1. Games (bingo, housie, lucky draw, console, payments)",G23,Player cancels a paid game; credits returned,Partly,Align consent text with terms (G13),Y,Checklist 61
+Critical,"1. Games (bingo, housie, lucky draw, console, payments)",G31,Terms and privacy pages live and linked from every page,Missing,Link console to home /terms (fixable without owner),N,Checklist 65 (NO)
+Critical,2. Projexa (projects.projexa-ai.com),P05,Terms and privacy pages visible to a visitor,Missing,Build public terms and privacy pages; link them in the footer (fixable without owner for the pages; owner writes text),Y,"Checklist 65 (NO), 66 (NO); live 307 11 Dec"
+Critical,2. Projexa (projects.projexa-ai.com),P27,Account and data deletion request,Missing,Build deletion flow; owner decides retention first,Y,Checklist 68 (NO)
+Critical,2. Projexa (projects.projexa-ai.com),P28,Retention period decided; deletion job tested,Missing,Owner decides the retention period; engineer builds the job,Y,Checklist 67 (OWNER)
+Critical,2. Projexa (projects.projexa-ai.com),R01,Terms and privacy routes exist and are linked (checklist 65-66),Missing,Build the pages (owner writes text),Y,"Checklist 65 (NO), 66 (NO)"
+Critical,2. Projexa (projects.projexa-ai.com),R02,Full test suite passes in CI on the release commit,Missing,Fix CI failure (no owner decision needed),N,Checklist 75 (NO)
+Critical,2. Projexa (projects.projexa-ai.com),R03,Type check and build pass on the release commit,Missing,Fix and re-run (no owner decision needed),N,Checklist 76 (NO)
+Critical,2. Projexa (projects.projexa-ai.com),R08,Second independent audit gives PASS on the release commit,Missing,Run the independent audit,Y,Checklist 81 (NO)
+Critical,3. DPDP (dpdp.veridian-aios.com),D03,Pricing page: a ₹99 trial pack for 3 months 'before you pay',Missing,"Owner to confirm: hide or label the trial until payments are live, or build payments first",Y,Live /pricing/ text (11 Dec); checklist 47-63 (LATER)
+Critical,3. DPDP (dpdp.veridian-aios.com),D08,Sign in to the DPDP console (/app/)?,Missing,Owner decides when sign-in is built; add a clear sign-in route,Y,Checklist 1-12 (LATER)
+Critical,3. DPDP (dpdp.veridian-aios.com),D09,"Customer uses a module: notice, consent, data requests, grievance, breach register, children's consent, retention, audit evidence",Missing,Build console first; then walk each module with owner-approved test,Y,Checklist 13-46 (LATER: 8 modules x 4 checks)
+Critical,3. DPDP (dpdp.veridian-aios.com),D10,Module reads only own organisation's data; roles checked on server?,Missing,Build console roles; run cross-account test,Y,"Checklist 7, 8, 9 (LATER)"
+Critical,3. DPDP (dpdp.veridian-aios.com),D11,Customer asks for data to be deleted,Missing,Build deletion flow; test with owner approval,Y,Checklist 68 (LATER)
+Critical,3. DPDP (dpdp.veridian-aios.com),D13,Buys a paid plan or trial: Moneypenny order to IT Services,Missing,Build payments after release 1; owner decides price rule,Y,Checklist 47-50 (LATER); Razorpay key check at 51 (YES)
+Critical,3. DPDP (dpdp.veridian-aios.com),D14,Payment verified by signature; credits added exactly once,Missing,Build and test payment verification (owner-approved test),Y,"Checklist 52, 53 (LATER)"
+Critical,3. DPDP (dpdp.veridian-aios.com),D15,Failed or cancelled payment adds no credits,Missing,Build and test failure path,Y,Checklist 54 (LATER)
+Critical,3. DPDP (dpdp.veridian-aios.com),D19,Retention period decided and deletion job tested,Missing,Owner decides retention period; owner approves deletion test,Y,Checklist 67 (OWNER)
+Critical,3. DPDP (dpdp.veridian-aios.com),D21,No personal data in public repo or logs,Missing,Owner chooses a replacement operator address; then remove it from repo files,Y,Checklist 70 (NO)
+Critical,3. DPDP (dpdp.veridian-aios.com),R07,Second independent audit PASS on the release commit,Missing,"Fix PR7 findings F-2, F-3, F-4 and PR 2235 items; re-audit",N,Checklist 81 (NO)
+Critical,3. DPDP (dpdp.veridian-aios.com),R08,All major audit findings fixed or accepted by owner in writing,Missing,Fix most without owner; owner accepts any rest in writing,Y,Checklist 82 (NO)
+Critical,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R04,Terms page linked from every page,Missing,Add the link (fixable without owner),N,Checklist 65 (NO)
+Critical,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R26,Marketing price matches the price the code charges,Missing,Owner picks the price; then fix copy or table,Y,Checklist 97 (NO)
+Critical,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T18,Tally and public report published; officials' names shown unmasked,Missing,Owner decides masking rule for officials' names; then fix render.ts,Y,Checklist 70 (NO); lifecycle-flake-S-B2.md ('Neha' seen once in 20 runs)
+Critical,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T20,Owner pays for a meeting or election (TEST mode only; switched off),Missing,"Owner switches payments on in test, then one real low-value payment",Y,Checklist 47-49 (LATER); 64 (OWNER: switch on)
+Critical,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R09,Second independent audit gives PASS on the release commit,Missing,Run the independent audit on 067ecc4,Y,Checklist 81 (NO)
+Critical,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R10,All major audit findings fixed or accepted in writing,Missing,Fix the major finding or owner accepts it in writing,Y,Checklist 82 (NO)
+Critical,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R14,Live /version.json shows the released version and commit (versions agree),Missing,Owner decides the live version; fix the file or the registry,Y,"Checklist 86 (NO), 87 (NO); live /version.json read 11 Dec"
+Critical,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S12,Is checkout open for this release?,Partly,Owner confirms checkout stays closed for release 1,Y,"Checklist 48 (LATER), 57 (LATER), 51 (NO)"
+Critical,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S13,Razorpay signature check (HMAC of order and payment id),Partly,Owner decides keep Razorpay here or move to IT Services only,Y,"Checklist 52 (YES: code), 50 (NO: own keys), 51 (NO)"
+Critical,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S18,No payment secret held in the product's Pages project,Missing,Owner moves or removes the keys per the IT Services rule,Y,Checklist 51 (NO)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G02,One clear sign-in link on each entry page?,Missing,Add one sign-in link on every entry page; confirm in a browser (no owner decision needed),N,Checklist 1 (NO: curl+grep on 11 Dec)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G03,"Visitor picks Bingo, Housie or Lucky Draw from the games menu",Partly,Link Lucky Draw to its live host (console code); the label is a release copy call for the owner,N,"Checklist 22 and 31 (YES: menu lists bingo, housie); 39 (NO: Lucky Draw)"
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G04,Lucky Draw: 'Coming soon' then home /contact (dead end),Missing,Point the menu link at luckydraw.corporatetambola.com (fixable in console code),N,Checklist 39 (NO)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G05,Player signs in (Bingo: e-mail code; Housie and Lucky Draw: console-bridge),Partly,Owner decides the single console login; then browser-test the sign-in flow,Y,"Checklist 23, 32, 40 (owner decision), 2 (LATER)"
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G07,Console shows the Moneypenny Credits balance,Partly,Owner approves a signed-in balance check,Y,Checklist 47 (code found; signed-in check not run)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G08,Enough credits to play this game?,Missing,Add a clear not-enough-credits message with a buy link; owner confirms wording,Y,Checklist 56 (no message located; test not run)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G09,Player plays the game; one credit used per game,Partly,Owner approves a credit-deduction retry test,Y,Checklist 55 (code yes; retry test owner)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G12,Server creates the Razorpay order via Moneypenny (placeOrder),Partly,Owner-approved read of the central Moneypenny service,Y,Checklist 49 (order code yes; central service not read; no real payment made)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G19,Invoice issued with invoice number and link,Partly,Owner approves one test e-mail to check invoice delivery,Y,Checklist 60 (code yes; e-mail not tested)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G25,Host role checked on every server write?,Partly,Full write-route role check; owner approves a longer CI run,Y,"Checklist 9, 26, 43"
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G26,Lucky Draw: owner-desk draw,Partly,Longer CI run; input checks on every route,Y,"Checklist 42, 43, 46"
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G27,Results read back in the games console,Missing,Build console read-back after release (R2),N,"Checklist 27, 36, 44 (LATER)"
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G33,Retention: 20 h purge; deletion job tested,Partly,Owner approves a deletion-job test run,Y,Checklist 67 (documented; job not tested)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G36,No personal data in logs,Missing,Drop the address from the log (fixable without owner),N,Checklist 70 (NO)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G37,Rate limits protect open (no sign-in) writes,Partly,Owner approves a longer CI run; check every open write,Y,Checklist 74
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G38,Full test suite passes in CI on the release commit,Partly,Fix failing tests (no owner decision needed),N,Checklist 75
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G39,Type check and build pass on the release commit,Partly,Owner approves a typecheck and build run at live heads,Y,Checklist 76 (owner approval for a run)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G44,A named person watches errors and uptime,Missing,Owner names the person who checks errors and uptime,Y,Checklist 94 (OWNER)
+Major,"1. Games (bingo, housie, lucky draw, console, payments)",G46,Browser console shows no errors on main pages,Missing,Fix CSP hash or remove the beacon (fixable without owner),N,Checklist 77 (NO: curl header check)
+Major,2. Projexa (projects.projexa-ai.com),P02,Signed in already?,Partly,Owner decides sign-in link set for the console (R1 scope),Y,"Checklist 1 (LATER: sign-in link not checked), 7 (YES: signed-out data refused)"
+Major,2. Projexa (projects.projexa-ai.com),P06,Enters e-mail and login code (rate limited on login only),Partly,Owner approves a live sign-in test; limit open writes,Y,"Checklist 10 (NO: not recorded), 74 (NO: only login limited)"
+Major,2. Projexa (projects.projexa-ai.com),P07,Signed-in user is in the console (app shell),Partly,Owner decides sign-in link and identity; walk once,Y,"Checklist 32, 38, 50 (YES: same shell), 1-6 (LATER: sign-in)"
+Major,2. Projexa (projects.projexa-ai.com),P08,"Sidebar menu shown: BOQ, Scope, Progress, Dashboard",Partly,Add or hide P&L and register in the menu (owner decides),Y,"Checklist 13, 31, 37, 49 (YES: menu entries); 43, 54 (NO: P&L, register not in menu)"
+Major,2. Projexa (projects.projexa-ai.com),P12,Scope and change orders,Partly,Owner approves a scope-to-change-order journey test,Y,"Checklist 31, 32, 34 (YES), 33 (NO: journey not run), 35 (YES: write-policy test on 62e87c96)"
+Major,2. Projexa (projects.projexa-ai.com),P13,Progress,Partly,Owner approves a progress journey test,Y,"Checklist 37, 38, 40, 41 (YES); 39, 42 (NO)"
+Major,2. Projexa (projects.projexa-ai.com),P15,Profit and loss (P&L),Missing,Build the page or drop it from release 1; validate the query,Y,"Checklist 43, 44, 45, 46, 48 (NO); live /api/profit-and-loss 401 when signed out"
+Major,2. Projexa (projects.projexa-ai.com),P16,Sumeet register (all 111 rows),Missing,Owner decides whether the register is in release 1,Y,"Checklist 54, 55 (NO), 56-58 (NO: not run)"
+Major,2. Projexa (projects.projexa-ai.com),P18,Manager records a change order or progress update,Partly,Owner approves a write journey test,Y,"Checklist 33, 36, 42 (NO); 35, 41 (YES)"
+Major,2. Projexa (projects.projexa-ai.com),P19,Role check passes on the write?,Partly,Re-confirm the write-policy test on the final head,Y,"Checklist 9 (NO: not tested live with roles), 35 (YES), 41 (YES: re-confirm on final head)"
+Major,2. Projexa (projects.projexa-ai.com),P21,Write refused: role check fails (no change saved),Partly,Owner approves a live role test with two accounts,Y,"Checklist 9 (NO: not tested live with roles), 35 (YES)"
+Major,2. Projexa (projects.projexa-ai.com),P24,Rate limit on every open write,Missing,Add a limit to open writes (fixable without owner),N,Checklist 74 (NO)
+Major,2. Projexa (projects.projexa-ai.com),P25,No secret in repo or built files (scan on record),Missing,Run a secret scan on the release commit,N,Checklist 69 (NO)
+Major,2. Projexa (projects.projexa-ai.com),P26,No personal data in logs or public repo (scan on record),Missing,Run the scan on the release commit,N,Checklist 70 (NO)
+Major,2. Projexa (projects.projexa-ai.com),R12,Version number and CHANGELOG updated,Missing,Bump version and CHANGELOG (fixable without owner),N,Checklist 85 (NO)
+Major,2. Projexa (projects.projexa-ai.com),R13,Live version.json shows the released version and commit,Missing,Add commit id; deploy after approval,Y,Checklist 86 (NO); live 0.2.2 read 11 Dec
+Major,2. Projexa (projects.projexa-ai.com),R16,Rollback id recorded before deploy,Missing,Record rollback id at deploy time,N,Checklist 89 (NO)
+Major,2. Projexa (projects.projexa-ai.com),R17,Rollback tried or exact command written,Missing,Write the rollback command (fixable without owner),N,Checklist 90 (NO)
+Major,2. Projexa (projects.projexa-ai.com),R19,Release branch merged to default branch,Missing,Owner decides after CI is green,Y,Checklist 92 (NO)
+Major,2. Projexa (projects.projexa-ai.com),R21,Error and uptime watch with a named person,Missing,Owner names the person and sets up the watch,Y,Checklist 94 (OWNER)
+Major,3. DPDP (dpdp.veridian-aios.com),D07,Contact: support address or WhatsApp link,Partly,Owner decides fallback address and runs one receipt test,Y,Checklist 72 (OWNER: address shown; receipt not tested)
+Major,3. DPDP (dpdp.veridian-aios.com),D16,Invoice and ledger row with transaction ID,Missing,Build after payment verification,Y,"Checklist 59, 60 (LATER)"
+Major,3. DPDP (dpdp.veridian-aios.com),D20,Secret scan of repo and built files,Partly,Owner confirms placeholder is a public anon value,Y,Checklist 69 (OWNER)
+Major,3. DPDP (dpdp.veridian-aios.com),R01,Full test suite passes in CI on the release commit,Missing,Owner decides scope for split-repo missing files,Y,Checklist 75 (NO); test removal not allowed (Audit A/B)
+Major,3. DPDP (dpdp.veridian-aios.com),R12,Live version.json shows the released version,Missing,Owner approves deploy after merge,Y,Checklist 86 (OWNER); live 0.2.3 checked 11 Dec
+Major,3. DPDP (dpdp.veridian-aios.com),R14,Rollback id recorded before deploy,Missing,Record rollback id before deploy,Y,Checklist 89 (OWNER)
+Major,3. DPDP (dpdp.veridian-aios.com),R15,Rollback tried once or exact command written,Missing,Write rollback command; owner tries it,Y,Checklist 90 (OWNER)
+Major,3. DPDP (dpdp.veridian-aios.com),R17,Release branch merged to default branch,Missing,Owner approves merge,Y,Checklist 92 (OWNER)
+Major,3. DPDP (dpdp.veridian-aios.com),R19,Error and uptime watch with a named person,Missing,Owner names the watcher,Y,Checklist 94 (OWNER)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R01,Full test suite passes in CI on the release commit,Missing,Owner decides names rule; repo CI set-up is a repo decision,Y,Checklist 75 (NO)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R03,Build passes on the release commit,Missing,Owner supplies lawdata input; re-run build,Y,Checklist 76 (NO)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R05,139 mark on e-mails (and every page),Missing,Add the mark to e-mails (fixable without owner),N,Checklist 71 (NO)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R14,All major audit findings fixed or accepted in writing,Partly,Fix flake or owner accepts F1 in writing,Y,Checklist 82 (OWNER)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R18,Live version.json shows the released version and commit,Missing,Owner approves deploy after merge,Y,Checklist 86 (OWNER)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R23,Release branch merged to default branch,Missing,Owner decides the merge,Y,Checklist 92 (OWNER)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R25,Error and uptime watch with a named person,Missing,Owner names the person and tool,Y,Checklist 94 (OWNER)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T02,Public page shows one 'Log in' link to the console,Partly,Owner decides console sign-in timing; then browser-test the flow,Y,Checklist 1 (LATER); 13 (LATER)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T06,Official signs in with passcode (rate limited),Partly,Owner decides console sign-in timing; walk the passcode flow once,Y,"Checklist 3, 10 (YES: rate limit), 1-6 (LATER)"
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T07,"Official runs an election: create, roll, votes, tally, public report",Partly,"Fix privacy-scan flake (owner decision on officials' names, see T18)",Y,"Checklist 15, 16 (YES); lifecycle-flake-S-B2.md; audit-B2 F1"
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T11,Meetings and elections module,Missing,Build after release 1; test then,Y,Checklist 37-46 (LATER)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T17,Voter enters passcode and casts a vote,Partly,Browser walk of voting; owner approves,Y,"Checklist 15 (YES, API), 10 (YES, rate limit)"
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T24,Cancellation and refund rule,Missing,Owner approves cancellation wording; then test,Y,Checklist 61 (OWNER: wording approval)
+Major,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T30,Retention period decided,Missing,Owner decides the retention period,Y,Checklist 67 (OWNER)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R01,Terms link in the footer of every page,Partly,Check live after deploy,N,Checklist 65 (NO: release not deployed)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R02,Privacy page lists exactly what is stored,Missing,Owner checks the notice against stored fields,Y,Checklist 66 (NO)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R03,Full test suite passes in CI on the release commit,Missing,Add CI run for 067ecc4 (owner approval),Y,Checklist 75 (NO)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R04,Type check and build pass on the release commit,Missing,Run typecheck and build on 067ecc4,N,Checklist 76 (NO)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R15,Registry rows match live,Missing,Registry pull request after owner approval,Y,Checklist 87 (NO)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R20,Release branch merged to the default branch,Missing,Owner approves the merge,Y,Checklist 92 (NO)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R22,Error and uptime watch with a named person,Missing,Owner names the person and tool,Y,Checklist 94 (OWNER)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S02,"Visitor reads the offer: 1st discussion, 30 min, ₹1,972",Partly,Owner reads the marketing page against the product,Y,Live /version.json notes; checklist 97 (OWNER: marketing not compared)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S03,Visitor picks a time and gives name and e-mail for a free booking,Partly,Owner approves one live free-booking run,Y,"Checklist 15 (NO), 22 (NO), 24 (NO end-to-end not run live), 25 (YES validation tests)"
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S04,"E-mail code verified (own sign-in, rate limited)?",Partly,Owner decides keeping own sign-in; owner approves a live code test,Y,"Checklist 9 (NO), 10 (NO), 26 (NO), 32 (LATER)"
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S05,Booking saved after server checks session and input,Partly,Re-run booking tests on release commit 067ecc4,Y,"Checklist 25 (YES), 26 (NO), 29 (YES: 36 pass at 1699cde), 27 (NO read-back)"
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S06,Booking mail on?,Missing,Owner switches mail on for a test and checks one mail,Y,Checklist 33 (NO); docs/DEPLOY-RUNBOOK.md section 4b
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S07,Confirmation mail sends,Missing,Owner runs the live mail test,Y,"Checklist 33, 34, 37, 38 (NO)"
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S09,Owner sees the booking,Missing,Build read-back or confirm owner process is accepted,Y,"Checklist 27 (NO), 36 (LATER)"
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S10,Data request handled by owner (D1 SQL),Partly,Owner tests the erase SQL once on a test row,Y,Checklist 68 (OWNER)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S19,Rate limit wired on every open write,Missing,Wire the limiter to open writes (fixable without owner),N,Checklist 74 (NO)
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S21,No personal data in logs or public repo,Missing,Run a scan for personal data and secrets on the release commit,N,"Checklist 70 (NO), 69 (NO: no secret scan recorded)"
+Major,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S22,Grievance contact receives mail,Missing,Owner sets the grievance inbox and runs a test mail,Y,Checklist 72 (OWNER)
+Major,6. Vastu Draw (vastu-draw.pages.dev),R08,Live site matches the release commit,Partly,Owner confirms live commit after deploy,Y,Live /version.json checked twice on 11 Dec; audit B7 did not fetch live
+Major,6. Vastu Draw (vastu-draw.pages.dev),V03,Starts or opens a plan; draws by hand or imports a PDF or image,Partly,"Owner approves a browser walk: draw, import, save",Y,Audit A7 section 1 (files resolve); features not run
+Major,6. Vastu Draw (vastu-draw.pages.dev),V05,Plan saved locally in drawing format 2,Partly,Owner approves a reload test,Y,Live /version.json drawFormat 2; no reload test
+Major,6. Vastu Draw (vastu-draw.pages.dev),V06,Plan synced to another device via the relay,Partly,Owner approves a two-device sync test,Y,Audit A7 section 1 (sync.js fetch paths resolve); no sync test
+Major,6. Vastu Draw (vastu-draw.pages.dev),V07,"Relay keeps the plan 7 days, then deletes it (alarm)",Partly,Owner approves a deletion test on a test plan,Y,"Audit B7 G2 (code, PASS); no live deletion test"
+Minor,"1. Games (bingo, housie, lucky draw, console, payments)",G11,"Currency: INR, or US$ only if the international flag is on?",Partly,Owner approves a mixed-currency test,Y,"Checklist 58 (flag on in live status), 63 (FX owner ruling)"
+Minor,"1. Games (bingo, housie, lucky draw, console, payments)",G20,Player has credits; can play again or cancel,Partly,Owner signed-in check (G07),Y,"Checklist 47, 59, 60"
+Minor,"1. Games (bingo, housie, lucky draw, console, payments)",G21,US$ refused: international flag off,Partly,Owner confirms when US$ should be on; test the refusal,Y,Checklist 58
+Minor,"1. Games (bingo, housie, lucky draw, console, payments)",G30,139 mark on every page and e-mail,Partly,Owner approves one test e-mail to check the mark,Y,Checklist 71 (pages yes; e-mails not checked)
+Minor,"1. Games (bingo, housie, lucky draw, console, payments)",G40,Sitemap and robots.txt present,Missing,Add sitemap (fixable without owner),N,Checklist 83 (NO)
+Minor,"1. Games (bingo, housie, lucky draw, console, payments)",G41,Version number and registry match live,Partly,Fix CHANGELOG and registry (registry change needs owner merge),N,"Checklist 85 (NO), 87 (NO), 86 (live versions YES)"
+Minor,"1. Games (bingo, housie, lucky draw, console, payments)",G43,Rollback id recorded and a rollback tried,Partly,Owner approves a rollback test or accepts the written procedure,Y,"Checklist 89 (YES), 90 (OWNER: not tried)"
+Minor,2. Projexa (projects.projexa-ai.com),P09,User chooses a module,Partly,See module rows,Y,"Checklist 13, 31, 37, 49 (YES); 43, 54 (NO)"
+Minor,2. Projexa (projects.projexa-ai.com),P17,Timelines and billing milestones (not release 1),Missing,Owner confirms these are after release 1,Y,Checklist 19-29 (LATER: not R1); 30 (NO: billing read-back)
+Minor,2. Projexa (projects.projexa-ai.com),R04,Browser console shows no errors on main pages,Missing,Run the sweep,N,Checklist 77 (NO)
+Minor,2. Projexa (projects.projexa-ai.com),R05,Main pages under 3 s on mobile data,Missing,Owner tests on phone mobile data,Y,Checklist 78 (NO)
+Minor,2. Projexa (projects.projexa-ai.com),R06,Keyboard and screen-reader basics pass on forms,Missing,Owner or tester runs the check,Y,Checklist 79 (NO)
+Minor,2. Projexa (projects.projexa-ai.com),R10,"Title, description, canonical, sitemap and robots correct",Missing,Add canonical tag (fixable without owner),N,Checklist 83 (NO: no canonical)
+Minor,2. Projexa (projects.projexa-ai.com),R14,Registry rows match live,Missing,Registry pull request after owner approval,Y,Checklist 87 (NO)
+Minor,2. Projexa (projects.projexa-ai.com),R22,Support steps for the first customer written,Missing,Write support steps,N,Checklist 95 (NO)
+Minor,2. Projexa (projects.projexa-ai.com),R23,Short user guide for sign-in and the main task,Missing,Write the guide,N,Checklist 96 (NO)
+Minor,2. Projexa (projects.projexa-ai.com),R25,Open issues list with priorities,Missing,Add priorities,N,Checklist 98 (NO)
+Minor,2. Projexa (projects.projexa-ai.com),R26,Handoff notes updated for this release,Missing,Update the state note (fixable without owner),N,Checklist 99 (NO)
+Minor,3. DPDP (dpdp.veridian-aios.com),D26,Public page 139 mark and mail mark,Partly,Fix page mark (fixable without owner); deploy after owner approval,N,Checklist 71 (NO); fix in 0.2.7 in PR #7
+Minor,3. DPDP (dpdp.veridian-aios.com),R20,Support steps for first customer written,Missing,Write support steps (fixable without owner),N,Checklist 95 (NO)
+Minor,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",R13,Second independent audit gives PASS on the release commit,Partly,Owner confirms release commit,Y,Checklist 81 (YES; owner confirm)
+Minor,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T03,Is the visitor an official (HOA/RWA admin) or a voter with a passcode?,Partly,Owner confirms the two routes for release 1,Y,Checklist 9 (YES: passcode guard); 1-8 (LATER)
+Minor,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T12,Official reads saved data in the console,Missing,Build read-back after release 1,Y,"Checklist 18, 24, 30, 36 (LATER)"
+Minor,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T23,India (Rs) and world (US$) price tables kept separate,Partly,Owner approves a mixed-currency test,Y,Checklist 58 (code yes; mixing not tested)
+Minor,"4. Townhall Records (home.townhall-records.com, hoa, rwa)",T28,Rate limits on every open write,Partly,Owner accepts webhook exception or adds a limit,Y,"Checklist 74 (YES, with webhook exception)"
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R05,Browser console shows no errors on main pages,Missing,Run console check on the release build,N,Checklist 77 (NO)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R06,Main pages under 3 s on mobile data,Missing,Owner tests on phone mobile data,Y,Checklist 78 (NO)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R07,Keyboard and screen-reader basics pass on forms,Missing,Owner or tester runs the manual check,Y,Checklist 79 (NO)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R08,"Load test at the promised users, or none promised",Partly,Owner confirms no number is promised,Y,Checklist 80 (LATER: no count promised)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R23,Support steps for the first customer written,Missing,Write support steps (fixable without owner),N,Checklist 95 (NO)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R24,Short user guide for sign-in and the main task,Missing,Write the short guide (fixable without owner),N,Checklist 96 (NO)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),R26,Open issues list published with priorities,Missing,Add priorities (fixable without owner),N,Checklist 98 (NO)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S08,Booking confirmed on screen (no mail),Partly,Test a failure and confirm typed data is kept,Y,Checklist 28 (NO: plain error not recorded)
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S15,Checkout refused with 410 (closed for release 1),Partly,Owner confirms the refusal path and its message,Y,"Checklist 48, 57 (LATER; code cites 410); live GET /api/checkout returned 404 on 11 Dec"
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S16,Credits added exactly once,Missing,Build only when credits are in scope,Y,"Checklist 53 (LATER), 54 (LATER)"
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S17,Invoice and transaction ID,Missing,Build only when payments are in scope,Y,"Checklist 59 (LATER), 60 (LATER)"
+Minor,5. RajatSir / Startup (startup.rajatsir.com; startupcoach.rajatsir.com),S20,Retention period decided and deletion tested,Partly,Owner decides when the job is switched on,Y,Checklist 67 (YES: period and test; job off)
+Minor,6. Vastu Draw (vastu-draw.pages.dev),V10,Old mobile number absent from git history,Partly,Owner decides whether history needs rewriting,Y,Audit A7 M3; audit B7 NOTE 1 (shipped tree clean)
+Minor,6. Vastu Draw (vastu-draw.pages.dev),V11,"Opens the drawing app (no sign-in, no account)",Partly,Browser walk of the app on owner approval,Y,Audit A7 section 1 (scripts resolve); features not walked (node --test not run)
+Minor,6. Vastu Draw (vastu-draw.pages.dev),V14,Docs match terms (1.0.0 'first paid release' wording),Partly,Owner corrects the doc (fixable without owner),N,Audit B7 NOTE 4 (doc only; not shipped)
+Minor,6. Vastu Draw (vastu-draw.pages.dev),V17,Contact e-mail spelling and address type confirmed by owner,Partly,Owner confirms the public contact address,Y,Audit A7 Minor M1; audit B7 NOTE 2 (privacy contact)

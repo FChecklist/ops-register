@@ -13,9 +13,9 @@ Sources: ops-register (README, GATES, NOW, VERSIONS.csv, releases.csv, audits.cs
 ## 2. Now
 | Item | Value |
 |---|---|
-| Live version | **1.4.0**, released 2026-12-02 (live /version.json; master 78fbf0a, PR10) |
-| Deploy id | 73b301de-69d2-425d-bc92-53cf855d4ff2 (wrangler pages deploy 2 Dec) |
-| Rollback id | c2464dde-344e-470f-82b7-553b83b584f2 (the 1.3.1 deployment) |
+| Live version | **1.4.0** (12 Dec 2026: deployment ca7eb05f from commit e9a0fa1; earlier 4ec6c6f2 dropped Functions and was replaced). Live version.json text still names b7ce5d11 (fix in patch 1.4.1). |
+| Deploy id | ca7eb05f (12 Dec 2026, from repo root, CI dist of e9a0fa1). Older: 73b301de (2 Dec), 4ec6c6f2 (12 Dec, no Functions) |
+| Rollback id | b7ce5d11-a11d-4841-832c-acd3f3427ca5 (the 067ecc4 deployment live before 12 Dec) |
 | Commit | a5c2ca7 (merge of PR #9; content commit 14c4950) |
 | Branch that deploys | None automatically. BOSS deploys by hand: a build from a FRESH worktree of `master`, then `wrangler pages deploy` (direct upload). A merge does not deploy. |
 | Switches and flags | `LEGACY_HOME = false` in `src/content/site.ts` hides the old long site, the e-mail sign-in gate and the payment code (`/api/checkout`, `/api/verify`); setting it true brings them back. No Moneypenny credits flag. Payment of Rs 1972 is not collected anywhere (OFF by design; owner yes needed). PR10 adds `BOOKING_MAIL_LIVE=1` (confirmation e-mails stay OFF unless that secret is set). Build guard: a production build stops if `VITE_TURNSTILE_SITEKEY` is empty or a Cloudflare test key. Footer link "Test a payment (Rs 1)" to the IT Services pay-test page is LIVE. |
@@ -72,7 +72,9 @@ Test-only releases (no version change): PR #5 (7fe2077, ledger month-boundary te
 | 2026-12-01 | PR8 (1.3.0) | FAIL then PASS (PR comments) |
 | 2026-12-01 | PR9 (1.3.1) | PASS x2 (two agents, PR comments) |
 | 2026-12-02 | COMPARE vs Tambola Standard | 16 yes / 40 no / 37 not applicable / 6 unchecked (+7 extra flow checks: 3 yes, 2 no, 2 unchecked); the one big finding: two prices on one site |
-| not yet | PR #10 (1.4.0) | waits for two independent audits |
+| 2026-12-11 | M1 and M2 on e9a0fa1 (1.4.0 release commit) | PASS both (side-session notes audit-M1/M2-e9a0fa1.md) |
+| 2026-12-12 | CI build 48936239505 / typecheck run 48941967787 (build/p09-e9a0fa1-ci) | all steps success |
+| 2026-12-12 | PR #10 (1.4.0) | merged earlier; released 12 Dec from e9a0fa1 |
 Audit files for PR7, PR8, PR9 live only as PR comments (not in marketing-ledger boss/).
 
 ## 8. Owner rulings that apply

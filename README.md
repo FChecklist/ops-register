@@ -44,6 +44,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | governance/DEPLOYMENT_POLICY.md | CANONICAL (new, draft) | Who deploys, release steps in order, database steps, rollback |
 | governance/SESSION_CONTINUITY_POLICY.md | CANONICAL (new, draft) | Session start and end protocols, status files, handovers |
 | governance/PRODUCT_DOCS_STANDARD.md | CANONICAL (new, draft) | Documentation standard for each product repo docs/ folder (docs only) |
+| governance/UNIVERSAL_SOFTWARE_BLUEPRINT.md | CANONICAL (new, 12 Dec 2026) | USB standing policy: 24 components in 6 layers, 17 spec fields, 7 status words, gap table (what exists), change impact checklist, DEC-USB-001 |
 | portfolio/PORTFOLIO_INVENTORY.md | CANONICAL (new) | Per-product identity, hosting, versions, docs, tests, gaps, conflicts |
 | portfolio/PROJECT_REGISTRY.md | CANONICAL (new) | Owner priorities mapped to codes, groups and checklists |
 | portfolio/PROJECT_HEALTH.md | CANONICAL (new) | Health score method (owner) and current state: nothing scored yet |
@@ -54,24 +55,28 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P01/RELEASE_NOTES.md | CANONICAL (new) | P01 release notes: pointer to repo notes and releases.csv rows |
 | projects/P01/BLOCKERS.md | CANONICAL (new) | P01 blockers and owner items |
 | projects/P01/NEXT_ACTIONS.md | CANONICAL (new) | P01 next actions in order |
+| projects/P01/COMPONENT_REGISTER.md | CANONICAL (new) | P01 component register: 24 USB components in 6 layers, wiring map, status (12 Dec 2026, read-only) |
 | projects/P02/PROJECT_PROFILE.md | CANONICAL (new) | P02 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P02/CURRENT_STATUS.md | CANONICAL (new) | P02 status: what is live, built, open or blocked, with evidence |
 | projects/P02/VERSION_HISTORY.md | CANONICAL (new) | P02 version history: pointer to version-history.csv rows (no copy) |
 | projects/P02/RELEASE_NOTES.md | CANONICAL (new) | P02 release notes: pointer to repo notes and releases.csv rows |
 | projects/P02/BLOCKERS.md | CANONICAL (new) | P02 blockers and owner items |
 | projects/P02/NEXT_ACTIONS.md | CANONICAL (new) | P02 next actions in order |
+| projects/P02/COMPONENT_REGISTER.md | CANONICAL (new) | P02 component register: 24 USB components, mostly manual flow (12 Dec 2026, read-only) |
 | projects/P03/PROJECT_PROFILE.md | CANONICAL (new) | P03 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P03/CURRENT_STATUS.md | CANONICAL (new) | P03 status: what is live, built, open or blocked, with evidence |
 | projects/P03/VERSION_HISTORY.md | CANONICAL (new) | P03 version history: pointer to version-history.csv rows (no copy) |
 | projects/P03/RELEASE_NOTES.md | CANONICAL (new) | P03 release notes: pointer to repo notes and releases.csv rows |
 | projects/P03/BLOCKERS.md | CANONICAL (new) | P03 blockers and owner items |
 | projects/P03/NEXT_ACTIONS.md | CANONICAL (new) | P03 next actions in order |
+| projects/P03/COMPONENT_REGISTER.md | CANONICAL (new) | P03 component register: 24 USB components, Partner Circle and API Hub (12 Dec 2026, read-only) |
 | projects/P04/PROJECT_PROFILE.md | CANONICAL (new) | P04 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P04/CURRENT_STATUS.md | CANONICAL (new) | P04 status: what is live, built, open or blocked, with evidence |
 | projects/P04/VERSION_HISTORY.md | CANONICAL (new) | P04 version history: pointer to version-history.csv rows (no copy) |
 | projects/P04/RELEASE_NOTES.md | CANONICAL (new) | P04 release notes: pointer to repo notes and releases.csv rows |
 | projects/P04/BLOCKERS.md | CANONICAL (new) | P04 blockers and owner items |
 | projects/P04/NEXT_ACTIONS.md | CANONICAL (new) | P04 next actions in order |
+| projects/P04/COMPONENT_REGISTER.md | CANONICAL (new) | P04 component register: 24 USB components, Moneypenny, IT Services, Razorpay (12 Dec 2026, read-only) |
 | projects/P05/PROJECT_PROFILE.md | CANONICAL (new) | P05 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P05/CURRENT_STATUS.md | CANONICAL (new) | P05 status: what is live, built, open or blocked, with evidence |
 | projects/P05/VERSION_HISTORY.md | CANONICAL (new) | P05 version history: pointer to version-history.csv rows (no copy) |
@@ -120,9 +125,11 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P12/RELEASE_NOTES.md | CANONICAL (new) | P12 release notes: pointer to repo notes and releases.csv rows |
 | projects/P12/BLOCKERS.md | CANONICAL (new) | P12 blockers and owner items |
 | projects/P12/NEXT_ACTIONS.md | CANONICAL (new) | P12 next actions in order |
+| projects/P12/COMPONENT_REGISTER.md | CANONICAL (new) | P12 component register: 24 USB components, Moneypenny chats (12 Dec 2026, read-only) |
 | operations/SESSION_LOG.md | CANONICAL (new, register) | One line per session that changed the registry |
 | operations/PLAN-NEXT-24H-2026-12-12.md | CANONICAL (new, 12 Dec 2026) | Phases, current completion and the plan to 06:00 IST 13 Dec 2026 for priorities 1 to 12 |
 | operations/PROGRESS-LOG-30MIN.md | CANONICAL (new, 12 Dec 2026) | 30-minute progress entries until 06:00 IST 13 Dec 2026 |
+| portfolio/FLOWCHART-GAPS-2026-12-12.csv | CANONICAL (new, 12 Dec 2026) | 160 Partly/Missing boxes from the owner's product flow charts (Products-FlowCharts-2026-12-12.xlsx, built from 11 Dec checks): severity, box, gap, fix, owner needed. Each product session reconciles its rows against current state and tracks them once in projects/Pxx/NEXT_ACTIONS.md |
 | operations/SESSION_HANDOVER.md | CANONICAL (new, register) | Latest handover: done, decisions, next step |
 | operations/CHANGE_REGISTER.md | CANONICAL (new, register) | Change IDs and index of new files |
 | operations/DECISION_REGISTER.md | CANONICAL (new, register) | Owner decisions and recommended-option choices, with sources |
@@ -136,6 +143,12 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | templates/TEST_PLAN_TEMPLATE.md | CANONICAL (new, template) | Template: test plan table |
 | templates/RELEASE_CHECKLIST_TEMPLATE.md | CANONICAL (new, template) | Template: release gates checklist |
 | templates/SESSION_HANDOVER_TEMPLATE.md | CANONICAL (new, template) | Template: session handover file |
+| templates/COMPONENT_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: 24-component register, 17 fields, input and output spec (USB) |
+| templates/WIRING_MAP_TEMPLATE.md | CANONICAL (new, template) | Template: component wiring chain and 8 defect checks (USB) |
+| templates/FILE_PATH_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: file path, env variable name and migration register (USB) |
+| templates/SCREEN_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: screen register and per-screen checks (USB) |
+| templates/TRACEABILITY_MATRIX_TEMPLATE.md | CANONICAL (new, template) | Template: requirement to component to rule to test to result matrix (USB) |
+| templates/LOGIC_DOCS_TEMPLATE.md | CANONICAL (new, template) | Template: one logic file with 6 sections: processing, business logic, business rules links, conditional scenarios, workflows, calculations (USB) |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.

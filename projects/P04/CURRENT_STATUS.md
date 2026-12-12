@@ -10,3 +10,12 @@
 | S-A step count for P4 | DONE 20, TODO 60, BLOCKED 8, OWNER 12 | SESSIONS-24H section 2 |
 
 Proven: 0 points.
+
+USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).
+
+## Finding: why the exchange rate is stale (12 Dec 2026, read-only, source at 5a4930f)
+- Live /health reports ok:false and fx.state "stale" as of 4 Dec 2026 10:46 UTC.
+- Cause: no code path ran the rate refresh. refreshRates (src/fx.js) had no caller outside tests, scheduled() ran only invoice delivery, and wrangler.toml had no [triggers] cron.
+- Fix on branch fix/p04-fx-refresh-wiring-2026-12-12 (moneypenny PR #17, v0.5.6, NOT deployed): the Durable Object gets refreshFx() with the real source chain (er-api, then fawaz), scheduled() calls it, and wrangler.toml gets a 6-hourly cron. Test: test/fx-wiring.test.js.
+- Not a missing secret or provider key: the sources need no key.
+- Owner action after the PR is merged and deployed: the cron starts only with a deploy. No secret needed.
