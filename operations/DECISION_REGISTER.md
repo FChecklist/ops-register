@@ -1,0 +1,39 @@
+# Decision register
+
+Every owner decision and every recommended-option choice, with its source. Link to the source; do not copy long text. Where the owner has not decided, the recommended option is taken under the owner's standing approval (see [../governance/MASTER_OPERATING_RULES.md](../governance/MASTER_OPERATING_RULES.md), rule 7).
+
+The sources below are on the coordinator branch `coord/sessions-24h-2026-12-11` (file `COMPLETION-PLAN-TO-12DEC-0600.md`) unless stated. Section numbers are from that file.
+
+| ID | Date | Decision | Decided by | Source | Status |
+|---|---|---|---|---|---|
+| DEC-GOV-001 | 12 Dec 2026 | Authentication and payment rule templates use draft 20 and 23 item lists until the owner's lists are found | Builder session; recommended option | this PR (templates/) | Open: replace when the owner list is confirmed |
+| DEC-GOV-002 | 12 Dec 2026 | Project health: no scores awarded until evidence exists per area | Builder session; recommended option | portfolio/PROJECT_HEALTH.md | Open |
+| DEC-OWN-001 | 11 Dec 2026 | Owner delegates open decisions to the recommended option, release under existing gates; no payments, keys, secrets, DNS, live DB writes, mail, deletions, paid services | Owner | plan section 32 | In force |
+| DEC-OWN-002 | 11 Dec 2026 | Vastu Draw launches **without** a login console | Owner ("Yes, no console") | plan section 6 | In force |
+| DEC-OWN-003 | 11 Dec 2026 | Vastu Draw 1.0.2 released (live check passed) | Owner (go, under gates) | plan sections 28, 35 | Live |
+| DEC-OWN-004 | 11 Dec 2026 | Projexa: PM required for percentage on a new task; edge function redeploy with the release | Owner ("yes to all") | plan section 25 | Open: edge redeploy is an owner step |
+| DEC-OWN-005 | 11 Dec 2026 | Townhall: mask officials' names; Townhall price is $19; plain-text Townhall mail accepted for this release | Owner ("yes to all") | plan section 25 | Recorded |
+| DEC-OWN-006 | 11 Dec 2026 | Remove mobile number from Vastu privacy page | Owner ("yes to all") | plan section 25 | Check on live |
+| DEC-OWN-007 | 11 Dec 2026 | DPDP backup address stays on Gmail for now | Owner | plan section 26 | In force (not fixed) |
+| DEC-OWN-008 | 11 Dec 2026 | Lucky Draw refund wording held; co-host accept screen later | Owner ("Yes, hold it") | plan section 27 | In force |
+| DEC-OWN-009 | 11 Dec 2026 | Bingo Terms version unchanged; section 8 wording changes under the same version; date noted in CHANGELOG | Owner ("Yes, keep it") | plan section 31 | In force |
+| DEC-OWN-010 | 11 Dec 2026 | RajatSir releases without moving payments to IT Services (later list) | Owner ("Yes to both") | plan section 29 | In force |
+| DEC-OWN-011 | 11 Dec 2026 | Vastu Draw repo made private; no history rewrite | Owner (delegation, plan section 32); history rule owner ("Yes to both", section 29) | plan sections 29, 32 | In force |
+| DEC-OWN-012 | 11 Dec 2026 | Projexa release allowed when audits pass (release 0.3.0, edge left at v24, gaps listed) | Owner ("go ahead, release when audits pass") | plan sections 35, 36 | Released; gaps open |
+| DEC-OWN-013 | 11 Dec 2026 | Projexa outbox fix: branch only, rank manager (3) and above, not merged until owner confirms the mapping | Coordinator choice (recommended option) | plan section 34 | Open: owner confirm |
+| DEC-OWN-014 | 10 Dec 2026 | jyotish-engine stays public; personal data removed from current files; git history not rewritten | Owner | PROJECTS.json field `privacy_decision_2026_12_10` | In force |
+| DEC-OWN-015 | 10 Dec 2026 | Startup address `startupcoach.rajatsir.com` (plan record) vs `startup.rajatsir.com` (list) | Owner (10 Dec record) | plan section 2 (S-C brief, section 4 step 5) | OPEN: owner to confirm |
+| DEC-OWN-016 | 12 Dec 2026 | Bingo 1.8.8 and Housie 1.17.14 registry rows merged by coordinator | Coordinator, after two audits | plan section 38 | Done |
+| DEC-OWN-017 | 11 Dec 2026 | Projexa scope is Sumeet's 111 requirements only | Owner | PROJECTS.json (PRJX) and [../projects/P08/PROJECT_PROFILE.md](../projects/P08/PROJECT_PROFILE.md) | In force |
+| DEC-OWN-018 | 11 Dec 2026 | 139 mark is mandatory on pages and e-mails | Owner | plan section 6 | In force |
+| DEC-OWN-019 | 2 Dec 2026 | Status words: only "Proven" may be called "complete" | Checklist index rule (2 Dec 2026); not confirmed as a separate owner ruling | [../checklists/INDEX.md](../checklists/INDEX.md) | In force |
+| DEC-OWN-020 | 3 Dec 2026 | Checklist result column: COMPLETED or PENDING only | Owner | [../GATES.md](../GATES.md) (result rule) | In force |
+
+## Open decisions (waiting on the owner)
+1. Console test: release-0-3-0.test.ts (a, b or c). Source: plan sections 38, 40.
+2. Home Terms credit wording for Bingo (release 2.6.6). Source: plan sections 38, 40.
+3. Startup address (see DEC-OWN-015).
+4. Projexa edge redeploy, role mapping, PAUSED state (see [../projects/P08/BLOCKERS.md](../projects/P08/BLOCKERS.md)).
+5. Turnstile site key for RajatSir (see [../projects/P09/BLOCKERS.md](../projects/P09/BLOCKERS.md)).
+6. Register the project codes for P02 and P03, and confirm the ten project groups.
+7. Which documents become public from DPDP (see [../projects/P07/BLOCKERS.md](../projects/P07/BLOCKERS.md)).
