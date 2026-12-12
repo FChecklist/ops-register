@@ -45,3 +45,25 @@ Still open, blocking the release unless the owner decides:
 3. The signed log (/api/events/:id/log, /api/r/:id/data) keeps raw names. Accepted under DEC-P06-001 (option 1). Notice must be on the pages that link to it. Builder.
 4. Old USD 5 / 15 fallbacks in home.js and start.js. Builder: replace with USD 19. Audit B2 finding.
 5. CHANGELOG lacks the 0.3.7 masking entries from the branch. Builder, docs.
+
+## Release 0.9.0 package (site track): market sites, rule packs, common console
+
+Status: PLANNED ONLY. Not started. Starts after release 0.8.1 is deployed and its audits and deploy are recorded. Owner request, relayed by the coordinator, 12 Dec 2026.
+
+Estimate (honest): about 4 to 6 working sessions of build and test, plus audits and a deploy. Rule packs are the longest part, because each state must be sourced. Draft-for-lawyer items cannot be verified by us.
+
+| Step | What | Tests first | Owner needed |
+|---|---|---|---|
+| 0.9.0-1 | SPEC in one docs file in the repo and a registry row: site map (apex generic; hoa = USA; rwa = India; strata as now); "Log in" points to console.townhall-records.com on all three, with `?from=hoa`, `?from=rwa` or `?from=home` so the console opens the right rule set; generic page: what Townhall Records does for HOA and RWA, a chooser "I run an HOA (USA)" / "I run an RWA (India)"; one template for the three sites, market text differs | spec review by audit | No |
+| 0.9.0-2 | RULE PACKS: a data structure in the engine, one pack per jurisdiction (HOA per US state; RWA per Indian state; bylaw overrides per organization), same fields: notice period, quorum, voting method, proxy rules, election cycle, record keeping, source citation, verified status (VERIFIED / DRAFT / UNKNOWN). Fill only what can be cited from the existing knowledge pack; everything else UNKNOWN or DRAFT-FOR-LAWYER. Start with the states already on the site (RWA Maharashtra, Karnataka, Delhi; the HOA states already covered) | each field has a source or is UNKNOWN; a test fails if a VERIFIED field has no source | Lawyer review for DRAFT items (owner) |
+| 0.9.0-3 | Console: the organizer picks market and state once; every module (Voter list, Attendance, Meetings, Elections) reads that rule pack; one common home with the four modules per organizer, Voter list as the focus, as the owner decides the pricing layout | test that each module reads the chosen pack; test that a module refuses to run with an UNKNOWN field it needs | Pricing layout decision (owner) |
+| 0.9.0-4 | Apex: serving townhall-records.com directly (no redirect to home.; home. then redirects to the apex) | none in code | OWNER ONLY (below) |
+
+OWNER-ONLY steps for 0.9.0-4 (we do not change DNS or Pages routes):
+1. In Cloudflare, for the Pages project townhall-site, add townhall-records.com as a custom domain (Workers & Pages, townhall-site, Custom domains).
+2. Remove the Page Rule or redirect that sends townhall-records.com and www to home.townhall-records.com.
+3. Keep home., hoa., rwa., strata. and console. as they are (they already answer 200).
+4. Check: https://townhall-records.com/ serves the generic page, https://www.townhall-records.com/ redirects to the apex, and the home. host still answers.
+Rollback: re-add the redirect rule; the Pages deployment rollback id is recorded before any change.
+
+Dependencies: 0.9.0 starts after 0.8.1 is live. The price decision (K8) goes into the console pricing layout only after the owner answers.
