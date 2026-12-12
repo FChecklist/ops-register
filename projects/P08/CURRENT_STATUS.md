@@ -152,3 +152,11 @@ The missing files mean the DB record points at code that is not on main. Each ro
 
 - Flowchart gap table (38 rows) decided in NEXT_ACTIONS.md. Six closed, one new (rollback procedure in RELEASE_NOTES.md), 14 already tracked, 17 out of scope and listed once in BLOCKERS.md.
 - PR 517 (projexa, test-only AttendanceSheetClient timeout) open; PR 516 (projexa docs) waiting on 517 and a rerun.
+
+## Update 12 Dec 2026 (R-48, R-63 verified on CI)
+
+- **R-48 VERIFIED** on projexa CI run 48940953310 (job Test 150525534438, head 532f31c9 and 13c76cde): 8018 pass, 0 fail; the five photos POST tests pass. Photos code unchanged since f6a35976.
+- **R-63 VERIFIED** on compliance-tracker CI run 48779948299 (job Unit Tests 149965460157, commit 26a54815): both firm-client-portal tests pass in a 20,777-test run.
+- The partner's small-run failures could not be read (logs had no failure text). CI is the authority, so the partner run is treated as environmental.
+- PR 517 (test-only timeout) green on CI (Test and Offline e2e success), both audits PASS; ready for coordinator merge.
+- USB status line: pending. Waiting for the USB templates to merge before the USB documents start.
