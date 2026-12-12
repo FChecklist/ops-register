@@ -64,3 +64,10 @@ Rows 051, 055, 083, 084, 085 wait for the relay. They need the Pages /r/ functio
 3. Deploy the Pages project with sync-relay/pages/functions included, from a clean checkout of the agreed commit.
 4. Check: `curl -s -o /dev/null -w "%{http_code}" https://vastu-draw.pages.dev/r/abcdef0123456789abcdef0123456789` should not be 404 (the Worker answers).
 5. Tell the builder; the five relay checks then run read-only and save reports.
+
+## Relay: how to read the rollback version (owner)
+
+Before any relay deploy, record the current Worker version so you can roll back:
+- Cloudflare dashboard: Workers and Pages, vastu-draw-sync, Deployments or Versions. Copy the id of the current version (write it down before you deploy).
+- Or with wrangler (logged in as the owner): `wrangler deployments list` in sync-relay/ lists the deployments with their ids; `wrangler rollback <version-id>` returns to one of them (only if needed).
+The relay has no version history from the builder side, so this step must be done by the owner.
