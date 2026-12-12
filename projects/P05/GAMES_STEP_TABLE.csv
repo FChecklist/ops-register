@@ -1,0 +1,60 @@
+step,step_text,unblocks,who,status,evidence,source
+3,"Pick one login rule for all games: one console sign-in, or one per game (builder recommends one console sign-in later; keep per-game until R2).",Single sign-in for every game (R2 build),OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+4,Same decision as step 3: does one account work for every game?,Same as step 3,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+11,"On your own phone and laptop, sign in to one game and confirm the code arrives and works.",Sign-in proof (step 11),OWNER does on device,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+15,Browser walk of the Home journey (builder runs the browser test; owner approves the run).,Home journey proof,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+16,"Rule: Home takes no input that is saved, so the 'bad input' check does not apply (yes or no).",Closes step 16 as not applicable,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+17,"Rule: Home has no write, so the 'permission on every write' check does not apply (yes or no).",Closes step 17 as not applicable,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+18,"Rule: Home does not store data, so the read-back check does not apply (yes or no).",Closes step 18 as not applicable,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+19,Browser check of error messages on Home (builder runs it).,Home error messages,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+20,Home automated test run on the live head (CI run).,Home test record,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+21,"Phone-size layout check for Home (viewport tests, no real phone).",Home layout proof,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+23,Same decision: Bingo uses the console sign-in or its own?,Bingo sign-in through the console,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+24,Bingo journey test run (CI).,Bingo journey record,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+25,Longer CI run for Bingo bad-input tests.,Bingo input checks,BUILDER can do now,YES,GROUP_C_REVIEWS.md (Bingo bad-input CI),BLOCKERS.md owner list (59) as of 2026-12-12
+26,Longer CI run for Bingo permission checks.,Bingo permission checks,BUILDER can do now,NO builder (PARTIAL),GROUP_C_REVIEWS.md PARTIAL (Bingo permission),BLOCKERS.md owner list (59) as of 2026-12-12
+28,Browser check of Bingo error messages.,Bingo error messages,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+29,Bingo automated test run on the release head (CI).,Bingo test record,BUILDER can do now,YES,GROUP_C_EVIDENCE.md (CI test run recorded),BLOCKERS.md owner list (59) as of 2026-12-12
+30,"On your own phone, open Bingo and check it works on a small screen.",Phone check for Bingo,OWNER does on device,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+32,"Same decision for Housie, and approve its sign-in test.",Housie sign-in through the console,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+33,Housie journey test run (CI).,Housie journey record,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+34,Longer CI run for Housie bad-input tests.,Housie input checks,BUILDER can do now,YES,GROUP_C_REVIEWS.md (Housie bad-input CI),BLOCKERS.md owner list (59) as of 2026-12-12
+35,Longer CI run for Housie permission checks.,Housie permission checks,BUILDER can do now,NO builder (PARTIAL),GROUP_C_REVIEWS.md PARTIAL (Housie permission),BLOCKERS.md owner list (59) as of 2026-12-12
+37,Browser check of Housie error messages.,Housie error messages,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+38,Housie automated test run on the release head (CI).,Housie test record,BUILDER can do now,YES,GROUP_C_EVIDENCE.md (CI test run recorded),BLOCKERS.md owner list (59) as of 2026-12-12
+40,Same decision for Lucky Draw.,Lucky Draw sign-in through the console,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+41,Lucky Draw journey test run (CI).,Lucky Draw journey record,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+42,Longer CI run for Lucky Draw bad-input tests.,Lucky Draw input checks,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+43,Longer CI run for Lucky Draw permission checks.,Lucky Draw permission checks,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+45,Browser check of Lucky Draw error messages.,Lucky Draw error messages,BUILDER can do now,NO builder,not done (owner list says builder can do now),BLOCKERS.md owner list (59) as of 2026-12-12
+46,Lucky Draw automated test run (CI).,Lucky Draw test record,BUILDER can do now,YES,GROUP_C_EVIDENCE.md (CI test run recorded),BLOCKERS.md owner list (59) as of 2026-12-12
+47,"Approve one check that the console shows the credit balance for a test account (test account only, no real money).",Balance check,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+48,Approve a buy-credits test in a test environment (no real payment).,Buy-credits proof,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+53,Approve a replayed-webhook test in a test environment (no real payment).,Credits added exactly once,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+54,Approve a failed-payment test in a test environment.,No credit on failure,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+55,Approve a credit-deduction test in a test environment.,Credits used once,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+56,"Approve a not-enough-credits test, and give the wording for the message.",Clear message when credits are short,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+58,Approve a mixed-currency test (Rs and US$ cannot mix).,Currency separation proof,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+62,Approve a reconciliation run against Razorpay and IT Services records.,Money matches records,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+63,Rule: does the exchange-rate freshness rule apply to the fixed US$ price table (yes or no)?,Closes step 63 one way or the other,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+64,Decide and do one real low-value payment yourself. Payments stay OFF until you say so.,Live payment proof (not before G2),OWNER only (payments OFF),NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+66,Confirm the privacy text lists exactly what is stored.,Privacy page is accurate,OWNER reads and confirms,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+67,"Decide the data retention period, and approve a test run of the deletion job.",Deletion job proof,OWNER decides and approves,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+68,Approve a test deletion request (your own test data).,Deletion works,OWNER approves test,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+71,Approve one test e-mail to check the 139 mark.,Mark proof,OWNER approves mail,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+72,Approve one test mail to the grievance address.,Grievance mail works,OWNER approves mail,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+73,Approve a backup of the live database and one restore test.,Restore proof,OWNER approves live action,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+74,Longer CI run checking rate limits on open writes.,Rate-limit proof,BUILDER can do now,NO builder (PARTIAL),PARTIAL: rate-limit CI not confirmed,BLOCKERS.md owner list (59) as of 2026-12-12
+76,Typecheck and build run on the live heads (CI).,Build proof,BUILDER can do now,NO builder (PARTIAL),GROUP_C_EVIDENCE.md PARTIAL (typecheck/build),BLOCKERS.md owner list (59) as of 2026-12-12
+78,"On your own mobile data, time the main pages (should load in under 3 seconds).",Speed on mobile data,OWNER does on device,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+79,Check forms with a real screen reader (keyboard and screen reader basics).,Accessibility sign-off,OWNER does on device,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+80,"Tell us the user count you promise, or say none is promised.",Load-test target,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+82,"Accept the open audit findings in writing, or ask for them to be fixed first.",Release sign-off,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+88,Approve the live database version-row write.,Version row in the database,OWNER approves live write,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+90,"Approve a rollback test, or accept the written procedure.",Rollback proof,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+91,Approve each live release in chat (yes per product).,Each deploy,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+92,Approve the merge of the Bingo release branch into its default branch.,Bingo code matches live,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+94,Name the person who watches errors and uptime.,Error and uptime watch,OWNER names,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+97,Review the marketing copy against what the product really does.,Copy is accurate,OWNER reviews,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+99,Say where handoff notes should live (the registry or the repo).,Handover to the next session,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
+100,Sign off that the games are released (after the other steps are done).,Final release sign-off,OWNER decides,NO owner,,BLOCKERS.md owner list (59) as of 2026-12-12
