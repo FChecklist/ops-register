@@ -15,7 +15,7 @@ Status words: CLOSED (evidence now), TRACKED (already listed), NEW (step below),
 | R01 | Major | CLOSED | /terms, /privacy and /pricing return 200. Footer links to /terms and /privacy are in the live home page HTML (12 Dec). | No |
 | R02 | Major | OWNER | Privacy notice must match the stored fields. | Yes (B-7) |
 | R03 | Major | CLOSED | CI run 48936239505 on build/p09-e9a0fa1-ci (code identical to live 067ecc4): install, production build, tests: all steps success. Exact test counts not captured from the CI log. | No |
-| R04 | Major | CLOSED on CI result (pending) | Type check step added to the workflow (commit eb90385). Run 48941967787. | No |
+| R04 | Major | CLOSED | Type check step added to the workflow (commit eb90385); run 48941967787: type check, build and tests all success. | No |
 | R15 | Major | NEW (docs) | Registry rows for startup.rajatsir.com updated in this docs PR (VERSIONS, version-history, releases, tests). Closes when PR merges. | No |
 | R20 | Major | OWNER | Release branch (release/1.4.0-startupcoach-2026-12-10) is not on a default branch yet: approve the merge. | Yes (B-8) |
 | R22 | Major | OWNER | Owner names the watcher and the tool. | Yes (B-9) |
