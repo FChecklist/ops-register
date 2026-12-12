@@ -23,3 +23,4 @@
 - T03: confirm the two visitor routes for release 1. (OWNER)
 - T28: accept the webhook rate-limit exception, or ask for a limit. (OWNER)
 - Payment SQL docs/payments/0013_townhall_site.sql still has the old USD 5 and 15 labels. Applying it changes live payment rows: OWNER only, not run. (12 Dec 2026)
+- OWNER (before public go-live): switch Turnstile on. Add TURNSTILE_SITE_KEY and TURNSTILE_SECRET to the production environment of each project that needs them. Until both are set, the release keeps the live rule (no check). DEC-P06-010, 12 Dec 2026.
