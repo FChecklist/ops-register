@@ -153,6 +153,15 @@ The missing files mean the DB record points at code that is not on main. Each ro
 - Flowchart gap table (38 rows) decided in NEXT_ACTIONS.md. Six closed, one new (rollback procedure in RELEASE_NOTES.md), 14 already tracked, 17 out of scope and listed once in BLOCKERS.md.
 - PR 517 (projexa, test-only AttendanceSheetClient timeout) open; PR 516 (projexa docs) waiting on 517 and a rerun.
 
+## Deploy record for projexa PR 517 (12 Dec 2026)
+
+- PR 517 merged to main as 62d803c6 (merge of 13c76cde).
+- Main redeploy (Vercel project `projexa`, production): **dpl_C4c2YWdv4eryfQCc8mHcCo7nATwu**, state READY, created from commit 62d803c6.
+- Rollback (previous production deploy, the one before 517): **dpl_8BF1BqrGLSCngHG5ExWyJiPB1Fui**, built from main 67713ddf (PR 515 docs), state READY, isRollbackCandidate true.
+- Older rollback for 0.3.0 (unchanged): dpl_H6dUxNyY21QMiBXiHiQALDASLAR8 (PR 509 fix era).
+- Source: Vercel production deployment list read on 12 Dec 2026.
+- Live check (coordinator, 12 Dec): projects.projexa-ai.com 200, version.json 0.3.0.
+- Note: the merge changed a test file only, so app behaviour should be identical to 67713ddf.
 ## Update 12 Dec 2026 (R-48, R-63 verified on CI)
 
 - **R-48 VERIFIED** on projexa CI run 48940953310 (job Test 150525534438, head 532f31c9 and 13c76cde): 8018 pass, 0 fail; the five photos POST tests pass. Photos code unchanged since f6a35976.
