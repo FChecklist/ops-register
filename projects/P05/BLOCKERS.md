@@ -79,3 +79,16 @@ This sheet lists the 59 OWNER steps. Each one needs the owner, a real phone, a p
 ## Decisions the owner has already delegated
 See [../../operations/DECISION_REGISTER.md](../../operations/DECISION_REGISTER.md). Recommended options were taken under the owner's standing approval for: console test (a), Bingo Terms wording (b), pricing page (c).
 
+## Owner choice needed: Home Terms wording (DEC-P05-002)
+
+Owner delegated the wording to "similar wording as in housie". Two independent audits on corporate-home commit 2e1a82d (12 Dec) found the wording still differs from live Housie in ways the builder should not decide alone. The deploy of Home 2.6.6 is stopped (PR corporate-home#22 open, not merged, not deployed; rollback 2f1cd871 verified).
+
+Exact choices for the owner:
+
+1. **Cancelled before start (Home terms.html line 38).** Current: "If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day." Live Housie 2.3: the payment "stays with the Organizer as Moneypenny Credits for a new game of the same kind", with an e-mail before it lapses. Choose A: keep the current Home wording (the coordinator's rule). Or choose B: use the live Housie wording, adapted to Bingo.
+2. **Stopped after start.** Verbatim Housie sentence, with a link to the Housie Terms for section 8. Choose A: keep as now. Or choose B: add one plain line that this is the same as Housie, with no new expiry.
+3. **Line 40 (not in this change, pre-existing):** "You (the company) give the prizes directly to the winners." Live Housie 1.1 and 8.3 say IT Services is the software provider only, and 8.4 says prizes are the Organizer's own. Choose A: fix Home line 40 to match Housie. Or choose B: leave it, owner confirms.
+
+Builder recommendation: A for 1, A for 2, A for 3, since the owner's rule was "as similar as possible". This is legal text, so the owner decides.
+
+Next steps once chosen: edit on the Home branch, two fresh audits, CI on the new head, deploy 2.6.6 with rollback 2f1cd871, live check of /terms and the Bingo checkout sentence.
