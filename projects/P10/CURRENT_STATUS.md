@@ -37,3 +37,5 @@ USB status: NOT STARTED. Evidence: no USB register for this product exists in op
 ## Verified count (12 Dec 2026)
 
 - Checklist CL-VDRW: 70 of 100 YES with evidence (was 69). New: 045 (one photo per place, vastu-draw PR 30). Partial: 054 (CI ten-step walk, PR 31; live device run is owner). Blocked: 051 (relay).
+
+- 12 Dec 2026 (later): verified count 74 of 100 with evidence: 089 (export and re-import, PR 33), 090 (altered file, PR 34) added; 045 repaired (PR 35) and counted again. 044 still NO (five 0.13.1 fixes open).
