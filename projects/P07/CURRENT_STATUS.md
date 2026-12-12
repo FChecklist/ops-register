@@ -13,7 +13,7 @@ Plain status. "Live" means checked on the live site today. Nothing here is a rel
 | Phase B code audit | Automated scan done on 5301961: no real secret pattern in tracked files; personal Gmail (owner-accepted, plan section 26) in 3 tracked files; "Ghaziabad" in one legal-audit doc. Five-point review by two independent auditors on 0c0b0aa: started. | this file; agent reports to follow |
 | Release 0.2.7 | **Not released.** Gates: (1) two audits PASS on exact head 5fbc0a5 (Audit A and B, 12 Dec): **MET**; (2) CI green on 5fbc0a5: 942 pass / 0 fail: **MET**; (3) rollback id recorded and verified: **MET** 1b057898 (verified 12 Dec); (4) public documents: **DEC-P07-001 recorded** (no internal documents published); (5) live check after deploy. | BLOCKERS.md |
 | CL-DPDP checklist | Live 5, Open 9, Built 0, Audited 0, Proven 0 (unchanged; no row changed to YES without evidence) | checklists/CL-DPDP.csv |
-| 100-step count | DPDP 8 YES / 6 NO / 64 LATER / 22 OWNER (not rescored) | coordinator plan section 39 |
+| 100-step count | DPDP 9 YES / 6 NO / 63 LATER / 22 OWNER (step 12 closed 13 Dec 2026) | coordinator plan section 39 |
 
 Proven: 0 points.
 Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Source of 0.2.3 backend and migrations: FChecklist/compliance-tracker.
@@ -26,3 +26,14 @@ Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Sour
 - Owner step: apply db/console/0001_console_roles.sql (NOT APPLIED; live DB write).
 
 USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).
+
+
+## Mount PR and re-score (13 Dec 2026, successor session)
+- Mounting PR: FChecklist/veridian-dpdp PR #25 (branch feat/p07-console-signin-mount-2026-12-12). Must-fix a (failed send audited, send_failed) and b (send handed to background hook) are in, with tests. Routes /api/console/signin/request and /use answer 404 while the flag is OFF (shipped). Not deployed. Migration db/console/0002 NOT applied (owner step).
+- Re-score of the 100 DPDP steps (REL-DPDP-100-S-B2): no status changed. Counts checked: 8 YES, 6 NO, 64 LATER, 22 OWNER. No step moves to YES without a live walk.
+- Remaining steps and blockers: see the hand-over note p07-mount-handover-2026-12-12.md in the coordinator's side-session notes folder.
+
+## Step 12 closed (13 Dec 2026)
+- Step 12 "the login and console wiring is written down in the repo docs" is YES.
+- Evidence: docs/technical/COMPONENT_WIRING_MAP.md on veridian-dpdp main, merged by PR 31 (merge commit 47b65c0c86db0add44b873ffe26383091e52886b). It describes the sign-in routes (mounted, flag OFF), the store, the guards and the unmounted screens, with file paths.
+- Counts now: 9 YES, 6 NO, 63 LATER, 22 OWNER. Nothing else changed; no live walk was done.

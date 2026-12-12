@@ -1,0 +1,6 @@
+# Step 36 (404 and 500 pages), live, 13 Dec 2026, read-only GET, browser UA
+home.townhall-records.com 404-test code=404 version=Website version 0.8.4 139mark=1 title=<title>Page not found | Townhall Records
+hoa.townhall-records.com 404-test code=404 version=Website version 0.8.4 139mark=1 title=<title>Page not found | Townhall Records
+rwa.townhall-records.com 404-test code=404 version=Website version 0.8.4 139mark=1 title=<title>Page not found | Townhall Records
+strata.townhall-records.com 404-test code=404 version=Website version 0.8.4 139mark=1 title=<title>Page not found | Townhall Records
+500 page: no 500 page exists in the repo (tree: site/*/404.html only, checked at 48b0073). A 500 cannot be produced read-only on a static site; not closed.

@@ -81,3 +81,19 @@ Order: 0.8.1 first, as prepared (gates, app USD 19, pricing page unchanged, K8 s
 6. Audits (one pair), CI green, rollback ids read with wrangler for each deployed project, live checks, registry rows per deployed track.
 
 Payments stay OFF. The payment SQL (docs/payments/0013) stays owner-only; it is not run.
+
+## App release 0.3.8 (apps/api): mask officials on public JSON and public routes (DEC-P06-017)
+
+Decision DEC-P06-017 (13 Dec 2026, coordinator under owner delegation, recommended option): mask officials in public JSON and public routes the same way as the public event page (owner ruling (a), 11 Dec, extended). The app is not deployed anywhere, so no live change. Build as 0.3.8 after site 0.8.3 ships; branch, tests, CI, two audits, no deploy in this step.
+
+Known exposure (audit A-e0522e8, 11 unauthenticated paths return a full official name): GET /api/events/:id, /template, /log, /api/r/:id (chronology and embedded JSON), public Record tab on /e/ (Listed text), public JSON handler (handler.ts around 148-154).
+
+Exact file list to confirm and change (from the audit notes; the 0.3.8 session confirms it with a grep before editing):
+- apps/api/public/assets/event.js (public event page, already masked in 0.3.7; check Listed text)
+- apps/api/src (public routes and JSON handler for /api/events/:id, /template, /log, /api/r/:id; handler.ts around lines 148-154)
+- packages/engine/src/lifecycle.ts (chronology, around line 80)
+- packages/engine/src/masking.ts (reuse maskName; do not change its rule)
+- packages/engine/src/render.ts, packages/engine/src/pdf.ts (already masked; confirm no new leak)
+- apps/api/test/event-official-mask.test.ts and new public-route tests
+Do NOT change: packages/engine/src/replay.ts and the signed log (signed; cannot be edited without breaking the hash chain; sealed reports keep raw names, owner decision needed).
+Also in 0.8.3 follow-up list: apps/api/test/site-hoa.test.ts DEC-P06-011 comment kept (option a); comment-only fix in 0.8.4 or with 0.9.0.

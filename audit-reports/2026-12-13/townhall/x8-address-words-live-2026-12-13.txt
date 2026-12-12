@@ -1,0 +1,3 @@
+# X8 address-word check on live pages, 13 Dec 2026 (read-only GET, browser User-Agent)
+# word list: apps/api/test/no-address.test.ts (commit 48b0073), its 9 patterns; the words themselves are withheld here
+pages checked: 38 (35 site pages + voter-list, console, attendance) patterns: 9 hits: 0
