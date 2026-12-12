@@ -21,3 +21,10 @@ Updated 12 Dec 2026 by the P09 session. Each ask is one line. Owner decides; the
 
 Other items already in this file before 12 Dec: the 100-step owner items (9) are not in this repo.
 | B-15 | Confirm the sender for sign-in codes. Today the sign-in mail is sent from coaching@veridian-aios.com (default in functions/_lib/mail.ts, no MAIL_FROM secret set). Set MAIL_FROM to a rajatsir.com sender, or accept the default. | Sign-in mail brand (docs/technical/COMPONENT_WIRING_MAP.md step 5) | Open |
+| B-16 | Approve this sentence for the privacy notice (RS-11), to be added by the owner-approved patch. Draft: "When you book, we keep your name, mobile number, e-mail address, the purpose you give and the time you choose, for up to 365 days after your discussion. We also keep a one-way code made from your internet address (not the address itself), which changes every day; it is kept with your booking to limit repeated requests." Note: the 365-day deletion job is still off (B-6), so the sentence is only true once the owner switches the job on. | RS-11 (66) | Open |
+| B-17 | Approve or change the two drafts before the site uses them: docs/SUPPORT.md and docs/USER_GUIDE.md (rajatsir-site PR 14). | steps 95, 96 | Open |
+| B-18 | Confirm that the Startup console, Moneypenny credits and payments are not part of this site, so the 60 related steps are NOT APPLICABLE (list in NEXT_ACTIONS step 2). | 81 steps | Open |
+| B-19 | Decide whether the e-mails (sign-in code, booking confirmation, owner alert) carry the 139 mark. Today only the pages do. | 71 | Open |
+| B-20 | Decide whether /version.json should show a commit id. A file cannot name its own commit, so the id would be the previous deployment's commit only. | 86 | Open |
+| B-21 | Accept the apex and www redirects (301 to startup) as meeting "answers 200", or ask for them to serve the page directly. | 93 | Open |
+| B-22 | Decide whether to add an automated end-to-end test of the whole booking journey to CI (the e2e folder exists, not run). | 20, 38, 46 | Open |
