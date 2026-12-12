@@ -434,3 +434,4 @@ vastu-draw.pages.dev,1.0.7,2026-12-12,Open-source notices link live; version 1.0
 housie.corporatetambola.com,1.17.15,2026-12-13,"Device binding on claims, bogey, vote and game-over; cache ct-game-v52",D1,corporate-tambola 601c23a,78936a43,releases.csv
 "home.townhall-records.com (and hoa., rwa., strata.)",0.8.4,2026-12-13,Style fixes; footers 0.8.4,audit minors,townhall-records 839bf1d,fdbe0a5f,releases.csv
 "home.townhall-records.com (and hoa., rwa., strata.)",0.8.5,2026-12-13,Product pages link to the HOA site,Step 90,townhall-records ad2cc81,d7944ec6,releases.csv
+bingo.corporatetambola.com,1.8.11,2026-12-13,"Wording 1.8.9, Terms version 1.8.10, device binding 1.8.11, cache v39","DEC-P05-015, 019",corporate-bingo bbd5a11,69616765,releases.csv
