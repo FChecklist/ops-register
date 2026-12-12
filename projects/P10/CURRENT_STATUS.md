@@ -26,3 +26,10 @@ Next: owner answers in projects/P10/BLOCKERS.md; device tests when owner is read
 - DEC-P10-001 (12 Dec 2026): privacy wording for sync approved (owner delegated recommended option, via coordinator). Record only; the text is in vastu-draw PR 15.
 
 USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).
+
+## USB status (Universal Software Blueprint)
+
+- Five registers written in vastu-draw (PR 26, docs only): docs/technical/COMPONENT_REGISTER.md, COMPONENT_WIRING_MAP.md, FILE_PATH_REGISTER.md, SCREEN_REGISTER.md; docs/quality/REQUIREMENT_TRACEABILITY_MATRIX.md.
+- Component status (24): VERIFIED COMPLETE 5 (C08, C20, C23 and two more as listed), IMPLEMENTED - NOT VERIFIED most rows, NOT APPLICABLE 6 (C03, C06, C16 and others), BLOCKED 1 (C15 sync), NOT STARTED 1 (C11 scenarios), IN PROGRESS 1 (C12 walk). Exact list in COMPONENT_REGISTER.md.
+- Logic documents (PROCESSING_LOGIC, BUSINESS_LOGIC, CONDITIONAL_SCENARIOS, WORKFLOW_SPECIFICATIONS, CALCULATION_RULES): MISSING. Data dictionary: MISSING. Gap, see NEXT_ACTIONS.
+- Quality gates: GATES.md applies; checklist count 69 of 100 YES with evidence.
