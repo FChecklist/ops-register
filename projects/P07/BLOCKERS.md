@@ -70,3 +70,6 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 - Live GET of the payment function returns 405 "POST only", so the switch cannot be read with a GET. A POST would create an order, so it was not sent.
 - In code: the function answers 503 with code not_enabled when keys are missing (supabase/functions/dpdp-pay/index.ts:114); the app maps that to a calm line, "Online payment is not available right now. Please try again in a few minutes, or write to dpdp@... and we will help." (dpdp-app/src/lib/api.ts:662, dpdp-app/src/components/BillingPanel.tsx:211). No raw 503 is shown, so no code change was needed.
 - Still unverified live: what the user sees on the live button. Owner can check once in a browser.
+
+## Owner ask (0.2.8 refund text, 12 Dec 2026)
+- public/refund/index.html line 66: "The refund goes to the original payment method (UPI, card, net banking…)". Conditional policy text, not a claim that payment works today. Owner decides whether it stays. Exact sentence as above. Legal text: not edited by agents.

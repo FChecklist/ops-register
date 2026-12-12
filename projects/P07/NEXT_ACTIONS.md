@@ -59,3 +59,11 @@ Out of scope for the product here: none. Every DPDP row has a decision.
 4. Audit line: coerce kind and actor safely; reject non-string or unbounded values before logging (console-auth.ts:99-100).
 5. Add the missing edge tests listed by audit A (link at exactly 15 minutes, NaN lists, burst spread over 14 minutes, trickle, second burst after lock).
 6. Server pieces for module 1 part 2: atomic single-use update, failure log, roles lookup on every write.
+
+## 0.2.8 minors (live 12 Dec 2026, deploy 48949975949; none blocks the release)
+1. CHANGELOG: add bullets for the firm and institution hero labels, the pricing meta descriptions and the version bump (DEC-P07-007 cited). Next product release.
+2. Pricing plan table rows (public/pricing/index.html lines 51 and 53) are unlabelled; line 58 still says "We issue a receipt for every payment". Label the rows; reword line 58 for the not-live state.
+3. Partner pages (partner/index.html 171-185; partner/terms/index.html 181-197), llms-full.txt 223-232 and 295-320, llms.txt 25: present-tense commission on confirmed payments. Not exempt; check with the owner whether it is legal text or product text.
+4. shipping/index.html line 47 ("after we have your order or payment confirmation"): payment-live wording.
+5. KNOWLEDGE-MAP.md still says 0.1.0 (the CHANGELOG rule needs it updated in the same PR).
+6. Pricing page line 39 says "Version 1.0 · Effective 1 October 2026"; owner's lawyer handles that line (OPERATIONS.md).
