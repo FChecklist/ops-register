@@ -386,3 +386,9 @@ HOME-PRICE-2.6.2,"Home 2.6.2: cups must show 100=2,399 / 250=3,499 / 500=4,699 +
 LT-SITE-1,"Redo lucifertech.com (checklist-50 row 52): US HOA audience, Venus/Lucifer story, owner lines 3 Dec, contact tina@lucifertech.com, standalone (no other products/people). Owner wants an impression of a 50+ member team working with HOAs in all 50 states: publish only if true, else word it truthfully",BOSS,in progress,owner confirmed claims true 3 Dec; builder queued (BossLT100),2026-12-03
 P1-CANCEL-CREDIT,Console: return Moneypenny credits when a console-paid game is cancelled before start (owner SOP 5 Dec); wording = owner sentence on all games/console/home,BOSS builder,building,2 audits then deploy,2026-12-05
 P1-REFUND-WORDING,"Align refund/credit wording to the owner sentence on console, Housie (flag on), Bingo, Lucky Draw, home",BOSS,Housie in fix round 3; others with their pay switch,,2026-12-05
+
+RS-12,Rajat Sir: live version.json status text names b7ce5d11 as live (live is ca7eb05f / e9a0fa1),"none (patch 1.4.1, step S-P09-01)",open,owner none; needs two audits on the patch,2026-12-12
+RS-13,Rajat Sir: /api/verify and /api/webhook are live POST endpoints (not closed like checkout); not rate limited,"none (patch 1.4.1, step S-P09-02)",open,,2026-12-12
+RS-14,Rajat Sir: deploy 4ec6c6f2 dropped Pages Functions (booking calendar 404 about 20 min); fixed by ca7eb05f,none,fixed-12-12,,2026-12-12
+RS-15,"Rajat Sir: live Pages project holds payment secret names (RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, PAY_SERVICE_KEY)",owner (B-2),open,owner moves keys per IT Services rule,2026-12-12
+RS-16,Rajat Sir: Cloudflare Web Analytics beacon blocked by CSP (console error),owner (B-13),open,owner turns off beacon or accepts,2026-12-12
