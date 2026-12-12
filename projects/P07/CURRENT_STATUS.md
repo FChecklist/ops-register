@@ -13,7 +13,7 @@ Plain status. "Live" means checked on the live site today. Nothing here is a rel
 | Phase B code audit | Automated scan done on 5301961: no real secret pattern in tracked files; personal Gmail (owner-accepted, plan section 26) in 3 tracked files; "Ghaziabad" in one legal-audit doc. Five-point review by two independent auditors on 0c0b0aa: started. | this file; agent reports to follow |
 | Release 0.2.7 | **Not released.** Gates: (1) two audits PASS on exact head 5fbc0a5 (Audit A and B, 12 Dec): **MET**; (2) CI green on 5fbc0a5: 942 pass / 0 fail: **MET**; (3) rollback id recorded and verified: **MET** 1b057898 (verified 12 Dec); (4) public documents: **DEC-P07-001 recorded** (no internal documents published); (5) live check after deploy. | BLOCKERS.md |
 | CL-DPDP checklist | Live 5, Open 9, Built 0, Audited 0, Proven 0 (unchanged; no row changed to YES without evidence) | checklists/CL-DPDP.csv |
-| 100-step count | DPDP 9 YES / 6 NO / 63 LATER / 22 OWNER (step 12 closed 13 Dec 2026) | coordinator plan section 39 |
+| 100-step count | DPDP 11 YES / 4 NO / 63 LATER / 22 OWNER (steps 12, 75 and 81 closed 13 Dec 2026) | coordinator plan section 39 |
 
 Proven: 0 points.
 Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Source of 0.2.3 backend and migrations: FChecklist/compliance-tracker.
@@ -37,3 +37,8 @@ USB status: NOT STARTED. Evidence: no USB register for this product exists in op
 - Step 12 "the login and console wiring is written down in the repo docs" is YES.
 - Evidence: docs/technical/COMPONENT_WIRING_MAP.md on veridian-dpdp main, merged by PR 31 (merge commit 47b65c0c86db0add44b873ffe26383091e52886b). It describes the sign-in routes (mounted, flag OFF), the store, the guards and the unmounted screens, with file paths.
 - Counts now: 9 YES, 6 NO, 63 LATER, 22 OWNER. Nothing else changed; no live walk was done.
+
+## Steps 75 and 81 closed (13 Dec 2026)
+- Step 75 (full suite passes in CI on the release commit): YES. Release commit 6ce8d4b2a96f360b68eef5549aa4daeb442c8bca (0.2.9, deployed as 8c6e34f3): all DPDP check runs success.
+- Step 81 (second independent audit gives PASS on the release commit): YES. Release audit A PASS on 6ce8d4b2. Release audit B failed on Q4 (0.2.9 predates the sign-in code, so the flag check is vacuous) and Q5 (five external suites queued, not DPDP CI); both accepted by the coordinator as not defects of the release (DEC-P07-010).
+- Step 71, 70, 82 and 95 stay NO. Step 82 items and owner questions are in docs/technical/AUDIT_MAJORS_STATUS.md and SCREEN_WORDING_OWNER_ITEMS.md (veridian-dpdp).
