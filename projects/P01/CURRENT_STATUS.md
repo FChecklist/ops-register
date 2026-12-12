@@ -12,3 +12,5 @@ Status words: Built / Audited / Live / Proven / Open / Blocked.
 | Tests | UNKNOWN for this product in the registry | none recorded here |
 
 Proven: 0 points.
+
+USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).

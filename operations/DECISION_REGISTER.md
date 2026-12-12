@@ -36,6 +36,7 @@ The sources below are on the coordinator branch `coord/sessions-24h-2026-12-11` 
 | DEC-OWN-018 | 11 Dec 2026 | 139 mark is mandatory on pages and e-mails | Owner | plan section 6 | In force |
 | DEC-OWN-019 | 2 Dec 2026 | Status words: only "Proven" may be called "complete" | Checklist index rule (2 Dec 2026); not confirmed as a separate owner ruling | [../checklists/INDEX.md](../checklists/INDEX.md) | In force |
 | DEC-OWN-020 | 3 Dec 2026 | Checklist result column: COMPLETED or PENDING only | Owner | [../GATES.md](../GATES.md) (result rule) | In force |
+| DEC-USB-001 | 12 Dec 2026 | Universal Software Blueprint (USB) adopted as standing policy. Applied per product only where documents are missing; order per product: the 5 registers (COMPONENT_REGISTER, WIRING_MAP, FILE_PATH_REGISTER, SCREEN_REGISTER, TRACEABILITY_MATRIX) after the product's release gates; passed documents are never reworked. | Owner order (priority 1 to 12, 'apply what fits'); recommended option taken | [../governance/UNIVERSAL_SOFTWARE_BLUEPRINT.md](../governance/UNIVERSAL_SOFTWARE_BLUEPRINT.md) | Adopted in PR (docs/usb-governance-2026-12-12), not yet merged |
 
 ## Open decisions (waiting on the owner)
 1. Console test: release-0-3-0.test.ts. Decided as DEC-P05-001 (option a). Execution pending.

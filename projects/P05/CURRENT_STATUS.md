@@ -33,3 +33,5 @@ Date: 12 Dec 2026, first status note of this session. Owner for this file: P05 G
 
 ## Owner needed
 See [BLOCKERS.md](BLOCKERS.md). Top items: single console sign-in decision (steps 3, 4), phone and laptop tests (step 11), legal text, first launch.
+
+USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).

@@ -147,3 +147,5 @@ The missing files mean the DB record points at code that is not on main. Each ro
 ## Not implemented (3) and partial items: next work, in order
 - EXC-ITEM-29..31 (META): owner decision needed on what "the software should do all above" means before any code.
 - Partial items R-40, R-50, R-93, R-94, R-95, R-96, R-97, R-98, R-99, R-100, R-B2, R-C16: see the table; the next session takes them one at a time, with a branch, tests and two audits.
+
+USB status: IN PROGRESS. Evidence: constitution, requirements, business rules and test cases exist in open PR [FChecklist/projexa#516](https://github.com/FChecklist/projexa/pull/516) (not merged to main, so not yet linked). Registers COMPONENT, WIRING_MAP, FILE_PATH, SCREEN and TRACEABILITY are MISSING. Checked 12 Dec 2026 in ops-register.
