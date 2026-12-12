@@ -34,3 +34,14 @@ Source: FLOWCHART-GAPS-2026-12-12.csv (product 4, 23 rows). Decision key: CLOSED
 | T28 | Minor | Rate limits on every open write | OWNER | Owner accepts the webhook exception or asks for a limit | Yes |
 
 Owner one-line asks are in projects/P06/BLOCKERS.md.
+
+## Release gate status, 12 Dec 2026 (after audits on 57b74eb)
+
+Both fresh audits FAILED on 57b74eb. Fixed in f4f2011 (double masking; clone names kept raw; template masked; edit form keeps the real name). Audits must run again on the new head.
+
+Still open, blocking the release unless the owner decides:
+1. Free-text fields (designation, authority, note, groupLabel) can carry a full name and print on public pages. Code cannot tell a name from a title. OWNER: choose (a) hide these fields on public pages, or (b) accept with a notice.
+2. A removed official's full name stays in the public report's embedded JSON (render.ts). Fix needs the removed entries dropped from public JSON. Builder.
+3. The signed log (/api/events/:id/log, /api/r/:id/data) keeps raw names. Accepted under DEC-P06-001 (option 1). Notice must be on the pages that link to it. Builder.
+4. Old USD 5 / 15 fallbacks in home.js and start.js. Builder: replace with USD 19. Audit B2 finding.
+5. CHANGELOG lacks the 0.3.7 masking entries from the branch. Builder, docs.
