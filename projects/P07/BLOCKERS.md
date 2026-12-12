@@ -76,3 +76,8 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 
 ## Owner ask (12 Dec 2026): Gmail dot aliases
 - Should the sign-in rate limit and lock treat Gmail dot variants (a.b@gmail.com and ab@gmail.com) as one mailbox, as they already are for plus-tags (DEC-P07-005)? Recommendation: yes. Reply yes, or no, or name another rule.
+
+## Owner ask (shipping policy sentence, 12 Dec 2026): set-up timing
+- Live sentence (public/shipping/index.html, kept unchanged in 0.2.9): "We set up access and send the sign-in details to the email address on your order, normally within one working day after we have your order or payment confirmation."
+- Proposed sentence (not applied): "We set up access and send the sign-in details to the email address on your order, normally within one working day after we have your order."
+- Why: the proposed text drops the payment dependency, which is a delivery promise. Owner decides the wording (policy page, owner-only).
