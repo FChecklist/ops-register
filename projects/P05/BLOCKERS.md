@@ -120,3 +120,18 @@ Head 87541b7 on corporate-home branch fix/home-266-on-265 (PR corporate-home#23,
 3. **"The same applies to Bingo."** (twice, Payments paragraph). Requested by the coordinator. Live Housie 2.3 and 8.2 do not name Bingo; 1.1 covers "its sister games". Choose A: keep, as requested (owner's rule was to adapt where the game differs). Choose B: remove both sentences until Bingo's own terms are checked.
 
 Recommendation: 1A, 2A, 3A. After the owner's choice, the builder makes one commit, runs CI, and takes two fresh audits on the new head before asking for deploy.
+
+## Owner decision: scope of the strict Housie-text rule on Home terms (12 Dec 2026)
+
+Head 7e873b1 (corporate-home, branch fix/home-266-on-265, PR corporate-home#23): audit A FAILED on a NEW point. The cancel, stop and game-rules sentences now match live Housie text. Other sentences on the same page are not Housie text. The coordinator's rule: list and stop for good. Home 2.6.6 is NOT deployed. Rollback 7b6aebbf (2.6.5 build of 896ba88) is the current Production code.
+
+Sentences on Terms line 38 and line 40 that are not live Housie text (all unchanged by 2.6.6 except where noted):
+- Line 38: "A game of up to 10 people needs no payment: Free up to 10 people." / "Bigger games are paid in the console with Moneypenny Credits." / "Payment is received by IT Services by Rajat Agarwal through Razorpay (UPI, card, net banking)." (owner-approved pay line; kept as before)
+- Line 38: "The game starts only when it is paid for." / "The only payee is IT Services by Rajat Agarwal." / "The only way to pay is Razorpay." / "No GST is charged." (existing Home wording)
+- Line 40: "The organizer decides the game, the day, the time, who joins and the prizes." / "Only the people invited can join, by ID." / "The software draws the numbers and finds every winner." (existing Home wording)
+
+Options for the owner:
+- **A.** Apply the strict rule to the cancel, stop and game-rules clauses only (as now). The other sentences stay as Home wording the owner already approved. Recommended.
+- **B.** Apply the strict rule to the whole Terms page. Then each sentence above needs a Housie match or removal, and the pay line needs owner approval. Longer, and a bigger change than 2.6.6.
+
+After the owner picks A or B, the builder makes one commit, runs CI, and takes two fresh audits on the new head before asking the coordinator to check the diff.
