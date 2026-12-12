@@ -1,0 +1,124 @@
+# CI run 49017055067 (townhall-records, head 839bf1d, suite job), log re-read 13 Dec 2026
+Ran 1421 tests across 68 files. 
+pass lines: 1421  fail lines: 0
+# test lines matching the site checks (price, rupee, footer, version, 139, canonical, 404, robots, sitemap, health)
+(pass) no address words in anything a customer can read (apps/api/public and site) > the scan really visits both folders and many files (it cannot pass by scanning nothing) [2.59ms]
+(pass) no address words in anything a customer can read (apps/api/public and site) > none of the address words appears in any text file of apps/api/public or site [6.94ms]
+(pass) (a) the four rwa pages answer on the rwa host; each names its own law(s) and place, and no other state's > site/rwa/ holds exactly the home page, the three states and the 404 page [0.05ms]
+(pass) (a) the four rwa pages answer on the rwa host; each names its own law(s) and place, and no other state's > maharashtra: no other state's name and none of another state's law words, anywhere in the page (the shared
+(pass) (a) the four rwa pages answer on the rwa host; each names its own law(s) and place, and no other state's > maharashtra: only checked legal facts: section numbers are limited to the ones read on 3 Dec 2026 on an of
+(pass) (a) the four rwa pages answer on the rwa host; each names its own law(s) and place, and no other state's > karnataka: no other state's name and none of another state's law words, anywhere in the page (the shared m
+(pass) (a) the four rwa pages answer on the rwa host; each names its own law(s) and place, and no other state's > karnataka: only checked legal facts: section numbers are limited to the ones read on 3 Dec 2026 on an offi
+(pass) (a) the four rwa pages answer on the rwa host; each names its own law(s) and place, and no other state's > delhi: no other state's name and none of another state's law words, anywhere in the page (the shared menu 
+(pass) (a) the four rwa pages answer on the rwa host; each names its own law(s) and place, and no other state's > delhi: only checked legal facts: section numbers are limited to the ones read on 3 Dec 2026 on an official
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > index: the gentle line is on the page, word for word (in the first screen, and beside the law on the s
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > index: language tag en-IN, and the words RWA, AOA and society are on the page [0.09ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > index: Organization, SoftwareApplication (with areaServed) and FAQPage, all valid JSON [0.09ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > index: the FAQPage questions and answers are exactly the visible FAQ [0.06ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > index: the 139 mark is there once, first in the body, with the shared stylesheet [0.03ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > index: exactly one Log in link, in the header, to the console; payment sentence; not open yet; future 
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > index: static and self-contained; absolute links go only to the rwa, home and console addresses; the h
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > maharashtra: the gentle line is on the page, word for word (in the first screen, and beside the law on
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > maharashtra: language tag en-IN, and the words RWA, AOA and society are on the page [0.85ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > maharashtra: Organization, SoftwareApplication (with areaServed) and FAQPage, all valid JSON [0.05ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > maharashtra: the FAQPage questions and answers are exactly the visible FAQ [0.04ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > maharashtra: the 139 mark is there once, first in the body, with the shared stylesheet [0.02ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > maharashtra: exactly one Log in link, in the header, to the console; payment sentence; not open yet; f
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > maharashtra: static and self-contained; absolute links go only to the rwa, home and console addresses;
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > karnataka: the gentle line is on the page, word for word (in the first screen, and beside the law on t
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > karnataka: language tag en-IN, and the words RWA, AOA and society are on the page [0.11ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > karnataka: Organization, SoftwareApplication (with areaServed) and FAQPage, all valid JSON
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > karnataka: the FAQPage questions and answers are exactly the visible FAQ [0.08ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > karnataka: the 139 mark is there once, first in the body, with the shared stylesheet [0.01ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > karnataka: exactly one Log in link, in the header, to the console; payment sentence; not open yet; fut
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > karnataka: static and self-contained; absolute links go only to the rwa, home and console addresses; t
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > delhi: the gentle line is on the page, word for word (in the first screen, and beside the law on the s
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > delhi: language tag en-IN, and the words RWA, AOA and society are on the page [0.12ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > delhi: Organization, SoftwareApplication (with areaServed) and FAQPage, all valid JSON
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > delhi: the FAQPage questions and answers are exactly the visible FAQ [0.03ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > delhi: the 139 mark is there once, first in the body, with the shared stylesheet [0.03ms]
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > delhi: exactly one Log in link, in the header, to the console; payment sentence; not open yet; future 
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > delhi: static and self-contained; absolute links go only to the rwa, home and console addresses; the h
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > the FAQ checker is not blind: a changed answer in the JSON-LD would differ from the visible text [0.29
+(pass) (b) not-legal-advice line, structured data, en-IN, one header Log in link, words, payment wording, no prices > the 404 page is noindex, has the mark, one Log in link and the 0.8.0 footer [0.10ms]
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > rwa. serves its own files with the security headers; llms.txt is text/plain; robo
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > shared files (css, js, logos, /health, /version.json) are passed straight through
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > an unknown rwa address gets the rwa 404 page, status 404, noindex; a POST is pass
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > a redirect from the asset layer never shows the /rwa folder [0.13ms]
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > no host answers 'not live yet' any more: the not-live list is empty [0.18ms]
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > apex and www still 301 to home. with path and query, also for the rwa page names 
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > hoa. and strata. still serve their own folders, and do not serve the rwa pages [0
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > home. and a preview host go to the static site untouched [0.09ms]
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > every address the rwa host serves exists in site/rwa/, and the 404 page exists [0
+(pass) (d) host routing: rwa. is served from site/rwa/; no host answers 'not live yet'; apex, www, hoa., strata. and home. are unchanged > _headers has the rwa llms.txt content type and the rwa 404 noindex entries [0.05m
+(pass) (e) sitemap.xml, robots.txt and llms.txt list the pages; the home site's India card > sitemap.xml has the home page and the three pages, each once, all on the rwa host [0.06ms]
+(pass) (e) sitemap.xml, robots.txt and llms.txt list the pages; the home site's India card > robots.txt allows crawling and names the rwa sitemap [0.03ms]
+(pass) (e) sitemap.xml, robots.txt and llms.txt list the pages; the home site's India card > llms.txt links the home page and each state page with the law it names; says not open yet and not legal advice; no prices [0.05
+(pass) (e) sitemap.xml, robots.txt and llms.txt list the pages; the home site's India card > every link in llms.txt resolves: an rwa page, or a home-site page that exists [0.07ms]
+(pass) (e) sitemap.xml, robots.txt and llms.txt list the pages; the home site's India card > the home site's India card links to the rwa host and has no 'Not open yet' tag; only the hoa card keeps it [0.08ms]
+(pass) (e) sitemap.xml, robots.txt and llms.txt list the pages; the home site's India card > the rwa pages are in the version notes and the footer of every rwa page agrees with version.json [0.79ms]
+(pass) DEC-P06-012: the India pages show the rupee figures (1 USD = 90 INR) > every India page shows the Voter List and the all-four rupee figures, and no 'no rupee price' text [0.41ms]
+(pass) (8) India llms.txt carries the rupee figures (0.8.3) > llms.txt pins the Rs figures at 1 US dollar = 90 rupees [0.04ms]
+(pass) committee, officers and observers > optional: an event with none works and shows none [18.20ms]
+(pass) committee, officers and observers > add, edit, remove; free-text designation and authority; shown on the page before the start [22.86ms]
+(pass) committee, officers and observers > their attendance is marked by the monitor; it is cleared when the meeting is postponed; none can be added after the start [19.85ms]
+(pass) committee, officers and observers > signature lines are printed on the page and in the PDF [25.09ms]
+(pass) ledger C for the owner, and the summary sent to ledger B > a postponement fee is a payment through the same path (plan reschedule_meeting, half the price) [19.40ms]
+(pass) schedule and count-down through the API > create with four milestones (meeting and election); bad order is refused; the page shows day, date, time, place and timers [12.08ms]
+(pass) schedule and count-down through the API > the head endpoint gives the server clock so the page timers use server time [6.78ms]
+(pass) the eleven pages of the home site > index: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang [0.04ms]
+(pass) the eleven pages of the home site > index: operator line, version in the footer, one nav, header links [0.05ms]
+(pass) the eleven pages of the home site > voter-list: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > voter-list: operator line, version in the footer, one nav, header links [0.02ms]
+(pass) the eleven pages of the home site > attendance: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > attendance: operator line, version in the footer, one nav, header links [0.02ms]
+(pass) the eleven pages of the home site > meetings: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > meetings: operator line, version in the footer, one nav, header links [0.01ms]
+(pass) the eleven pages of the home site > elections: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > elections: operator line, version in the footer, one nav, header links [0.02ms]
+(pass) the eleven pages of the home site > how-it-works: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > how-it-works: operator line, version in the footer, one nav, header links [0.01ms]
+(pass) the eleven pages of the home site > pricing: basics (title, description, one h1, viewport, skip link, main, mark)
+(pass) the eleven pages of the home site > pricing: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > pricing: static and self-contained (no inline script or style, no form); the only absolute links are to the Townhall hosts [0.05ms]
+(pass) the eleven pages of the home site > pricing: operator line, version in the footer, one nav, header links
+(pass) the eleven pages of the home site > pricing: no sign-up, payment, subscribe or agree button; no checkbox; the only buttons are Dark and Menu [0.05ms]
+(pass) the eleven pages of the home site > contact: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > contact: operator line, version in the footer, one nav, header links
+(pass) the eleven pages of the home site > privacy: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > privacy: operator line, version in the footer, one nav, header links [0.03ms]
+(pass) the eleven pages of the home site > terms: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > terms: operator line, version in the footer, one nav, header links [0.01ms]
+(pass) the eleven pages of the home site > 404: basics (title, description, one h1, viewport, skip link, main, mark)
+(pass) the eleven pages of the home site > 404: canonical and og:url use home.townhall-records.com (not on the 404 page); no hreflang
+(pass) the eleven pages of the home site > 404: static and self-contained (no inline script or style, no form); the only absolute links are to the Townhall hosts [0.03ms]
+(pass) the eleven pages of the home site > 404: operator line, version in the footer, one nav, header links
+(pass) the eleven pages of the home site > 404: no sign-up, payment, subscribe or agree button; no checkbox; the only buttons are Dark and Menu [0.02ms]
+(pass) the eleven pages of the home site > the primary button is 'Talk to us' and goes to the contact page (every page but the 404) [0.19ms]
+(pass) the eleven pages of the home site > the new pages never use the word 'your' (the legal pages and the 404 keep their own words) [2.61ms]
+(pass) (d) the home page shows the markets, each with a link to its country site > no other page has market links except through the footer text (links to the country sites live on the home page) [0.45ms]
+(pass) (c) payment: Moneypenny Credits, IT Services by Rajat Agarwal, Razorpay; the prices are unchanged > the pricing page names Moneypenny Credits, IT Services by Rajat Agarwal and Razorpay, in the one agreed sentence 
+(pass) (c) payment: Moneypenny Credits, IT Services by Rajat Agarwal, Razorpay; the prices are unchanged > every page that describes payment (the word Razorpay or 'payments') carries the same sentence, and the old wordin
+(pass) (c) payment: Moneypenny Credits, IT Services by Rajat Agarwal, Razorpay; the prices are unchanged > llms.txt carries the same payment sentence [0.02ms]
+(pass) (c) payment: Moneypenny Credits, IT Services by Rajat Agarwal, Razorpay; the prices are unchanged > the price table is the approved packs (list, then pack price, for each pack), and the HOA pricing page matches it
+(pass) (c) payment: Moneypenny Credits, IT Services by Rajat Agarwal, Razorpay; the prices are unchanged > every dollar amount on the site and in llms.txt is an approved pack amount (DEC-P06-011) [1.20ms]
+(pass) 'Not open to the public yet' stays, with 'will' > pricing: says "Not open to the public yet." and uses "will" [0.05ms]
+(pass) (5) the home host everywhere: canonical, sitemap, robots.txt, llms.txt, structured data > the sitemap lists the ten indexable home pages on home.townhall-records.com and not the 404 [0.07ms]
+(pass) (5) the home host everywhere: canonical, sitemap, robots.txt, llms.txt, structured data > robots.txt allows all and names the home sitemap [0.03ms]
+(pass) (5) the home host everywhere: canonical, sitemap, robots.txt, llms.txt, structured data > llms.txt: home host, the three country sites, 'not open yet', and every home page link resolves [0.21ms]
+(pass) (5) the home host everywhere: canonical, sitemap, robots.txt, llms.txt, structured data > the JSON-LD on the home page points at the home host and names the markets served [0.13ms]
+(pass) (5) the home host everywhere: canonical, sitemap, robots.txt, llms.txt, structured data > no file in site/ (outside site/hoa/) names the apex or www address as a link [0.27ms]
+(pass) (7) version 0.8.4 > version.json, health.json, the changelog, the knowledge map and the deploy notes agree [0.21ms]
+(pass) (7) version 0.8.4 > every home page footer shows the version from version.json [0.67ms]
+(pass) the generator and the shared files > make-site.ts writes only site/<page>.html, and its home host and version match the files [0.15ms]
+(pass) the generator and the shared files > the _headers file keeps its global block and adds only the two hoa entries [0.05ms]
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > twelve hoa pages are compared [0.02ms]
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/for-hoa-boards.html: same headings as the 0.5.0 
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/pricing.html: same headings as the 0.5.0 file; a
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/privacy.html: same headings as the 0.5.0 file; a
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/contact.html: same headings as the 0.5.0 file; a
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/voter-list.html: same headings as the 0.5.0 file
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/meetings.html: same headings as the 0.5.0 file; 
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/404.html: same headings as the 0.5.0 file; appro
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/how-it-works.html: same headings as the 0.5.0 fi
+(pass) 0.5.1 (b) the twelve older hoa pages differ from 0.5.0 only in the header Log in button, the footer version (and, on the home page, the 0.6.0 Your state list) > hoa/index.html: same headings as the 0.5.0 file; app
