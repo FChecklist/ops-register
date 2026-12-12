@@ -1,12 +1,22 @@
-# P09 blockers and owner items
+# P09 blockers and owner asks
 
-Updated 12 Dec 2026 by the P09 session.
+Updated 12 Dec 2026 by the P09 session. Each ask is one line. Owner decides; the session does not change secrets, DNS, mail or payments.
 
-| # | Item | Status | Evidence |
+| # | Owner ask (one line) | Why | Status |
 |---|---|---|---|
-| 1 | Public Turnstile site key | **RESOLVED, no owner step needed.** The public key is already in the live site's lazy-loaded form code at startupcoach.rajatsir.com (file `/assets/islands-*.js`, the form that loads Turnstile). The key is public (not a secret). Its value is not written in this repo or in chat. The build step passes it in as `VITE_TURNSTILE_SITEKEY`. | Read-only fetch of the live chunk, 12 Dec 2026 |
-| 2 | Startup address | **DECIDED 12 Dec 2026** (recommended option): `startupcoach.rajatsir.com` is canonical; `startup.rajatsir.com` serves the same page. No DNS change made here. See DEC-OWN-015 in operations/DECISION_REGISTER.md | DECISION_REGISTER |
-| 3 | Two audits on the release commit | Recorded: audit-M1-e9a0fa1 and audit-M2-e9a0fa1, both PASS on commit e9a0fa1 (side-session notes of the earlier S-C2 session) | audit files |
-| 4 | Version state conflict (built vs live 1.4.0) | Explained: live deployment b7ce5d11 holds the same app code as the 1.4.0 release commit (audit M1: only text files differ). Its version.json text still says "built, awaiting audit and deploy". The new deploy fixes that text. | wrangler pages deployment list, 12 Dec 2026 |
-| 5 | Other owner items in the 100-step count (9) | OWNER-NEEDED (list not in this repo). Not touched by this session. | plan section 39 |
-| 6 | Owner-only steps that stay open | Payment switch OFF (no owner yes). `BOOKING_MAIL_LIVE` stays unset (no owner yes to send confirmation mail). Retention job not run. Pages secrets not changed by this session. | DEPLOY-RUNBOOK 4b |
+| B-1 | Confirm checkout stays closed for release 1 (recommended). | S12 | Open |
+| B-2 | Decide the payment keys: recommended is payments only on IT Services. Then move or remove RAZORPAY_KEY_ID, RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET and PAY_SERVICE_KEY from the product's Pages project, per the IT Services rule. | S13, S18 | Open |
+| B-3 | Approve one live free booking run (you make it, not the session). Also decide to keep the own e-mail code sign-in (S04). | S03, S04 | Open |
+| B-4 | Switch BOOKING_MAIL_LIVE on for one test, check one confirmation mail arrives, then say yes or no to keeping it on. | S06, S07 | Open |
+| B-5 | Accept the release-1 process: you read each booking yourself (no read-back page yet). | S09 | Open |
+| B-6 | Accept in writing the open risks: retention job not scheduled (S20), and the earlier audit findings closed as recorded (R10). | R10, S20 | Open |
+| B-7 | Check the privacy notice against the stored fields (names, mobile, e-mail, time). | R02 | Open |
+| B-8 | Approve the merge of the release branch to a default branch (rajatsir-site has none yet). | R20 | Open |
+| B-9 | Name the person and the tool that watch errors and uptime. | R22 | Open |
+| B-10 | Read the offer on the page against the product and confirm the wording. | S02 | Open |
+| B-11 | Test the erase SQL once on a test row (not a real person). | S10 | Open |
+| B-12 | Set the grievance inbox and run one test mail to it. | S22 | Open |
+| B-13 | Turn off the Cloudflare Web Analytics beacon in the dashboard, or accept the one blocked console message (R05). | R05 | Open |
+| B-14 | Test the main pages on phone mobile data and do a manual keyboard and screen-reader check on the forms; confirm no user count is promised. | R06, R07, R08 | Open |
+
+Other items already in this file before 12 Dec: the 100-step owner items (9) are not in this repo.
