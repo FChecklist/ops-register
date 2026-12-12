@@ -34,3 +34,50 @@ Source: FLOWCHART-GAPS-2026-12-12.csv (product 4, 23 rows). Decision key: CLOSED
 | T28 | Minor | Rate limits on every open write | OWNER | Owner accepts the webhook exception or asks for a limit | Yes |
 
 Owner one-line asks are in projects/P06/BLOCKERS.md.
+
+## Release gate status, 12 Dec 2026 (after audits on 57b74eb)
+
+Both fresh audits FAILED on 57b74eb. Fixed in f4f2011 (double masking; clone names kept raw; template masked; edit form keeps the real name). Audits must run again on the new head.
+
+Still open, blocking the release unless the owner decides:
+1. Free-text fields (designation, authority, note, groupLabel) can carry a full name and print on public pages. Code cannot tell a name from a title. OWNER: choose (a) hide these fields on public pages, or (b) accept with a notice.
+2. A removed official's full name stays in the public report's embedded JSON (render.ts). Fix needs the removed entries dropped from public JSON. Builder.
+3. The signed log (/api/events/:id/log, /api/r/:id/data) keeps raw names. Accepted under DEC-P06-001 (option 1). Notice must be on the pages that link to it. Builder.
+4. Old USD 5 / 15 fallbacks in home.js and start.js. Builder: replace with USD 19. Audit B2 finding.
+5. CHANGELOG lacks the 0.3.7 masking entries from the branch. Builder, docs.
+
+## Release 0.9.0 package (site track): market sites, rule packs, common console
+
+Status: PLANNED ONLY. Not started. Starts after release 0.8.1 is deployed and its audits and deploy are recorded. Owner request, relayed by the coordinator, 12 Dec 2026.
+
+Estimate (honest): about 4 to 6 working sessions of build and test, plus audits and a deploy. Rule packs are the longest part, because each state must be sourced. Draft-for-lawyer items cannot be verified by us.
+
+| Step | What | Tests first | Owner needed |
+|---|---|---|---|
+| 0.9.0-1 | SPEC in one docs file in the repo and a registry row: site map (apex generic; hoa = USA; rwa = India; strata as now); "Log in" points to console.townhall-records.com on all three, with `?from=hoa`, `?from=rwa` or `?from=home` so the console opens the right rule set; generic page: what Townhall Records does for HOA and RWA, a chooser "I run an HOA (USA)" / "I run an RWA (India)"; one template for the three sites, market text differs | spec review by audit | No |
+| 0.9.0-2 | RULE PACKS: a data structure in the engine, one pack per jurisdiction (HOA per US state; RWA per Indian state; bylaw overrides per organization), same fields: notice period, quorum, voting method, proxy rules, election cycle, record keeping, source citation, verified status (VERIFIED / DRAFT / UNKNOWN). Fill only what can be cited from the existing knowledge pack; everything else UNKNOWN or DRAFT-FOR-LAWYER. Start with the states already on the site (RWA Maharashtra, Karnataka, Delhi; the HOA states already covered) | each field has a source or is UNKNOWN; a test fails if a VERIFIED field has no source | Lawyer review for DRAFT items (owner) |
+| 0.9.0-3 | Console: the organizer picks market and state once; every module (Voter list, Attendance, Meetings, Elections) reads that rule pack; one common home with the four modules per organizer, Voter list as the focus, as the owner decides the pricing layout | test that each module reads the chosen pack; test that a module refuses to run with an UNKNOWN field it needs | Pricing layout decision (owner) |
+| 0.9.0-4 | Apex: serving townhall-records.com directly (no redirect to home.; home. then redirects to the apex) | none in code | OWNER ONLY (below) |
+
+OWNER-ONLY steps for 0.9.0-4 (we do not change DNS or Pages routes):
+1. In Cloudflare, for the Pages project townhall-site, add townhall-records.com as a custom domain (Workers & Pages, townhall-site, Custom domains).
+2. Remove the Page Rule or redirect that sends townhall-records.com and www to home.townhall-records.com.
+3. Keep home., hoa., rwa., strata. and console. as they are (they already answer 200).
+4. Check: https://townhall-records.com/ serves the generic page, https://www.townhall-records.com/ redirects to the apex, and the home. host still answers.
+Rollback: re-add the redirect rule; the Pages deployment rollback id is recorded before any change.
+
+Dependencies: 0.9.0 starts after 0.8.1 is live. The price decision (K8) goes into the console pricing layout only after the owner answers.
+
+## Release 0.8.2 (site track): approved pricing (DEC-P06-008)
+
+Order: 0.8.1 first, as prepared (gates, app USD 19, pricing page unchanged, K8 stated). Do not delay 0.8.1 for this.
+
+0.8.2 contents, each with tests first:
+1. Site pricing page (`site/pricing.html`): Voter list $19 as the big "Most popular" card; "Add to your Voter list" cards for Attendance (+$9, pack $28), Meetings and Elections (packs $33.50 and $48.50, list $67 and $97), all four $68 (list $136); list prices crossed out beside the pack prices; Meetings and Elections sold only with the Voter list.
+2. App pricing (`packages/engine/src/pricing.ts`) and its tests: the per-event prices change to the approved packs; upgrades charge the difference only. Test: each pack price, each upgrade difference, and that Meetings and Elections alone are refused.
+3. Console: the pack chooser entry (reads the pricing above; no payment is taken while payments are off).
+4. India (DEC-P06-009): the same list in rupees at a fixed rate of 1 USD = 90 INR, whole rupees, one named constant with a comment citing DEC-P06-009. Figures: Voter list Rs 1,710; Attendance add-on Rs 810; Voter list + Attendance Rs 2,520; + Meetings Rs 3,015 (list Rs 6,030); + Elections Rs 4,365 (list Rs 8,730); all four Rs 6,120 (list Rs 12,240); Meetings list Rs 3,510 and Elections list Rs 6,210 only as crossed-out list prices. Tests pin every figure.
+5. Release notes name DEC-P06-008; K8 closes in 0.8.2.
+6. Audits (one pair), CI green, rollback ids read with wrangler for each deployed project, live checks, registry rows per deployed track.
+
+Payments stay OFF. The payment SQL (docs/payments/0013) stays owner-only; it is not run.
