@@ -88,7 +88,7 @@
 "P6-087","Triple-sync: VERSIONS.csv, version-history.csv, each CHANGELOG match.","NO","Site hosts home, hoa, rwa, strata: version.json, health.json and footers at 0.8.3 (live). Registry VERSIONS and version-history rows for 0.8.3 and the app 0.3.8 pending.","builder"
 "P6-088","Secret scan of all public Townhall repos (names only).","NO","Not run.","builder"
 "P6-089","Check every public repo for personal data.","NO","Not checked.","builder"
-"P6-090","Confirm the four products link back to the hoa site.","NO","Four product pages on home (voter-list, attendance, meetings, elections) contain no link to hoa.townhall-records.com (live, 13 Dec). Finding: links not present.","builder (add links)"
+"P6-090","Confirm the four products link back to the hoa site.","YES","Live read-only check 13 Dec 2026 after 0.8.5 deploy: /voter-list, /attendance, /meetings, /elections each HTTP 200 with the href to https://hoa.townhall-records.com/ and the text 'Go to the USA and Canada site'; version 0.8.5. .html URLs 308 to the extensionless URL; HOA target 200. Evidence: audit-reports/2026-12-13/townhall/row90/step90-live-2026-12-13.txt","None"
 "P6-091","Check footer X8 rule on every page.","YES","Live X8 check on 38 pages including footers: 0 address-word hits. Evidence: audit-reports/2026-12-13/townhall/x8-address-words-live-2026-12-13.txt","None"
 "P6-092","Check no ""erase"" or banned wording in app.","NO","Site pages: 'erase' appears 4 times, all in the privacy policy (legal wording, not changed). App wording not checked.","app not deployed"
 "P6-093","Confirm no agree box anywhere (grep for checkbox in agree context).","NO","Site pages: no agree box or checkbox. App not checked.","app not deployed"

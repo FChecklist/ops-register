@@ -1,0 +1,9 @@
+# Step 90 live check, 13 Dec 2026 (read-only GET, browser UA, curl -L off so redirects are shown)
+# Checks: HTTP code, the HOA link href, the link text, and the version in the footer.
+https://home.townhall-records.com/voter-list code=200 hoa_href=1 link_text=1 version=Website version 0.8.5
+https://home.townhall-records.com/attendance code=200 hoa_href=1 link_text=1 version=Website version 0.8.5
+https://home.townhall-records.com/meetings code=200 hoa_href=1 link_text=1 version=Website version 0.8.5
+https://home.townhall-records.com/elections code=200 hoa_href=1 link_text=1 version=Website version 0.8.5
+html-url redirect check:
+https://home.townhall-records.com/voter-list.html code=308 -> https://home.townhall-records.com/voter-list
+hoa target code=200
