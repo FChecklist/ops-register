@@ -20,3 +20,4 @@ Updated 12 Dec 2026 by the P09 session. Each ask is one line. Owner decides; the
 | B-14 | Test the main pages on phone mobile data and do a manual keyboard and screen-reader check on the forms; confirm no user count is promised. | R06, R07, R08 | Open |
 
 Other items already in this file before 12 Dec: the 100-step owner items (9) are not in this repo.
+| B-15 | Confirm the sender for sign-in codes. Today the sign-in mail is sent from coaching@veridian-aios.com (default in functions/_lib/mail.ts, no MAIL_FROM secret set). Set MAIL_FROM to a rajatsir.com sender, or accept the default. | Sign-in mail brand (docs/technical/COMPONENT_WIRING_MAP.md step 5) | Open |
