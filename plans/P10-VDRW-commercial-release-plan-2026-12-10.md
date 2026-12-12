@@ -102,7 +102,7 @@ Phase 4 — tests and evidence (steps 43–58)
 43. Re-run the 32 unit tests and save output to audit-reports/2026-12-10/ — DONE (audit-reports/2026-12-10/2026-12-10-vdrw-node-tests.txt: 32 of 32 pass; then 34 of 34 after PR 2)
 44. Add a regression test for each 0.13.1 fix (seven) — PARTIAL (2026-12-11 mapping: compass 0-360 covered by commercial.test.js; size refusal covered by reader.test.js 'half-read or impossible sizes are left out' (bound not re-checked); the other four fixes (mistyped sync code keeps photos, altered file cannot run code, Delete/arrow keys in Compare, whole-building view) are browser behaviour and need DOM tests; not written yet)
 45. Add a test for photo-per-place rule (one per wall, door, window, object) — OPEN
-46. Add a test for colour palette names to hex values — OPEN (palette test needs the colour table read from app.js)
+46. Add a test for colour palette names to hex values — DONE (palette.test.js in vastu-draw PR 8: 20 colours, unique 6-digit hex; CI pass 2026-12-11)
 47. Add a test for compass readings outside 0–360 filtered — DONE (engine level: readings outside 0-360 are not counted; commercial.test.js; the on-screen message is not tested)
 48. Add a test for object size limit (0 < v ≤ 200 ft) and length limit (0.5–2000 ft) — OPEN
 49. Add a test for the sync join refusing an empty code — OPEN
