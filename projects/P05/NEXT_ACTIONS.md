@@ -10,7 +10,7 @@ Closed rows: none. No row has new evidence today that closes it. Rows already YE
 | G13 | Critical | NEW (owner wording) | Checklist 61 (NO: mismatch). Owner: exact checkout consent wording (legal) | Yes |
 | G17 | Critical | ALREADY TRACKED | Checklist 53 (design only). Owner: approve replayed-webhook test in a test environment | Yes |
 | G23 | Critical | ALREADY TRACKED | Checklist 61 (same as G13). Owner: same wording choice as G13 | Yes |
-| G31 | Critical | NEW (no owner) | Checklist 65 (NO): console /terms and /privacy return 404. Step P05-1: console link to home /terms | No |
+| G31 | Critical | CLOSED | Evidence 12 Dec 2026: console 0.4.17 live (deployment 3e9a2b54, commit d8abc5f). curl: console /terms and /privacy return 302 to the Home terms page; Home /terms has id=privacy. | No |
 | G02 | Major | NEW (no owner) | Checklist 1 (NO): no sign-in link on entry pages. Step P05-4: one sign-in link per entry page, browser check | No |
 | G03 | Major | NEW (no owner) | Checklist 39 (NO); 22, 31 (YES menu). Step P05-5: Lucky Draw menu link to live host | No |
 | G04 | Major | ALREADY TRACKED | Checklist 39 (NO), same fix as G03. Folded into P05-5 | No |
@@ -40,7 +40,7 @@ Closed rows: none. No row has new evidence today that closes it. Rows already YE
 
 ## Step order for NEW rows with no owner
 
-1. P05-1: make the suite green on the release commit (G38), then console link to home /terms (G31)
+1. P05-1: console link to home /terms (G31) DONE by 0.4.17. G38: console CI green on d8abc5f. Home CI still red on the pre-existing break-it part 5 case (T21), open.
 2. P05-2: CSP fix for the bingo beacon (G46)
 3. P05-3: sitemap.xml on bingo, housie and luckydraw (G40)
 4. P05-4: one sign-in link on each entry page, browser check (G02)
