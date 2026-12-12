@@ -211,3 +211,9 @@ Still waiting on the owner (both sessions need_input since ~01:25): home Terms c
 ## 39. 100-step counts at 04:35 IST (from the sessions' latest status files; NOT rescored after tonight's releases)
 
 Games 17 YES / 11 NO / 13 LATER / 59 OWNER. DPDP 8 / 6 / 64 / 22. Townhall 16 / 6 / 49 / 29. Projexa 17 / 52 / 19 / 12. RajatSir 10 / 43 / 38 / 9. Vastu Draw 20 PASS / 16 NO / 6 PARTIAL / 58 NOT CHECKED. These are unchanged from the earlier counts: no session has rescored its checklist since Housie 1.17.14, Bingo 1.8.8, Projexa 0.3.0 were released. No product has 100 of 100.
+
+## 40. FINAL REPORT, 12 Dec 2026 06:00 IST (scheduler job 01fa1792 deleted)
+
+Live (checked 06:00, all HTTP 200): Vastu Draw 1.0.2, Projexa 0.3.0 (f6a35976; edge function still v24, owner step), Bingo 1.8.8 (30d51818e23d), Housie 1.17.14 (55383294081b). Not released: Lucky Draw (wording held, 1.6.7), console (0.4.16; PR 30 red on release-0-3-0.test.ts), DPDP (0.2.3, source missing), Townhall (0.8.0, no full suite run), RajatSir (1.4.0; text merged to release/1.4.0-startupcoach-2026-12-10, deploy waits for the public Turnstile site key).
+100-step counts (latest session files, not rescored after the releases): Games 17 yes/11 no/13 later/59 owner; DPDP 8/6/64/22; Townhall 16/6/49/29; Projexa 17/52/19/12; RajatSir 10/43/38/9; Vastu 20 pass/16 no/6 partial/58 not checked. No product reached 100 of 100.
+Owner items open: answer S-B2 (home Terms credit wording for Bingo, branch fix/home-terms-2-3-credit-2026-12-11 in corporate-home, release 2.6.6; console test a/b/c) and S-C2 (Turnstile site key); redeploy projexa-api edge; legal text for /dpa.html; DPDP source; Townhall masking branch tests; confirm role mapping before the Projexa outbox backend fix; make-private done for vastu-draw.
