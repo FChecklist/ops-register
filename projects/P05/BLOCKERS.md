@@ -150,3 +150,16 @@ Options for the owner:
 - **B.** Apply the strict rule to the whole Terms page. Then each sentence above needs a Housie match or removal, and the pay line needs owner approval. Longer, and a bigger change than 2.6.6.
 
 After the owner picks A or B, the builder makes one commit, runs CI, and takes two fresh audits on the new head before asking the coordinator to check the diff.
+
+## Owner item: Lucky Draw cancel wording on two pages (DEC-P05-011, 12 Dec 2026)
+
+Lucky Draw 1.6.8 (corporate-luckydraw PR 25) puts the Corporate Housie (Tambola) cancel sentence on the Terms page only. Twelve other Lucky Draw pages still carry the owner sentence. Two different promises on one site.
+
+| Page | Cancel sentence |
+|---|---|
+| Terms (1.6.8) | "A paid game can be cancelled until its start time. It then stays with the Organizer as Moneypenny Credits for a new game of the same kind, in the same currency, within the same 365 days from the date of payment. Unused Moneypenny Credits lapse at the end of day 365, and an e-mail is sent before it lapses." |
+| 12 other pages (unchanged) | "If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day." |
+
+Options for the owner:
+- **A.** Align all Lucky Draw pages to the Housie 2.3 wording in release 1.6.9 (recommended under the owner rule "use similar wording as in housie").
+- **B.** Keep the owner sentence and revert the Terms page to it.
