@@ -26,3 +26,9 @@ Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Sour
 - Owner step: apply db/console/0001_console_roles.sql (NOT APPLIED; live DB write).
 
 USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).
+
+
+## Mount PR and re-score (13 Dec 2026, successor session)
+- Mounting PR: FChecklist/veridian-dpdp PR #25 (branch feat/p07-console-signin-mount-2026-12-12). Must-fix a (failed send audited, send_failed) and b (send handed to background hook) are in, with tests. Routes /api/console/signin/request and /use answer 404 while the flag is OFF (shipped). Not deployed. Migration db/console/0002 NOT applied (owner step).
+- Re-score of the 100 DPDP steps (REL-DPDP-100-S-B2): no status changed. Counts checked: 8 YES, 6 NO, 64 LATER, 22 OWNER. No step moves to YES without a live walk.
+- Remaining steps and blockers: see the hand-over note p07-mount-handover-2026-12-12.md in the coordinator's side-session notes folder.
