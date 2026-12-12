@@ -1,14 +1,17 @@
-# P09 current status (as of 12 Dec 2026)
+# P09 RajatSir current status (updated 12 Dec 2026, 11:10 IST)
 
 | Item | Status | Evidence |
 |---|---|---|
-| Live 1.4.0 at startup.rajatsir.com | Live (2 Dec 2026 registry row) | VERSIONS.csv |
-| **DISCREPANCY**: S-C brief (11 Dec) says 1.4.0 "is built, not deployed" while VERSIONS.csv shows 1.4.0 live on 2 Dec | Check the live version file before any claim | SESSIONS-24H section 4 step 5; VERSIONS.csv |
-| Release 1.4.0 text merged to the release branch | Built (text merged). Not released again. | plan section 36 |
-| Two audits and a test run on the release commit | **Not recorded** (S-C brief asks for them). Test run count in plan section 36 is not linked to audit rows. | SESSIONS-24H section 4 step 5 |
-| Checkout | Closed (checkout stays closed) | plan section 2 |
-| Checklist CL-RAJATSIR | Live 6, Open 4, Blocked 3, Built 0, Audited 0, Proven 0 | INDEX |
-| 100-step count | RajatSir 10 YES / 43 NO / 38 LATER / 9 OWNER (not rescored) | plan section 39 |
-| Demerger plan (supporting work) | Not read in this PR | SESSIONS-24H section 4 step 6 |
-
-Proven: 0 points.
+| Live before this deploy | Pages deployment **b7ce5d11-a11d-4841-832c-acd3f3427ca5** (commit 067ecc4, version text "built, awaiting audit and deploy") | `npx wrangler@3 pages deployment list --project-name rajat-agarwal-startup-coach`, 12 Dec |
+| **Rollback for this deploy** | **b7ce5d11** (recorded before deploy) | same |
+| Release commit | e9a0fa1 (1.4.0, docs-only change over live code) | git |
+| Audits on e9a0fa1 | M1 PASS, M2 PASS (audit-M1-e9a0fa1.md, audit-M2-e9a0fa1.md) | side-session notes |
+| Build and tests | CI run 48936239505 on build/p09-e9a0fa1-ci, head 1dd7660 (adds only .github/workflows/p09-build.yml): install, production build with the public site key, tests: all steps success | GitHub Actions |
+| Built output | pushed to branch build/p09-dist-e9a0fa1 (commit 4d265a9), version 1.4.0 | git |
+| Deploy | **DONE 12 Dec 2026 ~11:00 IST, then re-deployed 11:20 IST (see incident)**: `wrangler@3 pages deploy` of the CI dist to project rajat-agarwal-startup-coach, branch main. New Pages deployment **4ec6c6f2-...** (commit label e9a0fa1). Rollback still b7ce5d11. | `pages deployment list` shows 4ec6c6f2 at top |
+| **Incident 12 Dec 11:20 IST (fixed)** | Deployment 4ec6c6f2 had no Pages Functions (deployed from dist outside the repo root): /api/booking and /api/auth/me returned 404 live, so the booking calendar showed "could not be loaded". Fixed by redeploying the same dist from the repo root: **ca7eb05f**, production now (commit label e9a0fa1). Functions match b7ce5d11: /api/booking GET 200 (POST 422), /api/checkout POST 410, /api/auth/me GET 200. Rule for next deploys: always run wrangler from the repo root. | curl + wrangler list |
+| Browser check of booking form (12 Dec, no submit) | Calendar renders (days and slots). The e-mail sign-in gate (First, verify your e-mail) loads Turnstile after a click on its field: api.js loaded, challenge request carries site key 0x4AAAAAAFiTu9xUGtM1IkZi; widget is interaction-only (not visible until needed). Console: a Cloudflare beacon script is blocked by CSP (harmless, no fix made). Nothing submitted. | browser tools |
+| Live checks | startupcoach.rajatsir.com/ 200, /legal-position 200, /llms.txt 200, startup.rajatsir.com 200, www 301 to startup. version.json 1.4.0. Live islands chunk byte-identical to the CI dist; contains the site key, the Turnstile script URL and the render call. Not done: a real browser click through the booking form; Gate R. | curl, 12 Dec |
+| Booking mail, payment, retention | still OFF (not changed by this deploy) | |
+| Checklist CL-RAJATSIR | not yet re-scored | |
+| Proven | 0 points | |
