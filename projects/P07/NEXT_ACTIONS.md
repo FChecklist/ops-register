@@ -51,3 +51,11 @@ Decision key: CLOSED = evidence now; TRACKED = already in a checklist step, PR o
 | R20 | Minor | NEW, done: projects/P07/SUPPORT-STEPS.md | file | Yes: approve text before first customer |
 
 Out of scope for the product here: none. Every DPDP row has a decision.
+
+## Module 1 follow-ups (from audit A minors, 924c1d8; none blocks merge)
+1. Refuse a link whose `used` value is not an explicit false (console-auth.ts:53 fails open on missing values).
+2. Owner decision: lock extension. Repeated failures during a lock keep extending it, so an attacker can keep a victim's address locked. Choose: keep (current), or cap the extension.
+3. Owner decision: e-mail normalisation. Plus-tags (a+1@x) get separate rate-limit buckets; choose to strip +tags or accept.
+4. Audit line: coerce kind and actor safely; reject non-string or unbounded values before logging (console-auth.ts:99-100).
+5. Add the missing edge tests listed by audit A (link at exactly 15 minutes, NaN lists, burst spread over 14 minutes, trickle, second burst after lock).
+6. Server pieces for module 1 part 2: atomic single-use update, failure log, roles lookup on every write.

@@ -17,3 +17,10 @@ Plain status. "Live" means checked on the live site today. Nothing here is a rel
 
 Proven: 0 points.
 Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Source of 0.2.3 backend and migrations: FChecklist/compliance-tracker.
+
+## Console module 1, rules part (12 Dec 2026)
+- Merged to veridian-dpdp main: PR #10, merge commit f88dc68 (head 924c1d8). Not reachable from the site; no deploy (dispatch only). Live still 0.2.7.
+- CI on 924c1d8: 963 pass, 0 fail, 62 files (run 48942186610).
+- Audit A (falsify) PASS, Audit B (yes/no) PASS on 924c1d8 (SQL judged as a document; DEC-P07-004).
+- Checklist steps: none marked YES. Steps 1, 2, 4, 5, 8, 11, 12 need UI and server wiring (module 1 part 2).
+- Owner step: apply db/console/0001_console_roles.sql (NOT APPLIED; live DB write).
