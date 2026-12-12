@@ -76,7 +76,7 @@ Order: 0.8.1 first, as prepared (gates, app USD 19, pricing page unchanged, K8 s
 1. Site pricing page (`site/pricing.html`): Voter list $19 as the big "Most popular" card; "Add to your Voter list" cards for Attendance (+$9, pack $28), Meetings and Elections (packs $33.50 and $48.50, list $67 and $97), all four $68 (list $136); list prices crossed out beside the pack prices; Meetings and Elections sold only with the Voter list.
 2. App pricing (`packages/engine/src/pricing.ts`) and its tests: the per-event prices change to the approved packs; upgrades charge the difference only. Test: each pack price, each upgrade difference, and that Meetings and Elections alone are refused.
 3. Console: the pack chooser entry (reads the pricing above; no payment is taken while payments are off).
-4. India: the same list in rupees at a FIXED rupee price the owner has NOT given. Leave a marked placeholder (for example "INR: [owner to set]"). Do not invent a rate.
+4. India (DEC-P06-009): the same list in rupees at a fixed rate of 1 USD = 90 INR, whole rupees, one named constant with a comment citing DEC-P06-009. Figures: Voter list Rs 1,710; Attendance add-on Rs 810; Voter list + Attendance Rs 2,520; + Meetings Rs 3,015 (list Rs 6,030); + Elections Rs 4,365 (list Rs 8,730); all four Rs 6,120 (list Rs 12,240); Meetings list Rs 3,510 and Elections list Rs 6,210 only as crossed-out list prices. Tests pin every figure.
 5. Release notes name DEC-P06-008; K8 closes in 0.8.2.
 6. Audits (one pair), CI green, rollback ids read with wrangler for each deployed project, live checks, registry rows per deployed track.
 
