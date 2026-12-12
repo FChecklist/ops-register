@@ -64,3 +64,4 @@ VDRW-1.0.4-check-version,script,1,2026-12-12,311d800,PASS: check_version.py OK 1
 VDRW-1.0.5-audits,audit (read-only),2,2026-12-12,17ca8e0,PASS (two independent audits on 17ca8e0),audit-reports/2026-12-12/vdrw-live-check.txt
 VDRW-1.0.5-live-check,live read-only,4,2026-12-12,17ca8e0,PASS: version.json 1.0.5; / 200; /privacy 200; /terms 200 (follow redirects),audit-reports/2026-12-12/vdrw-live-check.txt
 VDRW-1.0.5-check-version,script,1,2026-12-12,17ca8e0,PASS: check_version.py OK 1.0.5,audit-reports/2026-12-12/vdrw-live-check.txt
+projexa main redeploy after PR 517 (P08),"deploy record (not a test)",1,2026-12-12,62d803c6,"READY: dpl_C4c2YWdv4eryfQCc8mHcCo7nATwu; rollback dpl_8BF1BqrGLSCngHG5ExWyJiPB1Fui (previous production)",https://vercel.com/veridian-ai-os/projexa/C4c2YWdv4eryfQCc8mHcCo7nATwu
