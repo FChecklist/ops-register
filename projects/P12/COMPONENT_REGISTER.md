@@ -611,3 +611,10 @@ Chain for the main flows, with the real file, function and line where code exist
 - Default branch `main` has README only; the code lives on the cloud branch.
 - Plan CSV: steps 1 to 29 are readable; later steps are not in the file. Steps 5 to 7 are still marked TODO although the repo has now been read.
 - PROJECTS.json: no moneypenny-chat entry found on origin/master; not reconciled.
+
+## Template reconciliation (12 Dec 2026)
+Compared with templates/COMPONENT_REGISTER_TEMPLATE.md on master. Material differences, not yet converted:
+- Component IDs: the template wants PROJ-C01 to C24 in one 24-row table; this register uses USB component numbers 01 to 24 in sections.
+- Field set: the template's 17 fields (owner role, input/output IDs, business rule IDs, screen IDs, file paths, test case IDs, evidence, last verified date) differ from this register's 17 fields (purpose, objective, functionality, etc.). Missing here: owner role, screen IDs, test case IDs, last verified date.
+- Target location: the template says docs/technical/COMPONENT_REGISTER.md in the product repo; this copy is in the registry.
+Conversion to the template layout is a follow-up; no facts were changed to fit it.
