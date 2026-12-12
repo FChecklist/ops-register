@@ -95,3 +95,12 @@ Only the builder can do group C now; the rest need you. Nothing in this list is 
 | 94 | Name the person who watches errors and uptime. | Error and uptime watch | OWNER names |
 | 97 | Review the marketing copy against what the product really does. | Copy is accurate | OWNER reviews |
 
+## Owner decision: Home console error from Cloudflare bot detection (12 Dec 2026)
+
+The Home site shows a browser console error on every page (Content Security Policy blocks Cloudflare's JavaScript detection script). No visible feature is broken. Step 77 stays NO until it is clean.
+
+Options for the owner (both are Cloudflare zone settings, so only the owner can change them):
+- **A.** Turn off Cloudflare "JavaScript detections" for home.corporatetambola.com. The console error goes away. Bot protection on that zone is reduced; the owner accepts that trade-off.
+- **B.** Keep the bot protection and accept the console error. Step 77 stays NO in writing.
+
+Builder recommendation: B until the owner has looked at the trade-off, because option A lowers bot protection.
