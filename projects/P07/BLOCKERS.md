@@ -76,3 +76,6 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 
 ## Owner ask (12 Dec 2026): Gmail dot aliases
 - Should the sign-in rate limit and lock treat Gmail dot variants (a.b@gmail.com and ab@gmail.com) as one mailbox, as they already are for plus-tags (DEC-P07-005)? Recommendation: yes. Reply yes, or no, or name another rule.
+
+## Owner decision (12 Dec 2026): does a sign-in request reveal a lock?
+- A person who asks for a link for an address gets "check your e-mail" when the address is free, and an error ("try again in 15 minutes") when it is locked or rate-limited. So a typed address can show whether it has recent failed or repeated link use. Honest options: (a) keep it (current; the lock must be visible to be truthful); (b) always say "check your e-mail" (untruthful when no link is sent; not recommended); (c) owner names another rule. Recommendation: (a), with the wording "try again later" instead of a fixed wait.
