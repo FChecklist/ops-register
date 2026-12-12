@@ -49,3 +49,8 @@ Send back: the pass or fail list and any bug in plain words. The builder will lo
 - The privacy page now says exactly that (1.0.3). So no wording change is needed for the timer.
 - Not in 1.0.3. The relay cannot be tested here (no Workers runtime, no fake clock run), so it is not a patch. It goes to the next relay release, with a comment fix: worker.js header says "without use", which is wrong.
 - Relay deploy needs the owner: Cloudflare Worker deploy and the sync feature decision (BLOCKERS 2).
+
+## Flowchart asks (one line each)
+
+- Two-device sync test (flowchart V06): needs the sync relay deployed and two of your devices; say when ready.
+- Live deletion test on a test plan (flowchart V07): needs the relay deployed; say when ready to run it.
