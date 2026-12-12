@@ -67,3 +67,16 @@ Out of scope for the product here: none. Every DPDP row has a decision.
 4. shipping/index.html line 47 ("after we have your order or payment confirmation"): payment-live wording.
 5. KNOWLEDGE-MAP.md still says 0.1.0 (the CHANGELOG rule needs it updated in the same PR).
 6. Pricing page line 39 says "Version 1.0 · Effective 1 October 2026"; owner's lawyer handles that line (OPERATIONS.md).
+
+## Console sign-in: requirements the real server (database and HTTP layer) must meet (from audits of 8fee88b, 12 Dec 2026)
+The service in dpdp-app/src/lib/console-signin-service.ts is pure logic against an injected store. These are NOT done yet and must be done before any route is switched on:
+1. Rate limit: claimRequestSlot must be one statement under a per-key lock or advisory lock, or use a counter row with a conditional update, or SERIALIZABLE. "INSERT ... WHERE count < 5" alone can exceed the limit under READ COMMITTED.
+2. Single use: markUsedIfUnused as one UPDATE ... WHERE used = false RETURNING (Postgres). Test it against a real database in CI, not only the in-memory store.
+3. Address check: move from a blacklist to an ASCII allowlist (RFC 5321 local-part characters and a hostname pattern). Refuse "-" at the start of the local part, domain literals, and invisible or bidi characters.
+4. Global limits: per-address limits alone let anyone mail many third parties and let anyone use up a victim's slots. Add per-IP and global limits at the HTTP layer.
+5. Unknown tokens: count or throttle guesses at the HTTP layer; confirm the token generator is a CSPRNG with enough entropy.
+6. Mailbox aliasing: Gmail dots, googlemail.com and provider sub-addressing still give separate buckets. Owner decision whether to extend DEC-P07-005.
+7. Failure handling: a failed send must not leave a live spent-slot or orphan link without an audit line; audit the sent event before returning; distinguish refusal reasons in the audit kind.
+8. Re-used or pre-fetched links: refusals of already-used links count as failures today; owner decision whether a used link should count.
+9. Production hash: a real one-way hash with domain separation for token hashes and audit actors (not the same function). Keyed hash for actors is preferred.
+10. Who may receive a link: confirm the address belongs to a registered console user (this service sends to any valid address).
