@@ -8,6 +8,8 @@
 | Audits on e9a0fa1 | M1 PASS, M2 PASS (audit-M1-e9a0fa1.md, audit-M2-e9a0fa1.md) | side-session notes |
 | Build and tests | CI run 48936239505 on build/p09-e9a0fa1-ci, head 1dd7660 (adds only .github/workflows/p09-build.yml): install, production build with the public site key, tests: all steps success | GitHub Actions |
 | Built output | pushed to branch build/p09-dist-e9a0fa1 (commit 4d265a9), version 1.4.0 | git |
-| Deploy | in progress (wrangler pages deploy from that dist, branch main) | this file will be updated after the live check |
+| Deploy | **DONE 12 Dec 2026 ~11:00 IST**: `wrangler@3 pages deploy` of the CI dist to project rajat-agarwal-startup-coach, branch main. New Pages deployment **4ec6c6f2-...** (commit label e9a0fa1). Rollback still b7ce5d11. | `pages deployment list` shows 4ec6c6f2 at top |
+| Live checks | startupcoach.rajatsir.com/ 200, /legal-position 200, /llms.txt 200, startup.rajatsir.com 200, www 301 to startup. version.json 1.4.0. Live islands chunk byte-identical to the CI dist; contains the site key, the Turnstile script URL and the render call. Not done: a real browser click through the booking form; Gate R. | curl, 12 Dec |
+| Booking mail, payment, retention | still OFF (not changed by this deploy) | |
 | Checklist CL-RAJATSIR | not yet re-scored | |
 | Proven | 0 points | |
