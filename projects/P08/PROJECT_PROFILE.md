@@ -6,7 +6,7 @@
 | Project code | **PRJX** (confirmed by owner, 9 Dec 2026, per [PROJECTS.json](../../PROJECTS.json)). Group PROJEXA is "needs_confirmation". |
 | Type | Product: construction and interior project management |
 | Objective | Projexa AI project management front end. Data is proxied from CMPL. |
-| **Scope** | **Sumeet's 111 requirements only.** Nothing outside those 111 rows is in scope for this product. Source of the 111 list: UNKNOWN in this repo (the repo `FChecklist/sumeet-spec` is named in PROJECTS.json group VERIDIAN; check it is the source). |
+| **Scope** | **Sumeet's 111 requirements only.** Nothing outside those 111 rows is in scope for this product. Source of the 111 list: table `platform.sumeet_requirements` in Supabase project pcrjmlpuqsbocqfwoxod (read 12 Dec 2026, 111 rows). Row statuses in CURRENT_STATUS.md. |
 | Repo | `FChecklist/projexa` (default `main`). Merged PR 507 (merge f6a35976). |
 | Live URL | https://projects.projexa-ai.com (Vercel project `projexa`) and projexa-ai.com |
 | Live version | 0.3.0 (12 Dec 2026, registry row in VERSIONS.csv). Deploy dpl_BdqTGKcjNGF7Cz5sUAck6r9YmHAj. Rollback dpl_H6dUxNyY21QMiBXiHiQALDASLAR8. |
