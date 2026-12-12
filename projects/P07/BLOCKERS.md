@@ -24,3 +24,9 @@ Status: proposal only. Nothing changed.
 - Option B: keep veridian-dpdp private (visibility change) so docs/ can merge. Needs owner: visibility decision.
 - Option C: strip internal paths from PR 8 (docs/, data/ governance files, brand drafts) with a re-build and re-audit. Note the build needs data/veridian-facts.yaml, so that file must move, not be deleted.
 Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc0a5 (deploy run 48936333177).
+
+## DEC-P07-002 (12 Dec 2026): private path = option B
+- Decision: FChecklist/veridian-dpdp made PRIVATE by the coordinator (was public, 0 forks). Recommended option under the owner's delegation.
+- Effect: PR 7 and PR 8 publish nothing new. The deploy workflow is workflow_dispatch only, so a merge to main does not deploy. CI on push to main runs tests only.
+- How to reverse: set the repo back to public in GitHub repo settings (Settings > General > Change visibility). Owner or coordinator only.
+- Owner-only items unchanged: /dpa.html legal text; Supabase edge deploy; any live database write.
