@@ -123,6 +123,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | operations/SESSION_LOG.md | CANONICAL (new, register) | One line per session that changed the registry |
 | operations/PLAN-NEXT-24H-2026-12-12.md | CANONICAL (new, 12 Dec 2026) | Phases, current completion and the plan to 06:00 IST 13 Dec 2026 for priorities 1 to 12 |
 | operations/PROGRESS-LOG-30MIN.md | CANONICAL (new, 12 Dec 2026) | 30-minute progress entries until 06:00 IST 13 Dec 2026 |
+| portfolio/FLOWCHART-GAPS-2026-12-12.csv | CANONICAL (new, 12 Dec 2026) | 160 Partly/Missing boxes from the owner's product flow charts (Products-FlowCharts-2026-12-12.xlsx, built from 11 Dec checks): severity, box, gap, fix, owner needed. Each product session reconciles its rows against current state and tracks them once in projects/Pxx/NEXT_ACTIONS.md |
 | operations/SESSION_HANDOVER.md | CANONICAL (new, register) | Latest handover: done, decisions, next step |
 | operations/CHANGE_REGISTER.md | CANONICAL (new, register) | Change IDs and index of new files |
 | operations/DECISION_REGISTER.md | CANONICAL (new, register) | Owner decisions and recommended-option choices, with sources |
