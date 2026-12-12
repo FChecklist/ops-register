@@ -7,13 +7,13 @@ Plain words: "yes" means approve the recommended answer. Nothing below is done u
 
 | # | Decision | Recommended answer | Why it matters | Checklist |
 |---|---|---|---|---|
-| 1 | Privacy page: change "The sync relay keeps only encrypted data" to say the relay also sees a room id, random item ids and the size of each encrypted part. | YES, approve the new wording (text in the 1.0.3 branch when ready). | The page is slightly too strong. Needs a small patch release (1.0.3) to go live. | CL-VDRW-017, 051 |
+| 1 | Privacy page wording for sync. | DECIDED: YES (DEC-P10-001, 12 Dec 2026, owner delegated recommended option). Wording in vastu-draw PR 15 (1.0.3). Coordinator uploads after rollback is recorded. | The page now says what the relay stores and sees. | CL-VDRW-017, 051 |
 | 2 | Sync: keep sync shown as "not available yet" for 1.0.x. | YES, keep it off until the relay is deployed and tested live. | The relay is not reachable from the site. Live sync tests cannot run. | CL-VDRW-055, 084, 085 |
 | 3 | Rate limit on the sync relay (per IP). | YES, approve the limit when the relay is deployed. | Stops one client from flooding the relay. | CL-VDRW-082 |
 | 4 | Sync room-count limit (was "Not now"). | Keep "Not now" until the relay is live. | No data yet to set a number. | CL-VDRW-081 |
 | 5 | Compass result wording: keep "estimate" label on the compass result. | YES, keep the estimate label. | The compass method is not sourced. The label stops it looking like a fact. | CL-VDRW-072, 076 |
 | 6 | Attribution screen for PaddleOCR, ONNX Runtime and pdf.js. | YES, add a footer link to the licence list. | Apache-2.0 and MIT licences ask for notices to be shown. | CL-VDRW-026 |
-| 7 | Keep main protected (only changes by pull request). | YES, set the rule after the repo is public or the plan allows it. | GitHub refuses this rule on a private repo on the current plan (read 12 Dec). | CL-VDRW-041 |
+| 7 | Branch protection on main (private repo, plan limit). | ACCEPTED LIMITATION (coordinator, 12 Dec 2026, recommended option; no plan upgrade because it costs money). Work stays by pull request. | GitHub refuses this rule on a private repo on the current plan (API 403, read 12 Dec). | CL-VDRW-041 |
 | 8 | Grievance contact email: confirm the spelling on the privacy page. | Confirm it is right. | The page shows the owner's email for grievances. A typo means users cannot reach you. | CL-VDRW-016 |
 
 ## Device tests (cannot be done from the builder's machine)
@@ -42,3 +42,10 @@ Send back: the pass or fail list and any bug in plain words. The builder will lo
 - No deploy has been made in this session. The builder has no Cloudflare upload access here, so any new release needs the owner or the coordinator to upload it.
 - Free use and all rights reserved (owner decisions, 10 Dec 2026). The repo is private. The old mobile number is in git history from when the repo was public. No history rewrite (owner decision).
 - Search indexing is allowed (owner decision, 10 Dec 2026).
+
+## Relay timer (7-day erase) and relay release
+
+- Rule as coded: a room is erased 7 days after its last save or delete (sync-relay/worker.js). Reads do not reset it. Live connections do not reset it.
+- The privacy page now says exactly that (1.0.3). So no wording change is needed for the timer.
+- Not in 1.0.3. The relay cannot be tested here (no Workers runtime, no fake clock run), so it is not a patch. It goes to the next relay release, with a comment fix: worker.js header says "without use", which is wrong.
+- Relay deploy needs the owner: Cloudflare Worker deploy and the sync feature decision (BLOCKERS 2).

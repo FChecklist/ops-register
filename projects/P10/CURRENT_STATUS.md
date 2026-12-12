@@ -15,7 +15,12 @@ Read this first. It is the single source for counts.
 | Device tests (phone and laptop) | Not done. Owner needed. Phone internet (Tailscale) must work first. | projects/P10/BLOCKERS.md |
 | Sync | Not available in the live app. Relay not deployed. Live sync tests cannot run. | 1.0.1 notes; CL-VDRW-055, 084, 085 |
 | Known gaps before any relay release | Relay idle timer resets on writes only (not reads, not live connections); worker.js header says "without use". Fix with the relay. | CL-VDRW-083; audit 85f578c |
-| Privacy wording | Page says the relay "keeps only encrypted data"; the relay also sees room name, photo ids, part sizes, device tag. Change needs owner yes. | BLOCKERS decision 1 |
+| Privacy wording | DEC-P10-001 approved 12 Dec 2026. Wording in vastu-draw PR 15 (version 1.0.3). Not live until the coordinator uploads (live 1.0.2). | BLOCKERS decision 1 |
+| Branch protection | ACCEPTED LIMITATION (private repo, plan limit). | BLOCKERS decision 7 |
+| Relay 7-day timer | Documented rule (save or delete). Relay release later, not in 1.0.3. | BLOCKERS relay section |
 
 Proven: 0 points.
 Next: owner answers in projects/P10/BLOCKERS.md; device tests when owner is ready; no release until owner and gate.
+
+## Decisions
+- DEC-P10-001 (12 Dec 2026): privacy wording for sync approved (owner delegated recommended option, via coordinator). Record only; the text is in vastu-draw PR 15.
