@@ -429,3 +429,4 @@ luckydraw.corporatetambola.com,1.6.8,2026-12-12,Terms clause 2.3 uses the Corpor
 moneypenny,0.5.6,2026-12-12,FX refresh cron every 6 hours (rates only); runtime tests FX-R1 to R6; docs corrected,Stale exchange rates (owner approval in chat 12 Dec 2026 15:10 GMT),PR 17 b434a07,d5955493-e80c-479f-ac3a-f116966a1d25,releases.csv
 "home.townhall-records.com (and hoa., rwa., strata.)",0.8.2,2026-12-12,Approved packs on every page; rupee figures on India pages; HOA pages no longer frozen; footers 0.8.2,DEC-P06-011 and DEC-P06-012,townhall-records 1dbb358,fdcc64bd,releases.csv
 luckydraw.corporatetambola.com,1.6.9,2026-12-12,Claims route checks the device always; client sends device; cache cb-game-v37,Step 43 finding (GROUP_C_REVIEWS),corporate-luckydraw e830b3e,6c1a65a6,releases.csv
+vastu-draw.pages.dev,1.0.7,2026-12-12,Open-source notices link live; version 1.0.7,Step 026 evidence,vastu-draw 4a92930,ee4493f1,releases.csv
