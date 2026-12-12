@@ -17,3 +17,10 @@
 - **DEC-P07-001 (public documents):** recommended option recorded: no internal documents are published. The /dpa.html legal text and any list of documents to publish stay on the owner list. Source: coordinator message, under the owner's delegation ("choose the recommended option").
 - **Rollback id, verified 12 Dec 2026 read-only** (`wrangler pages deployment list --project-name veridian-dpdp-app`): newest Production deploy is **1b057898-566b-4154-a052-a9037710f855** (main, commit d6c05ae = live 0.2.3). 8a0f420e is the old 0.2.2 deploy and is NOT the rollback.
 - **Release 0.2.7:** deploy the audited head 5fbc0a5 (veridian-dpdp PR #8, on top of PR #7) through the existing workflow dpdp-app-deploy.yml (Cloudflare Pages only; no Supabase edge function deploy; no database write).
+
+## Proposal (OWNER decision): how 0.2.7 source reaches main without publishing internal files
+Status: proposal only. Nothing changed.
+- Option A (recommended): create a private repo (e.g. dpdp-app-private) holding the full dpdp-app tree incl. docs/ and data/, deploy from it; keep veridian-dpdp public with only the public-facing files (a sanitised resync, reviewed by two audits). Needs owner: create the repo, choose visibility, and set the Pages secrets for it.
+- Option B: keep veridian-dpdp private (visibility change) so docs/ can merge. Needs owner: visibility decision.
+- Option C: strip internal paths from PR 8 (docs/, data/ governance files, brand drafts) with a re-build and re-audit. Note the build needs data/veridian-facts.yaml, so that file must move, not be deleted.
+Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc0a5 (deploy run 48936333177).
