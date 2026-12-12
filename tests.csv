@@ -47,3 +47,5 @@ projexa-api edge (compliance-tracker),parity test,3996 pass / 0 fail,2026-12-11,
 VDRW-live-check,live read-only,9,2026-12-12,b5bfa95,PASS (live 1.0.2; privacy and terms 200; no noindex; no phone number on privacy page),audit-reports/2026-12-12/vdrw-live-check.txt
 VDRW-PR8-palette-test,unit,3,2026-12-12,07c469a,PASS (CI SUCCESS; read-only audits PASS; not run locally),audit-reports/2026-12-12/vdrw-live-check.txt
 VDRW-PR14-docs,CI and read-only audit,2,2026-12-12,85f578c,PASS (CI SUCCESS; two read-only audits PASS; docs only),audit-reports/2026-12-12/vdrw-live-check.txt
+projexa-r48-r62 (work-progress photos; currency fallback),"unit (bun test, 2 files)","8 tests: 6 pass, 2 fail",2026-12-12,f6a35976,FAIL: photos route 2 fail (R-48); currency file pass,C:\dev\s-c2\p08\test-px.log (partner laptop)
+"compliance-tracker-p08 (R-63, R-A4, R-A6, R-C03)","unit (bun test, 4 files)","12 tests: 11 pass, 1 fail",2026-12-12,26a54815a,FAIL: firm-client-portal 1 fail (R-63); scope 3 pass; dependency-pins 5 pass; documents 2 pass,C:\dev\s-c2\p08\test-ct.log (partner laptop)
