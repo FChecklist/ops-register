@@ -20,3 +20,4 @@
 | Proven | 0 points | |
 
 USB status: five documents written (rajatsir-site PR 13, not yet merged). They link to the registry and the code; no existing document was rewritten.
+| **1.4.2 deployed (12 Dec 2026)** | Pages deployment **09c0bc4c** from repo root, commit 131dd62 (branch fix/p09-s19-verify-ip-limit). Rollback target **97ca550b** (1.4.1). Checked: /api/verify, /api/webhook, /api/checkout POST 410 and GET 404; /api/booking GET 200; /api/auth/me GET 200; /version.json 1.4.2; pages 200; islands chunk carries the site key; browser: calendar 32 days; Turnstile script and challenge with the site key load on the verify step; nothing submitted. | 12 Dec 2026 |

@@ -288,3 +288,10 @@ rajatsir-site 1.4.1 (history),1.4.1,A (independent),FAIL on e4e4b9f: docs and ve
 rajatsir-site 1.4.1 (history),1.4.1,B (independent),FAIL on e4e4b9f: version text and test; fixed in bfca2fb,2026-12-12,side-session notes P09 folder
 rajatsir-site 1.4.1 (history),1.4.1,A2 (independent),FAIL on 032a74c: commit reference; fixed in bfca2fb,2026-12-12,side-session notes P09 folder
 rajatsir-site 1.4.1 (history),1.4.1,B2 (independent),FAIL on 032a74c: docs deployment IDs; fixed in bfca2fb,2026-12-12,side-session notes P09 folder
+rajatsir-site 1.4.2 head 131dd62,1.4.2,A9 (independent read-only audit),PASS,2026-12-12,side-session notes (P09 audit reports); CI 48952891287
+rajatsir-site 1.4.2 head 131dd62,1.4.2,B9 (independent read-only audit),PASS,2026-12-12,side-session notes (P09 audit reports); CI 48952891287
+rajatsir-site 1.4.2 (history),1.4.2,A4 / B4,"FAIL on c34a7cc (version text, rollback line)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A5 / B5,A5 FAIL on fb00cca (version text); B5 PASS (superseded),2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A6 / B6,"FAIL on 961ce49 (rollback line, file count)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A7 / B7,"FAIL on c135a9c (deploy-id claims, runbook sync)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
+rajatsir-site 1.4.2 (history),1.4.2,A8 / B8,"FAIL on d9291fa (knowledge line, runbook rollback line)",2026-12-12,side-session notes P09 folder; fixed in 131dd62
