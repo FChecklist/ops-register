@@ -314,3 +314,11 @@ Next: no safe non-owner Lal Kitab step this hour. The open items need a live hos
 OWNER-NEEDED: Lal Kitab hosting (option A or B, cost); D1 storage option; disclaimer wording and India line; "C:\\Users\\Dell\\AppData\\Local\\snip\\bin\\snip.exe" run -- next version number; release target.
 Blockers: none that stop work.
 Counts (master): LALKTB DONE 28 | TODO 39 | OWNER 33. VDRW: owned by the release session; no S-D change.
+
+## H31 12 Dec 06:46 IST (final)
+Done: time checked (Get-Date 06:46 IST, 12 Dec). Past the 05:59 stop time; S-D hourly job cancelled.
+Doing: nothing further. S-D stops here.
+Next: none for S-D. Owner decisions and the Vastu Draw release belong to the owner and the release session.
+OWNER-NEEDED: Lal Kitab hosting (option A or B, cost); D1 storage option; disclaimer wording and India line; "C:\\Users\\Dell\\AppData\\Local\\snip\\bin\\snip.exe" run -- next version number; release target.
+Blockers: none that stop work.
+Counts (master): LALKTB DONE 28 | TODO 39 | OWNER 33. VDRW: owned by the release session; no S-D change.
