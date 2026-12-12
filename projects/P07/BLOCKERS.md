@@ -30,3 +30,16 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 - Effect: PR 7 and PR 8 publish nothing new. The deploy workflow is workflow_dispatch only, so a merge to main does not deploy. CI on push to main runs tests only.
 - How to reverse: set the repo back to public in GitHub repo settings (Settings > General > Change visibility). Owner or coordinator only.
 - Owner-only items unchanged: /dpa.html legal text; Supabase edge deploy; any live database write.
+
+## Owner asks from the flowchart review (12 Dec 2026, one line each)
+- D03: review the pricing wording on PR #11 (trial pack and online payment "not yet available").
+- D07: name the support address and run one receipt test.
+- D11: approve a deletion test on the console once built (step 68).
+- D13: confirm the payee and price rule (IT Services payee; price rule).
+- D14, D15, D16: approve one real low-value payment test (steps 52-54, 59-60).
+- D19: decide the retention period (step 67).
+- D20: confirm the placeholder anon key in the CI workflow is a public value.
+- D21: choose the replacement operator address; then the four tracked files change (db migration 0658, OPERATIONS.md, workers README and wrangler.toml).
+- R15: try the rollback once, using projects/P07/ROLLBACK.md (dashboard steps).
+- R19: name the person who watches errors and uptime.
+- R20: approve projects/P07/SUPPORT-STEPS.md before the first customer.
