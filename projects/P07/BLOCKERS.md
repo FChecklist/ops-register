@@ -49,3 +49,9 @@ Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc
 - The file is marked NOT APPLIED and changes no live database by itself. Applying it is a live database write and stays OWNER-ONLY, after a backup.
 - Proof nothing runs it: grep of the whole repo for "0001_console_roles" and "db/console" finds no reference; no CI step, script or migration runner reads db/console.
 - Head under audit: 924c1d8 (PR veridian-dpdp #10).
+
+## DEC-P07-005 (12 Dec 2026): sign-in lock and plus-tag rule
+- Decision (coordinator, owner delegated recommended options):
+  1. Sign-in lock is NOT extended by repeated failures during a lock. Five failures in 15 minutes lock the address for 15 minutes from the failure that trips it. The counter resets when the lock ends. Reason: stops an attacker locking a real user out indefinitely.
+  2. Plus-tags: the RATE LIMIT counts the address with the plus-tag removed, so aliases cannot dodge the limit. The one-time link is still sent to the exact address typed.
+- Implemented on veridian-dpdp PR #12 (feat/p07-console-signin-part2-2026-12-12, head 88b2bbe), tests first. CI pending at time of writing.
