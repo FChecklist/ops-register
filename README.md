@@ -35,6 +35,105 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | CHECKLIST-REWORK-2026-12-02.md, MARKETING-STATUS-2026-12-02.md | SNAPSHOT | earlier status tables, superseded by NOW.md + STATE |
 | PLAN-points-2026-12-01.md, PLAN-end-to-end-2026-12-01.md, PLAN-to-2dec-1200ist.md, TOWNHALL-FLOW-REVIEW-2026-12-01.md, MASTER-REGISTER-README.md | ARCHIVE (kept, do not follow) | older plans, folded into MASTER-PLAN-100 |
 | FINAL-2dec.md | SNAPSHOT (was CANONICAL until 2 Dec 12:00 IST) | final report |
+| governance/MASTER_OPERATING_RULES.md | CANONICAL (new, draft) | Top rules: independence, evidence, approval list, release gates (read first) |
+| governance/ARCHITECTURE_POLICY.md | CANONICAL (new, draft) | Product independence, shared pieces, hosting, data, major changes |
+| governance/VERSIONING_POLICY.md | CANONICAL (new, draft) | Semver and the four separate version records; rollback id first; triple sync |
+| governance/SECURITY_POLICY.md | CANONICAL (new, draft) | No secrets in files, rotation owner-only, public repos, login and payments security |
+| governance/DEVELOPMENT_POLICY.md | CANONICAL (new, draft) | Branches, PRs, commit style, comments, idempotency, what done means |
+| governance/TESTING_POLICY.md | CANONICAL (new, draft) | Test layers, what counts as a pass, test record, plants, secret scan |
+| governance/DEPLOYMENT_POLICY.md | CANONICAL (new, draft) | Who deploys, release steps in order, database steps, rollback |
+| governance/SESSION_CONTINUITY_POLICY.md | CANONICAL (new, draft) | Session start and end protocols, status files, handovers |
+| governance/PRODUCT_DOCS_STANDARD.md | CANONICAL (new, draft) | Documentation standard for each product repo docs/ folder (docs only) |
+| portfolio/PORTFOLIO_INVENTORY.md | CANONICAL (new) | Per-product identity, hosting, versions, docs, tests, gaps, conflicts |
+| portfolio/PROJECT_REGISTRY.md | CANONICAL (new) | Owner priorities mapped to codes, groups and checklists |
+| portfolio/PROJECT_HEALTH.md | CANONICAL (new) | Health score method (owner) and current state: nothing scored yet |
+| portfolio/PRIORITY_MATRIX.md | CANONICAL (new) | Priority order, R1 targets, critical open issues, next steps |
+| projects/P01/PROJECT_PROFILE.md | CANONICAL (new) | P01 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P01/CURRENT_STATUS.md | CANONICAL (new) | P01 status: what is live, built, open or blocked, with evidence |
+| projects/P01/VERSION_HISTORY.md | CANONICAL (new) | P01 version history: pointer to version-history.csv rows (no copy) |
+| projects/P01/RELEASE_NOTES.md | CANONICAL (new) | P01 release notes: pointer to repo notes and releases.csv rows |
+| projects/P01/BLOCKERS.md | CANONICAL (new) | P01 blockers and owner items |
+| projects/P01/NEXT_ACTIONS.md | CANONICAL (new) | P01 next actions in order |
+| projects/P02/PROJECT_PROFILE.md | CANONICAL (new) | P02 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P02/CURRENT_STATUS.md | CANONICAL (new) | P02 status: what is live, built, open or blocked, with evidence |
+| projects/P02/VERSION_HISTORY.md | CANONICAL (new) | P02 version history: pointer to version-history.csv rows (no copy) |
+| projects/P02/RELEASE_NOTES.md | CANONICAL (new) | P02 release notes: pointer to repo notes and releases.csv rows |
+| projects/P02/BLOCKERS.md | CANONICAL (new) | P02 blockers and owner items |
+| projects/P02/NEXT_ACTIONS.md | CANONICAL (new) | P02 next actions in order |
+| projects/P03/PROJECT_PROFILE.md | CANONICAL (new) | P03 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P03/CURRENT_STATUS.md | CANONICAL (new) | P03 status: what is live, built, open or blocked, with evidence |
+| projects/P03/VERSION_HISTORY.md | CANONICAL (new) | P03 version history: pointer to version-history.csv rows (no copy) |
+| projects/P03/RELEASE_NOTES.md | CANONICAL (new) | P03 release notes: pointer to repo notes and releases.csv rows |
+| projects/P03/BLOCKERS.md | CANONICAL (new) | P03 blockers and owner items |
+| projects/P03/NEXT_ACTIONS.md | CANONICAL (new) | P03 next actions in order |
+| projects/P04/PROJECT_PROFILE.md | CANONICAL (new) | P04 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P04/CURRENT_STATUS.md | CANONICAL (new) | P04 status: what is live, built, open or blocked, with evidence |
+| projects/P04/VERSION_HISTORY.md | CANONICAL (new) | P04 version history: pointer to version-history.csv rows (no copy) |
+| projects/P04/RELEASE_NOTES.md | CANONICAL (new) | P04 release notes: pointer to repo notes and releases.csv rows |
+| projects/P04/BLOCKERS.md | CANONICAL (new) | P04 blockers and owner items |
+| projects/P04/NEXT_ACTIONS.md | CANONICAL (new) | P04 next actions in order |
+| projects/P05/PROJECT_PROFILE.md | CANONICAL (new) | P05 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P05/CURRENT_STATUS.md | CANONICAL (new) | P05 status: what is live, built, open or blocked, with evidence |
+| projects/P05/VERSION_HISTORY.md | CANONICAL (new) | P05 version history: pointer to version-history.csv rows (no copy) |
+| projects/P05/RELEASE_NOTES.md | CANONICAL (new) | P05 release notes: pointer to repo notes and releases.csv rows |
+| projects/P05/BLOCKERS.md | CANONICAL (new) | P05 blockers and owner items |
+| projects/P05/NEXT_ACTIONS.md | CANONICAL (new) | P05 next actions in order |
+| projects/P06/PROJECT_PROFILE.md | CANONICAL (new) | P06 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P06/CURRENT_STATUS.md | CANONICAL (new) | P06 status: what is live, built, open or blocked, with evidence |
+| projects/P06/VERSION_HISTORY.md | CANONICAL (new) | P06 version history: pointer to version-history.csv rows (no copy) |
+| projects/P06/RELEASE_NOTES.md | CANONICAL (new) | P06 release notes: pointer to repo notes and releases.csv rows |
+| projects/P06/BLOCKERS.md | CANONICAL (new) | P06 blockers and owner items |
+| projects/P06/NEXT_ACTIONS.md | CANONICAL (new) | P06 next actions in order |
+| projects/P07/PROJECT_PROFILE.md | CANONICAL (new) | P07 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P07/CURRENT_STATUS.md | CANONICAL (new) | P07 status: what is live, built, open or blocked, with evidence |
+| projects/P07/VERSION_HISTORY.md | CANONICAL (new) | P07 version history: pointer to version-history.csv rows (no copy) |
+| projects/P07/RELEASE_NOTES.md | CANONICAL (new) | P07 release notes: pointer to repo notes and releases.csv rows |
+| projects/P07/BLOCKERS.md | CANONICAL (new) | P07 blockers and owner items |
+| projects/P07/NEXT_ACTIONS.md | CANONICAL (new) | P07 next actions in order |
+| projects/P08/PROJECT_PROFILE.md | CANONICAL (new) | P08 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P08/CURRENT_STATUS.md | CANONICAL (new) | P08 status: what is live, built, open or blocked, with evidence |
+| projects/P08/VERSION_HISTORY.md | CANONICAL (new) | P08 version history: pointer to version-history.csv rows (no copy) |
+| projects/P08/RELEASE_NOTES.md | CANONICAL (new) | P08 release notes: pointer to repo notes and releases.csv rows |
+| projects/P08/BLOCKERS.md | CANONICAL (new) | P08 blockers and owner items |
+| projects/P08/NEXT_ACTIONS.md | CANONICAL (new) | P08 next actions in order |
+| projects/P09/PROJECT_PROFILE.md | CANONICAL (new) | P09 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P09/CURRENT_STATUS.md | CANONICAL (new) | P09 status: what is live, built, open or blocked, with evidence |
+| projects/P09/VERSION_HISTORY.md | CANONICAL (new) | P09 version history: pointer to version-history.csv rows (no copy) |
+| projects/P09/RELEASE_NOTES.md | CANONICAL (new) | P09 release notes: pointer to repo notes and releases.csv rows |
+| projects/P09/BLOCKERS.md | CANONICAL (new) | P09 blockers and owner items |
+| projects/P09/NEXT_ACTIONS.md | CANONICAL (new) | P09 next actions in order |
+| projects/P10/PROJECT_PROFILE.md | CANONICAL (new) | P10 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P10/CURRENT_STATUS.md | CANONICAL (new) | P10 status: what is live, built, open or blocked, with evidence |
+| projects/P10/VERSION_HISTORY.md | CANONICAL (new) | P10 version history: pointer to version-history.csv rows (no copy) |
+| projects/P10/RELEASE_NOTES.md | CANONICAL (new) | P10 release notes: pointer to repo notes and releases.csv rows |
+| projects/P10/BLOCKERS.md | CANONICAL (new) | P10 blockers and owner items |
+| projects/P10/NEXT_ACTIONS.md | CANONICAL (new) | P10 next actions in order |
+| projects/P11/PROJECT_PROFILE.md | CANONICAL (new) | P11 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P11/CURRENT_STATUS.md | CANONICAL (new) | P11 status: what is live, built, open or blocked, with evidence |
+| projects/P11/VERSION_HISTORY.md | CANONICAL (new) | P11 version history: pointer to version-history.csv rows (no copy) |
+| projects/P11/RELEASE_NOTES.md | CANONICAL (new) | P11 release notes: pointer to repo notes and releases.csv rows |
+| projects/P11/BLOCKERS.md | CANONICAL (new) | P11 blockers and owner items |
+| projects/P11/NEXT_ACTIONS.md | CANONICAL (new) | P11 next actions in order |
+| projects/P12/PROJECT_PROFILE.md | CANONICAL (new) | P12 profile: identity, repos, live URL, database, login, payments, scope |
+| projects/P12/CURRENT_STATUS.md | CANONICAL (new) | P12 status: what is live, built, open or blocked, with evidence |
+| projects/P12/VERSION_HISTORY.md | CANONICAL (new) | P12 version history: pointer to version-history.csv rows (no copy) |
+| projects/P12/RELEASE_NOTES.md | CANONICAL (new) | P12 release notes: pointer to repo notes and releases.csv rows |
+| projects/P12/BLOCKERS.md | CANONICAL (new) | P12 blockers and owner items |
+| projects/P12/NEXT_ACTIONS.md | CANONICAL (new) | P12 next actions in order |
+| operations/SESSION_LOG.md | CANONICAL (new, register) | One line per session that changed the registry |
+| operations/SESSION_HANDOVER.md | CANONICAL (new, register) | Latest handover: done, decisions, next step |
+| operations/CHANGE_REGISTER.md | CANONICAL (new, register) | Change IDs and index of new files |
+| operations/DECISION_REGISTER.md | CANONICAL (new, register) | Owner decisions and recommended-option choices, with sources |
+| operations/INCIDENT_REGISTER.md | CANONICAL (new, register) | Incidents: secrets, personal data, live breaks, mistakes |
+| operations/RISK_REGISTER.md | CANONICAL (new, register) | Risks, owners and mitigations |
+| templates/PROJECT_CONSTITUTION_TEMPLATE.md | CANONICAL (new, template) | Template: project constitution, sections A to P |
+| templates/PRODUCT_RULES_TEMPLATE.md | CANONICAL (new, template) | Template: one product rule (PROD, AUTH, PAY, USER, E2E, SEC, DATA, NOTIF ids) |
+| templates/AUTHENTICATION_RULES_TEMPLATE.md | CANONICAL (new, template) | Template: 20 login lifecycle items (draft list) |
+| templates/PAYMENT_RULES_TEMPLATE.md | CANONICAL (new, template) | Template: 23 payment items and states (draft list) |
+| templates/E2E_WORKFLOW_TEMPLATE.md | CANONICAL (new, template) | Template: one end-to-end journey walked on live |
+| templates/TEST_PLAN_TEMPLATE.md | CANONICAL (new, template) | Template: test plan table |
+| templates/RELEASE_CHECKLIST_TEMPLATE.md | CANONICAL (new, template) | Template: release gates checklist |
+| templates/SESSION_HANDOVER_TEMPLATE.md | CANONICAL (new, template) | Template: session handover file |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
