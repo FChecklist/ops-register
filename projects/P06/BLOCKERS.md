@@ -22,3 +22,4 @@
 - R13: confirm which commit the second audit must pass. (OWNER)
 - T03: confirm the two visitor routes for release 1. (OWNER)
 - T28: accept the webhook rate-limit exception, or ask for a limit. (OWNER)
+- Payment SQL docs/payments/0013_townhall_site.sql still has the old USD 5 and 15 labels. Applying it changes live payment rows: OWNER only, not run. (12 Dec 2026)

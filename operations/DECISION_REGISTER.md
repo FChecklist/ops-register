@@ -32,6 +32,9 @@ The sources below are on the coordinator branch `coord/sessions-24h-2026-12-11` 
 | DEC-OWN-021 | 12 Dec 2026 | Townhall: officials' names masked on public GET routes and the public report; raw names only for authenticated administrators. Recommended option taken on the owner's delegation. | Owner delegation (plan sections 32, 35) | projects/P06/BLOCKERS.md item 3 | Superseded in detail by DEC-P06-001 |
 | DEC-P06-001 | 12 Dec 2026 | Townhall signed-log decision (owner-delegated recommended option 1): mask officials' names in the public views, the chronology, the public model and the public template; add a visible notice that the signed log keeps the original record; leave the signed log untouched (no re-seal). Why: re-sealing changes the signatures and cannot be undone. Raw names only for authenticated administrators. | Owner delegation (plan sections 32, 35); coordinator choice | projects/P06/BLOCKERS.md item 3 | Decided; code on branch ci/townhall-suite-e0522e8 (c36661e); not released |
 
+| DEC-P06-002 | 12 Dec 2026 | Townhall free-text fields (designation, authority, note, group label). Revised: NOT hidden in 0.8.0. Hidden in 0.8.1 after the console form reads the staff route. | Owner delegation, coordinator | projects/P06/KNOWN_ISSUES.md K1 | Decided (revised) |
+| DEC-P06-003 | 12 Dec 2026 | Townhall release 0.8.0: public log view shows original names with the notice (signed log untouched). Public report shows masked names in visible text; embedded signed-log data is unchanged by design. Live check: 0 old sealed reports (read-only counts). Payment SQL is owner-only. | Owner delegation, coordinator | projects/P06/KNOWN_ISSUES.md K3, K5 | Decided |
+
 ## Open decisions (waiting on the owner)
 1. Console test: release-0-3-0.test.ts (a, b or c). Source: plan sections 38, 40.
 2. Home Terms credit wording for Bingo (release 2.6.6). Source: plan sections 38, 40.
