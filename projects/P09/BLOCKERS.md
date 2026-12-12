@@ -28,3 +28,17 @@ Other items already in this file before 12 Dec: the 100-step owner items (9) are
 | B-20 | Decide whether /version.json should show a commit id. A file cannot name its own commit, so the id would be the previous deployment's commit only. | 86 | Open |
 | B-21 | Accept the apex and www redirects (301 to startup) as meeting "answers 200", or ask for them to serve the page directly. | 93 | Open |
 | B-22 | Decide whether to add an automated end-to-end test of the whole booking journey to CI (the e2e folder exists, not run). | 20, 38, 46 | Open |
+
+## Status after the 13 Dec owner relay
+
+Decided and recorded as DEC-OWN-022 to 034 (DECISION_REGISTER): B-1, B-2 (decision only), B-5, B-6, B-8, B-13 (decision only), B-15 (decision only), B-18, B-19, B-20, B-21, B-22 (later).
+
+Still open, need the owner (not done by the session):
+- B-2 and B-15 and B-13: the Cloudflare or Pages settings changes themselves (keys, MAIL_FROM, beacon).
+- B-16 (RS-11): approve the wording of the privacy sentence. Proposed: "When you book, we keep your name, mobile number, e-mail address, the purpose you give and the time you choose, for up to 365 days after your discussion. We also keep a one-way code made from your internet address (not the address itself), which changes every day; it is kept with your booking to limit repeated requests." Note: the 365-day job is still off (DEC-OWN-026).
+- B-17: wording of docs/SUPPORT.md and docs/USER_GUIDE.md (drafts in rajatsir-site PR 14).
+- B-3, B-4, B-7: live booking and mail tests, and the privacy check (live actions).
+- B-9: name the person and tool who watch errors.
+- B-10: read the offer on the page.
+- B-11, B-12: erase test on a test row, and the grievance inbox test mail (database writes and mail sends).
+- B-14: phone and screen-reader checks (a person with a phone).
