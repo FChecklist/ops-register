@@ -1,11 +1,53 @@
-# P07 next actions (12 Dec 2026)
+# P07 next actions (12 Dec 2026, after 0.2.7 live)
 
-1. Builder: CI on veridian-dpdp PR #8 (head dcecf3e or later) must be green. Done when green and the test count is recorded in tests.csv.
-2. Builder: two new independent audits on the exact PR #8 head. Audit A (falsify) and Audit B (yes/no). Both must PASS. Audit A on 0c0b0aa failed on the page mark; that is fixed in dcecf3e and must be re-checked.
-3. Builder: verify the rollback id for the live 0.2.3 deploy before any merge. Registry gives deploy 1b057898, rollback 8a0f420e. Mark UNVERIFIED until confirmed.
-4. Owner: decide which internal documents may be public in FChecklist/veridian-dpdp (list in notes, PR #4 audit). Then decide PR #4 (close, or keep private).
-5. Owner: release decision for 0.2.7 (PR 7 + PR 8). Live is 0.2.3, so the brief's "release 0.2.3" cannot apply. Release only after items 1 to 4 and a live check.
-6. Owner: legal text for /dpa.html.
-7. Owner: Supabase mail Edge Functions deploy for the 0.2.4 to 0.2.7 mail changes (not done here).
-8. Builder: the 64 LATER steps. Most need the DPDP console (sign-in and modules), which is built after release 1. Not started. List each in BLOCKERS or the CSV with the reason.
-9. Builder: after the owner decides item 4, restore the cross-host public-surface check (src/lib/dpdp-public-surface.ts now comes from the fixtures) as a regression test.
+## Verified count of the 100-step list
+- Unchanged. DPDP 8 YES / 6 NO / 64 LATER / 22 OWNER (coordinator plan section 39, source REL-DPDP-100 in the side-session notes folder). No LATER step can be marked YES without the console. Business-rule drafts (projects/P07/business-rules/) are supporting records, not steps. No step was re-scored in this pass.
+
+## Owner-only items inside the LATER list (do not do without the owner)
+- Real low-value payment test (step 64), Razorpay payee (step 50), payment ledger reconciliation with real records (62), backup and restore test (73), support address and first-customer steps (72, 95), retention period (67), error and uptime watch owner (94), marketing copy review (97), accessibility and load tests (79, 80), public-doc wording (66).
+
+## Console build plan (the owner wants all 100 steps)
+Ground rules for every module: branch in FChecklist/veridian-dpdp; tests in CI; two audits PASS on the exact head; rollback id recorded first; deploy only by dispatch; any database migration is an owner step (live DB write). Private repo (DEC-P07-002).
+
+Order (by dependency):
+1. **Console sign-in** (LATER steps 1-12). Use the existing magic-link route (supabase/functions/dpdp-auth-send-email). Add: one sign-in link on every public entry; same console after sign-in; sign-out ends the session; expired session returns to sign-in; server role check on every route; rate limit on repeated sign-ins; cross-account test. Tests: e2e sign-in flow in CI (mock mode), server unit tests for role checks. Who: builder session writes; auditor A and B audit; owner runs one real sign-in walk (step 11 phone).
+2. **Notice module** (13-17), then **Consent** (18-22), **Data requests** (23-26), **Grievance** (27-30), **Breach register** (31-34), **Children's consent** (35-38), **Retention and erasure** (39-42, plus step 68 deletion), **Audit evidence** (43-46). One module per branch, in this order: each reuses the console shell from step 1 and the same test pattern. Per module tests: reachable from the menu (e2e), uses the console identity (e2e), main journey (e2e), server rejects bad input (unit), write checks permission (unit).
+3. **Money flow** (47-63): last, because it needs Moneypenny credits and Razorpay. Build the credit balance and order screens with payments OFF first. Real payments only after owner approval and a test-mode run. Owner decides the payee rule.
+4. **User guide** (96): after the console works; written from the live screens, checked by owner.
+5. **Step 12 wiring doc**: written with step 1.
+
+Plan hygiene: after each module, update CL-DPDP and the 100-step file with evidence; no YES without a test id or live check.
+
+## Starting the first module
+Console sign-in (step 1-12) is the first build. It is not started in this pass: it needs the console shell and an auth design decision (role model, login provider) that the owner has not confirmed (see business-rules/AUTH-RULES.md, items 13, 14, 18). The branch name when started: feat/p07-console-signin-2026-12-XX.
+
+## Flowchart gaps, product 3. DPDP (decided 12 Dec 2026, source portfolio/FLOWCHART-GAPS-2026-12-12.csv)
+Decision key: CLOSED = evidence now; TRACKED = already in a checklist step, PR or the console plan; NEW = done here or next; OWNER = owner row in BLOCKERS.md.
+
+| Box | Severity | Decision | Evidence or step id | Owner needed |
+|---|---|---|---|---|
+| D03 | Critical | NEW, done: PR #11 labels trial pack and online payment not yet available (wording only) | feat/p07-pricing-not-yet-2026-12-12; pricing page | Yes: review wording, release gate |
+| D08 | Critical | TRACKED | Console plan steps 1-12; PR #10 rules | Yes: sign-in decided (DEC-P07-003); UI later |
+| D09 | Critical | TRACKED | Console plan steps 13-46 | No (build) |
+| D10 | Critical | TRACKED | Console plan steps 7-9; roles rules in PR #10 | No (build) |
+| D11 | Critical | TRACKED | Step 68 (deletion); console plan phase 2 | Yes: deletion test approval |
+| D13 | Critical | TRACKED | Steps 47-50 (money phase 3) | Yes: payee and price rule |
+| D14 | Critical | TRACKED | Steps 52-53 | Yes: real payment test |
+| D15 | Critical | TRACKED | Step 54 | Yes: real payment test |
+| D19 | Critical | OWNER | Step 67 | Yes: retention period |
+| D21 | Critical | NEW, scanned: personal address in 4 tracked files (db migration 0658, OPERATIONS.md, workers README and wrangler.toml); owner kept it for now (plan section 26) | scan on main 9d51a5e | Yes: replacement address decision |
+| R07 | Critical | CLOSED for 5fbc0a5: Audit A and B PASS | projects/P07/CURRENT_STATUS.md; side-session notes p07-audits | No |
+| R08 | Critical | CLOSED for 5fbc0a5: Audit A had no major finding (minors only, listed in notes) | notes p07-audits-0c0b0aa.md | No |
+| D07 | Major | OWNER | Step 72 | Yes: support address and receipt test |
+| D16 | Major | TRACKED | Steps 59-60 | Yes: invoice test with real payment |
+| D20 | Major | NEW, scanned: 0 secret-pattern files on main (9d51a5e); owner confirms the placeholder anon value in CI | scan on main | Yes: one-line confirm |
+| R01 | Major | CLOSED for 5fbc0a5: CI 942 pass / 0 fail | CI run 48934501526 | No |
+| R12 | Major | CLOSED: live /version.json = 0.2.7 | live check 12 Dec | No |
+| R14 | Major | CLOSED: rollback 1b057898 recorded before deploy | registry commit 77c0b05 | No |
+| R15 | Major | NEW, command written: projects/P07/ROLLBACK.md; trying it on live is OWNER | ROLLBACK.md | Yes: tries it once |
+| R17 | Major | CLOSED: main = 9d51a5e (PR 9 merged) | registry PR 68 | No |
+| R19 | Major | OWNER | Name the watcher | Yes: name |
+| D26 | Minor | CLOSED: page and mail marks live in 0.2.7 (checked on home page 12 Dec) | live check | No |
+| R20 | Minor | NEW, done: projects/P07/SUPPORT-STEPS.md | file | Yes: approve text before first customer |
+
+Out of scope for the product here: none. Every DPDP row has a decision.
