@@ -4,7 +4,7 @@ Read this first. It is the single source for counts.
 
 | Item | Status | Evidence |
 |---|---|---|
-| Live version | 1.0.2 (deploy 64a65102, rollback 9427f933) | live /version.json read 12 Dec 2026; DEPLOYS.md |
+| Live version | 1.0.4 (deploy 762ae030, rollback f5b33aed = 1.0.3; 1.0.3 deploy f5b33aed, rollback 64a65102) | live /version.json read 12 Dec 2026; DEPLOYS.md |
 | Checklist count (one number) | 57 of 100 points YES (Built, with evidence); 43 NO | checklists/CL-VDRW.csv (single source) |
 | Before 12 Dec | 51 YES, 49 NO | same file, before this pass |
 | Retired figures | "49 of 100 YES, 37 open, 14 owner" and "20 PASS, 16 NO, 6 PARTIAL, 58 NOT CHECKED" | no source file; not used |
