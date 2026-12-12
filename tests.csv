@@ -70,3 +70,5 @@ compliance-tracker (P08 R-63 firm-client-portal),"unit: firm-client-portal-servi
 
 "RajatSir 1.4.1 CI (typecheck, build, tests)",ci,1,2026-12-12,bfca2fb,PASS: all steps success on CI run 48946573039,https://github.com/FChecklist/rajatsir-site/actions/runs/48946573039
 home 2.6.6,CI and light tests on release head,3,2026-12-12,7e873b1,"PASS: required CI job success (run 48945971297); audit A (changed lines) PASS; audit B PASS; terms-2-3-sentence 4/4; refund-words 6/6. Known reds, pre-existing: outside links (403 from CI), break it and see red, break it part 5/6 (T21 stays green)",projects/P05/ and side-session notes p05-home-266-reports-7e873b1.md
+"dpdp-app (veridian-dpdp PR 14, head 253d237)",CI unit + typecheck + lint + build + key scan + e2e,963 pass / 0 fail / 62 files,2026-12-12,253d237,PASS,https://github.com/FChecklist/veridian-dpdp/actions/runs/48949159802
+dpdp.veridian-aios.com (live after 0.2.8 deploy),live check,version 0.2.8; health ok; / /pricing/ /terms/ /privacy/ /sitemap.xml 200; footer line and pricing label live,2026-12-12,253d237,PASS,deploy run https://github.com/FChecklist/veridian-dpdp/actions/runs/48949975949
