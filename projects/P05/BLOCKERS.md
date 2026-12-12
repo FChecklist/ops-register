@@ -110,3 +110,18 @@ Rows and one-line asks. Full table: [NEXT_ACTIONS.md](NEXT_ACTIONS.md).
 - G11 / G21: Give the mixed-currency and US$ rule, then approve the test.
 - G30: Approve one test e-mail for the mark.
 - G43: Approve a rollback test or accept the written procedure.
+
+## Owner item: Bingo checkout sentence vs Housie 2.3 (DEC-P05-005, 12 Dec 2026)
+
+The Home terms now use only live Housie text. The Bingo checkout sentence is different, and it is a Bingo change, not a Home change.
+
+| Source | Sentence |
+|---|---|
+| Bingo checkout (repo `corporate-bingo`, `apps/edge/src/credit.ts:67`, constant `NO_REFUND_LINE`; live check not done) | "We do not give refunds. If you cancel a paid game before it starts, your payment stays as credit for your next game for 365 days. Unused credit lapses at the end of day 365." |
+| Housie 2.3 (live, `housie.corporatetambola.com/terms`) | "A paid game can be cancelled until its start time. It then stays with the Organizer as Moneypenny Credits for a new game of the same kind, in the same currency, within the same 365 days from the date of payment. Unused Moneypenny Credits lapse at the end of day 365, and an e-mail is sent before it lapses." |
+
+Options for the owner:
+- **A.** Approve an explicit Bingo sentence (the owner writes or approves the wording, and it is shown on Bingo checkout). Bingo stays at 1.8.8 until then.
+- **B.** Change the Bingo checkout sentence to match Housie 2.3 word for word. This is a Bingo code change and needs its own gate: CI, two audits, base check, rollback id, and the coordinator's diff check before deploy.
+
+Builder recommendation: B, because the owner rule is "use similar wording as in housie". No Bingo change has been made.
