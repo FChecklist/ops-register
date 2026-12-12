@@ -54,3 +54,13 @@ Send back: the pass or fail list and any bug in plain words. The builder will lo
 
 - Two-device sync test (flowchart V06): needs the sync relay deployed and two of your devices; say when ready.
 - Live deletion test on a test plan (flowchart V07): needs the relay deployed; say when ready to run it.
+
+## Relay: owner instructions (waiting for owner: relay deploy and RELAY binding)
+
+Rows 051, 055, 083, 084, 085 wait for the relay. They need the Pages /r/ function live with a RELAY binding to the Worker vastu-draw-sync. Do this in the Cloudflare dashboard (or wrangler), in this order:
+
+1. Deploy the Worker from sync-relay/ (repo FChecklist/vastu-draw): `wrangler deploy` in that folder (wrangler.toml name vastu-draw-sync). Note the version id it prints.
+2. In the Cloudflare Pages project vastu-draw, add a service binding named RELAY that points to the Worker vastu-draw-sync (Settings, Functions, Service bindings).
+3. Deploy the Pages project with sync-relay/pages/functions included, from a clean checkout of the agreed commit.
+4. Check: `curl -s -o /dev/null -w "%{http_code}" https://vastu-draw.pages.dev/r/abcdef0123456789abcdef0123456789` should not be 404 (the Worker answers).
+5. Tell the builder; the five relay checks then run read-only and save reports.
