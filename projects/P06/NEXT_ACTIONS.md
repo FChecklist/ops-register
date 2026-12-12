@@ -67,3 +67,17 @@ OWNER-ONLY steps for 0.9.0-4 (we do not change DNS or Pages routes):
 Rollback: re-add the redirect rule; the Pages deployment rollback id is recorded before any change.
 
 Dependencies: 0.9.0 starts after 0.8.1 is live. The price decision (K8) goes into the console pricing layout only after the owner answers.
+
+## Release 0.8.2 (site track): approved pricing (DEC-P06-008)
+
+Order: 0.8.1 first, as prepared (gates, app USD 19, pricing page unchanged, K8 stated). Do not delay 0.8.1 for this.
+
+0.8.2 contents, each with tests first:
+1. Site pricing page (`site/pricing.html`): Voter list $19 as the big "Most popular" card; "Add to your Voter list" cards for Attendance (+$9, pack $28), Meetings and Elections (packs $33.50 and $48.50, list $67 and $97), all four $68 (list $136); list prices crossed out beside the pack prices; Meetings and Elections sold only with the Voter list.
+2. App pricing (`packages/engine/src/pricing.ts`) and its tests: the per-event prices change to the approved packs; upgrades charge the difference only. Test: each pack price, each upgrade difference, and that Meetings and Elections alone are refused.
+3. Console: the pack chooser entry (reads the pricing above; no payment is taken while payments are off).
+4. India: the same list in rupees at a FIXED rupee price the owner has NOT given. Leave a marked placeholder (for example "INR: [owner to set]"). Do not invent a rate.
+5. Release notes name DEC-P06-008; K8 closes in 0.8.2.
+6. Audits (one pair), CI green, rollback ids read with wrangler for each deployed project, live checks, registry rows per deployed track.
+
+Payments stay OFF. The payment SQL (docs/payments/0013) stays owner-only; it is not run.
