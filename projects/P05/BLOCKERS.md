@@ -110,3 +110,13 @@ Rows and one-line asks. Full table: [NEXT_ACTIONS.md](NEXT_ACTIONS.md).
 - G11 / G21: Give the mixed-currency and US$ rule, then approve the test.
 - G30: Approve one test e-mail for the mark.
 - G43: Approve a rollback test or accept the written procedure.
+
+## Owner decision: Home 2.6.6 text points left after audit A (12 Dec 2026)
+
+Head 87541b7 on corporate-home branch fix/home-266-on-265 (PR corporate-home#23, rebased onto live 2.6.5). Audit A (wording) FAILED on this head. Per the coordinator's rule (list new points after the third wording round, then move on), these are listed here. Home 2.6.6 is NOT deployed. Rollback 2f1cd871 is verified.
+
+1. **Explanatory section 8 sentence.** Current line: "The section 8 there is section 8 of the Housie Terms, the same wording as Corporate Housie (Tambola)." It is not Housie text and "the same wording" is not accurate. Choose A: delete it, keep only the link text "Housie Terms, section 8" (recommended). Choose B: keep as now.
+2. **Game rules line, truncated quote.** Current: "It does not organize, conduct or take part in any game." Live Housie 1.1 continues ", and it is not a party to any arrangement between an Organizer and a participant." Choose A: quote the full sentence (recommended). Choose B: keep the short form.
+3. **"The same applies to Bingo."** (twice, Payments paragraph). Requested by the coordinator. Live Housie 2.3 and 8.2 do not name Bingo; 1.1 covers "its sister games". Choose A: keep, as requested (owner's rule was to adapt where the game differs). Choose B: remove both sentences until Bingo's own terms are checked.
+
+Recommendation: 1A, 2A, 3A. After the owner's choice, the builder makes one commit, runs CI, and takes two fresh audits on the new head before asking for deploy.
