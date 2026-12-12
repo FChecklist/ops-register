@@ -54,24 +54,28 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P01/RELEASE_NOTES.md | CANONICAL (new) | P01 release notes: pointer to repo notes and releases.csv rows |
 | projects/P01/BLOCKERS.md | CANONICAL (new) | P01 blockers and owner items |
 | projects/P01/NEXT_ACTIONS.md | CANONICAL (new) | P01 next actions in order |
+| projects/P01/COMPONENT_REGISTER.md | CANONICAL (new) | P01 component register: 24 USB components in 6 layers, wiring map, status (12 Dec 2026, read-only) |
 | projects/P02/PROJECT_PROFILE.md | CANONICAL (new) | P02 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P02/CURRENT_STATUS.md | CANONICAL (new) | P02 status: what is live, built, open or blocked, with evidence |
 | projects/P02/VERSION_HISTORY.md | CANONICAL (new) | P02 version history: pointer to version-history.csv rows (no copy) |
 | projects/P02/RELEASE_NOTES.md | CANONICAL (new) | P02 release notes: pointer to repo notes and releases.csv rows |
 | projects/P02/BLOCKERS.md | CANONICAL (new) | P02 blockers and owner items |
 | projects/P02/NEXT_ACTIONS.md | CANONICAL (new) | P02 next actions in order |
+| projects/P02/COMPONENT_REGISTER.md | CANONICAL (new) | P02 component register: 24 USB components, mostly manual flow (12 Dec 2026, read-only) |
 | projects/P03/PROJECT_PROFILE.md | CANONICAL (new) | P03 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P03/CURRENT_STATUS.md | CANONICAL (new) | P03 status: what is live, built, open or blocked, with evidence |
 | projects/P03/VERSION_HISTORY.md | CANONICAL (new) | P03 version history: pointer to version-history.csv rows (no copy) |
 | projects/P03/RELEASE_NOTES.md | CANONICAL (new) | P03 release notes: pointer to repo notes and releases.csv rows |
 | projects/P03/BLOCKERS.md | CANONICAL (new) | P03 blockers and owner items |
 | projects/P03/NEXT_ACTIONS.md | CANONICAL (new) | P03 next actions in order |
+| projects/P03/COMPONENT_REGISTER.md | CANONICAL (new) | P03 component register: 24 USB components, Partner Circle and API Hub (12 Dec 2026, read-only) |
 | projects/P04/PROJECT_PROFILE.md | CANONICAL (new) | P04 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P04/CURRENT_STATUS.md | CANONICAL (new) | P04 status: what is live, built, open or blocked, with evidence |
 | projects/P04/VERSION_HISTORY.md | CANONICAL (new) | P04 version history: pointer to version-history.csv rows (no copy) |
 | projects/P04/RELEASE_NOTES.md | CANONICAL (new) | P04 release notes: pointer to repo notes and releases.csv rows |
 | projects/P04/BLOCKERS.md | CANONICAL (new) | P04 blockers and owner items |
 | projects/P04/NEXT_ACTIONS.md | CANONICAL (new) | P04 next actions in order |
+| projects/P04/COMPONENT_REGISTER.md | CANONICAL (new) | P04 component register: 24 USB components, Moneypenny, IT Services, Razorpay (12 Dec 2026, read-only) |
 | projects/P05/PROJECT_PROFILE.md | CANONICAL (new) | P05 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P05/CURRENT_STATUS.md | CANONICAL (new) | P05 status: what is live, built, open or blocked, with evidence |
 | projects/P05/VERSION_HISTORY.md | CANONICAL (new) | P05 version history: pointer to version-history.csv rows (no copy) |
@@ -120,6 +124,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P12/RELEASE_NOTES.md | CANONICAL (new) | P12 release notes: pointer to repo notes and releases.csv rows |
 | projects/P12/BLOCKERS.md | CANONICAL (new) | P12 blockers and owner items |
 | projects/P12/NEXT_ACTIONS.md | CANONICAL (new) | P12 next actions in order |
+| projects/P12/COMPONENT_REGISTER.md | CANONICAL (new) | P12 component register: 24 USB components, Moneypenny chats (12 Dec 2026, read-only) |
 | operations/SESSION_LOG.md | CANONICAL (new, register) | One line per session that changed the registry |
 | operations/PLAN-NEXT-24H-2026-12-12.md | CANONICAL (new, 12 Dec 2026) | Phases, current completion and the plan to 06:00 IST 13 Dec 2026 for priorities 1 to 12 |
 | operations/PROGRESS-LOG-30MIN.md | CANONICAL (new, 12 Dec 2026) | 30-minute progress entries until 06:00 IST 13 Dec 2026 |
