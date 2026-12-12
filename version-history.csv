@@ -414,3 +414,5 @@ vastu-draw.pages.dev,1.0.4,2026-12-12,Sync panel erase wording now matches the 7
 
 startup.rajatsir.com (RajatSir),1.4.0,2026-12-12,Live deploy from e9a0fa1 (docs-only change over 067ecc4 code); functions restored after 4ec6c6f2 broke them,Audits M1 and M2 on e9a0fa1 PASS; owner order to ship,e9a0fa1 (CI build 1dd7660 / eb90385),"ca7eb05f (current); 4ec6c6f2 (superseded, no functions)",projects/P09/CURRENT_STATUS.md
 vastu-draw.pages.dev,1.0.5,2026-12-12,Object size message now says more than 0 and up to 200 feet (it said 0.25 to 200); wording only,Message matched the real rule (CL-VDRW-048),"vastu-draw PR 21 (merged), commit 17ca8e0, tag v1.0.5, DEPLOYS.md row (vastu-draw PR 22)",ff10e43c-ecaf-4110-8742-bb84cff98962,DEPLOYS.md
+
+startup.rajatsir.com (RajatSir),1.4.1,2026-12-12,Patch: payment routes closed (410); version and docs deployment IDs corrected; scan record,"Coordinator order 12 Dec; audit findings from A, B, A2, B2",bfca2fb (CI 48946573039),97ca550b (current); ca7eb05f (rollback target),projects/P09/CURRENT_STATUS.md

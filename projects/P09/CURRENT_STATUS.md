@@ -20,3 +20,7 @@
 | Proven | 0 points | |
 
 USB status: NOT STARTED. Evidence: no USB register for this product exists in ops-register (12 Dec 2026). Product repo docs not inspected in this session (UNKNOWN).
+| **1.4.1 deployed (12 Dec 2026)** | Pages deployment **97ca550b** from repo root, commit bfca2fb (branch fix/p09-patch-1-4-1). Rollback target: **ca7eb05f** (not 4ec6c6f2). /api/verify, /api/webhook POST 410 and GET 404; /api/checkout POST 410; /api/booking GET 200 (calendar renders, 32 days); /version.json 1.4.1; footer shows 1.4.1; Turnstile widget loads on the verify step with the public site key (browser, nothing submitted). | curl and browser checks, 12 Dec |
+| Audits on bfca2fb | A3 PASS, B3 PASS (independent read-only). Earlier audits on e4e4b9f and 032a74c failed and were fixed. | audits.csv |
+| Scan | docs/quality/SCAN-1.4.1.md (PASS) | repo file |
+| USB status | Product-repo USB docs not yet written; governance templates merged (PR 84). Next step. | |
