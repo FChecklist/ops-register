@@ -131,18 +131,18 @@ Audit evidence: side-session-notes `S-C2/P08-sumeet-111-audit-2026-12-12.csv` (s
 
 ## Re-check of the unverified rows (12 Dec 2026)
 
-All six cited tests exist on main (paths below). No test was run: the S-C2 machine has 0.74 GB free RAM (below the 1.5 GB floor) and the partner laptop needs a coordinator GRANT. Results: NOT RUN.
+All six cited tests exist on main. They were run on 12 Dec 2026 on the partner laptop under the coordinator GRANT (`bun test`; projexa main f6a35976, compliance-tracker main 26a54815a; logs in C:\dev\s-c2\p08\). Results below are real.
 
 | Row | Cited file missing on main | Cited test on main | Result |
 |---|---|---|---|
-| R-48 | projexa `WorkProgressClient.tsx` (not on main) | `src/app/api/work-progress/photos/route.test.ts` (projexa) | NOT RUN |
-| R-62 | projexa `DashboardHomeView.tsx`, `src/lib/currency.ts` (not on main) | `src/lib/currency-fallback-env.test.ts` (projexa) | NOT RUN |
-| R-63 | compliance-tracker `org-provisioning-service.ts` (not on main) | `src/lib/services/firm-client-portal-service.test.ts` (ct) | NOT RUN |
-| R-A4 | compliance-tracker `src/lib/db/tenant-scoped.ts` (not on main) | `src/app/api/v1/projexa/scope/route.test.ts` (ct) | NOT RUN |
-| R-A6 | cited as `package.js` (typo; package.json is on main) | `src/lib/dependency-pins.test.ts` (ct) | NOT RUN |
-| R-C03 | projexa `src/app/api/documents/route.ts` (not on main) | `src/app/api/v1/documents/route.test.ts` (ct) | NOT RUN |
+| R-48 | projexa `WorkProgressClient.tsx` (not on main) | `src/app/api/work-progress/photos/route.test.ts` (projexa) | FAIL: 2 tests fail (Storage upload on a 400; missing veridianEntryId). R-48 is NOT verified. |
+| R-62 | projexa `DashboardHomeView.tsx`, `src/lib/currency.ts` (not on main) | `src/lib/currency-fallback-env.test.ts` (projexa) | PASS (no failure reported for this file) |
+| R-63 | compliance-tracker `org-provisioning-service.ts` (not on main) | `src/lib/services/firm-client-portal-service.test.ts` (ct) | FAIL: 1 test fails (zero erp_currencies rows, baseCurrencyCode expected null) |
+| R-A4 | compliance-tracker `src/lib/db/tenant-scoped.ts` (not on main) | `src/app/api/v1/projexa/scope/route.test.ts` (ct) | PASS: 3 of 3 |
+| R-A6 | cited as `package.js` (typo; package.json is on main) | `src/lib/dependency-pins.test.ts` (ct) | PASS: 5 of 5 |
+| R-C03 | projexa `src/app/api/documents/route.ts` (not on main) | `src/app/api/v1/documents/route.test.ts` (ct) | PASS: 2 of 2 |
 
-The missing files mean the DB record points at code that is not on main. Each row stays Unverified until its file is found or the record is corrected.
+The missing files mean the DB record points at code that is not on main. Each row stays Unverified until its file is found or the record is corrected. R-48 and R-63 have failing tests, so their DB status "DONE/CLOSED" is not supported by the run.
 
 ## Not implemented (3) and partial items: next work, in order
 - EXC-ITEM-29..31 (META): owner decision needed on what "the software should do all above" means before any code.

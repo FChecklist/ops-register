@@ -1,10 +1,26 @@
 # P07 blockers and owner items
 
-| # | Item | Type |
-|---|---|---|
-| 1 | Source for 0.2.3 missing | ACCESS REQUIRED |
-| 2 | Which internal documents would become public if the repo is public (audit of veridian-dpdp PR #4) | OWNER-NEEDED |
-| 3 | Phase-1 wording decisions to apply | OWNER-NEEDED (owner decisions listed in plan section 25 are applied in release 1) |
-| 4 | Legal text for the DPA page (`/dpa.html`). The registry lists it among owner items; the product it belongs to is not stated there. Check before acting. | OWNER-NEEDED |
-| 5 | Failing app tests | Blocked (recorded) |
-| 6 | Other owner items in the 100-step count (22) | OWNER-NEEDED; list not in this repo |
+| # | Item | Type | What is needed |
+|---|---|---|---|
+| 1 | 0.2.3 source | RESOLVED (was ACCESS REQUIRED) | Found at compliance-tracker d6c05ae1352c6332d906dc2edf92276f87a00e00. Keep. |
+| 2 | Which internal documents would become public in veridian-dpdp (PR #4 audit) | OWNER-ONLY | Owner decides the list. Candidates: dpdp-app/docs/icp/*, docs/eval/*, docs/knowledge/*, OPERATIONS.md, DEPLOY.md, USE-CASES.md, VISITOR-ANALYTICS.md, TEST-REPORT.md, AI-LINK-SIMULATION-REPORT.md, data/claims-register.yaml, data/veridian-facts.yaml, brand/logo-options/*. Owner also decides PR #4 (close, or keep private). |
+| 3 | Legal text for /dpa.html | OWNER-ONLY | Owner writes or approves the text. No agent drafts legal text for the live site. |
+| 4 | Release 0.2.7 (PR 7 + PR 8) | OWNER-ONLY decision after gates | Gates: two audits PASS on the exact commit (in progress), rollback id recorded and verified (not verified yet: Pages deployment ids are not reachable from this session), item 2 decided. Merge to main deploys dpdp-app automatically (CL-DPDP-11). |
+| 5 | Personal Gmail as backup mailbox | OWNER-DECIDED: keep for now (11 Dec, plan section 26) | Found in tracked files: workers/dpdp-inbound-mail/README.md, wrangler.toml fallback, db migration 0658 seed row. Owner may later move to a role mailbox. |
+| 6 | Supabase edge functions deploy for mail (0.2.4 to 0.2.7 mail changes) | OWNER-ONLY | Needs a Supabase deploy by the owner or the ops session. Not done here. |
+| 7 | Moneypenny chat, payment switch, Razorpay path check (CL-DPDP-09) | OWNER-NEEDED / LATER | Not started. |
+| 8 | Rollback ids for live 0.2.3 | UNVERIFIED | Registry says deploy 1b057898, rollback 8a0f420e (also 84a4c821 in CL-DPDP-11). Cannot confirm from here. Owner or Cloudflare Pages check. |
+| 9 | Other owner items in the 100-step count (22) | OWNER-NEEDED | List is not in this repo. |
+| 10 | Failing app tests | RESOLVED on PR #8 (CI green, 941 pass). Real remaining gap: sign-in mail route and compliance-tracker mail code must match the 139 rule in their own repo (compliance-tracker PR #2235 open, not merged). | Merge decision for PR #2235 is an owner decision. |
+
+## Decisions and gate records (12 Dec 2026)
+- **DEC-P07-001 (public documents):** recommended option recorded: no internal documents are published. The /dpa.html legal text and any list of documents to publish stay on the owner list. Source: coordinator message, under the owner's delegation ("choose the recommended option").
+- **Rollback id, verified 12 Dec 2026 read-only** (`wrangler pages deployment list --project-name veridian-dpdp-app`): newest Production deploy is **1b057898-566b-4154-a052-a9037710f855** (main, commit d6c05ae = live 0.2.3). 8a0f420e is the old 0.2.2 deploy and is NOT the rollback.
+- **Release 0.2.7:** deploy the audited head 5fbc0a5 (veridian-dpdp PR #8, on top of PR #7) through the existing workflow dpdp-app-deploy.yml (Cloudflare Pages only; no Supabase edge function deploy; no database write).
+
+## Proposal (OWNER decision): how 0.2.7 source reaches main without publishing internal files
+Status: proposal only. Nothing changed.
+- Option A (recommended): create a private repo (e.g. dpdp-app-private) holding the full dpdp-app tree incl. docs/ and data/, deploy from it; keep veridian-dpdp public with only the public-facing files (a sanitised resync, reviewed by two audits). Needs owner: create the repo, choose visibility, and set the Pages secrets for it.
+- Option B: keep veridian-dpdp private (visibility change) so docs/ can merge. Needs owner: visibility decision.
+- Option C: strip internal paths from PR 8 (docs/, data/ governance files, brand drafts) with a re-build and re-audit. Note the build needs data/veridian-facts.yaml, so that file must move, not be deleted.
+Until one is chosen, PR 7 and PR 8 stay open. The live site runs 0.2.7 from 5fbc0a5 (deploy run 48936333177).
