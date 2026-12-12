@@ -1,0 +1,42 @@
+# Live check of 35 Townhall pages, 13 Dec 2026 (read-only GET, browser User-Agent). Source: curl -L, saved HTML.
+# columns: page | devanagari | version | canonical | description | jsonld | retired-price hits | buy-phrase hits | rupees
+hoa__arizona.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/arizona | desc=yes | jsonld=yes | retired=none | buy=0 | -
+hoa__attendance.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/attendance | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__california.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/california | desc=yes | jsonld=yes | retired=none | buy=1 | -
+hoa__colorado.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/colorado | desc=yes | jsonld=yes | retired=none | buy=1 | -
+hoa__contact.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/contact | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__elections.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/elections | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__florida.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/florida | desc=yes | jsonld=yes | retired=none | buy=0 | -
+hoa__for-hoa-boards.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/for-hoa-boards | desc=yes | jsonld=no | retired=none | buy=1 | -
+hoa__how-it-works.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/how-it-works | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__meetings.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/meetings | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__pricing.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/pricing | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__privacy.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/privacy | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__terms.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/terms | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa__texas.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/texas | desc=yes | jsonld=yes | retired=none | buy=0 | -
+hoa__voter-list.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/voter-list | desc=yes | jsonld=no | retired=none | buy=0 | -
+hoa_index.html | dev=3 | Website version 0.8.4 | https://hoa.townhall-records.com/ | desc=yes | jsonld=yes | retired=none | buy=0 | -
+home__attendance.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/attendance | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__contact.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/contact | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__elections.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/elections | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__how-it-works.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/how-it-works | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__meetings.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/meetings | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__pricing.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/pricing | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__privacy.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/privacy | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__terms.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/terms | desc=yes | jsonld=no | retired=none | buy=0 | -
+home__voter-list.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/voter-list | desc=yes | jsonld=no | retired=none | buy=0 | -
+home_index.html | dev=3 | Website version 0.8.4 | https://home.townhall-records.com/ | desc=yes | jsonld=yes | retired=none | buy=0 | -
+rwa__delhi.html | dev=3 | Website version 0.8.4 | https://rwa.townhall-records.com/delhi | desc=yes | jsonld=yes | retired=none | buy=0 | Rs 1,710; Rs 2,520; Rs 810; Rs 3,015; Rs 6,030; Rs 4,365; Rs 8,730; Rs 6,120; Rs 12,240
+rwa__karnataka.html | dev=3 | Website version 0.8.4 | https://rwa.townhall-records.com/karnataka | desc=yes | jsonld=yes | retired=none | buy=0 | Rs 1,710; Rs 2,520; Rs 810; Rs 3,015; Rs 6,030; Rs 4,365; Rs 8,730; Rs 6,120; Rs 12,240
+rwa__maharashtra.html | dev=3 | Website version 0.8.4 | https://rwa.townhall-records.com/maharashtra | desc=yes | jsonld=yes | retired=none | buy=1 | Rs 1,710; Rs 2,520; Rs 810; Rs 3,015; Rs 6,030; Rs 4,365; Rs 8,730; Rs 6,120; Rs 12,240
+rwa_index.html | dev=3 | Website version 0.8.4 | https://rwa.townhall-records.com/ | desc=yes | jsonld=yes | retired=none | buy=1 | Rs 1,710; Rs 2,520; Rs 810; Rs 3,015; Rs 6,030; Rs 4,365; Rs 8,730; Rs 6,120; Rs 12,240
+strata__new-south-wales.html | dev=3 | Website version 0.8.4 | https://strata.townhall-records.com/new-south-wales | desc=yes | jsonld=yes | retired=none | buy=1 | -
+strata__queensland.html | dev=3 | Website version 0.8.4 | https://strata.townhall-records.com/queensland | desc=yes | jsonld=yes | retired=none | buy=1 | -
+strata__singapore.html | dev=3 | Website version 0.8.4 | https://strata.townhall-records.com/singapore | desc=yes | jsonld=yes | retired=none | buy=0 | -
+strata__victoria.html | dev=3 | Website version 0.8.4 | https://strata.townhall-records.com/victoria | desc=yes | jsonld=yes | retired=none | buy=0 | -
+strata_index.html | dev=3 | Website version 0.8.4 | https://strata.townhall-records.com/ | desc=yes | jsonld=yes | retired=none | buy=1 | -
+
+pages carrying the 139 mark (Devanagari digits 139): 35 of 35
+pages with retired price or buy-phrase match (buy-phrase matches are negated: "nothing to buy today"): 8
+pricing (home): packs present: $19=true $28=true $33.50=true $48.50=true $68=true
+pricing (hoa): packs present: $19=true $28=true $33.50=true $48.50=true $68=true
