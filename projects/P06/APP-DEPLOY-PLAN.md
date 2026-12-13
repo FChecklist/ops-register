@@ -4,7 +4,7 @@ Status: NOT deployed. Nothing here has been run. Every command is for the deploy
 
 ## 0. What is being deployed
 
-- Code: townhall-records apps/api, app 0.3.9 (branch fix/townhall-089, built from f322529). Not yet green and not yet audited; see projects/P06/TOWNHALL-0.3.9-BRIEF.md. The 0.3.8 head f322529 is NOT releasable (audits A and B failed).
+- Code: townhall-records apps/api, app 0.3.9, from the AUDITED head on branch fix/townhall-089 (current audited head 87cf24d86d27; the coordinator gives the final full SHA before any deploy). The 0.3.8 head f322529 is NOT releasable (audits A and B failed). Build brief: projects/P06/TOWNHALL-0.3.9-BRIEF.md.
 - Pieces: the API (functions/api, apps/api/src), the static app (apps/api/public), and the cron worker (apps/cron/worker.mjs, config apps/cron/wrangler.toml). All three are deployed together or not at all.
 
 ## 1. Database (D1)
@@ -21,9 +21,9 @@ Status: NOT deployed. Nothing here has been run. Every command is for the deploy
 - The only walk allowed is on a non-public test deployment with its own D1 database. After any walk, the test D1 database is DROPPED and RECREATED from the migrations. Rows are not deleted by hand (0001 forbids DELETE).
 - Owner walks (rows 79 to 82) are done on the test deployment only, unless the owner approves a named live walk in writing.
 
-## 3. Secrets (names only; values are set by the owner in the Cloudflare dashboard)
+## 3. Secrets and settings (names only; values are set by the owner in the Cloudflare dashboard)
 
-Set on the app Pages project or Worker (and the cron worker where marked):
+Set on the app Pages project or Worker (and the cron worker where marked). A missing PEPPER, MASTER_SECRET, SIGNING_KEY or INTERNAL_SECRET makes every route that needs it answer 503; only health, terms, schema and packs keep answering. The app does not refuse to start.
 - PEPPER (hashing of personal identifiers; missing = the app must refuse to start, see the brief)
 - MASTER_SECRET (key derivation; required)
 - SIGNING_KEY (signs the log; required)
@@ -34,7 +34,13 @@ Set on the app Pages project or Worker (and the cron worker where marked):
 - PAY_WEBHOOK_SECRET (pay-link MAC)
 - RESEND_API_KEY (mail; required in production, the app must fail closed without it)
 - TURNSTILE_SITE_KEY and TURNSTILE_SECRET (DEC-P06-010; the release keeps the live rule until both are set)
-- TARGET (the cron worker's target URL; name only)
+- TARGET is NOT a secret. It is a [vars] entry in apps/cron/wrangler.toml, currently https://aoa-rwa.pages.dev. CONFIRM THE HOST before deploy: a wrong target means cron never closes events.
+- PAY_SERVICE_KEY (payment service key; owner-only value)
+- PAY_SITE (payment site identifier; confirm the value with the owner)
+- PUBLIC_ORIGIN (public origin of the app host, for links; confirm)
+- MAIL_FROM (sender address; the default noreply@example.invalid is refused by a real mail provider, so set the owner's sender)
+- GRIEVANCE_EMAIL (grievance contact address; owner to confirm)
+- TEST_MODE must be UNSET on every public deployment. With TEST_MODE set: test-confirm marks payments paid, the mail outbox stores codes in plaintext, and Turnstile is stubbed.
 No other secret is read by the app unless the 0.3.9 brief lists it.
 
 ## 4. Cron worker
@@ -59,15 +65,19 @@ No other secret is read by the app unless the 0.3.9 brief lists it.
 ## 7. Live checks after deploy (read-only, saved as evidence)
 
 - GET the app host /version.json: HTTP 200, version 0.3.9.
-- GET /api/pay/test-confirm: HTTP 404 (the test payment route is not reachable on the live host).
-- GET /api/super/overview: testMode false.
+- POST /api/pay/test-confirm on the live host: HTTP 404 (the route is POST-only; a GET proves nothing). Record the method and the code.
+- Closed-event checkout: a checkout attempt on a closed event answers 409 event_closed.
+- Held payment: a payment that fails review shows held_for_review in the owner view; nothing is marked paid.
+- /api/r/:id/check agrees with the stored chain (the head hash and seq match the log route).
+- Signed payment webhook: the IT Services forwarder must sign the webhook and needs no x-device-id header (confirm the forwarder configuration with the owner before the check).
+- GET /api/super/overview: testMode false (TEST_MODE unset).
 - GET /api/events/<id>/log for any live event: no personal data (no names, no e-mail, no phone) in the output beyond what section 3 of the brief allows.
 - A cron tick succeeds (the cron worker's last run recorded; a non-error response).
 - A real sign-in code arrives at a real address the owner controls (owner action; not sent to any test address).
 - GET a missing path: HTTP 404.
 - The 139 mark once per page; no address words (X8); payment shows test mode only where the page says it.
 
-## 8. Owner list (only the owner can do these)
+## 8. Owner decisions (only the owner can decide these)
 
 1. Approve the host type and name, and the D1 database name.
 2. Create the D1 database and give the id to the deploy session (not in git).
@@ -76,3 +86,10 @@ No other secret is read by the app unless the 0.3.9 brief lists it.
 5. Approve the gate in section 5 and the live walk policy in section 2.
 6. Decide on the payment key rotation (row 47) and the payment switch (rows 48, 35, 94).
 7. Confirm the verification wording and the public notice (DEC-P06-018) before the release.
+8. Forward-only official hash design: projects/P06/p06-official-hash-design-039.md (migrations are forward-only; the design needs approval).
+9. Payment state after publication, and the manual refund of held payments.
+10. Officer mobile number in the SMS link (privacy decision).
+11. Free-text official fields (designation, authority, note): keep, mask, or remove from public views.
+12. Turnstile keys (TURNSTILE_SITE_KEY and TURNSTILE_SECRET; the release keeps the live rule until both are set).
+13. Migration go for 0001 to 0011 (0011 is the new-index migration; not yet run).
+14. Public wording: the notice and the verify-page sentences, plain text, for owner approval.
