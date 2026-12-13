@@ -30,10 +30,10 @@ Open (NO): 041 (closed by owner decision, not counted), 044 (sync keeps photos: 
 
 ## Next step for the release
 
-- 1.0.8 (PR 46): merge only after CI and two audits pass on the exact head, then the coordinator deploys with the rollback recorded first (rollback target 1.0.7 deployment ee4493f1, not f92efdc1).
+- 1.0.8 (PR 46): test-only. The coordinator decided NOT to deploy it now; live 1.0.7 (deployment ee4493f1) stays. If it is ever deployed, the rollback target is ee4493f1, not f92efdc1.
 
 ## Not verified in this report
 
 - Device behaviour on the owner's real phone and laptop.
 - Relay behaviour (not deployed).
-- Main branch: it does not contain the live 1.0.7 code (see the coordinator note of 13 Dec 2026). The 1.0.8 branch starts from 4a92930 instead.
+- Main branch: main (074c18d) now contains the live 1.0.7 code (commit 4a92930 is an ancestor of main). An earlier note said main had diverged; that was out of date. 1.0.8 (PR 46) is built from main at 074c18d, with no app code change.
