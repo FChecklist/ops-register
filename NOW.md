@@ -1,7 +1,7 @@
 # Now (read this first on every 30-minute tick)
 
 ## CURRENT STATE POINTER (13 Dec 2026): read portfolio/STATUS-2026-12-13-AFTERNOON.md and operations/PROGRESS-LOG-30MIN.md first
-Everything below this section is HISTORY (the block dated 7 Dec 2026 and older). Live versions today: Lucky Draw 1.6.10, Bingo 1.8.12, Housie 1.17.15, Vastu Draw 1.0.7, Townhall site 0.8.5, DPDP 0.2.9, Projexa 0.3.0, RajatSir 1.4.2, Moneypenny 0.5.6, Home 2.6.6, Console 0.4.17. Counts come from checklists/INDEX.md (computed from the CSV files: 20 checklists, 513 points, Proven 0). Release rules: GATES.md, including GATE O-LIVE. Plan: portfolio/PLAN-OF-ACTION-FOR-CHATGPT-REVIEW-2026-12-13.md (revision 2) and projects/Pxx/NEXT_ACTIONS.md.
+Everything below this section is HISTORY (the block dated 7 Dec 2026 and older). Live versions today: Lucky Draw 1.6.10, Bingo 1.8.12, Housie 1.17.15, Vastu Draw 1.0.7, Townhall site 0.8.5, DPDP 0.2.9, Projexa 0.3.0, RajatSir 1.4.2, Moneypenny 0.5.6, Home 2.6.6, Console 0.4.17. Counts come from checklists/INDEX.md (computed from the CSV files: 20 checklists, 513 points, Proven 0). Release rules: GATES.md, including GATE O-LIVE. Plan: portfolio/RELEASE-PLAN-SIX-2026-12-13.md (the six releases), portfolio/PLAN-OF-ACTION-FOR-CHATGPT-REVIEW-2026-12-13.md (revision 2) and projects/Pxx/NEXT_ACTIONS.md.
 
 
 ## STATE 7 Dec 2026, late evening: reconcile 3 (docs-only repo PRs; read with the block below it)
