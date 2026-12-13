@@ -44,7 +44,7 @@ function Build-Upload {
     # git checkout-index writes the commit's files with Windows paths (tar under Git Bash cannot read them).
     Push-Location $src
     try {
-        "C:\Users\Dell\AppData\Local\snip\bin\snip.exe" run -- git checkout-index -a -f --prefix="$upload\"
+        git checkout-index -a -f --prefix="$upload\"
         if ($LASTEXITCODE -ne 0) { throw "git checkout-index failed (exit $LASTEXITCODE)" }
     } finally { Pop-Location }
     $made = (Get-ChildItem -Path $upload -Recurse -File | Measure-Object).Count
