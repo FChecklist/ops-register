@@ -14,3 +14,14 @@ Still open:
 - 76 (typecheck and build on live heads): Home has a build job; Lucky Draw and Bingo have typecheck only.
 - 15, 21 (Home browser walk, phone layout): need a browser or device run; not started.
 - 19, 28, 37, 45: owner browser walk, left to the owner (coordinator decision).
+
+## Batch 2 (13 Dec 2026)
+| Step | Head | Repo | Job | Conclusion | Run / job id |
+|---|---|---|---|---|---|
+| 33, 35 | 601c23a4 (Housie 1.17.15 head per coordinator; branch fix/p05-housie-d1-device-binding) | corporate-tambola | typecheck | success | 49016955826 / 150769234859 |
+| 33, 35 | same | corporate-tambola | each-file | success | 49016955826 / 150769235164 |
+| 76 (Home) | 7e873b1 | corporate-home | typecheck, build, link check, tests | success | 48945971297 / 150541754687 |
+| 76 (LD PR 30) | 740b2aca | corporate-luckydraw | pages-build | success | PR head run, job 150935499233 |
+| 76 (Bingo PR 34) | cb13875f | corporate-bingo | pages-build | success | PR head run, job 150935659112 |
+| 76 (Housie PR 70) | e6355c56 | corporate-tambola | pages-build | success | PR head run, job 150935784778 |
+Still running at time of writing: each-file on the three PR heads (jobs 150935499184, 150935659075, 150935784614).
