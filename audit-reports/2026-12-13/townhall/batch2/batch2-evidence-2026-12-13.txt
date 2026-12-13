@@ -1,0 +1,7 @@
+# P06 checklist batch 2, read-only evidence, 13 Dec 2026
+meetings.townhall-records.com/  no HTTP answer (curl code 000)
+elections.townhall-records.com/  no HTTP answer (curl code 000)
+voter-list.townhall-records.com/version.json  0.27.2 (VERSIONS.csv rows 8 and 9 are the voterlist. and voter-list. hosts)
+hoa.townhall-records.com/version.json  0.8.5 (live, 13 Dec, after the 0.8.5 deploy)
+releases.csv: no Townhall deploy rows dated 3 or 4 Dec 2026; no hoa 0.8.0 row; no 0.27.2 row.
+DECISION_REGISTER.md: DEC-P06-015 gains the pack-price line (owner pricing message, 50% of list sums).
