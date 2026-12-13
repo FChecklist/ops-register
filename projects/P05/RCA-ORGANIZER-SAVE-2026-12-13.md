@@ -36,3 +36,25 @@ A signed-in save, reload and check on a demo draft, run against the staging host
 ## Not done
 - Bingo BUG-BINGO-01 and BUG-BINGO-02: not traced in this session.
 - BUG-HOUSIE-02 and 03: not traced.
+
+## Update, 13 Dec 2026 (P05-11, P05-13; facts with file:line)
+
+### BUG-HOUSIE-01: step 1 not shown after reload (corporate-tambola PR 71)
+- Red test confirmed: test-only commit 96f4940, job 151045165943 (each-file): apps/web/test/zc-flow-step1-reload.test.ts line 74 fails (occasion chip not ticked after reload).
+- Fix part 1 (commit cc7dadc): `api.restoreWhen` in apps/web/public/pack/zc-flow.js reads the game's `name` and `startMs` (pub() returns `name`; info returns `startMs`, worker.ts:158, 2136) back into the step-1 form. The draft branch of the page load calls it (pack/zc-flow.js boot, about line 1058). Result: occasion and day come back (test lines 74-76 pass).
+- Fix part 2 (commit 16f10df): the time came back a few seconds early (hypothesis, consistent with test line 77 failing on cc7dadc with time not 18:00). Cause, from code: the server keeps the start in 3-second rounds: `roundMs = (GENESIS + (r-1)*3)*1000` (worker.ts:333) and `roundAt` floors (packages/beacon/src/index.ts:40). A start of 18:00:00 can come back as 17:59:5x. Fix: round the restored time to the minute.
+- Failed-save test (commit dfe2f47): a refused save (409 from the server on POST /api/z) must show the server message, must not show step 2, must not show "Saved", and must leave the Save button enabled and the chosen day in place. CI pending at time of writing.
+- Pre-existing red? apps/edge/test/payfirst-price.test.ts line 50 failed in the run on 96f4940 (job 151045165763 is typecheck; the each-file log of 96f4940 showed the failure). On cc7dadc the same file did NOT fail, and master run f10b129f3 (success) is green. Conclusion (hypothesis): the payfirst-price failure is a flake, not a branch regression; not yet proven by repeated runs.
+
+### BUG-HOUSIE-03 and P05-13: the two sign-in paths (partial, read-only)
+- Route switch: apps/web/public/zc-mode.js lines 5-28. `flow` is taken from the address, stored in localStorage key `ctz-zcflow` (line 7), and forced to "old" for a list of old-only routes (line 10) and for existing games that need the previous screens (lines 12-25).
+- Old flow (zc.js): the organizer key is held in sessionStorage key `ctz-org` (zc.js:13). It is set by sign-in responses: zc.js:1725 (`r.token`) and zc.js:1740 (`POST` to a sign-in path, then `r.token` stored in `ctz-org`).
+- New flow (pack/zc-flow.js): reads the same sessionStorage key `ctz-org` through `secret()` and sends it in the `x-organizer` header on every call (pack/zc-flow.js:405-410).
+- What they share: the same tab's `ctz-org` key and the same `x-organizer` header. What differs: the old flow's sign-in endpoint (zc.js:1740 path variable, not yet traced) and the `ctz-zcflow` choice, which is stored per browser, not per tab.
+- Hypothesis for BUG-HOUSIE-03: a tab signed in through one flow and opened in the other may hold a token the other flow does not expect, or the browser-wide `ctz-zcflow` choice sends a person to the older sign-in page. Not proven.
+- Proposed single path (for the owner to decide; nothing removed): keep the new flow, which uses the `ctz-org` header on every call, and make the old flow read the same key only. Removal of either path is NOT proposed yet.
+
+### Still open
+- P05-12 (Bingo BUG-BINGO-01/02): not started.
+- P05-14 (time zone storage), P05-15/16 (wizard comparison), P05-17 (CSP and Cloudflare inline script): not finished. Live facts on /zc (GET only): script-src 'self' plus static.cloudflareinsights.com and accounts.google.com, no 'unsafe-inline' and no hash; one inline script of 1097 characters (Cloudflare __CF$cv$params block). No Set-Cookie on the GET. Whether this block blocks a pass cookie is NOT PROVEN.
+- Release of introduction (1.17.14, 1.17.15, 1.17.16; Bingo 1.8.10-1.8.12): NOT PROVEN.
