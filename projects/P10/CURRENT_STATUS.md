@@ -41,3 +41,6 @@ USB status: NOT STARTED. Evidence: no USB register for this product exists in op
 - 12 Dec 2026 (later): verified count 74 of 100 with evidence: 089 (export and re-import, PR 33), 090 (altered file, PR 34) added; 045 repaired (PR 35) and counted again. 044 still NO (five 0.13.1 fixes open).
 
 - 12 Dec 2026 (later): Vastu Draw 1.0.7 deployed (ee4493f1, rollback f92efdc1). Verified count 75 of 100 (026 added with live evidence).
+
+## Canonical count, 13 Dec 2026
+The count of YES points is the number in `checklists/CL-VDRW.csv`: 78 today (75 built, 3 judgement). The 79 in the afternoon report is row 100 (commercial status report) in ops-register PR 209; the 70 above is an old section. After PR 209 merges the CSV shows 79. Proven is 0 (no device run yet).

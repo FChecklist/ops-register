@@ -36,3 +36,11 @@ Date: 13 Dec 2026. Owner of this file: P05 Games session. Plain status; evidence
 3. Lucky Draw cross-page wording (DEC-P05-016) in a later release.
 4. Bingo 1.8.12: remove the cached-client tolerance once the window has passed.
 5. Lucky Draw form-error checks (steps 19, 28, 37, 45): owner browser walk, as above.
+
+## Live versions, verified 13 Dec 2026 (replaces the older version lines above)
+| Product | Version | Commit | Deploy id | Rollback |
+|---|---|---|---|---|
+| Lucky Draw | 1.6.10 | e9f87e0b8f6c | a0d50b57 | 6c1a65a6 (1.6.9) |
+| Bingo | 1.8.12 | 2c7bb228ae14 | a1a55826 | 69616765 (1.8.11) |
+| Housie | 1.17.15 | 601c23a4b96d | 78936a43 | fb156d39 |
+Housie 1.17.16 (PR 69) and the reload fix (PR 71) are not deployed. The older Lucky Draw 1.6.9 and Bingo 1.8.11 lines are history.

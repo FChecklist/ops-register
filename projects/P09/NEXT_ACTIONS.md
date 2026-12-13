@@ -160,3 +160,7 @@ Source: the RajatSir 100-step file (S-C2 notes). Each step gets one decision. NO
 | 95 | NO | Support steps for the first customer are written? | DRAFT | docs/SUPPORT.md written (rajatsir-site PR 14). Owner approves before use (B-17). |
 | 96 | NO | A short user guide exists for sign-in and the main task? | DRAFT | docs/USER_GUIDE.md written (rajatsir-site PR 14). Owner approves the wording (B-17). |
 | 98 | NO | Open issues list is published to the owner with priorities? | YES | Open issues list with priorities: projects/P09/NEXT_ACTIONS.md (merged). |
+
+## Added 13 Dec 2026: ChatGPT portfolio audit actions (see portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md)
+- P09-A: add a route smoke list to the release check (booking, sign-in, mail routes) so a deploy without Pages Functions is caught; consolidate duplicate status entries.
+- P09-B: owner: one real free booking, retention wording, payment secret removal from the product project.

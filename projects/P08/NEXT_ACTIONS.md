@@ -56,3 +56,7 @@ Decision labels: **CLOSED** (evidence now), **ALREADY TRACKED** (maps to one of 
 | R26 | Minor | Handoff notes updated | CLOSED | CURRENT_STATUS.md and this table updated in this PR | This PR | N |
 
 Counts: CLOSED 6 (P25, R12, R13, R16, R25, R26). NEW IN SCOPE 1 (R17). ALREADY TRACKED 14 (P08, P09, P12, P13, P15, P17, P18, P19, P21, R02, R03, R08, R14, R19). OUT OF SCOPE 17 (P02, P05, P06, P07, P16, P24, P26, P27, P28, R01, R04, R05, R06, R10, R21, R22, R23). Total 38.
+
+## Added 13 Dec 2026: ChatGPT portfolio audit actions (see portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md)
+- P08-A: R-93 rendering test, then recount the 111 requirements on the exact head; take one canonical number into FINAL-STATUS.
+- P08-B: owner: migration for the missing app_versions table, role mapping, Edge function redeploy.
