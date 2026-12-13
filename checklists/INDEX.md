@@ -13,29 +13,30 @@ Owner order 2 Dec 2026: divide the records and checklist-50.csv into small numbe
 | Blocked | waits on the owner (code, money yes, decision) |
 For owner rulings (CL-RULES-*): Live = ruling in force and seen; Built = ruling written and only partly enforced in code.
 
-## The checklists (19 checklists, 410 numbered points)
+## The checklists (20 checklists, 513 numbered points; counts recomputed from the CSV files on 13 Dec 2026, a status column maps to Built, Audited, Live, Open or Blocked: YES = Built, NO = Open, OWNER = Blocked; Proven stays 0 until a live journey is walked)
 | Id | Title | File | Points | Built | Audited | Live | Proven | Open | Blocked | Updated | Next step owner |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | CL-HOME | Home site (home.corporatetambola.com) | checklists/CL-HOME.csv | 12 | 2 | 0 | 6 | 0 | 4 | 0 | 2026-12-02 | BOSS (owner needed on 1) |
 | CL-CONSOLE | Console (console.corporatetambola.com): one sign-in and control place for the games | checklists/CL-CONSOLE.csv | 11 | 1 | 0 | 5 | 0 | 4 | 1 | 2026-12-02 | BOSS (owner needed on 3) |
-| CL-HOUSIE | Housie / Tambola (housie.corporatetambola.com), name "Corporate Housie (Tambola)" | checklists/CL-HOUSIE.csv | 13 | 4 | 0 | 2 | 0 | 7 | 0 | 2026-12-02 | BOSS (owner needed on 5) |
-| CL-BINGO | Bingo (bingo.corporatetambola.com) | checklists/CL-BINGO.csv | 13 | 5 | 0 | 2 | 0 | 6 | 0 | 2026-12-02 | BOSS (owner needed on 4) |
-| CL-LUCKYDRAW | Lucky Draw (luckydraw.corporatetambola.com) | checklists/CL-LUCKYDRAW.csv | 11 | 4 | 1 | 3 | 0 | 3 | 0 | 2026-12-02 | BOSS (owner needed on 3) |
+| CL-HOUSIE | Housie / Tambola (housie.corporatetambola.com), name "Corporate Housie (Tambola)" | checklists/CL-HOUSIE.csv | 13 | 2 | 0 | 6 | 0 | 5 | 0 | 2026-12-02 | BOSS (owner needed on 5) |
+| CL-BINGO | Bingo (bingo.corporatetambola.com) | checklists/CL-BINGO.csv | 13 | 3 | 0 | 6 | 0 | 4 | 0 | 2026-12-02 | BOSS (owner needed on 4) |
+| CL-LUCKYDRAW | Lucky Draw (luckydraw.corporatetambola.com) | checklists/CL-LUCKYDRAW.csv | 11 | 3 | 1 | 4 | 0 | 3 | 0 | 2026-12-02 | BOSS (owner needed on 3) |
 | CL-GAMES-COMMON | Games shared: bars, hidden games, price list, name standard, notify-me, smoke, TAMBOLA-STANDARD | checklists/CL-GAMES-COMMON.csv | 10 | 4 | 0 | 0 | 0 | 6 | 0 | 2026-12-02 | BOSS (owner needed on 6) |
-| CL-DPDP | Veridian DPDP (dpdp.veridian-aios.com): app and site | checklists/CL-DPDP.csv | 14 | 0 | 0 | 5 | 0 | 9 | 0 | 2026-12-02 | BOSS (owner needed on 4) |
-| CL-RAJATSIR | Rajat Sir startup coach (startup.rajatsir.com) | checklists/CL-RAJATSIR.csv | 13 | 0 | 0 | 6 | 0 | 4 | 3 | 2026-12-02 | BOSS (owner needed on 5) |
+| CL-DPDP | Veridian DPDP (dpdp.veridian-aios.com): app and site | checklists/CL-DPDP.csv | 14 | 0 | 0 | 8 | 0 | 6 | 0 | 2026-12-02 | BOSS (owner needed on 4) |
+| CL-RAJATSIR | Rajat Sir startup coach (startup.rajatsir.com) | checklists/CL-RAJATSIR.csv | 16 | 1 | 0 | 7 | 0 | 4 | 4 | 2026-12-02 | BOSS (owner needed on 5) |
 | CL-ITSERVICES | IT Services by Rajat Agarwal (the one payee; pay frame) | checklists/CL-ITSERVICES.csv | 10 | 1 | 0 | 4 | 0 | 4 | 1 | 2026-12-02 | BOSS (owner needed on 5) |
 | CL-TOWNHALL | Townhall Records (hoa site, voter list, attendance, meetings, elections, app) | checklists/CL-TOWNHALL.csv | 13 | 1 | 2 | 2 | 0 | 8 | 0 | 2026-12-02 | BOSS (owner needed on 7) |
 | CL-PROJEXA | PROJEXA (projects.projexa-ai.com, on Vercel) | checklists/CL-PROJEXA.csv | 13 | 0 | 0 | 2 | 0 | 9 | 2 | 2026-12-02 | BOSS (owner needed on 5) |
 | CL-MONEYPENNY-PAYMENTS | Moneypenny credits, chat, payment chain and switches (all OFF) | checklists/CL-MONEYPENNY-PAYMENTS.csv | 11 | 3 | 0 | 1 | 0 | 6 | 1 | 2026-12-02 | BOSS (owner needed on 8) |
 | CL-MARKETING | Daily marketing activities: ad, social, e-mail, LinkedIn, SMS, reports | checklists/CL-MARKETING.csv | 14 | 0 | 0 | 7 | 0 | 5 | 2 | 2026-12-02 | BOSS (owner needed on 5) |
 | CL-APIHUB-OTHER | API Hub, Partner Circle and other products (Veda, Lucifer, Jyotish, Lal Kitab, etc.) | checklists/CL-APIHUB-OTHER.csv | 10 | 1 | 0 | 2 | 0 | 7 | 0 | 2026-12-02 | BOSS (owner needed on 4) |
-| CL-PLATFORM | Platform: Cloudflare, domains, Vercel, keys, repos, ops-register itself | checklists/CL-PLATFORM.csv | 12 | 1 | 0 | 2 | 0 | 8 | 1 | 2026-12-02 | BOSS (owner needed on 4) |
+| CL-PLATFORM | Platform: Cloudflare, domains, Vercel, keys, repos, ops-register itself | checklists/CL-PLATFORM.csv | 12 | 2 | 0 | 2 | 0 | 7 | 1 | 2026-12-02 | BOSS (owner needed on 4) |
 | CL-RULES-WORDS | Owner rulings: words, names, address, 139 mark, tone | checklists/CL-RULES-WORDS.csv | 15 | 12 | 0 | 3 | 0 | 0 | 0 | 2026-12-02 | BOSS (owner needed on 1) |
 | CL-RULES-MONEY-PROCESS | Owner rulings: prices, payments, audits, mail, process, status words | checklists/CL-RULES-MONEY-PROCESS.csv | 15 | 4 | 0 | 10 | 0 | 1 | 0 | 2026-12-02 | BOSS (owner needed on 3) |
-| CL-VDRW | Vastu Draw / AstroVastu (vastu-draw.pages.dev): commercial release checklist, 100 points from plans/P10-VDRW-commercial-release-plan-2026-12-10.md | checklists/CL-VDRW.csv | 100 | 51 | 0 | 0 | 0 | 35 | 14 | 2026-12-10 | owner (licence, privacy/terms wording, price, deploy) |
+| CL-VDRW | Vastu Draw / AstroVastu (vastu-draw.pages.dev): commercial release checklist, 100 points from plans/P10-VDRW-commercial-release-plan-2026-12-10.md | checklists/CL-VDRW.csv | 100 | 78 | 0 | 0 | 0 | 13 | 9 | 2026-12-10 | owner (licence, privacy/terms wording, price, deploy) |
 | CL-LALKTB | Jyotish / Lal Kitab Horary (LALKITAB group, code LALKTB): commercial release checklist, 100 points from plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | checklists/CL-LALKTB.csv | 100 | 28 | 0 | 0 | 0 | 39 | 33 | 2026-12-10 | owner (licence, third-party material, hosts, data, deploy) |
-| TOTAL | | | 210 | 43 | 3 | 62 | 0 | 91 | 11 | | |
+| CL-TOWNHALL-100 | Added to this index on 13 Dec 2026 (it existed as a CSV but had no row) | checklists/CL-TOWNHALL-100.csv | 100 | 29 | 0 | 0 | 0 | 57 | 14 | 2026-12-13 | BOSS |
+| TOTAL | | | 513 | 175 | 3 | 75 | 0 | 192 | 68 | 2026-12-13 | |
 
 Every checklist row has these columns: point_no (CL-AREA-NN), point, done_means_YES_when, status, version_now, version_history (pointer to version-history.csv rows), release_date, repo, file_path, pr_or_commit, test_file_and_count, audit_ref (audits.csv line numbers), pending_ids (pending.csv items), next_action, owner_needed, last_updated, from_checklist_50.
 

@@ -107,3 +107,5 @@ Also in 0.8.3 follow-up list: apps/api/test/site-hoa.test.ts DEC-P06-011 comment
 - P06-E: owner: lawyer review of HOA and RWA packs; decide the private-data retention period.
 - P06-F: fix the retention contradiction between PRIVACY.md and COMPLIANCE-MAP.md; check the implementation matches.
 - P06-G: external re-audit only after P06-A and P06-C, with corrected scope.
+
+See also the 13 Dec ChatGPT portfolio audit evaluation: portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md (visibility, versions in the live table, audit round limit).

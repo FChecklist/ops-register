@@ -35,3 +35,7 @@ Updated 12 Dec 2026. Source for the flowchart rows is the Gaps sheet, portfolio/
 3. Missing documents: LOGIC_DOCS (processing logic, business logic, calculations, conditional scenarios, workflow specifications) and a data dictionary. The conditional scenarios are the compass messages.
 4. Per-file last-changed commits are not in FILE_PATH_REGISTER (recorded as approximate). Fix with one git log pass.
 5. Relay Durable Object storage: storage is UNKNOWN until the relay is deployed and read.
+
+## Added 13 Dec 2026: ChatGPT portfolio audit actions (see portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md)
+- P10-A: merge ops-register PR 209 so CL-VDRW.csv and the report both show 79; the repository is public by owner decision (DEC-PORT-001).
+- P10-B: owner: turn Tailscale off on the phone for the device rows; Cloudflare relay binding and Worker deploy; evidence files.

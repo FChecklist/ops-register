@@ -67,3 +67,5 @@ Each step needs its own product PR, a CI record in tests.csv, two audits and a r
 20. P05-20: full-history secret scan of every public Games repo (F-EXT-02); report file and commit only, never values; rotate anything found (owner).
 21. P05-21: rerun an external audit only after P05-18, with a corrected prompt (corporate-push is private; give exact live commits per repo; add D2 caps, payments and CSP to scope).
 22. P05-22: add the signed-in save, reload and check step (GATE O-LIVE) to every Games release row.
+
+See also the 13 Dec ChatGPT portfolio audit evaluation: portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md (visibility, versions in the live table, audit round limit).

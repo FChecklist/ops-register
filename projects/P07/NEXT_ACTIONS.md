@@ -80,3 +80,8 @@ The service in dpdp-app/src/lib/console-signin-service.ts is pure logic against 
 8. Re-used or pre-fetched links: refusals of already-used links count as failures today; owner decision whether a used link should count.
 9. Production hash: a real one-way hash with domain separation for token hashes and audit actors (not the same function). Keyed hash for actors is preferred.
 10. Who may receive a link: confirm the address belongs to a registered console user (this service sends to any valid address).
+
+## Added 13 Dec 2026: ChatGPT portfolio audit actions (see portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md)
+- P07-A: PRs 43 and 44 (sign-in mail sender and wiring) fixed after audits; re-audit then merge; flag stays OFF.
+- P07-B: owner: sign-in wording approval, recipient list source (D3), the service-role connection secret in the dashboard, replace the personal backup mailbox with a role mailbox.
+- P07-C: README states public since 13 Dec by owner decision (DEC-PORT-001).
