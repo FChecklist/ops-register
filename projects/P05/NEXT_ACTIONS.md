@@ -52,3 +52,18 @@ Closed rows: none. No row has new evidence today that closes it. Rows already YE
 10. P05-10: typecheck and build in CI on each release head (G39)
 
 Each step needs its own product PR, a CI record in tests.csv, two audits and a release gate before deploy. None is started in this document.
+
+## Added 13 Dec 2026: external audit evaluation and organizer fixes (see EXTERNAL-AUDIT-EVALUATION-2026-12-13.md and RCA-ORGANIZER-SAVE-2026-12-13.md)
+
+11. P05-11: Housie step-1 reload restore and save feedback (item A): PR 71, failing reload test, fix, two audits, deploy, GATE O-LIVE on a demo draft. A failed save must show a clear error, never "Saved".
+12. P05-12: Bingo draft that stays on Loading and the two disagreeing organizer views (items C and D): trace, failing test, fix, two audits, GATE O-LIVE.
+13. P05-13: the two Housie sign-in paths (item B): decide one path, remove or redirect the other, with owner approval of the sign-in behaviour; GATE O-LIVE.
+14. P05-14: store the chosen time zone with the draft on all three games (item E), with a migration only if the schema needs it (owner gate).
+15. P05-15: flow parity: all three games follow the Housie wizard; game chosen before the steps; no extra start, demo or quick-setup screen; budget auto-distribute in Bingo and Lucky Draw (item F; owner requests CONSOLE-01 to CONSOLE-07).
+16. P05-16: navigation speed (item G): measure NAV-01 and NAV-02 on the live pages, then fix the largest waits.
+17. P05-17: Content-Security-Policy and Cloudflare JavaScript detections (owner kept detections on, DEC-P05-014): prove or disprove whether the blocked inline script causes the 403 on saves; fix by a CSP nonce or hash, not by turning the detections off.
+18. P05-18: merge the open D2 and fix PRs into each repo default branch (Lucky Draw PR 29, Bingo PR 33, Housie PR 69 after the claims-floor fix) so the code on the default branch is the code that runs live.
+19. P05-19: OWNER: decide whether `corporate-internal-notes` stays public (F-EXT-01). The coordinator did not change its visibility. Suggested: make it private; refresh its stale index.
+20. P05-20: full-history secret scan of every public Games repo (F-EXT-02); report file and commit only, never values; rotate anything found (owner).
+21. P05-21: rerun an external audit only after P05-18, with a corrected prompt (corporate-push is private; give exact live commits per repo; add D2 caps, payments and CSP to scope).
+22. P05-22: add the signed-in save, reload and check step (GATE O-LIVE) to every Games release row.
