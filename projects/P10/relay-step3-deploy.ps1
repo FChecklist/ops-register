@@ -48,10 +48,10 @@ function Build-Upload {
     Push-Location $src
     try { git archive HEAD | tar -x -C $upload } finally { Pop-Location }
     # Internal paths: never published (same list as .assetsignore; prune here because direct upload ignores that file).
-    foreach ($p in '.github', 'docs', 'project', 'sync-relay', 'e2e', 'models', 'audit-reports', 'node_modules') {
+    foreach ($p in '.github', 'docs', 'project', 'sync-relay', 'e2e', 'models', 'audit-reports', 'node_modules', 'vendor-tests') {
         $t = Join-Path $upload $p; if (Test-Path $t) { Remove-Item -Recurse -Force $t }
     }
-    Get-ChildItem -Path $upload -Recurse -File -Include '*.test.js', '*.py', 'DEPLOYS.md', 'VERSIONING.md', 'READING-RULES.md', 'TEST-REPORT-*.md', 'package.json', 'package-lock.json', 'playwright.config.js', '.assetsignore' | Remove-Item -Force
+    Get-ChildItem -Path $upload -Recurse -File -Include '*.test.js', '*.py', 'DEPLOYS.md', 'VERSIONING.md', 'READING-RULES.md', 'TEST-REPORT-*.md', 'package.json', 'package-lock.json', 'playwright.config.js', 'playwright.config.ts', '.assetsignore', '.gitignore', '.gitattributes' | Remove-Item -Force
     # The relay function: Pages builds functions only from a root functions/ folder.
     $fn = Join-Path $src 'sync-relay/pages/functions'
     if (-not (Test-Path (Join-Path $fn 'r/[[path]].js'))) { throw 'relay function sync-relay/pages/functions/r/[[path]].js is missing in this commit' }
@@ -94,6 +94,13 @@ switch ($Mode) {
         } catch {
             Write-Host "relay route /r/: $($_.Exception.Response.StatusCode.value__) (FAIL if 404)" -ForegroundColor Red
         }
+        # Internal paths must not be published (audit G item 4): these must all be 404.
+        foreach ($path in '/e2e/', '/package.json', '/functions/', '/playwright.config.js', '/sync-relay/') {
+            try { $x = Invoke-WebRequest -Uri ($base + $path) -UserAgent $ua -UseBasicParsing; Write-Host "FAIL $path returned $($x.StatusCode) (must be 404)" -ForegroundColor Red }
+            catch { Write-Host "$path -> $($_.Exception.Response.StatusCode.value__) (expected 404)" }
+        }
+        Write-Host "Manual check (owner or coordinator): Cloudflare dashboard > Pages project vastu-draw > Settings > Functions > Service bindings shows RELAY -> vastu-draw-sync."
+        Write-Host "Manual check: Cloudflare rate-limit rule on /r/* exists (owner step)."
         $probe = Join-Path (Split-Path -Parent $MyInvocation.MyCommand.Path) 'live-probe.py'
         python $probe "$PSScriptRoot\..\..\audit-reports\2026-12-13\vdrw-live-probe-after-step3.txt"
     }
