@@ -29,6 +29,7 @@ function Get-Checkout {
     Push-Location (Join-Path $work 'src')
     try {
         git checkout -q $Commit
+        if ($LASTEXITCODE -ne 0) { throw "git checkout $Commit failed" }
         $full = (git rev-parse HEAD).Trim()
         if (-not $full.StartsWith($Commit)) { throw "checked out $full, expected $Commit" }
         Write-Host "Checkout: $full"
@@ -40,8 +41,14 @@ function Build-Upload {
     $src = Join-Path $work 'src'
     if (Test-Path $upload) { Remove-Item -Recurse -Force $upload }
     New-Item -ItemType Directory -Path $upload | Out-Null
+    # git checkout-index writes the commit's files with Windows paths (tar under Git Bash cannot read them).
     Push-Location $src
-    try { git archive HEAD | tar -x -C $upload } finally { Pop-Location }
+    try {
+        "C:\Users\Dell\AppData\Local\snip\bin\snip.exe" run -- git checkout-index -a -f --prefix="$upload\"
+        if ($LASTEXITCODE -ne 0) { throw "git checkout-index failed (exit $LASTEXITCODE)" }
+    } finally { Pop-Location }
+    $made = (Get-ChildItem -Path $upload -Recurse -File | Measure-Object).Count
+    if ($made -lt 20) { throw "upload folder has only $made files: build failed" }
     # Internal paths never go to the public site. Direct upload ignores .assetsignore, so prune here.
     foreach ($p in '.github', 'docs', 'project', 'sync-relay', 'e2e', 'models', 'audit-reports', 'node_modules', 'functions') {
         $t = Join-Path $upload $p; if (Test-Path $t) { Remove-Item -Recurse -Force $t }
@@ -57,6 +64,7 @@ switch ($Mode) {
         $full = Get-Checkout
         Write-Host "Pre-check (read first): the rollback deployment is $rollback (live 1.0.7). Current Pages deployments (read only):"
         npx --yes wrangler@3 pages deployment list --project-name $project 2>&1 | Select-Object -First 25
+        if ($LASTEXITCODE -ne 0) { throw 'could not read the live deployment list: stop' }
         $n = Build-Upload
         Write-Host "Upload folder: $upload ($n files). No relay function. CHECK OK for $full. Nothing uploaded."
         Write-Host "Rollback if needed: Pages dashboard > vastu-draw > Deployments > the $rollback deployment > Rollback to this deployment."
@@ -69,6 +77,7 @@ switch ($Mode) {
         $answer = Read-Host "Type DEPLOY-APP-$($Commit.Substring(0, [Math]::Min(8, $Commit.Length))) only after the coordinator's go"
         if ($answer -ne "DEPLOY-APP-$($Commit.Substring(0, [Math]::Min(8, $Commit.Length)))") { Write-Host 'Stopped. Nothing uploaded.'; exit 0 }
         npx --yes wrangler@3 pages deploy $upload --project-name $project --branch main --commit-hash $full 2>&1 | Tee-Object -FilePath (Join-Path $work 'deploy-output.txt')
+        if ($LASTEXITCODE -ne 0) { throw 'deploy failed: see the output above. Live site is unchanged unless the output says otherwise.' }
         Write-Host "Deploy output in $work\deploy-output.txt. Next: -Mode Verify, then send the deployment id to the coordinator."
     }
     'Verify' {
