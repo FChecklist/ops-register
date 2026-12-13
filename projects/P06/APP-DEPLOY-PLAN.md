@@ -93,3 +93,12 @@ No other secret is read by the app unless the 0.3.9 brief lists it.
 12. Turnstile keys (TURNSTILE_SITE_KEY and TURNSTILE_SECRET; the release keeps the live rule until both are set).
 13. Migration go for 0001 to 0011 (0011 is the new-index migration; not yet run).
 14. Public wording: the notice and the verify-page sentences, plain text, for owner approval.
+
+## 9. Cron worker monitoring (P06-C)
+
+The cron worker (apps/cron/worker.mjs) calls POST /api/internal/tick every minute and POST /api/internal/anchor daily at 03:00 UTC. Without monitoring a failed call is silent.
+
+- Heartbeat: the tick route returns a JSON body with closed, erased and summariesSent counts. The owner's monitor (or a read-only check the session runs after deploy) confirms a successful tick at least every 5 minutes. A missing heartbeat for 10 minutes is an alert.
+- Failed invocation: the worker logs console.error on a non-2xx response or a network error (townhall cron <path> <status>). Wire the Cloudflare Workers log or alert for those lines to the owner. A repeated failure for more than 1 hour is an incident (events may not close).
+- Live check after deploy: one successful tick recorded (HTTP 200 and a JSON body) and the anchor call recorded at its first 03:00 UTC run.
+- Wrong target: the TARGET var must point to the live app host (confirm the host first; see section 3). A wrong target looks like failed invocations.
