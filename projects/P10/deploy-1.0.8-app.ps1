@@ -63,8 +63,10 @@ switch ($Mode) {
     'Check' {
         $full = Get-Checkout
         Write-Host "Pre-check (read first): the rollback deployment is $rollback (live 1.0.7). Current Pages deployments (read only):"
-        npx --yes wrangler@3 pages deployment list --project-name $project 2>&1 | Select-Object -First 25
-        if ($LASTEXITCODE -ne 0) { throw 'could not read the live deployment list: stop' }
+        $list = npx --yes wrangler@3 pages deployment list --project-name $project 2>&1
+        $code = $LASTEXITCODE
+        $list | Select-Object -First 25
+        if ($code -ne 0) { throw 'could not read the live deployment list: stop' }
         $n = Build-Upload
         Write-Host "Upload folder: $upload ($n files). No relay function. CHECK OK for $full. Nothing uploaded."
         Write-Host "Rollback if needed: Pages dashboard > vastu-draw > Deployments > the $rollback deployment > Rollback to this deployment."
