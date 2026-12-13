@@ -13,7 +13,7 @@ Plain status. "Live" means checked on the live site today. Nothing here is a rel
 | Phase B code audit | Automated scan done on 5301961: no real secret pattern in tracked files; personal Gmail (owner-accepted, plan section 26) in 3 tracked files; "Ghaziabad" in one legal-audit doc. Five-point review by two independent auditors on 0c0b0aa: started. | this file; agent reports to follow |
 | Release 0.2.7 | **Not released.** Gates: (1) two audits PASS on exact head 5fbc0a5 (Audit A and B, 12 Dec): **MET**; (2) CI green on 5fbc0a5: 942 pass / 0 fail: **MET**; (3) rollback id recorded and verified: **MET** 1b057898 (verified 12 Dec); (4) public documents: **DEC-P07-001 recorded** (no internal documents published); (5) live check after deploy. | BLOCKERS.md |
 | CL-DPDP checklist | Live 5, Open 9, Built 0, Audited 0, Proven 0 (unchanged; no row changed to YES without evidence) | checklists/CL-DPDP.csv |
-| 100-step count | DPDP 12 YES / 3 NO / 63 LATER / 22 OWNER (steps 12, 71, 75 and 81 closed 13 Dec 2026) | coordinator plan section 39 |
+| 100-step count | DPDP 12 YES / 3 NO / 63 LATER / 22 OWNER (final table, 13 Dec 2026) | coordinator plan section 39 |
 
 Proven: 0 points.
 Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Source of 0.2.3 backend and migrations: FChecklist/compliance-tracker.
@@ -50,3 +50,28 @@ USB status: NOT STARTED. Evidence: no USB register for this product exists in op
   - E-mail: every Resend sender goes through the mark helper (mail139 test: pinned sender list; resendPayload puts the mark first in HTML and text). Helper fix PR 36 (merged head 766b17a5) moves a misplaced mark to the top.
   - Live sample, 13 Dec 2026 (GET only): home, /pricing/, /privacy/, /terms/ and /about/ each have the mark first in body with the required attributes. /version.json shows 0.2.9.
   - Limits: live e-mails were not sent (no mail sends allowed). The PR 36 helper change is not deployed: the Supabase functions that use it need an owner-approved deploy (owner item). Current mail already has the mark first, so the change alters no current output.
+
+## Final table (13 Dec 2026, builder session stops here)
+Counts: 12 YES / 3 NO / 63 LATER / 22 OWNER (100 steps).
+
+Closed rows since the start of the table: step 12 (wiring map, PR veridian #31), step 71 (139 mark, registry #192), step 75 (CI green on the 0.2.9 release commit), step 81 (release audit A PASS; audit B points accepted, DEC-P07-010, registry #190).
+
+Still NO: 70 (personal address, owner), 82 (major findings, items 4 and 1 owner), 95 (support wording, owner).
+
+Open PRs for the owner or coordinator:
+- veridian-dpdp #38: mark helper strip fixes (self-closing tag, comments, commented body). CI green; Audit A PASS and Audit B PASS on head 9674ccb1. Merge decision: coordinator.
+- veridian-dpdp #41: step 82 item 4, RESTORE option (Next.js-host test restored). Owner picks RESTORE or ACCEPT.
+- veridian-dpdp #42: step 82 item 4, ACCEPT option (docs). Owner picks RESTORE or ACCEPT.
+
+Owner list:
+1. Migrations 0001 and 0002: apply with a backup (Supabase branch first recommended).
+2. Wording list: docs/technical/SCREEN_WORDING_OWNER_ITEMS.md (consent and request keys).
+3. Walks: steps 9 and 10 (projects/P07/OWNER_WALK.md) after the migration and the flag-on release; steps 1-8 and 11 later.
+4. Step 70: name a role address to replace the personal address.
+5. Step 95: approve the support steps wording (projects/P07/SUPPORT-STEPS.md).
+6. Step 82 item 1, written confirmation. Exact question: "Do you accept in writing that the personal Gmail address in workers/dpdp-inbound-mail/wrangler.toml (FALLBACK_FORWARD_TO) and README.md stays as a known exception until a role address replaces it? Reply YES or NO."
+7. Step 82 item 4: pick one. PR #41 (RESTORE) or PR #42 (ACCEPT). Merge only one.
+8. Supabase function deploy for the mark helper changes (PRs #36 and #38): owner decision, not done. Functions that use the helper: dpdp-inbound-mail, dpdp-ai-link, dpdp-audit-lifecycle, dpdp-invoice-email, dpdp-lifecycle-email, dpdp-monday-email, dpdp-partner-email, dpdp-pay.
+9. Compliance-tracker items 5, 7 and 8 (step 82): coordinator gate; fix text in the coordinator's notes folder.
+
+Builder work after this point: none, unless a new row appears.
