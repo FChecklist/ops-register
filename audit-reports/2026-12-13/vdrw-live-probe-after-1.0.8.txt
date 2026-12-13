@@ -1,0 +1,17 @@
+VDRW live smoke probe (read-only GET), run 2026-12-13T18:00:30+00:00 UTC
+Base: https://vastu-draw.pages.dev
+
+PASS  /                        status 200 (want 200)  contains 'v1.0.8': True
+PASS  /version.json            status 200 (want 200)  contains '"1.0.8"': True
+PASS  /privacy                 status 200 (want 200)  contains 'Privacy': True
+PASS  /terms                   status 200 (want 200)  contains 'Terms': True
+PASS  /robots.txt              status 200 (want 200)  contains 'User-agent': True
+PASS  /sitemap.xml             status 200 (want 200)  contains '<urlset': True
+PASS  /vendor/LICENSES.txt     status 200 (want 200)
+PASS  /docs/                   status 404 (want 404)
+PASS  /e2e/                    status 404 (want 404)
+PASS  /package.json            status 404 (want 404)
+PASS  header notices link present on /
+
+Count: 11 of 11 probes passed.
+INFO  /r/... relay route status 404 (404 expected until owner deploys the relay; not counted)
