@@ -5,7 +5,7 @@ Read this first. It is the single source for counts.
 | Item | Status | Evidence |
 |---|---|---|
 | Live version | 1.0.4 (deploy 762ae030, rollback f5b33aed = 1.0.3; 1.0.3 deploy f5b33aed, rollback 64a65102) | live /version.json read 12 Dec 2026; DEPLOYS.md |
-| Checklist count (one number) | 84 of 100 points YES (Built, with evidence); 16 NO (041 counted separately as closed by owner decision) | checklists/CL-VDRW.csv (single source)
+| Checklist count (one number) | 83 of 100 points YES (Built, with evidence); 17 NO (041 counted separately as closed by owner decision) | checklists/CL-VDRW.csv (single source)
 | Before 12 Dec | 51 YES, 49 NO | same file, before this pass |
 | Retired figures | "49 of 100 YES, 37 open, 14 owner" and "20 PASS, 16 NO, 6 PARTIAL, 58 NOT CHECKED" | no source file; not used |
 | Built vs audited vs live vs proven | YES means Built with evidence. Audited 0 of 100 by a full pass. Live proof 0 of 100 (device tests not done). Proven 0. | GATES.md |
