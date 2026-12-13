@@ -1,0 +1,12 @@
+# P06 checklist batch 4, 13 Dec 2026
+Cloudflare Pages history (read-only, coordinator list), voter-list project, newest first:
+  bf7270de-d98d-4632-ba3e-af8e7f6780e0  commit 2614edc  live Production  (0.27.2)
+  6e651eaa-1a27-4170-8c56-3b2994293954  commit b41a4a9  (0.27.1, rollback of 0.27.2)
+  6206b7f9-8475-438f-aeb4-e4b9fd5e61d1  commit 9b16c48  (0.27.0, PR33 merge)
+  6321127e-c291-4fe5-ac66-231c5d094ea5  commit c3e8e77  (older)
+Row 8: 3 and 4 Dec deploys recorded: townhall-site 0.8.0 (2daf4427, VERSIONS line 7), voter-list 0.27.0 console host 6206b7f9 (rollback 6321127e), voter-list 0.27.2 bf7270de (rollback 6e651eaa). releases.csv rows (PR 201).
+Row 9: 0.27.2 deploy bf7270de, rollback 6e651eaa (next older Production id). VERSIONS.csv line 9 note agrees with this.
+Row 34: the SQL template that writes a key_hash is scripts/make-site-key.ts line 13 (townhall-records, tree at 839bf1d). No key value copied here.
+Row 45: releases.csv line 71 carries the 0.3.3 release date (2026-12-01); the empty-date fix is recorded.
+Row 73: grep of site/ and apps/api/public for corporatetambola, tambola, bingo, housie: no link to a retired game page.
+Row 89: phone number found in public text: +919650397480 in site/attendance.html, site/contact.html, site/elections.html and apps/api/public/assets/core.js. Owner to confirm whether it is a business contact (not personal). Row stays NO.
