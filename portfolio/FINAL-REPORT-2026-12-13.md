@@ -23,7 +23,7 @@ Written by the coordinator session. Every number below is a verified count from 
 | Housie | 1.17.15 (device binding, D1) | 78936a43 | fb156d39 |
 | Bingo | 1.8.11 (wording 1.8.9, Terms 1.8.10, device binding) | 69616765 | 03370cfe |
 | Vastu Draw | 1.0.7 (notices link) | ee4493f1 | f92efdc1 |
-Earlier: DPDP 0.2.9, RajatSir 1.4.2, Console 0.4.17, Home 2.6.6, Projexa 0.3.0 unchanged. Moneypenny first cron run verified fresh rate (18:00 GMT).
+Earlier: DPDP 0.2.9, RajatSir 1.4.2, Console 0.4.17, Home 2.6.6, Projexa 0.3.0 unchanged. Moneypenny cron verified twice: fresh rate as of 2026-12-12T18:00:23Z and 2026-12-13T00:00:23Z (the 05:30 IST run), no invoice delivery from the cron.
 
 ## 3. Merged but NOT deployed
 DPDP: store adapter plus draft migration (NOT applied), sign-in route behind a flag OFF (404), unmounted consent and data-request screens, guards, "139" mark fixes (needs Supabase function deploy). Townhall app 0.3.8 masking (app not deployed anywhere). All USB register documents for Home, Lucky Draw, Bingo, Housie, Console, common, Townhall, DPDP, Projexa PR 519 (Projexa PR waits).
@@ -37,3 +37,18 @@ DPDP: store adapter plus draft migration (NOT applied), sign-in route behind a f
 
 ## 5. Incidents and corrections tonight
 Vastu 1.0.6 live lacked the Open-source notices link (my earlier deploy tree differed from the tag): fixed in 1.0.7. Lucky Draw 1.6.9 first draft would have refused real claims (client sent no device): caught by my diff check, fixed. Bingo 1.8.9 wording shipped with a stale Terms version label: caught in audit, fixed in 1.8.10. Townhall 0.8.2 audits found "sold alone" wording: fixed through 0.8.3. Several audit findings were misreadings (Voter List $19 is owner-approved).
+
+## 6. Late updates (05:50 IST)
+- DPDP final: 12 YES, 3 NO, 63 LATER, 22 OWNER (steps 71, 75, 81 closed on evidence; step 82 open: items 4, 5, 7, 8 and your written answer to item 1).
+- Registry documents merged tonight: Home, Lucky Draw, Bingo, Housie, Console, common (game-core), Townhall, DPDP, Projexa (PRs 519 and 520) USB registers; P05 status and 59-step table; P06 checklist; P08 final status; P10 owner pack.
+- Deploy freeze from 05:00 IST: nothing was deployed after that. Live versions at 05:50: Townhall 0.8.5, Lucky Draw 1.6.9, Bingo 1.8.11 (bbd5a11), Housie 1.17.15 (601c23a), Vastu Draw 1.0.7, Moneypenny 0.5.6.
+
+## 7. Owner list (short)
+1. In the archive session chat: approve the recommended rule (last-write date). Note it excludes Downloads\Claude Code, where about 8 GB of market-data zips sit; C: has about 0.4 to 0.6 GB free.
+2. Vastu Draw: run the owner pack (13 device rows) and the relay steps (projects/P10/OWNER_PACK_2026-12-13.md).
+3. DPDP: apply migrations 0001 and 0002 (with backup), approve wording list, name the role address, answer the Gmail exception, restore or accept the Next.js test, approve the Supabase function deploy.
+4. Games: phone and live-account steps; check brochure.pdf for the old cancel sentence; decide the Housie wording constant (live Terms 2.3 text is the source of truth by my recommendation).
+5. Townhall: the 14 owner rows, the app deploy needs (13 rows) and the attendance repo fix brief.
+6. RajatSir: move or remove the payment keys (DEC-OWN-023), set MAIL_FROM, approve the privacy sentence B-16 and support drafts.
+7. Projexa: R-40, R-A1, R-A2, R-A3, R-A5, R-A7, edge function redeploy and role mapping.
+8. Answer S-A2 and P09 in their own chats (they accept approvals only typed there).
