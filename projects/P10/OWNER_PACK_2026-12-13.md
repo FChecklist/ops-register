@@ -73,9 +73,9 @@ These make the sync rows (051, 055, 066, 083, 084, 085) possible. They are Cloud
 
 - [ ] **Step 0: record the current version (rollback).** Cloudflare dashboard, Workers and Pages, vastu-draw-sync, Deployments or Versions. Copy the id of the current version and write it down before you deploy. Or, logged in with wrangler, in the sync-relay folder: `wrangler deployments list`. Write the id down.
 
-- [ ] **Step 1: deploy the Worker.** In the sync-relay folder of the vastu-draw repo: `wrangler deploy`. The Worker name is vastu-draw-sync (wrangler.toml). Write the new version id it prints.
+- [x] **Step 1: deploy the Worker. DONE 13 Dec 2026** (rollback 288f25b5-5519-4134-8bb5-dc29bbf03bad; new version 81421919-ac97-4d6d-bd5b-9e22cd7bdee1; see audit-reports/2026-12-13/relay-step1-deploy.txt). In the sync-relay folder of the vastu-draw repo: `wrangler deploy`. The Worker name is vastu-draw-sync (wrangler.toml). Write the new version id it prints.
 
-- [ ] **Step 2: bind the Worker to the Pages site.** Cloudflare dashboard, Workers and Pages, the Pages project vastu-draw, Settings, Functions, Service bindings. Add a binding named RELAY that points to the Worker vastu-draw-sync. Save.
+- [ ] **Step 2 (OWNER CLICK, not done): bind the Worker to the Pages site.** Exact clicks: Cloudflare dashboard > Workers & Pages > Pages project **vastu-draw** > Settings > Functions > Service bindings > Add binding: variable name **RELAY**, service **vastu-draw-sync**. Save. Tell the coordinator when it is saved. Cloudflare dashboard, Workers and Pages, the Pages project vastu-draw, Settings, Functions, Service bindings. Add a binding named RELAY that points to the Worker vastu-draw-sync. Save.
 
 - [ ] **Step 3: deploy the Pages site with the relay function.** Deploy from a clean checkout of the agreed commit, with sync-relay/pages/functions included. The coordinator normally does the upload. Tell the coordinator which commit.
 
@@ -92,3 +92,7 @@ curl.exe -s -o NUL -w "%{http_code}" https://vastu-draw.pages.dev/r/abcdef012345
 - Live version: 1.0.7 (deploy ee4493f1, rollback f92efdc1). The previous version is 1.0.6 (rollback id in DEPLOYS.md).
 - The sync panel says "not available" in 1.0.x. That is correct for now. Rows 060, 066 and the relay rows stay NO until Part B is done.
 - Nothing in this pack changes any payment, secret, DNS record or live database.
+
+## Step 3 (coordinator gate): Pages upload with the relay function
+
+Script: projects/P10/relay-step3-deploy.ps1 (in ops-register). Modes: Check (read only, builds the upload folder from main 58db6aed, nothing uploaded), Deploy (asks for a typed confirmation, then uploads), Verify (read only: version.json, /r/ route, the 11 live probes). Rollback id to restore if needed: ee4493f1 (the live 1.0.7 deployment).
