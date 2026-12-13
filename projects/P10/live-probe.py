@@ -12,8 +12,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 # Each probe: path, expected status, optional text that must appear in the body.
 PROBES = [
-    ("/", 200, "v1.0.7"),
-    ("/version.json", 200, '"1.0.7"'),
+    ("/", 200, "v{V}"),
+    ("/version.json", 200, '"{V}"'),
     ("/privacy", 200, "Privacy"),
     ("/terms", 200, "Terms"),
     ("/robots.txt", 200, "User-agent"),
@@ -44,11 +44,12 @@ def fetch(path):
         return e.code, body
 
 
-def main(out_path):
+def main(out_path, version="1.0.7"):
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     lines = [f"VDRW live smoke probe (read-only GET), run {now} UTC", f"Base: {BASE}", ""]
     passed = 0
     for path, want, must in PROBES:
+        must = must.replace("{V}", version)
         status, body = fetch(path)
         ok = status == want and (must in body if must else True)
         passed += ok
@@ -71,4 +72,5 @@ def main(out_path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    # usage: live-probe.py <report path> [expected version, default 1.0.7]
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "1.0.7")
