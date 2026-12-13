@@ -84,6 +84,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P05/BLOCKERS.md | CANONICAL (new) | P05 blockers and owner items |
 | projects/P05/NEXT_ACTIONS.md | CANONICAL (new) | P05 next actions in order |
 | projects/P05/EXTERNAL-AUDIT-EVALUATION-2026-12-13.md | STATE NOTE (13 Dec 2026) | P05: line-by-line evaluation of the external audit request and reply, finding F-EXT-01, items A to G status |
+| portfolio/STATUS-2026-12-13-AFTERNOON.md | STATE NOTE (13 Dec 2026) | Status of all sessions, releases live, P05 to P11 progress and pending, partner laptop CD and SD transfer |
 | projects/P05/GAMES_STEP_TABLE.csv | CANONICAL (new) | Games step status table: one row per step of the 59-step owner list, with status and blocker |
 | projects/P06/PROJECT_PROFILE.md | CANONICAL (new) | P06 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P06/CURRENT_STATUS.md | CANONICAL (new) | P06 status: what is live, built, open or blocked, with evidence |
