@@ -164,3 +164,5 @@ Source: the RajatSir 100-step file (S-C2 notes). Each step gets one decision. NO
 ## Added 13 Dec 2026: ChatGPT portfolio audit actions (see portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md)
 - P09-A: add a route smoke list to the release check (booking, sign-in, mail routes) so a deploy without Pages Functions is caught; consolidate duplicate status entries.
 - P09-B: owner: one real free booking, retention wording, payment secret removal from the product project.
+
+- SEC-1 (13 Dec 2026, containment queue): close the legacy /api/verify and /api/webhook POST endpoints with 410 like checkout (step S-P09-02, VERIFIED still live code in rajatsir-site functions/api/verify.js and webhook.js); tests first; no deploy until gated. P09 security work is ordered before Vastu. See portfolio/PLAN-OF-ACTION-FOR-CHATGPT-REVIEW-2026-12-13.md section 2A.
