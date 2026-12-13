@@ -1,54 +1,68 @@
-# P06 Townhall app: deploy plan for owner approval (13 Dec 2026)
+# P06 Townhall app: deploy plan and migrations (for the owner's approval, 13 Dec 2026)
 
-Scope: the Townhall app in townhall-records apps/api (version 0.3.8 on the PR 30 line; the app is not deployed anywhere). This plan covers the 13 checklist rows that wait for the app: 31, 32, 33, 38, 39, 41, 46, 50, 51, 52, 53, 54, 92, 93. It does not deploy anything. Each step needs an owner yes.
+Status: NOT deployed. Nothing in this file has been run. Every command below is for the deploying session or the coordinator after the owner's go.
 
-## 1. Decision (owner, one yes)
+## 0. What is being deployed
 
-- Approve the app as release 0.3.8 for a first deploy to a TEST host only (no live money, payment OFF), with the payment and consent rules already decided (DEC-P06-006, DEC-P06-010, DEC-P06-017).
-- Host choice: a Cloudflare Worker (apps/api functions, as the voter-list product does) or a Pages project. Owner picks one. Default proposal: Pages project, same pattern as townhall-site, so that routing and rollback match the live sites. TO CONFIRM by the owner.
+- Code: townhall-records apps/api (app 0.3.8, on branch fix/townhall-083-followups at f322529, which includes PR 30). CI green on f322529: run 49016682708 (success).
+- Audits: NOT yet done on f322529. Two audits PASS on that exact head are required before the deploy (gate in section 5).
+- Config: apps/api/wrangler.toml says "LOCAL USE ONLY until the owner orders a deploy". Name aoa-rwa, pages_build_output_dir public, migrations_dir ../../migrations, D1 binding DB, database_id is a placeholder that the deploy session fills in.
 
-## 2. Database (D1)
+## 1. Migrations (exact list, in order)
 
-- Create one D1 database for the app (name: townhall-app, TO CONFIRM against the wrangler config in apps/api).
-- Apply migrations in order from apps/api (folder name TO CONFIRM). Record the migration list and the applied version.
-- No live data is written by this plan. Test data only, deleted after the walk.
+Source: migrations/ at the repo root (10 files). The deploy applies all of them, in order, to the new D1 database:
 
-## 3. Secrets (names only; values stay with the owner)
+1. migrations/0001_records.sql
+2. migrations/0002_operational.sql
+3. migrations/0003_access_audit.sql
+4. migrations/0004_freeze_after_report.sql
+5. migrations/0005_handshake_paper.sql
+6. migrations/0006_resume_evidence.sql
+7. migrations/0007_roll_documents.sql
+8. migrations/0008_attendance_evidence.sql
+9. migrations/0009_subject_keys_privacy.sql
+10. migrations/0010_ledger_c.sql
 
-- TURNSTILE_SITE_KEY and TURNSTILE_SECRET (DEC-P06-010: the release keeps the live rule until both are set).
-- Payment: the payment key variable names are in apps/api config (TO CONFIRM). Keys are owner-only; the key_hash in the public repo is rotated first (row 47, owner).
-- Mail: the mail sender key name (TO CONFIRM). Plain text mail (owner ruling c, 12 Dec).
-- No secret is written to the repo, the registry or this file.
+NOT applied by this plan: docs/payments/0013_townhall_site.sql. It changes live payment rows and is owner-only (BLOCKERS: "OWNER only, not run"). Applying it is a separate owner decision.
 
-## 4. DNS and routes (owner action)
+## 2. Pre-check (before any write)
 
-- One app host, for example app.townhall-records.com or voter-list style host (owner names it; TO CONFIRM).
-- Add the custom domain on the Pages project or the Worker route. Do not change the apex or the live site hosts.
+- Confirm the D1 database name is free or is the one the owner names. The config name aoa-rwa must not clash with another product (check the D1 list, read-only).
+- Confirm the database is empty: list applied migrations (read-only) and expect none.
+- Confirm the release head is the one CI and the two audits passed (section 5).
+- Confirm the secret names exist in the Pages project (names only, not values): TURNSTILE_SITE_KEY, TURNSTILE_SECRET (DEC-P06-010); mail sender key name (TO CONFIRM from apps/api config); payment key variables (TO CONFIRM from apps/api config, owner-only values).
+- Confirm the payment switch is OFF in the release config (test mode only).
 
-## 5. Gate before any deploy (session does this)
+## 3. Deploy steps (after the owner's go)
 
-- CI green on the release head (townhall-records CI, test.yml).
-- Two audits PASS on the exact head (A: wording and leaks; B: tests and logic).
-- Rollback id recorded before deploy (the previous Pages deployment id, or "none: new project").
-- Coordinator diff check and deploy yes.
+1. Create the D1 database (name per owner), record its id, and put the id in the deploy session's config (not in git).
+2. Apply migrations in order from the repo root: the migrations folder is ../../migrations relative to apps/api. Command shape: `wrangler d1 migrations apply <database> --remote` (run from apps/api). Expect exactly 10 applied.
+3. Deploy the app: from apps/api, `wrangler pages deploy public --project-name <app project> --branch main` (the repo's functions/ are in apps/api/functions). Record the deployment id.
+4. Attach the custom domain (owner's host name; DNS change is owner action).
 
-## 6. Rollback
+## 4. Rollback
 
-- Pages: roll back to the previous deployment id recorded in step 5 (rollback to the id, verified newest production first, as for the site releases).
-- Worker: redeploy the previous version id, or remove the route to switch off.
-- DNS: remove the custom domain to take the host off.
+- Pages: roll back to the previous production deployment id (recorded before step 3). For a first deploy there is no previous deployment: remove the custom domain to take the host off.
+- Migrations: there are no down migrations in the repo. A data rollback needs a D1 restore point (Time Travel, owner decision). Do not run destructive SQL.
 
-## 7. Checks after deploy (read-only, recorded as evidence)
+## 5. Gate before step 3 (session and coordinator)
 
-- GET the app host: HTTP 200, version file shows 0.3.8, the 139 mark on each page, footer X8 check (no address words).
-- Payment shows test mode only ("nothing is emailed and no payment is real" wording, as on the voter-list host).
-- Phone walks (owner): rows 79-83.
+- CI green on the release head (test.yml).
+- Two audits PASS on that exact head (A: wording and leaks; B: tests and logic).
+- Coordinator diff check.
+- Rollback id recorded.
 
-## 8. Owner list (one block)
+## 6. Live check after deploy (read-only, saved as evidence)
 
-1. Approve the host type and name.
-2. Approve the D1 database and the migrations.
-3. Name the secrets (names are above); owner sets the values in the Cloudflare dashboard.
-4. Approve the DNS change.
-5. Approve the gate in section 5.
-6. Owner rotates the payment key (row 47) before any payment step.
+- GET app host /version.json: HTTP 200, version 0.3.8.
+- GET app host pages: HTTP 200; the 139 mark once per page; no address words (X8); payment shows test mode only.
+- GET a missing path: HTTP 404.
+- Phone walks (owner, rows 79-83).
+
+## 7. Owner list (only the owner can do these)
+
+1. Approve the host type and name, and the D1 database name.
+2. Set the secret values in the Cloudflare dashboard (names in section 2).
+3. Approve the DNS change for the app host.
+4. Decide on the payment key rotation (row 47) and the payment switch (rows 48, 35, 94).
+5. Approve section 3 (migrations and deploy) and the gate in section 5.
