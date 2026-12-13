@@ -12,6 +12,7 @@ Status: NOT deployed. Nothing here has been run. Every command is for the deploy
 - Config: apps/api/wrangler.toml, binding DB, database_name aoa-rwa, migrations_dir ../../migrations.
 - The database_id in the file is a placeholder (00000000-...). Confirm the real id before deploy: create the database with `wrangler d1 create <name>` (owner names it), copy the id it returns into the deploy session's config only, and never commit it. Record the id in the deployment record (not in this file).
 - Migrations, in order (migrations/ at the repo root): 0001_records, 0002_operational, 0003_access_audit, 0004_freeze_after_report, 0005_handshake_paper, 0006_resume_evidence, 0007_roll_documents, 0008_attendance_evidence, 0009_subject_keys_privacy, 0010_ledger_c. Plus 0011 (new indexes) once it exists in the 0.3.9 branch.
+- PRE-CHECK (must pass before migration 0011 and the deploy): on the target D1 run `SELECT COUNT(*) FROM roll_documents;` and the result must be 0. Rows made by an older build hold a plaintext PDF of the flat list (names). If the count is not 0, STOP and tell the owner; do not deploy. 0.3.9 no longer stores that PDF (only its size and fingerprint), so a database made by this version always has 0 rows. No migration is needed.
 - NOT applied by this plan: docs/payments/0013_townhall_site.sql (owner-only; changes live payment rows).
 - Migrations are FORWARD-ONLY. There are no down migrations. Migration 0001 raises an error on DELETE, so rows cannot be removed by SQL.
 
@@ -50,6 +51,7 @@ No other secret is read by the app unless the 0.3.9 brief lists it.
 
 ## 5. Gate before any deploy
 
+- Pre-check of section 1 passed: `SELECT COUNT(*) FROM roll_documents` is 0 on the target D1.
 - CI green on the release head (test.yml), with the new tests for every changed route.
 - Two audits PASS on that exact head (A: wording and leaks; B: tests and logic).
 - Coordinator diff check.
