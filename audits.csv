@@ -301,3 +301,5 @@ corporate-luckydraw,1.6.10,"read-only subagent a56dc3d20daa3a4f2 of the coordina
 corporate-luckydraw,1.6.10,"read-only subagent abc8836bc58f0ff63 of the coordinator session; head 2b004854d50387def1f7941b3da1957bf1ae2d2b",FAIL (accepted as EXC-001 by the coordinator; owner may overrule),2026-12-13,not saved as a file
 corporate-bingo,1.8.12,"read-only subagent a242701e7bff81190 of the coordinator session; head 2c7bb228ae140c8e0b6fd0397b33ed29e1836aa6",PASS,2026-12-13,not saved as a file
 corporate-bingo,1.8.12,"read-only subagent a4170d0f1b19c9bf3 of the coordinator session; head 2c7bb228ae140c8e0b6fd0397b33ed29e1836aa6",PASS,2026-12-13,not saved as a file
+vastu-draw PR 48 (tests only),head 970aff835cc1b0c931e624685cba24047bc00f21; merged to main as 58db6aed,read-only auditor E of the coordinator session (agent id not recorded here),PASS,2026-12-13,verdict relayed by the coordinator; not saved as a file
+vastu-draw PR 48 (tests only),head 970aff835cc1b0c931e624685cba24047bc00f21; merged to main as 58db6aed,read-only auditor F of the coordinator session (agent id not recorded here),PASS,2026-12-13,verdict relayed by the coordinator; not saved as a file
