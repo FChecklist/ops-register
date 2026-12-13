@@ -58,3 +58,9 @@ A signed-in save, reload and check on a demo draft, run against the staging host
 - P05-12 (Bingo BUG-BINGO-01/02): not started.
 - P05-14 (time zone storage), P05-15/16 (wizard comparison), P05-17 (CSP and Cloudflare inline script): not finished. Live facts on /zc (GET only): script-src 'self' plus static.cloudflareinsights.com and accounts.google.com, no 'unsafe-inline' and no hash; one inline script of 1097 characters (Cloudflare __CF$cv$params block). No Set-Cookie on the GET. Whether this block blocks a pass cookie is NOT PROVEN.
 - Release of introduction (1.17.14, 1.17.15, 1.17.16; Bingo 1.8.10-1.8.12): NOT PROVEN.
+
+## Update, 13 Dec 2026, later (PR 71 CI)
+- Head dfe2f47 each-file FAILED, and the only failing file was the reload test (job 151052416416). The failing assertion is the time at line 77 (`#zf-time` value is not "18:00"). The date assertion at line 76 passes. So it is not payfirst-price and not a flake.
+- The earlier minute-rounding change (16f10df) did NOT fix line 77. The rounding hypothesis is therefore not confirmed. The server constants match the test (`GENESIS` 1692803367 in worker.ts:332 and genesisSec in packages/beacon/src/index.ts:15).
+- Fix attempt f0ebe0a: set `tsel.value = form.time` after the time options are built (pack/zc-flow.js, after the timeOptions loop). Hypothesis: the option's `selected` attribute is not applied in the test DOM. Not yet proven.
+- Diagnostic commit fcc597d: line 77 now reports the select value, the selected options, the option count and the day, so the next failure shows the cause.
