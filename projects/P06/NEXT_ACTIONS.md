@@ -97,3 +97,13 @@ Exact file list to confirm and change (from the audit notes; the 0.3.8 session c
 - apps/api/test/event-official-mask.test.ts and new public-route tests
 Do NOT change: packages/engine/src/replay.ts and the signed log (signed; cannot be edited without breaking the hash chain; sealed reports keep raw names, owner decision needed).
 Also in 0.8.3 follow-up list: apps/api/test/site-hoa.test.ts DEC-P06-011 comment kept (option a); comment-only fix in 0.8.4 or with 0.9.0.
+
+## Added 13 Dec 2026: ChatGPT audit evaluation (see CHATGPT-AUDIT-EVALUATION-2026-12-13.md)
+
+- P06-A: reconcile the diverged branches `fix/townhall-085` (site 0.8.5, live) and `fix/townhall-089` (app 0.3.9): 14 ahead, 4 behind; list the four commits missing from 089; one release branch, CI green, two audits.
+- P06-B: official-name design decision: serve-time masking only, or the forward-only hash design (HMAC plus encrypted name); evaluate separately signed redacted representation and salted commitments. Owner decision.
+- P06-C: deploy plan and operations: real D1 id, cron worker with heartbeat and failed-invocation alert, TARGET host, secrets list, TEST_MODE unset, migrations 0001 to 0011, GATE O-LIVE live checks. Owner go.
+- P06-D: one authoritative subdomain register (SUBDOMAINS.md, `_middleware.js`, live resolution); confirm the meeting and election file locations in voter-list.
+- P06-E: owner: lawyer review of HOA and RWA packs; decide the private-data retention period.
+- P06-F: fix the retention contradiction between PRIVACY.md and COMPLIANCE-MAP.md; check the implementation matches.
+- P06-G: external re-audit only after P06-A and P06-C, with corrected scope.
