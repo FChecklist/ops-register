@@ -19,7 +19,7 @@ Each row has an evidence file. Fill it in with: date, device, "pass" or "fail", 
 - [ ] **Row 059: ten steps at 360 px width.** Turn the phone to portrait, make the browser width about 360 px. Go through these ten steps in order: Details, Trace walls, Rooms & openings, Place & edit, Centre, Chakra & North, Entrances, Area chart, Photos, Report. For each step: can you read the panel and press its buttons? Write pass or fail per step.
   Evidence: audit-reports/2026-12-13/device/ROW-059.md
 
-- [ ] **Row 061: compare on the phone.** Compare is in the stage row, not a menu: draw a room, tap "+ Suggested" in the stage row, then tap "⇄ Compare" (it appears after a Suggested copy exists). Check it opens, the Before and Suggested views show, and you can close it.
+- [ ] **Row 061: compare on the phone.** Compare is in the stage row, not a menu. The stage row (Before, "+ Suggested", After) shows only from step 4 onward, and only after you place at least one object (or add a colour mark). So: go to step 4 "Place & edit", place one object, then tap "+ Suggested" in the stage row, then tap "⇄ Compare". Check it opens, the Before and Suggested views show, and you can close it.
   Evidence: audit-reports/2026-12-13/device/ROW-061.md
 
 - [ ] **Row 062: photo list with about 200 photos.** Add about 200 photos to one room (the same photo more than once is fine). Scroll the list to the end and back. Check it loads and does not freeze.
