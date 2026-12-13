@@ -75,3 +75,8 @@ Owner list:
 9. Compliance-tracker items 5, 7 and 8 (step 82): coordinator gate; fix text in the coordinator's notes folder.
 
 Builder work after this point: none, unless a new row appears.
+
+## Migrations applied (13 Dec 2026)
+- DEC-P07-011: migrations 0001 and 0002 applied by the coordinator to verdian-ai (pcrjmlpuqsbocqfwoxod) after a zero-table pre-check; verified (five tables, RLS on, indexes present). Rollback: drop the five tables (empty).
+- Flag CONSOLE_SIGNIN_ROUTE_ENABLED is still false. The live wiring is not built: the mail sender is in veridian-dpdp #43; the service-role SQL client, the request-time listing for the IP limit and the recipient list are still open (owner decision D3).
+- Counts unchanged: 12 YES / 3 NO / 63 LATER / 22 OWNER.
