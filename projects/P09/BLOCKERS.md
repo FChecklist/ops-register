@@ -42,3 +42,15 @@ Still open, need the owner (not done by the session):
 - B-10: read the offer on the page.
 - B-11, B-12: erase test on a test row, and the grievance inbox test mail (database writes and mail sends).
 - B-14: phone and screen-reader checks (a person with a phone).
+
+## Owner steps approved in chat 13 Dec (to be done by the owner in the dashboard; the session does not change secrets)
+
+B-23 Remove three unused Razorpay names from the Pages project `rajat-agarwal-startup-coach` (names only, never values):
+1. Open the Cloudflare dashboard, Workers & Pages, click `rajat-agarwal-startup-coach`.
+2. Settings, then Environment variables (Production). Find `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`. Use Delete on each (the screen labels may differ slightly; delete only these three).
+3. Save. Keep `PAY_SERVICE_KEY` (the owner ledger summary to IT Services needs it).
+Before/after check the session runs afterwards: POST `/api/verify`, `/api/webhook`, `/api/checkout` must still return 410 and GET 404; `/api/booking` GET must return 200.
+
+B-24 Free booking (owner's own real run, once): on https://startupcoach.rajatsir.com/#book pick a day and slot, verify your e-mail with the code, fill the details and press the book button. Nothing is paid. Expect the confirmation text on the page; no confirmation e-mail is sent while the mail switch is off (DEC-OWN-024 decision is still open: the switch `BOOKING_MAIL_LIVE` stays unset until the owner decides).
+
+Code change needed for the free booking: none. The path is free and tested (stored with no payment; `mailed` false while the switch is off; tests/booking.test.ts covers it).
