@@ -2,6 +2,8 @@
 
 Written by the release coordinator (Claude). Read-only reviewers: please check every claim against the repositories named; nothing here is proof. Rule of the programme: a product is PROVEN only with an exact-SHA CI run, two independent audit PASS reports, a deployment id, a rollback id, a live check and a customer journey; today ZERO of six are PROVEN, and nothing was deployed today.
 
+CORRECTIONS 14 Dec late (second ChatGPT review, portfolio/CHATGPT-REVIEW-2-EVALUATION-2026-12-14.md): the headline is now the four states (Built, Audited, Live, Proven) and checklist counts; percentages below are my judgement only, with no rubric, and must not be used as evidence. Proven 0 of 6. Deployments 14 Dec: 0.
+
 How the percentages are made: completion % = distance to a safe commercial release, my judgement, using checklist closure as one input and discounting for open audits, owner decisions, privacy or security findings and unproven journeys. They are estimates, not audit scores. Confidence is stated.
 
 Owner decisions of 14 Dec (DEC-PORT-016 to 020, operations/DECISION_REGISTER.md): Townhall consent box stays hidden and pre-ticked; Townhall retention forever (automatic erasure off); DPDP exception EXC-003 accepted; Projexa release confirmed (Vercel project stays paused until the owner unpauses it); RajatSir is a simple website with no product (Proof Forge parked); no 'company email' wording anywhere, gmail accepted; English is the default language of all six; strict disk cleanup order. Earlier ChatGPT audit evaluated in portfolio/CHATGPT-SIX-AUDIT-EVALUATION-2026-12-14.md.
@@ -27,8 +29,8 @@ Pending and why:
 - Not done: signed-in save and reload live journey (owner), real payments stay OFF.
 Plan and timeline (working days from 15 Dec): D1 fix each-file failures on PR 69 and the zone-test cause on PR 71, new heads green; D1 to D2 two fresh independent audits per PR; D2 to D3 fix findings (bounded: at most 2 more rounds); D3 merge both, ONE deploy of 1.17.16 only with owner go-ahead and deploy and rollback ids recorded; D3 registry rows (VERSIONS, releases, version-history); D4 owner runs the signed-in journey.
 Boolean action plan:
-- [ ] PR 69 each-file green on exact head (false today)
-- [ ] PR 71 each-file green on exact head (false)
+- [ ] PR 69 (head 8e0067802dd470fbed39081413b7d5f0b18d2935) each-file green: typecheck success, each-file still running when read 14 Dec (not failed; an earlier failure was on an older head and was fixed)
+- [ ] PR 71 (head df8b6416fd394d5adf19dd2d8f5cec32a6691f0a) each-file green: typecheck success, each-file still running (earlier failure fixed: zone box now matches form state after redraw)
 - [ ] PR 69 two audit PASS (false)
 - [ ] PR 71 two audit PASS (false)
 - [ ] 1.17.16 merged and deployed with ids recorded (false; owner go-ahead needed)
@@ -47,7 +49,9 @@ Boolean action plan:
 - [x] Release candidate green in CI on exact SHA (dedec344)
 - [ ] Independent audit pair PASS on the final head (false)
 - [ ] Owner decision on Release 1 scope and public contact number (false)
-- [ ] Owner accepts exceptions list in writing (false)
+- [ ] Owner decision on flat weights shown in public roll log when weighting is off (false)
+- [ ] Owner accepts exceptions list in writing (false; consent and retention are already decided in DEC-PORT-016, this item is the audit exceptions only)
+- [ ] Independent privacy/legal review of hidden pre-ticked consent and indefinite retention before real residents' data is processed (owner decision stands; reviewer advice recorded, owner to choose; false)
 - [ ] Migration rehearsal on a separate database (false)
 - [ ] Owner-approved deploy plan (false)
 - [ ] Deployed, live check, deploy and rollback ids recorded (false)
@@ -59,6 +63,8 @@ Plan and timeline: D1 owner does the two secrets and deploy steps; D2 to D3 wire
 Boolean action plan:
 - [x] PR 44, 47 to 50 merged, flag OFF
 - [x] EXC-003 owner decision recorded
+- [ ] English-default check on DPDP pages (false, not yet done)
+- [ ] Role mailbox named (owner) (false)
 - [ ] FALLBACK_FORWARD_TO secret set (owner) (false)
 - [ ] dpdp-ai-link deployed (owner) (false)
 - [ ] Database driver and migration 0003 on a test database (false)
@@ -70,7 +76,8 @@ Done: release confirmed by the owner 14 Dec; marketing site live; requirement re
 Pending and why: PR 492 failed both audits on 79f620fd: the write guard did not cover every write path, guided specs sent real e-mail, base URL check was circular, whole-file line-ending churn, wrong run commands, rerun-evidence claims unproven. Builder pushed 88443924 fixing path, lint and fixture issues; Offline e2e still failing (a font-loading failure that also occurs on main in some runs). Backend items owner-only (edge function v24 redeploy, app_versions migration, R-A1 and R-A2 rotations); Vercel unpause is the owner's action.
 Plan and timeline: D1 all required checks green on exact head; D1 to D2 two fresh audits; D3 merge; then PRs 502, 469, 506 rebased; owner steps D4; deploy only after the owner unpauses and approves.
 Boolean action plan:
-- [ ] PR 492 required checks all green on exact head (false: Offline e2e failing, not required)
+- [x] PR 492 required checks green on head 8844392468457540e59dcd8e30ebf2f7493e49d7 (required: Lint, Type Check, Test, Build, Secret Scanning; read from branch protection 14 Dec). Separate warning: Offline e2e (not required) failed.
+- [ ] Guided specs G1 to G4 actually run live with evidence and test-data cleanup (false; PR text says they were not run)
 - [ ] PR 492 two audits PASS (false)
 - [ ] Guarded fixture covers every guided spec by construction (in the head, unaudited)
 - [ ] Real e-mail sends skipped unless E2E_ALLOW_REAL_SEND=1 (in the head, unaudited)
@@ -84,20 +91,26 @@ Plan and timeline: D1 green CI; D1 to D2 one audit pair; D2 owner approves wordi
 Boolean action plan:
 - [ ] PR 20 CI green on exact head (false)
 - [ ] PR 20 two audits PASS (false)
-- [ ] Owner approves removed wording (false)
+- [ ] Owner approves removed wording B-25, B-26, B-27 (false; PR 20 says "do not merge until the owner approves"; its "no price, fee, GST, payment path" line goes beyond the recorded owner words "simple website, no product" and is being reworded)
+- [ ] B-16 booking privacy sentence approved; 365-day deletion job stays off (false)
+- [ ] B-23 three unused Razorpay names removed from Pages project (owner) (false)
+- [ ] B-24 owner runs one real free booking (false)
+- [ ] B-29 owner accepts that copy changes go live only through the gate (false)
 - [ ] Owner decides free booking form B-28 (false)
 - [ ] Deploy 1.4.3 and live check (false)
 
 ### 2.6 VASTU DRAW (repo vastu-draw)
 Done: 1.0.8 live and read (version.json); checklist CL-VDRW recounted from the CSV: 84 of 100 YES, 16 NO (9 owner-blocked, 7 open); rows 054 NO, 059 YES with evidence; audit reports Q, R2, G, H recorded (agent ids not recorded; reports written from relayed verdicts, said in each file); sync relay deployed but NOT enabled (Pages binding absent), stays OFF.
-Pending and why: laptop part of row 054; Compare, photo upload, compass and further device checks; sync controls (global rate limits and cost controls) before any enabling; old mobile number in git history (owner decides leave or rewrite); DPDP and Vastu English-default check not yet done.
+Pending and why: laptop part of row 054; Compare, photo upload, compass and further device checks; sync controls (global rate limits and cost controls) before any enabling; old mobile number in git history (decided: DEC-OWN-011; was: owner decides leave or rewrite); DPDP and Vastu English-default check not yet done.
 Plan and timeline: D1 English-default check; D2 owner or partner laptop run of row 054; D3 record rows; sync remains OFF in Release 1 (recommended offline-only).
 Boolean action plan:
 - [x] Live 1.0.8 verified
 - [x] Checklist recount computed from the CSV
 - [ ] Row 054 laptop part run (owner or partner) (false)
-- [ ] Remaining device checks (false)
-- [ ] Owner decides old number in history (false)
+- [ ] Remaining 16 NO rows: 041 (closed by owner decision, label says not counted but it is in the 16), 044 (partial), 051 and 055 (relay ciphertext, two-session), 054 (laptop part), 058, 060 to 062, 066 to 070, 084 and 085 (relay not live)
+- [x] Old number in git history: RESOLVED by DEC-OWN-011 (repo private, no history rewrite)
+- [ ] English-default check on Vastu Draw (false)
+- [ ] Exact-SHA audit pair on deployed 1.0.8 head 3acfc722 (false; audits Q/R2 were on PR 49/50 heads, G/H failed the relay deploy; agent ids not recorded)
 - [ ] Owner confirms Release 1 is offline-only (false)
 
 ## 3. Cross-cutting

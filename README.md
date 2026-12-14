@@ -90,6 +90,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P06/PRIVACY-RETENTION-FINDING.md | STATE NOTE (13 Dec 2026) | P06: what the code does about private-data retention and erasure, proposed single statement for owner and lawyer approval |
 | portfolio/STATUS-2026-12-13-AFTERNOON.md | STATE NOTE (13 Dec 2026) | Status of all sessions, releases live, P05 to P11 progress and pending, partner laptop CD and SD transfer |
 | portfolio/STATUS-2026-12-14.md | STATE NOTE (14 Dec 2026) | Status of all six products, owner click list, plan corrections (DEC-PORT-009 to 012) |
+| portfolio/CHATGPT-REVIEW-2-EVALUATION-2026-12-14.md | EVALUATION (14 Dec 2026) | Second ChatGPT review (progress report) checked claim by claim against live CI, branch protection, CSVs and decisions; corrections applied to the report, NOW.md pointer; audit-register gap listed as open |
 | portfolio/CHATGPT-SIX-AUDIT-EVALUATION-2026-12-14.md | EVALUATION (14 Dec 2026) | Each ChatGPT six-product audit finding checked against the repositories; DEC-PORT-013 to 015, EXC-003; plan corrections; owner question list |
 | portfolio/STATUS-2026-12-14-EVENING.md | STATE NOTE (14 Dec 2026 evening) | Sessions reviewed, product state, laptop state, open owner items |
 | portfolio/STATUS-2026-12-14-LATE.md | STATE NOTE (14 Dec 2026 late) | Townhall head dedec344, Games PR 69 and 71, Projexa PR 492, RajatSir PR 20, DPDP PRs, pending owner review |
