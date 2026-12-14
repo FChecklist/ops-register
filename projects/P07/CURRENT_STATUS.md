@@ -38,9 +38,9 @@ USB status: NOT STARTED. Evidence: no USB register for this product exists in op
 - Evidence: docs/technical/COMPONENT_WIRING_MAP.md on veridian-dpdp main, merged by PR 31 (merge commit 47b65c0c86db0add44b873ffe26383091e52886b). It describes the sign-in routes (mounted, flag OFF), the store, the guards and the unmounted screens, with file paths.
 - Counts now: 9 YES, 6 NO, 63 LATER, 22 OWNER. Nothing else changed; no live walk was done.
 
-## Steps 75 and 81 closed (13 Dec 2026)
+## Step 75 closed; step 81 REOPENED (14 Dec 2026)
 - Step 75 (full suite passes in CI on the release commit): YES. Release commit 6ce8d4b2a96f360b68eef5549aa4daeb442c8bca (0.2.9, deployed as 8c6e34f3): all DPDP check runs success.
-- Step 81 (second independent audit gives PASS on the release commit): YES. Release audit A PASS on 6ce8d4b2. Release audit B failed on Q4 (0.2.9 predates the sign-in code, so the flag check is vacuous) and Q5 (five external suites queued, not DPDP CI); both accepted by the coordinator as not defects of the release (DEC-P07-010).
+- Step 81 (second independent audit gives PASS on the release commit): NO (reopened 14 Dec 2026). Release audit A PASS on 6ce8d4b2. Release audit B FAILED on Q4 (0.2.9 predates the sign-in code, so the flag check is vacuous) and Q5 (five external suites queued, not DPDP CI). The 13 Dec closure accepted those points as not defects (DEC-P07-010); that closure is superseded, because a FAIL is never turned into PASS (GATES.md, DEC-PORT-007). The two points are recorded as exception EXC-003 for the owner to accept or reject. The live 0.2.9 is not changed.
 - Step 71, 70, 82 and 95 stay NO. Step 82 items and owner questions are in docs/technical/AUDIT_MAJORS_STATUS.md and SCREEN_WORDING_OWNER_ITEMS.md (veridian-dpdp).
 
 ## Step 71 closed (13 Dec 2026)
@@ -54,7 +54,7 @@ USB status: NOT STARTED. Evidence: no USB register for this product exists in op
 ## Final table (13 Dec 2026, builder session stops here)
 Counts: 12 YES / 3 NO / 63 LATER / 22 OWNER (100 steps).
 
-Closed rows since the start of the table: step 12 (wiring map, PR veridian #31), step 71 (139 mark, registry #192), step 75 (CI green on the 0.2.9 release commit), step 81 (release audit A PASS; audit B points accepted, DEC-P07-010, registry #190).
+Closed rows since the start of the table: step 12 (wiring map, PR veridian #31), step 71 (139 mark, registry #192), step 75 (CI green on the 0.2.9 release commit). Step 81 was closed on 13 Dec (registry #190) and is REOPENED to NO on 14 Dec (EXC-003, see the step 81 bullet above).
 
 Still NO: 70 (personal address, owner), 82 (major findings, items 4 and 1 owner), 95 (support wording, owner).
 
@@ -78,4 +78,4 @@ Builder work after this point: none, unless a new row appears.
 
 ## Counts, 13 Dec 2026 (CSV and builder record)
 - CSV (REL-DPDP-100-S-B2.csv, the coordinator's file): 8 YES / 6 NO / 64 LATER / 22 OWNER.
-- Builder record of closures not yet in the CSV: step 12 (wiring map, veridian #31), step 71 (139 mark, registry #192), step 75 (CI on release 0.2.9), step 81 (release audit A; B points accepted, DEC-P07-010). With those, the count is 12 YES / 3 NO / 63 LATER / 22 OWNER. The coordinator applies them to the CSV before the count changes here.
+- Builder record of closures not yet in the CSV: step 12 (wiring map, veridian #31), step 71 (139 mark, registry #192), step 75 (CI on release 0.2.9), step 81 is NOT a closure any more (reopened to NO, EXC-003). With steps 12, 71 and 75 only, the builder record is 11 YES / 4 NO / 63 LATER / 22 OWNER (sum 100). The coordinator applies them to the CSV before the count changes here.
