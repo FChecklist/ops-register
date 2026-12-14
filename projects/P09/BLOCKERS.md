@@ -54,3 +54,13 @@ Before/after check the session runs afterwards: POST `/api/verify`, `/api/webhoo
 B-24 Free booking (owner's own real run, once): on https://startupcoach.rajatsir.com/#book pick a day and slot, verify your e-mail with the code, fill the details and press the book button. Nothing is paid. Expect the confirmation text on the page; no confirmation e-mail is sent while the mail switch is off (DEC-OWN-024 decision is still open: the switch `BOOKING_MAIL_LIVE` stays unset until the owner decides).
 
 Code change needed for the free booking: none. The path is free and tested (stored with no payment; `mailed` false while the switch is off; tests/booking.test.ts covers it).
+
+## Owner answers 14 Dec 2026 and the new asks
+
+| # | Ask | Recommended | Status |
+|---|---|---|---|
+| B-25 | Remove the 1st discussion price and fee lines from the live pages (price Rs 1,972 on /, /pricing, /terms, /legal-position, /privacy-less, /llms.txt; "per startup, GST not charged" on the old home). Give the approved wording. | Remove; wording approved by owner before any change | Open (wording) |
+| B-26 | Remove the GST statements (/terms 4.1, /legal-position Statement 6, /thank-you footer "Payments are collected by", /home). Wording approved by owner. | Remove | Open (wording) |
+| B-27 | Remove the payment path wording ("through Razorpay", "payment is taken on the booking form" where it applies, privacy Payment row, /pricing "How booking and payment work"). Keep "No payment is taken on this page" only if the owner still wants it. | Remove Razorpay and payment-path wording; keep no-payment line | Open (wording) |
+| B-28 | Free booking form: still wanted? It collects day, slot, name, mobile, e-mail (verified by code), purpose (optional). Stored in the database table call_bookings; mail (booker and owner, rajatsiroffice@gmail.com) only if BOOKING_MAIL_LIVE is 1. | Keep the form; keep mail off until decided | Open |
+| B-29 | Accept that the site copy changes above go live only through the gate (two audits, CI, wrangler). | Yes | Open |

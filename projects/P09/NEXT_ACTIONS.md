@@ -166,3 +166,12 @@ Source: the RajatSir 100-step file (S-C2 notes). Each step gets one decision. NO
 - P09-B: owner: one real free booking, retention wording, payment secret removal from the product project.
 
 - SEC-1 (13 Dec 2026, containment queue): close the legacy /api/verify and /api/webhook POST endpoints with 410 like checkout (step S-P09-02, VERIFIED still live code in rajatsir-site functions/api/verify.js and webhook.js); tests first; no deploy until gated. P09 security work is ordered before Vastu. See portfolio/PLAN-OF-ACTION-FOR-CHATGPT-REVIEW-2026-12-13.md section 2A.
+
+## 14 Dec 2026: no-product scope (owner answer)
+
+| Step | What | Owner needed |
+|---|---|---|
+| N-1 | Prepare copy PR (no price, fee, GST, Razorpay or payment path) using the approved wording from B-25 to B-27. Copy only, no legal text published without approval. | Wording (B-25 to B-27) |
+| N-2 | Repo cleanup: remove the dormant payment code paths in src (BookingForm.tsx and payframe.ts, Home.tsx price lines) in a separate PR, after tests. | No |
+| N-3 | Remove the three Razorpay secret names from the Pages project (B-23). Then re-run the before/after check: /api/verify, /api/webhook, /api/checkout POST 410, GET 404. | Yes (dashboard, B-23) |
+| N-4 | Free booking: owner runs one real booking (B-24) only if B-28 says keep. | Yes |
