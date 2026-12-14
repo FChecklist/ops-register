@@ -13,7 +13,7 @@ Plain status. "Live" means checked on the live site today. Nothing here is a rel
 | Phase B code audit | Automated scan done on 5301961: no real secret pattern in tracked files; personal Gmail (owner-accepted, plan section 26) in 3 tracked files; "Ghaziabad" in one legal-audit doc. Five-point review by two independent auditors on 0c0b0aa: started. | this file; agent reports to follow |
 | Release 0.2.7 | **Not released.** Gates: (1) two audits PASS on exact head 5fbc0a5 (Audit A and B, 12 Dec): **MET**; (2) CI green on 5fbc0a5: 942 pass / 0 fail: **MET**; (3) rollback id recorded and verified: **MET** 1b057898 (verified 12 Dec); (4) public documents: **DEC-P07-001 recorded** (no internal documents published); (5) live check after deploy. | BLOCKERS.md |
 | CL-DPDP checklist | Live 5, Open 9, Built 0, Audited 0, Proven 0 (unchanged; no row changed to YES without evidence) | checklists/CL-DPDP.csv |
-| 100-step count | DPDP 12 YES / 3 NO / 63 LATER / 22 OWNER (final table, 13 Dec 2026) | coordinator plan section 39 |
+| 100-step count | DPDP 8 YES / 6 NO / 64 LATER / 22 OWNER (from REL-DPDP-100-S-B2.csv, 13 Dec 2026) | coordinator plan section 39 |
 
 Proven: 0 points.
 Repo for source of truth of the product: FChecklist/veridian-dpdp (public). Source of 0.2.3 backend and migrations: FChecklist/compliance-tracker.
@@ -75,3 +75,7 @@ Owner list:
 9. Compliance-tracker items 5, 7 and 8 (step 82): coordinator gate; fix text in the coordinator's notes folder.
 
 Builder work after this point: none, unless a new row appears.
+
+## Counts, 13 Dec 2026 (CSV and builder record)
+- CSV (REL-DPDP-100-S-B2.csv, the coordinator's file): 8 YES / 6 NO / 64 LATER / 22 OWNER.
+- Builder record of closures not yet in the CSV: step 12 (wiring map, veridian #31), step 71 (139 mark, registry #192), step 75 (CI on release 0.2.9), step 81 (release audit A; B points accepted, DEC-P07-010). With those, the count is 12 YES / 3 NO / 63 LATER / 22 OWNER. The coordinator applies them to the CSV before the count changes here.
