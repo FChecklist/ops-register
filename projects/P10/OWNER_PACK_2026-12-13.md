@@ -96,3 +96,17 @@ curl.exe -s -o NUL -w "%{http_code}" https://vastu-draw.pages.dev/r/abcdef012345
 ## Step 3 (coordinator gate): Pages upload with the relay function
 
 Script: projects/P10/relay-step3-deploy.ps1 (in ops-register). Modes: Check (read only, builds the upload folder from main 58db6aed, nothing uploaded), Deploy (asks for a typed confirmation, then uploads), Verify (read only: version.json, /r/ route, the 11 live probes). Rollback id to restore if needed: ee4493f1 (the live 1.0.7 deployment).
+
+## Before sync is turned on (owner and coordinator list, 13 Dec 2026)
+
+Sync stays OFF ("Sync is not available yet") in 1.0.8. Do not enable it until every item below is done or decided. The relay is not enabled in 1.0.8 either.
+
+1. **Write generation keys (atomic write).** Today a save writes parts under the same names, then the index. A failure between them can leave mixed parts. Target: write the new parts under a new generation, then write the index in one put, then delete the old generation. Not in 1.0.8: a larger change that needs its own tests and audits.
+2. **Cloudflare rate-limit rule on /r/*, plus a cost alert (owner step).** The code does not limit the number of rooms or the write rate: a room is capped at 50 MB and 8 waiting requests, but the total number of rooms is unbounded in code. Set the rule and an alert in the Cloudflare dashboard.
+3. **Drop CORS "*" when the app and relay share one origin.** The relay answers "access-control-allow-origin: *". The app is served from the same site through the Pages function, so the wildcard can go. Decide and test.
+4. **31-character pairing alphabet (client side, sync.js).** Decide whether to change the alphabet. A change changes pairing codes for everyone; make it before sync is ever on.
+5. **Websocket connections and the 7-day timer.** Live connections do not restart the timer. This is intended: the privacy page says 7 days after the last save or delete.
+6. **8-connection limit.** Documented, not changed. Decide whether 8 is the right number.
+7. **RELAY binding verified in the Cloudflare dashboard** (Pages project vastu-draw > Settings > Functions > Service bindings). The [[services]] block in sync-relay/pages/wrangler.toml is not read by the direct upload.
+8. **Step 3 deploy with the relay function** (projects/P10/relay-step3-deploy.ps1): two audits PASS on the exact deploy commit, rollback id ee4493f1 recorded first, Verify shows /r/ answers, and /e2e/, /package.json, /functions/ return 404.
+9. **Two-device test on live** (rows 055, 066): run only after items 1 to 4 and 7 to 8 are done.

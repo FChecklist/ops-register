@@ -58,3 +58,8 @@ Partner-only passes (not yet on CI): R-62, R-A4, R-A6, R-C03. They are not count
 ## 6. Open PRs for the coordinator
 - projexa: 519 (USB registers, ready to merge).
 - ops-register: 159 (DEC rows, clean at 6ad600f).
+
+## 7. Canonical count (one number)
+- **Sumeet 111 verified on record: 93 of 111**, recounted on projexa main d07a3956 (13 Dec 2026).
+- Evidence: CI runs 48940953310 (projexa), 48779948299 (compliance-tracker); registry tests.csv rows; batches 197 and 198.
+- R-93 rendering test not finished, so R-93 stays PARTIAL.
