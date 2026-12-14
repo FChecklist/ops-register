@@ -1,0 +1,12 @@
+Vastu Draw relay, Step 1 (Worker deploy), 13 Dec 2026. Owner approval: the owner answered "Yes, both steps" in the builder session's approval question on 13 Dec 2026 (Steps 1 and 2).
+
+Worker: vastu-draw-sync (wrangler.toml in vastu-draw sync-relay/; Durable Object class Room).
+Rollback record (Step 0, read from wrangler deployments list before the deploy):
+  current live version before deploy: 288f25b5-5519-4134-8bb5-dc29bbf03bad (created 2026-12-08 15:49:58 UTC)
+  previous version: ed115072-d806-4fa9-87f0-e685d242da30 (created 2026-12-08 15:49:31 UTC)
+Deploy (Step 1): wrangler 3.114.17, run from sync-relay/ of FChecklist/vastu-draw at origin/main 32a93df.
+  Output: "Uploaded vastu-draw-sync (4.92 sec)"; "Current Version ID: 81421919-ac97-4d6d-bd5b-9e22cd7bdee1".
+  Note: wrangler said "No deploy targets", which means the Worker has no public route (workers_dev = false); it is reached only through the Pages binding (Step 2).
+
+Not done by the builder: Step 2 (RELAY service binding on Pages project vastu-draw) and Step 3 (Pages upload with sync-relay/pages/functions). Live check after Step 1: version.json 1.0.7, 11 of 11 probes passed (audit-reports/2026-12-13/vdrw-live-probe-after-step1.txt); /r/ route still 404.
+No secret value was read, printed or changed.
