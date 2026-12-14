@@ -19,7 +19,7 @@
                          "objective":  "Project management front-end for construction and interior work; data proxied from CMPL",
                          "local_path":  "C:/ct/e2e-pj (Phase 2 integration worktree: C:/ct/wt-integ-pj)",
                          "github_repo":  "FChecklist/projexa",
-                         "live_url":  "projexa-ai.com (Vercel project \u0027projexa\u0027) - PAUSED by owner; not deployed",
+                         "live_url":  "projexa-ai.com (Vercel project \u0027projexa\u0027) - release CONFIRMED by owner 14 Dec 2026; the Vercel project is still paused until the owner unpauses it; not deployed",
                          "database_config":  "Auth/tenant: Supabase project evpckeuxgvahguwsaeul",
                          "channels":  "none"
                      },

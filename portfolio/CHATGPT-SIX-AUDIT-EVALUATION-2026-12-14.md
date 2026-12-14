@@ -65,3 +65,6 @@ ChatGPT proposes at most three full review cycles per candidate and a frozen sco
 6. Daily Marketing: opt-out footer and contact basis before any pilot.
 7. domain-registry: keep public? corporate-internal-notes: keep public?
 8. Which two products should launch first for customers?
+
+## 7. Owner answers received 14 Dec 2026 (see DEC-PORT-016 and DEC-PORT-017)
+Townhall: consent box stays hidden and pre-ticked; retention forever. DPDP: EXC-003 accepted. Projexa: release confirmed (Vercel still paused until the owner unpauses it). RajatSir: Proof Forge parked, simple website with no product. Wording rule for all products and sites: never 'company email', just 'email'; gmail is accepted. Still open: Townhall Release 1 scope and the public contact number, RajatSir price and GST (no product now), Daily Marketing opt-out footer, Vastu old number in history, domain-registry and corporate-internal-notes visibility, which two products launch first.
