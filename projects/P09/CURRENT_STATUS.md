@@ -21,3 +21,11 @@
 
 USB status: five documents written (rajatsir-site PR 13, not yet merged). They link to the registry and the code; no existing document was rewritten.
 | **1.4.2 deployed (12 Dec 2026)** | Pages deployment **09c0bc4c** from repo root, commit 131dd62 (branch fix/p09-s19-verify-ip-limit). Rollback target **97ca550b** (1.4.1). Checked: /api/verify, /api/webhook, /api/checkout POST 410 and GET 404; /api/booking GET 200; /api/auth/me GET 200; /version.json 1.4.2; pages 200; islands chunk carries the site key; browser: calendar 32 days; Turnstile script and challenge with the site key load on the verify step; nothing submitted. | 12 Dec 2026 |
+
+## Owner answer 14 Dec 2026: no product
+
+- Proof Forge is PARKED. RajatSir is now a simple website without any product: no product, no price, no fee or GST statement, no payment path, no checkout.
+- Live site as of 14 Dec: 1.4.2 (09c0bc4c), rollback 97ca550b. The live pages still show the 1st discussion price (Rs 1,972), fee and GST lines and Razorpay wording. Removing them needs approved wording (see BLOCKERS B-25 to B-27). No live page was changed.
+- Free booking form: still in place (name, mobile, e-mail, purpose, day and slot; stored in D1; mail only if the switch is on). Owner to confirm if still wanted (BLOCKERS B-28).
+- B-23 (remove the three Razorpay names from the Pages project) stays an owner step.
+- Copy-only PRs: rajatsir-site#19 (e-mail error text, no company-e-mail example); startup-coach-site#3 (README contact line replaced by a link to the live site footer; patch tool example removed). Repo PR 18 (410 no-outside-call test) kept separate.
