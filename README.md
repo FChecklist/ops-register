@@ -92,6 +92,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | portfolio/STATUS-2026-12-14.md | STATE NOTE (14 Dec 2026) | Status of all six products, owner click list, plan corrections (DEC-PORT-009 to 012) |
 | portfolio/CHATGPT-REVIEW-2-EVALUATION-2026-12-14.md | EVALUATION (14 Dec 2026) | Second ChatGPT review (progress report) checked claim by claim against live CI, branch protection, CSVs and decisions; corrections applied to the report, NOW.md pointer; audit-register gap listed as open |
 | portfolio/CHATGPT-SIX-AUDIT-EVALUATION-2026-12-14.md | EVALUATION (14 Dec 2026) | Each ChatGPT six-product audit finding checked against the repositories; DEC-PORT-013 to 015, EXC-003; plan corrections; owner question list |
+| portfolio/CHATGPT-REVIEW-3-PROMPT-2026-12-15.md | PROMPT (15 Dec 2026) | Prompt for ChatGPT to review all six products: status, repo and registry links, where to write the reply |
+| portfolio/CHATGPT-REVIEW-3-REPLY-2026-12-15.md | REPLY (15 Dec 2026) | ChatGPT writes its review here; empty until it replies |
 | portfolio/STATUS-2026-12-14-EVENING.md | STATE NOTE (14 Dec 2026 evening) | Sessions reviewed, product state, laptop state, open owner items |
 | portfolio/VASTU-DRAW-SINGLE-SCREEN-DESIGN-2026-12-14.md | DESIGN (14 Dec 2026) | Vastu Draw single-screen design (design only, no code): step map, parity table for CL-VDRW 100 rows, interaction rules, phasing 1.1.0 and 2.0.0, 12 owner questions (answered in DEC-PORT-021) |
 | portfolio/STATUS-2026-12-14-NIGHT.md | STATE NOTE (14 Dec 2026 night) | Work since evening: review 2 corrections, Housie audits and PR 71 findings, RajatSir PR 20 build fix, Projexa fixture fix and live-run approval status, open items and plan |
