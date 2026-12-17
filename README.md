@@ -14,6 +14,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | portfolio/CHATGPT-AUDIT-24H-TRIAGE-2026-12-17.md | STATE NOTE (17 Dec 2026) | Line-by-line triage of that audit: what is relevant now, what is already fixed, who acts |
 | portfolio/STATUS-2026-12-17.md | STATE NOTE (17 Dec 2026) | Versions live vs built for P05-P10 and P13, owner decisions of the day, machine check |
 | portfolio/STATUS-2026-12-17-EVENING.md | STATE NOTE (17 Dec 2026, evening) | Live versions with deploy and rollback ids, work done, audits, owner decisions and open owner items; supersedes the morning table |
+| portfolio/STATUS-2026-12-17-NIGHT.md | STATE NOTE (17 Dec 2026, night) | Changes since the evening note: audits, relay redesign, Sumeet Vastu fix round, Housie PR 69, Projexa PRs, machines |
 | portfolio/PLAN-100-PERCENT-2026-12-17.md | CANONICAL PLAN | Definition of 100 percent without and with commercial release, per-product work for P05 to P10 and P13, waves, rules |
 | portfolio/OWNER-CHASE-LIST-2026-12-17.md | WORKING LIST (update in place) | Every owner decision, access step and test in unblocking order, with recommended defaults and status |
 | projects/P10/RESEARCH-PUBLIC-REPOS-2026-12-17.md | STATE NOTE (17 Dec 2026) | Vastu Draw study of 12 public repos: licence verdicts, logic and method, compass pipeline, five-engine verdict, backlog |
