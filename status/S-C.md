@@ -218,3 +218,15 @@ PROJEXA (0.3.0 on PR #507): in progress.
 Other: compliance-tracker #2230 (R-40), #2232 (edge contract) open; #2228 open (owner decision).
 OWNER-NEEDED: see status/R1-OWNER-APPROVALS.md. Standing approval from the coordinator covers merge and deploy of release changes after tests and two audits PASS on the exact commit, rollback first.
 Counts: DONE 26 | TODO 4 | BLOCKED 1 | OWNER 3
+
+## H03 17 Dec 2026, 02:49 IST (takeover by a new session; late entry)
+Window check: the 24-hour run ended 12 Dec 2026 05:59 IST. This entry is a handover record, not an hourly tick.
+Done:
+- Takeover read: SESSIONS-24H-2026-12-11.md sections 0, 1, 4, 6 (S-C = priorities 8, 9).
+- projexa #509 is already MERGED (mergedAt 2026-12-11T02:58:42Z, merged by FChecklist). The takeover session did not merge it. Who merged it and whether the owner approved is NOT recorded here: OWNER-NEEDED to confirm.
+- projexa branch fix/projects-create-name-validation no longer exists on origin (merged and deleted), so the "check CI on that branch" step is moot.
+- PR 2230 (fix/r40-projexa-service-key) is OPEN and mergeable; checks Lint, Secret Scanning, Type Check, Docs Sentinel SUCCESS. Not merged.
+- Startup 1.4.0 audit and test records from H02 were not re-verified in this entry.
+Not done: CI rerun on #509 (branch gone); keyboard-test root cause not pinned; Sumeet rows 20-111; reviews of projexa #502/#506/#507/#508/#500; compliance-tracker #2226/#2228; startup 067ecc4 re-test; S-D (VDRW/LALKTB).
+OWNER-NEEDED: (1) confirm who merged projexa #509 on 11 Dec and whether the PRJX pause was in force; (2) startup address: startupcoach.rajatsir.com or startup.rajatsir.com; (3) startup retention job on or off.
+Counts: DONE 3 | BLOCKED 0 | OWNER 3
