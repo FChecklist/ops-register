@@ -35,6 +35,17 @@
                          "channels":  "none"
                      },
                      {
+                         "project_code":  "SUMV",
+                         "project_name":  "Sumeet Vastu Project (P13; mobile-only house-plan and 12/16-zone chakra app)",
+                         "type":  "webapp",
+                         "objective":  "Stage 1: photo/image/PDF intake, editable plan, 16-zone (Mahavastu) and 12-zone (Sumeet Vastu) chakra overlays, bar charts, red/green common-area view, layer rotation. Mobile phone only. Code proposed from Vastu Draw components. Code proposed, pending owner confirmation of the 12-zone definition.",
+                         "local_path":  "C:/ct/sumeet-vastu",
+                         "github_repo":  "FChecklist/sumeet-vastu",
+                         "live_url":  "https://sumeet-vastu.pages.dev (Cloudflare Pages project sumeet-vastu; preview only, no production promotion, no custom domain)",
+                         "database_config":  "none on server; plans stay in the browser (no secrets in repo)",
+                         "channels":  "none"
+                     },
+                     {
                          "project_code":  "LALKTB",
                          "project_name":  "Lal Kitab Horary / Jyotish (LALKITAB group)",
                                             "privacy_decision_2026_12_10": "Owner decided: jyotish-engine stays PUBLIC. Owner birth details and personal chart results removed from current files (PR 6 and 7 of jyotish-engine, merged 2026-12-10). Git history NOT rewritten; a rewrite needs owner approval.",
