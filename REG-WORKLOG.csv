@@ -7,3 +7,8 @@ date,session,product,item,action,evidence,pr_or_commit,status
 2026-12-10,P10,VDRW,vastu-draw 1.0.0 release,free release with privacy and terms pages,deployment e236be70; rollback e10acc43,vastu-draw PR 5 (52d9f67),Live
 2026-12-11,S-D,VDRW,plans and checklists reconciled,PRs 24/25/27/29 merged into one branch,counts VDRW 50 YES / LALKTB 24 YES,ops-register PR 32,Built
 2026-12-11,S-D,LALKTB,permission status recorded,lalkitab_web_v1 NOT CLEARED,dossier/lalktb-third-party-register.md item 6,ops-register PR 33,Built
+2026-12-17,PM,PORTFOLIO,ops-register PRs 262-270,merged audit report and triage; P8/P9 plans against master; owner decisions; P13 SUMV entry,ops-register PRs 262 263 264 265 266 267 268 269 270,Built
+2026-12-17,PM,VDRW,vastu-draw PR 53,20-room relay cap merged (CI test+e2e green); PR 52 round 24 head 2c45512 sent to two independent audits,vastu-draw PR 53 and 52,Built
+2026-12-17,PM,SUMV,FChecklist/sumeet-vastu,new repo; stage 1 mobile app v0.1.2; 12-zone table owner-confirmed,sumeet-vastu PR 1 (merged) and PR 2 (open),Built
+2026-12-17,PM,PRJX,projexa PR 492 merge 01f043af,merge-SHA CI all required checks success (Offline e2e included),gh check-runs read 17 Dec,Audited-CI
+2026-12-17,PM,ARCHIVE,Claude sessions,80 stale daily-run sessions and 7 old project sessions archived on the main laptop,session list,Built
