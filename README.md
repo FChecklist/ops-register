@@ -19,6 +19,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
 | VERSIONS.csv | CANONICAL | version of every product/site/page |
+| projects/P13/REQUIREMENTS.md | CANONICAL (new) | P13 Sumeet Vastu stage 1: 19 owner requirements |
+| projects/P13/NEXT_ACTIONS.md | CANONICAL (new) | P13 next actions and owner-needed list |
 | PROJECTS.json | CANONICAL (data) | the project map: every project_code (e.g. CMPL, PRJX), its repo, live URL, database config and channels. Owner must confirm the codes before use. Edit in place. |
 | releases.csv, audits.csv, pending.csv, tests.csv, products.csv, websites.csv, pages.csv | CANONICAL (data) | the registers (append rows, no new files) |
 | dossier/*.md (one file per product, INDEX.md lists them) | CANONICAL | the detailed notes of every product: identity, live version, full version history, how it works, build/deploy/rollback steps, tests, audits, rulings, faults, first 5 steps for a fresh session. Update in place after every release (GATE R item 11) |
