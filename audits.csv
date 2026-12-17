@@ -311,4 +311,4 @@ vastu-draw main (relay deploy: Pages with sync-relay/pages/functions and Worker 
 startup.rajatsir.com (RajatSir) PR 20,5bf5d3331801c1f86716e97cbd1fd0fa9aba225c,audit A (agent id not recorded),PASS (no Critical or Major),2026-12-14,unrecorded
 startup.rajatsir.com (RajatSir) PR 20,5bf5d3331801c1f86716e97cbd1fd0fa9aba225c,audit B (agent id not recorded),PASS (no Critical or Major),2026-12-14,unrecorded
 dpdp.veridian-aios.com 0.2.10,0.2.10,AUDIT-A-DELTA-2026-12-17,PASS,2026-12-17,audit-reports-p07/AUDIT-A-DELTA-2026-12-17-e1d1f38.md (full SHA e1d1f3811f2c1876aec34bc9f81d1c54530a1fe6)
-dpdp.veridian-aios.com 0.2.10,0.2.10,AUDIT-B-DELTA-2026-12-17,PASS,2026-12-17,audit-reports-p07/AUDIT-B-DELTA-2026-12-17-e1d1f38.md (full SHA e1d1f3811f2c1876aec34bc9f81d1c54530a1fe6; local test FAIL resolved by CI log 1312/0)
+dpdp.veridian-aios.com 0.2.10,0.2.10,AUDIT-B-DELTA-2026-12-17,FAIL,2026-12-17,audit-reports-p07/AUDIT-B-DELTA-2026-12-17-e1d1f38.md (full SHA e1d1f3811f2c1876aec34bc9f81d1c54530a1fe6; reason: local Windows bun test 10 fail 6 errors, environmental, not reproduced locally)
