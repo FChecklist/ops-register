@@ -237,3 +237,6 @@ Answers to the three OWNER-NEEDED items in H03:
 2. Startup address: startup.rajatsir.com (both addresses land there).
 3. Startup retention job: ON.
 No action taken on these answers in this session. Session now idle.
+
+## H05 17 Dec 2026 (owner confirmed directly)
+The owner confirmed in this session: the projexa #509 merge was approved. This confirms the H04 record. The PRJX pause status at merge time is still not recorded here.
