@@ -456,7 +456,7 @@ No registry rows for P13 in window (tests.csv).
 
 **Registry rows in window (`tests.csv`, generated from the register):**
 
-No registry rows mapped to Other.
+Registry rows for Other products exist in tests.csv (filter by item); this note does not break them out.
 
 **CI runs in window (GitHub Actions, generated from `gh run list`; counts are runs, not test cases):**
 

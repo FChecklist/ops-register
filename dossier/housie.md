@@ -238,3 +238,9 @@ Repo: CHANGELOG.md, docs/KNOWLEDGE/ (README index; 01-08 V2 knowledge, 09-16 per
 ## 7 Dec 2026 evening, reconcile 3 (append; docs-only repo PRs, no code change, no deploy)
 - Live: Housie 1.17.11, commit efa4eb1535ad, deploy 5958a622-82c5-49e3-94c8-15f023b2b08d, rollback 68a39cdd-293b-4280-b862-e257bd79911e. Unchanged; drift check MATCH. 1.17.1 was never released.
 - Repo docs added by corporate-tambola PR #60 (docs only): CHANGELOG live-status lines for 1.17.9, 1.17.10, 1.17.11; docs/KNOWLEDGE/26-RELEASE-1.17.10.md and 27-RELEASE-1.17.11.md with README rows. PR state: see the last row for Housie in version-history.csv / NOW.md (CI each-file was still running when this was written). Source: this pass; per-product ids in VERSIONS.csv canonical rows and version-history.csv RECONCILE 3 rows.
+
+## 17 Dec 2026 late update (registry session; docs only, no code change here)
+- Live: Housie 1.17.16, commit c91e05695abd (PR 69 squash, audited head 0a209fc29863712446e570df4bc0f2285ba3c5ef). Pages deploy 380c5a64-62ec-4b0e-8d51-5d26e6b7a7a6; rollback 78936a43-d75b-456b-8bb3-27f446a7a2ca (1.17.15, commit 601c23a). /version.json read back 1.17.16, dirty false.
+- What: per-network daily allowances for claims, vote and game-over reports; fail-closed 503 when counters are closed; free demo cap 10 (owner decision 17 Dec 2026). Owner demo links stay default 100, max 250 (owner-only testing tool, AI testing only).
+- Audits: P05-A4 PASS and P05-B4 PASS (conditional) on 0a209fc. Earlier P05-A3 PASS and P05-B3 FAIL on 52eec17. Reports under C:\ct\audit-reports-p05\.
+- Open: alert on counted-route 503s; docs/DEPLOYS.md row for 1.17.16; live Pages variable ALLOW_UNKEYED_COUNTERS check; app_versions DB row (owner/db task). Details: portfolio/STATUS-2026-12-17-LATE.md and pending.csv.

@@ -1,4 +1,5 @@
 {
+    "latest_status_note": "portfolio/STATUS-2026-12-17-LATE.md (17 Dec 2026 late: Housie 1.17.16 and Vastu Draw 1.1.1 live; Sumeet Vastu 0.2.12 and relay merged, not released). Project codes still pending owner confirmation.",
     "_note":  "Project codes CMPL and PRJX confirmed by the owner (9 Dec 2026). Nothing here is pushed to any product repo by this file.",
     "projects":  [
                      {

@@ -325,3 +325,44 @@ vastu-draw PR 52 round 27 head 1c71522b6f8a18b92f04645d49b949a90738f7cf,round 27
 vastu-draw PR 52 round 28 head 87c3dc517e842e935ba8afee29b39be98cc15cf2,round 28,audit-A6 and audit-B6 subagents,"A6 FAIL (app, 1 Major); B6 PASS",2026-12-17,C:\ct\audit-reports-vd52\auditA6-87c3dc5.md; auditB6-87c3dc5.md
 vastu-draw PR 52 round 29 head 2c24b6ed9425fba82fffae8ddf6d88b81fe5ac8a,round 29,audit-A7 and audit-B7 subagents,"A7 PASS (app); B7 PASS (app, release mechanics)",2026-12-17,C:\ct\audit-reports-vd52\auditA7-2c24b6e.md; auditB7-2c24b6e.md
 vastu-draw relay PR 54 head ec1385370b45fa00affb54df2388bd2aa878265c (on 1c71522 relay commits),relay round 27-28,audit-R6 subagent (on ec13853); audit-B5 (on 1c71522),B5 RELAY FAIL (R-1); R6 RELAY FAIL (F-1 to F-5),2026-12-17,C:\ct\audit-reports-vd52\auditB5-1c71522.md; auditR6-ec13853.md
+vastu-draw PR 57 head d803efc26c505405082ac9f4348c53e167f99201 (merged a687abf),1.1.1,VD-A8,PASS,2026-12-17,C:\ct\audit-reports-vd52\auditA8-d803efc.md
+vastu-draw PR 57 head d803efc26c505405082ac9f4348c53e167f99201 (merged a687abf),1.1.1,VD-B8,PASS,2026-12-17,C:\ct\audit-reports-vd52\auditB8-d803efc.md
+"vastu-draw PR 58 head 25ec5c540d96cc0579a35be84b703699ba72ba4d (Astro layer, not merged)",1.2.0 (not released),VD-A9,FAIL (report ring labels 4.9 px on a 360 px phone),2026-12-17,unverified (file name not given; expected under C:\ct\audit-reports-vd52)
+"vastu-draw PR 58 head 25ec5c540d96cc0579a35be84b703699ba72ba4d (Astro layer, not merged)",1.2.0 (not released),VD-B9,FAIL (DEPLOYS.md lacked the 1.1.1 row),2026-12-17,unverified (file name not given; expected under C:\ct\audit-reports-vd52)
+corporate-tambola PR 69 earlier round (head unverified),1.17.16 line,P05-A1,FAIL,unverified,C:\ct\audit-reports-p05\ (file name unverified)
+corporate-tambola PR 69 earlier round (head unverified),1.17.16 line,P05-B1,FAIL,unverified,C:\ct\audit-reports-p05\ (file name unverified)
+corporate-tambola PR 69 earlier round (head unverified),1.17.16 line,P05-A2,FAIL,unverified,C:\ct\audit-reports-p05\ (file name unverified)
+corporate-tambola PR 69 earlier round (head unverified),1.17.16 line,P05-B2,FAIL,unverified,C:\ct\audit-reports-p05\ (file name unverified)
+corporate-tambola PR 69 head 52eec17 (full SHA unverified),1.17.16 line,P05-A3,PASS,unverified,C:\ct\audit-reports-p05\ (file name unverified)
+corporate-tambola PR 69 head 52eec17 (full SHA unverified),1.17.16 line,P05-B3,FAIL,unverified,C:\ct\audit-reports-p05\ (file name unverified)
+corporate-tambola PR 69 head 0a209fc29863712446e570df4bc0f2285ba3c5ef,1.17.16,P05-A4,PASS,2026-12-17,C:\ct\audit-reports-p05\ (file name unverified)
+corporate-tambola PR 69 head 0a209fc29863712446e570df4bc0f2285ba3c5ef,1.17.16,P05-B4,PASS (conditional: owner confirmed the demo-link decision in chat),2026-12-17,C:\ct\audit-reports-p05\ (file name unverified)
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A1,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B1,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A2,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B2,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A3,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B3,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A4,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B4,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A5,PASS,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B5,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A6,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B6,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B7,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A7,no verdict recorded,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-A8,FAIL,unverified,unverified
+sumeet-vastu P13 earlier round (head unverified),0.2.x line,SUMV-B8,FAIL,unverified,unverified
+sumeet-vastu P13 head 95784caf24e8808426d4e7cdd0a56fa90a9b83e9,0.2.12,SUMV-A9,PASS,2026-12-17,C:\ct\audit-reports-sumv\auditA9-95784ca.md
+sumeet-vastu P13 head 95784caf24e8808426d4e7cdd0a56fa90a9b83e9,0.2.12,SUMV-B9,PASS,2026-12-17,C:\ct\audit-reports-sumv\auditB9-95784ca.md
+vastu-draw relay earlier round (head unverified; R6 already recorded on ec13853),relay (merged later as PR 55),audit-R7,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified; R6 already recorded on ec13853),relay (merged later as PR 55),audit-R8,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified; R6 already recorded on ec13853),relay (merged later as PR 55),audit-R9,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified; R6 already recorded on ec13853),relay (merged later as PR 55),audit-R10,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified; R6 already recorded on ec13853),relay (merged later as PR 55),audit-R11,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified; R6 already recorded on ec13853),relay (merged later as PR 55),audit-R12,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified),relay,RELAY-A13,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified),relay,RELAY-B14,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+vastu-draw relay earlier round (head unverified),relay,RELAY-A14,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
+"vastu-draw relay merged tree, audited head ec233a80fb7f0480f52b493eb861899fec7bdde2 (tree 497ced497dd0bf58c59ffb8020da26268661d6c5)","relay (PR 55, merged 6a29fc6)",RELAY-A15,PASS,2026-12-17,C:\ct\audit-reports-vd52\auditRELAY-A15-ec233a8.md
+"vastu-draw relay merged tree, audited head ec233a80fb7f0480f52b493eb861899fec7bdde2 (tree 497ced497dd0bf58c59ffb8020da26268661d6c5)","relay (PR 55, merged 6a29fc6)",RELAY-B15,PASS,2026-12-17,C:\ct\audit-reports-vd52\auditRELAY-B15-ec233a8.md
