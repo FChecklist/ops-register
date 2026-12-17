@@ -172,6 +172,10 @@ The missing files mean the DB record points at code that is not on main. Each ro
 
 USB status: IN PROGRESS. Evidence: constitution, requirements, business rules and test cases exist in open PR [FChecklist/projexa#516](https://github.com/FChecklist/projexa/pull/516) (not merged to main, so not yet linked). Registers COMPONENT, WIRING_MAP, FILE_PATH, SCREEN and TRACEABILITY are MISSING. Checked 12 Dec 2026 in ops-register.
 
+## Verified count after batch 2 (13 Dec 2026)
+- Newly VERIFIED on CI: R-96, R-99, R-100, R-C16 (evidence rows in tests.csv).
+- Kept PARTIAL with reason (test covers part of the claim): R-94, R-97, R-98, R-50, R-93 (see tests.csv rows).
+- Sumeet 111 verified on record: **93 of 111** (89 + 4).
 ## Verified count after batch 1 (13 Dec 2026)
 - R-62, R-A4, R-A6, R-C03 moved from partner-only pass to VERIFIED on CI (evidence rows in tests.csv).
 - Sumeet 111 verified on record: 83 (audit) + R-48, R-63 + R-62, R-A4, R-A6, R-C03 = **89 of 111**.
