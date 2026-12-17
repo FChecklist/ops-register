@@ -90,6 +90,8 @@ Phone note 3 Dec ~17:00 IST: OnePlus had frozen in the background (Termux sshd h
 Tick 3 Dec ~11:40 IST: Housie r3 building on OnePlus (19 min in); IT 0.2.1 building on partner (14 files changed); no DONE yet; t99 phone load test stopped (stale since 9 Nov). Laptop RAM 1.5 GB free.
 
 ## RESUME HERE (written 2 Dec 2026 about 18:30 IST by documentation builder D1; read this first)
+LATE UPDATE 17 Dec 2026 (registry late session): read portfolio/STATUS-2026-12-17-LATE.md first. Live: Housie 1.17.16, Vastu Draw 1.1.1. Merged, not released: Sumeet Vastu 0.2.12 (preview only), Vastu relay (sync off). Not merged: Vastu Draw 1.2.0 (PR 58, audits FAIL).
+
 Checklists: checklists/INDEX.md (17 small numbered checklists, 210 points; none Proven). Registers and DISCREPANCIES.md are in the same folder. Next 10 actions, in order (owner only items marked OWNER):
 1. Game PRs 49 (Housie 1.17.0), 19 (Bingo 1.8.0), 16 (Lucky Draw 1.6.0): finish builds (PR49 address test must catch Gurugram/Gurgaon/Sector 14), two independent audits on ONE head each, post verdicts on the PR, merge, deploy, Gate R. All three carry the Devanagari 139 mark.
 2. voter-list release: Devanagari mark, fix releasedAt and CHANGELOG "not deployed" lines (DOC-1), time zone first (UAT-TZ); hoa release: DOC-2, India footer words.
