@@ -109,3 +109,6 @@ veridian-dpdp 0.2.10 bump head,unit + build (CI),1312,2026-12-17,e1d1f3811f2c187
 startup.rajatsir.com PR 21 head,"CI p09-build (typecheck, build, tests)",success,2026-12-17,e26e4393b4dcdc304cf0acce54fd12991222279d,PASS,https://github.com/FChecklist/rajatsir-site/actions/runs/49977821900
 startup.rajatsir.com PR 22 head,unit and integration (bun test test tests),"213 pass, 0 fail",2026-12-17,5e1d51131a501cdfeac2e0626d38279c4fbadb48,PASS,local run; tests/host-redirect.test.ts 8 pass
 startup.rajatsir.com PR 22 head,CI p09-build,success,2026-12-17,5e1d51131a501cdfeac2e0626d38279c4fbadb48,PASS,https://github.com/FChecklist/rajatsir-site/actions/runs/49980635360
+vastu-draw 1.1.0 (PR 52 head 2c24b6e),node --test unit,101,2026-12-17,2c24b6ed9425fba82fffae8ddf6d88b81fe5ac8a,"PASS 101 of 101 (local run at this head; CI test jobs 49998756786, 49998762455 success)",n/a (CI logs)
+vastu-draw 1.1.0 (PR 52 head 2c24b6e),Playwright e2e (chromium),222,2026-12-17,2c24b6ed9425fba82fffae8ddf6d88b81fe5ac8a,"PASS in CI e2e jobs 49998756721, 49998762381 (count 222 per PM report; local suite listing shows 207 test cases)",n/a (CI logs)
+vastu-draw.pages.dev 1.1.0,live read-back and check_live.py,0,2026-12-17,3b915033e08e32e9a99ea3f788b27a6247e107a0,PASS as reported by the PM session: /version.json 1.1.0; check_live.py OK; models/det.onnx and models/dict.json 200,n/a
