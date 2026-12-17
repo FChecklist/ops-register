@@ -392,3 +392,9 @@ RS-13,Rajat Sir: /api/verify and /api/webhook are live POST endpoints (not close
 RS-14,Rajat Sir: deploy 4ec6c6f2 dropped Pages Functions (booking calendar 404 about 20 min); fixed by ca7eb05f,none,fixed-12-12,,2026-12-12
 RS-15,"Rajat Sir: live Pages project holds payment secret names (RAZORPAY_KEY_SECRET, RAZORPAY_WEBHOOK_SECRET, PAY_SERVICE_KEY)",owner (B-2),open,owner moves keys per IT Services rule,2026-12-12
 RS-16,Rajat Sir: Cloudflare Web Analytics beacon blocked by CSP (console error),owner (B-13),open,owner turns off beacon or accepts,2026-12-12
+lalkitab hosting,"OWNER 17 Dec 2026: NO PAID OPTION, use only free services; pricing undecided; Lal Kitab releases FIRST AS A BETA TEST. If hosting option A (container host) has no free route, propose a free alternative for owner to confirm",PM session,DECIDED,needs free-route check,2026-12-17
+lalkitab D1 storage,OWNER 17 Dec 2026: use the free option,PM session,DECIDED,none,2026-12-17
+lalkitab disclaimer wording and India line,OWNER 17 Dec 2026: not needed now,PM session,DEFERRED,none,2026-12-17
+lalkitab version number,OWNER 17 Dec 2026: use versioning (next semver bump per CLAUDE.md section 2),PM session,DECIDED,builder states the number,2026-12-17
+lalkitab release target,OWNER 17 Dec 2026: release after Priority 5 to Priority 10 are done AND Sumeet Vastu is done,PM session,DECIDED,depends on P5-P10 and Sumeet Vastu,2026-12-17
+vastu-draw sync relay,"OWNER 17 Dec 2026: maximum TOTAL 20 rooms on the vastu-draw-sync Worker; record only, implement after owner go",PM session,DECIDED,implementation needs owner go,2026-12-17
