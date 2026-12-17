@@ -112,6 +112,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | portfolio/CHATGPT-REVIEW-3-REPLY-2026-12-15.md | REPLY (15 Dec 2026) | ChatGPT review 3, saved verbatim from the owner's paste |
 | portfolio/CHATGPT-REVIEW-3-EVALUATION-2026-12-15.md | EVALUATION (15 Dec 2026) | ChatGPT review 3 checked claim by claim against GitHub and the registry, plus review of the coordinator's own work and plan |
 | portfolio/CHATGPT-AUDIT-24H-PROMPT-2026-12-16.md | PROMPT (16 Dec 2026) | Prompt for ChatGPT to audit the coordinator's last 24 hours: merges, audit rounds, approvals, process, with repo and registry links and where to write the reply |
+| portfolio/AI-REVIEW-PROMPT-PHASE1-COMPLETION-2026-12-17.md | PROMPT (17 Dec 2026) | Prompt for ChatGPT and Gemini: review P05-P13 progress and testing, and how to finish Phase 1 at 100% |
 | portfolio/CHATGPT-AUDIT-24H-REPLY-2026-12-16.md | REPLY (16 Dec 2026) | Reply file for that audit (empty until ChatGPT writes it) |
 | portfolio/STATUS-2026-12-14-EVENING.md | STATE NOTE (14 Dec 2026 evening) | Sessions reviewed, product state, laptop state, open owner items |
 | portfolio/VASTU-DRAW-SINGLE-SCREEN-DESIGN-2026-12-14.md | DESIGN (14 Dec 2026) | Vastu Draw single-screen design (design only, no code): step map, parity table for CL-VDRW 100 rows, interaction rules, phasing 1.1.0 and 2.0.0, 12 owner questions (answered in DEC-PORT-021) |
