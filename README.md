@@ -13,6 +13,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | portfolio/CHATGPT-AUDIT-24H-REPLY-2026-12-16.md | CANONICAL | ChatGPT independent audit of the coordinator last 24 hours (16 Dec 2026), unchanged |
 | portfolio/CHATGPT-AUDIT-24H-TRIAGE-2026-12-17.md | STATE NOTE (17 Dec 2026) | Line-by-line triage of that audit: what is relevant now, what is already fixed, who acts |
 | portfolio/STATUS-2026-12-17.md | STATE NOTE (17 Dec 2026) | Versions live vs built for P05-P10 and P13, owner decisions of the day, machine check |
+| projects/P10/RESEARCH-PUBLIC-REPOS-2026-12-17.md | STATE NOTE (17 Dec 2026) | Vastu Draw study of 12 public repos: licence verdicts, logic and method, compass pipeline, five-engine verdict, backlog |
+| projects/P10/research/notes-A-astro-engines.md | RESEARCH NOTES | Per-repo notes: Xalen Ephemeris, DivineAPI x2, Metaphysics Engine |
+| projects/P10/research/notes-B-vastu-and-plan-tools.md | RESEARCH NOTES | Per-repo notes: AstroVastuPro, kinvastu, aihouseplanner, property-design-cad |
+| projects/P10/research/notes-C-compass-fengshui-mahavastu.md | RESEARCH NOTES | Per-repo notes: online-compass, FengShuiCalculators, jc7k/fengshui, uiYzzi/fengshui; MahaVastu search; compass methods |
 | checklists/CL-VDRW.csv | CANONICAL | 100 checklist points, Vastu Draw commercial release |
 | checklists/CL-LALKTB.csv | CANONICAL | 100 checklist points, Jyotish / Lal Kitab commercial release |
 | dossier/vdrw.md | CANONICAL | Vastu Draw dossier (manifest, versions, evidence) |
