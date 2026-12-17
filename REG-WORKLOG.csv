@@ -12,3 +12,4 @@ date,session,product,item,action,evidence,pr_or_commit,status
 2026-12-17,PM,SUMV,FChecklist/sumeet-vastu,new repo; stage 1 mobile app v0.1.2; 12-zone table owner-confirmed,sumeet-vastu PR 1 (merged) and PR 2 (open),Built
 2026-12-17,PM,PRJX,projexa PR 492 merge 01f043af,merge-SHA CI all required checks success (Offline e2e included),gh check-runs read 17 Dec,Audited-CI
 2026-12-17,PM,ARCHIVE,Claude sessions,80 stale daily-run sessions and 7 old project sessions archived on the main laptop,session list,Built
+2026-12-17,P09 release session,RAJATSIR,startup.rajatsir.com,"Release 1.4.4 live (PR 21, deploy 9654688d-c30f-43d2-986b-fd9aae81ec59)",CI 49977821900; audits A2 and B2 PASS on e26e4393b4dcdc304cf0acce54fd12991222279d; live version.json 1.4.4; checkout 410; registry rows in this PR,989aeda22d3d294f16341580b3a534cfdcd95be9,Live
