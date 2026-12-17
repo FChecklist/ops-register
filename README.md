@@ -12,6 +12,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | plans/P9-demerger-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 9 (demerger) 100-step commercial release plan (audited; moved from old PR 10 which targeted main) |
 | portfolio/CHATGPT-AUDIT-24H-REPLY-2026-12-16.md | CANONICAL | ChatGPT independent audit of the coordinator last 24 hours (16 Dec 2026), unchanged |
 | portfolio/CHATGPT-AUDIT-24H-TRIAGE-2026-12-17.md | STATE NOTE (17 Dec 2026) | Line-by-line triage of that audit: what is relevant now, what is already fixed, who acts |
+| portfolio/STATUS-2026-12-17.md | STATE NOTE (17 Dec 2026) | Versions live vs built for P05-P10 and P13, owner decisions of the day, machine check |
 | checklists/CL-VDRW.csv | CANONICAL | 100 checklist points, Vastu Draw commercial release |
 | checklists/CL-LALKTB.csv | CANONICAL | 100 checklist points, Jyotish / Lal Kitab commercial release |
 | dossier/vdrw.md | CANONICAL | Vastu Draw dossier (manifest, versions, evidence) |
