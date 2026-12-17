@@ -230,3 +230,10 @@ Done:
 Not done: CI rerun on #509 (branch gone); keyboard-test root cause not pinned; Sumeet rows 20-111; reviews of projexa #502/#506/#507/#508/#500; compliance-tracker #2226/#2228; startup 067ecc4 re-test; S-D (VDRW/LALKTB).
 OWNER-NEEDED: (1) confirm who merged projexa #509 on 11 Dec and whether the PRJX pause was in force; (2) startup address: startupcoach.rajatsir.com or startup.rajatsir.com; (3) startup retention job on or off.
 Counts: DONE 3 | BLOCKED 0 | OWNER 3
+
+## H04 17 Dec 2026 (answers recorded; relayed by the PM session, not verified here)
+Answers to the three OWNER-NEEDED items in H03:
+1. projexa #509: the owner APPROVED the merge (typed in the PM session chat, 17 Dec). The merge itself happened 11 Dec 2026 02:58 UTC. The PRJX pause status at merge time is still not recorded here.
+2. Startup address: startup.rajatsir.com (both addresses land there).
+3. Startup retention job: ON.
+No action taken on these answers in this session. Session now idle.
