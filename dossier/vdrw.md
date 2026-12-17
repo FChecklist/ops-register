@@ -46,3 +46,9 @@ Licence; privacy and terms wording; free or paid (VERSIONING.md: 1.0.0 is the fi
 - Gap = the angle between A and (B - 180). Check on screen: 5 degrees or less = good; more than 5 and up to 10 = read again; more than 10 = move away from iron, wires and phones, then read again.
 - Magnetic declination: an optional number added to the facing (fix). Default 0 (magnetic north).
 - Not sourced to a book or survey. It is an estimate; the product says so. Owner decides wording (see plan step 72).
+
+## 17 Dec 2026 late update (registry session; docs only, no code change here)
+- Live: Vastu Draw 1.1.1, commit a687abf768843a5e5c8077d1c885385b8add3ce1 (PR 57, audited head d803efc). Pages deploy b9ef3d4d-9ec8-41fc-bdd4-493b2897fb83; rollback 34db243d-9cd4-46df-8aae-98c7286fb701 (1.1.0). check_live.py OK. Audits VD-A8 and VD-B8 PASS on d803efc.
+- Open: GitHub test workflow on a687abf failed at Unit tests (cause not established); DEPLOYS.md 1.1.1 row being added.
+- Merged to main, not deployed: relay sync-relay/ (PR 55, merged head 37a9f53ea16c8782fc1a7e6b0a874c9bfb7d64bc; audited tree identical to ec233a8). Audits RELAY-A15 and RELAY-B15 PASS on ec233a8. Sync stays off; relay max 20 rooms (owner decision).
+- Not merged: 1.2.0 Astro layer (PR 58, head 25ec5c540d96cc0579a35be84b703699ba72ba4d); audits VD-A9 and VD-B9 FAIL; builder fixing.
