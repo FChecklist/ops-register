@@ -1,0 +1,5 @@
+# PROMPT R04-GEMINI-02 (sent by the project manager through the browser, 2026-12-18 07:24 UTC)
+
+Attached file: the full text of four public pages of Veridian DPDP 0.2.10 (terms, privacy, contact, subprocessors), with email addresses and phone numbers removed (48 KB). Text sent:
+
+PROMPT ID: R04-GEMINI-02. Read-only. All times GitHub UTC (GMT). FACTS: online payments are NOT switched on; console sign-in is NOT live; GST is not charged. Task: list every statement that contradicts those facts, contradicts another of the four pages, is unclear to an ordinary person, or promises something the product does not do (retention periods, rights, grievance timelines, refund, cancellation, liability, arbitration, footer version, places where data is kept). Table: Finding ID (R04-GEMINI-02-F01...), page, exact short quote (under 15 words), VERIFIED or GUESS, severity, one-line plain-words fix. No replacement legal wording: draft for the owner and a lawyer. Do not repeat the known findings (Razorpay present tense on contact and subprocessors; open and click tracking wording; the short version omitting Tokyo).
