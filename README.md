@@ -28,6 +28,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | dossier/vdrw.md | CANONICAL | Vastu Draw dossier (manifest, versions, evidence) |
 | dossier/lalktb.md | CANONICAL | Jyotish / Lal Kitab dossier (repos, Cloudflare, hosts, evidence) |
 | audit-reports/2026-12-10/ | EVIDENCE | Test output, version check and live checks for 2026-12-10 |
+| ai-prompts/ (README.md, GUARDRAILS.md, TEMPLATE.md, P05..P13/prompts, P05..P13/replies) | CANONICAL | Prompts for free AI chat models and their saved replies, by product, with prompt ids and GitHub UTC times; history survives model changes |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
