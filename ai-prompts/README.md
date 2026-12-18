@@ -78,3 +78,4 @@ Owner made FChecklist/sumeet-vastu public on 18 Dec 2026 (history of 5 commits s
 | S03-META | Meta AI | ai-prompts/SWEEP/replies/S03-META-R.md | Good; registry count and status findings confirmed |
 | S03-CHATGPT | ChatGPT | ai-prompts/SWEEP/replies/S03-CHATGPT-R.md | Good; 3 of 3 findings confirmed |
 | S03-GEMINI | Gemini | ai-prompts/SWEEP/replies/S03-GEMINI-R.md | Good on contradictions; 2 over-reaches |
+| S03-GROK (by ChatGPT) | ChatGPT via browser | ai-prompts/SWEEP/replies/S03-GROK-R-ChatGPT.md | Partial sweep; 2 of 2 confirmed |
