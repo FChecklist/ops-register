@@ -20,3 +20,17 @@ Written by the project manager session. The percentages are the PM's ESTIMATES, 
 
 ## AI side-assistant work today
 Rounds 1 to 3 (prompts P05-001 to S03-*), browser runs RUN-001 to RUN-003. Records, findings and scores: ai-prompts/ (README.md, FINDINGS.csv, SCOREBOARD.md, RUNLOG.csv). Secret scan of 57 public repos: portfolio/SECRET-SCAN-2026-12-18.md.
+
+## Update 2026-12-18 12:05 UTC (audits and builds since the first note)
+Phase 1 is still about 50 percent. Nothing new is live since Vastu Draw 1.2.0. Two releases are built and in audit:
+
+- P05 Housie 1.17.18 (PR 78, head 34cb0c7d2cb6ce5c5329e2d8573720e180f1488d): CI green; audits so far on earlier heads: A8 FAIL, B9 FAIL, A10 FAIL; audit P05-A11 on this head is running. PR 74 is superseded by PR 78. PR 77 closed.
+- P09 Rajat Sir 1.4.6 (PR 24, head c9eb50cc26acc44fdc951b89a0a920d14cdfb418): 276 tests pass; 12 audits so far, 1 PASS (A3), 11 FAIL, each round with fewer and narrower Majors; audit A7 running; B7 failed on two Majors (per-e-mail cap race and plus aliases), fix round 7 next.
+
+## Process decisions of the PM today (owner may overrule)
+1. Severity scope rule for audits from round 7 on: a limit that already exists in the live version, is not changed by the release and is stated honestly in the CHANGELOG is Minor with a ticket; anything the release adds, changes or newly claims must be correct, otherwise Major.
+2. Housie: one PR (78) carries the whole reply-check fix; the step-1-only PR 74 was dropped after two failed audits for wording.
+3. Audits run as read-only Haiku sub-agents; an auditor's FAIL is never overwritten.
+
+## Owner items still open
+Mail sender and the pre-deploy steps for P09 (in the PR 24 CHANGELOG); lawyer approval of the privacy, terms and tick-box wording (portfolio/LAWYER-BRIEF-2026-12-18.md); DeepSeek sign-in; the parked key rotations; the 12-zone edge question for P13.
