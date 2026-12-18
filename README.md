@@ -29,6 +29,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | dossier/lalktb.md | CANONICAL | Jyotish / Lal Kitab dossier (repos, Cloudflare, hosts, evidence) |
 | audit-reports/2026-12-10/ | EVIDENCE | Test output, version check and live checks for 2026-12-10 |
 | ai-prompts/ (README.md, STRATEGY.md, GUARDRAILS.md, TEMPLATE.md, FINDINGS.csv, SCOREBOARD.md, P05..P13/prompts, P05..P13/replies, SWEEP/prompts, SWEEP/replies) | CANONICAL | Prompts for free AI chat models and their saved replies, by product, with prompt ids and GitHub UTC times; history survives model changes |
+| portfolio/SECRET-SCAN-2026-12-18.md | STATE NOTE (18 Dec 2026) | Secret scan of all 57 public repos: what is exposed, what needs rotation (no values) |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
