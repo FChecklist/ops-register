@@ -366,3 +366,7 @@ vastu-draw relay earlier round (head unverified),relay,RELAY-B14,FAIL,unverified
 vastu-draw relay earlier round (head unverified),relay,RELAY-A14,FAIL,unverified,unverified (expected under C:\ct\audit-reports-vd52)
 "vastu-draw relay merged tree, audited head ec233a80fb7f0480f52b493eb861899fec7bdde2 (tree 497ced497dd0bf58c59ffb8020da26268661d6c5)","relay (PR 55, merged 6a29fc6)",RELAY-A15,PASS,2026-12-17,C:\ct\audit-reports-vd52\auditRELAY-A15-ec233a8.md
 "vastu-draw relay merged tree, audited head ec233a80fb7f0480f52b493eb861899fec7bdde2 (tree 497ced497dd0bf58c59ffb8020da26268661d6c5)","relay (PR 55, merged 6a29fc6)",RELAY-B15,PASS,2026-12-17,C:\ct\audit-reports-vd52\auditRELAY-B15-ec233a8.md
+"vastu-draw astro layer, head aa611f5 (PR 58)",1.2.0 candidate,VD-B10,FAIL,2026-12-18,C:\ct\audit-reports-vd52\VD-B10 (Major M2: private document name in served astro.js)
+"vastu-draw astro layer, audited head 66e4097fad5ae6547fa72767ef8d28a125f6c1d1 (PR 58; merged as 589e9ee, differs only by docs/TESTING-HISTORY.md)",1.2.0,VD-A11,PASS,2026-12-18,C:\ct\audit-reports-vd52\VD-A11
+"vastu-draw astro layer, audited head 66e4097fad5ae6547fa72767ef8d28a125f6c1d1 (PR 58)",1.2.0,VD-B11,PASS,2026-12-18,C:\ct\audit-reports-vd52\VD-B11
+startup.rajatsir.com (rajatsir-site b7243277e3b6801ea73971865bc4279077dec79c; startup-coach-site 5b46de7bcab8142e7065b6ef4c98ed5c984f2d40),1.4.5,P09-A1 (Haiku auditor under the PM; read-only),"FAIL (6 Major, 0 Critical, 17 Minor)",2026-12-18,C:\ct\audit-reports-p09\P09-A1.md

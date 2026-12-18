@@ -152,3 +152,4 @@ corporate-tambola PR 69 (head 0a209fc),full per-file test run (all test files),"
 sumeet-vastu 0.2.12 (final head e1e7b79),unit,101/101,2026-12-17,unverified,PASS,unverified
 sumeet-vastu 0.2.12 (final head e1e7b79),Playwright e2e (360x740 and 390x844),136/136,2026-12-17,unverified,PASS,unverified
 vastu-draw-sync relay (merged tree 37a9f53),unit and integration (relay),157/157,2026-12-17,37a9f53ea16c8782fc1a7e6b0a874c9bfb7d64bc,PASS,unverified
+vastu-draw 1.2.0 (audited head 66e4097),unit (node) and browser (Playwright),170 unit; 245-246 browser,2026-12-18,66e4097fad5ae6547fa72767ef8d28a125f6c1d1,PASS (a few first-attempt flakes in edit-plan.spec.js pass on retry),C:\ct\audit-reports-vd52\
