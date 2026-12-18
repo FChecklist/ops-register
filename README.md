@@ -35,6 +35,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | portfolio/OWNER-DECISIONS-2026-12-18.md | STATE NOTE (18 Dec 2026) | Owner decisions of 18 Dec: keys parked, 12-zone, privacy contact, mail sender, R-C17, lawyer |
 | portfolio/LAWYER-BRIEF-2026-12-18.md | WORKING BRIEF (draft, 18 Dec 2026) | One lawyer package for P06, P07, P09, P10: questions and facts |
 | portfolio/PAYMENT-ARCHITECTURE.md | STATE NOTE (18 Dec 2026) | How every product takes money: site, brand console, MoneyPenny credits, IT Services, Razorpay. What exists, gaps, plan, owner questions. |
+| portfolio/PAY-W1-WIRING-AUDIT-2026-12-18.md | AUDIT REPORT (18 Dec 2026) | Read-only wiring audit of console -> MoneyPenny -> IT Services -> Razorpay: findings, reuse list, minimum wiring per missing console. Verdicts: Games WIRED-WITH-GAPS; others NOT-WIRED. |
 | projects/P13/12-ZONE-DEFINITION-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | 12-zone chakra table read from the owner's image; one edge question open (image file: projects/P13/12-zone-chakra-owner-image-2026-12-18.png) |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
