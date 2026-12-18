@@ -1,0 +1,8 @@
+# Owner decisions of 18 Dec 2026 (chat, PM session)
+
+1. Exposed keys (Supabase service key in compliance-tracker history; Projexa API key in a script): PARKED by the owner. Not rotated. The exposure stays open and is listed in portfolio/SECRET-SCAN-2026-12-18.md. Revisit when the owner says.
+2. 12-zone chakra for P13: taken from the image the owner sent; PM reading in projects/P13/12-ZONE-DEFINITION-2026-12-18.md; one edge question open.
+3. Privacy contact and operator name: Rajat Agarwal. The owner gave a phone number in chat; it is NOT written here because this registry is public. The builder who changes the Vastu Draw privacy page gets it privately. Open: show the trade name "IT Services by Rajat Agarwal" or only the personal name.
+4. Mail sender for P09 (Rajat Sir booking mail): owner asked the PM to suggest. Suggestion: a sending-only address on the site's own domain (for example a booking@ address on rajatsir.com, verified in Cloudflare Email Sending), with the owner's office mailbox as reply-to and as the owner-alert recipient; not a personal Gmail as sender. Needs the owner to verify the domain and approve one live test booking. Not done yet.
+5. R-C17 (P08): owner approved. PM reading: R-C17 is DROPPED (as recorded in FINAL-STATUS-2026-12-13.md line 46). So dropped is 2 (R-C12, R-C17), owner-only 5, active 109 of 111. If the owner meant the opposite, say so.
+6. Lawyer review of payment and privacy wording: owner asked the PM to suggest. A one-package brief is in portfolio/LAWYER-BRIEF-2026-12-18.md. Suggested lawyer: an Indian technology and data-protection lawyer with DPDP Act 2023 experience, one engagement for P06, P07, P09 and P10 together.

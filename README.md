@@ -32,6 +32,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | portfolio/SECRET-SCAN-2026-12-18.md | STATE NOTE (18 Dec 2026) | Secret scan of all 57 public repos: what is exposed, what needs rotation (no values) |
 | projects/P11/NUMEROLOGY-LOGIC-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | Numerology logic 1 to 5 for Jyotish Engine and Vastu Draw, open questions |
 | portfolio/STATUS-2026-12-18-PHASE1.md | STATE NOTE (18 Dec 2026) | Phase 1 percent per product P05 to P13 (estimates), what changed, what blocks |
+| portfolio/OWNER-DECISIONS-2026-12-18.md | STATE NOTE (18 Dec 2026) | Owner decisions of 18 Dec: keys parked, 12-zone, privacy contact, mail sender, R-C17, lawyer |
+| portfolio/LAWYER-BRIEF-2026-12-18.md | WORKING BRIEF (draft, 18 Dec 2026) | One lawyer package for P06, P07, P09, P10: questions and facts |
+| projects/P13/12-ZONE-DEFINITION-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | 12-zone chakra table read from the owner's image; one edge question open (image file: projects/P13/12-zone-chakra-owner-image-2026-12-18.png) |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
