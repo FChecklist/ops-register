@@ -15,3 +15,17 @@ How: the owner pastes the short line for a prompt into the named AI. The AI read
 | P13-001 | Copilot (Microsoft) | ai-prompts/P13/prompts/P13-001-Copilot.md | ai-prompts/P13/replies/P13-001-R-Copilot.md |
 
 TEMPLATE.md is the skeleton for new prompts (serial 002 and on).
+
+## Round 2 (self-contained: evidence is copied inside the prompt file, code is linked as raw files)
+
+Reason: in round 1 (4:58 UTC, 18 Dec) Meta AI and one other AI opened only the prompt file, Microsoft Copilot could not open it at all, and no product finding came back. See the three reply records in each replies/ folder.
+
+| Prompt ID | AI | Prompt file (raw link form is in the chat message to the owner) |
+|---|---|---|
+| P05-002 | ChatGPT | ai-prompts/P05/prompts/P05-002-ChatGPT.md |
+| P06-002 | Gemini | ai-prompts/P06/prompts/P06-002-Gemini.md |
+| P07-002 | Grok | ai-prompts/P07/prompts/P07-002-Grok.md |
+| P08-002 | Meta | ai-prompts/P08/prompts/P08-002-Meta.md |
+| P09-002 | GitHub | ai-prompts/P09/prompts/P09-002-GitHub.md |
+| P10-002 | Copilot | ai-prompts/P10/prompts/P10-002-Copilot.md |
+| P13-002 | Copilot | ai-prompts/P13/prompts/P13-002-Copilot.md |
