@@ -109,3 +109,7 @@ Also in 0.8.3 follow-up list: apps/api/test/site-hoa.test.ts DEC-P06-011 comment
 - P06-G: external re-audit only after P06-A and P06-C, with corrected scope.
 
 See also the 13 Dec ChatGPT portfolio audit evaluation: portfolio/CHATGPT-PORTFOLIO-AUDIT-EVALUATION-2026-12-13.md (visibility, versions in the live table, audit round limit).
+
+## Owner decision 18 Dec 2026 (chat): Elections standalone list price is USD 69
+
+The owner ruled that the Elections standalone list price is USD 69 (Rs 6,210 at 1 USD = 90 INR), not USD 59. Found by the Gemini P06-001 review and confirmed by the PM: NEXT_ACTIONS.md already lists Rs 6,210 for Elections, and the 17 Dec decision pack shows USD 59 on site/elections.html. Meetings stays USD 39 (Rs 3,510). Work to do (builder, then two audits on the exact commit): change every USD 59 Elections figure on the public pages and in the tests to USD 69, check that the packs still add up (Voter List + Attendance USD 28 + Elections USD 69 = USD 97 list, Rs 8,730), and keep the rupee figures as they are. Not done yet. Source: owner message in the PM session, 18 Dec 2026.

@@ -30,3 +30,7 @@ How it runs: the PM asks ONE batch at a time in chat, each item with a recommend
 | T5 | 20 to 30 test floor plans (10 or more CAD PDFs) for the plan-reading benchmark | any folder, tell the PM | OPEN |
 ## Batch 4: money and legal (commercial line only; after the non-commercial line is live)
 M1 real-money tests (Rs 2,399 pack and US$34, cancel-to-credit, reuse of the credit); M2 legal wording (terms, privacy, DPA /dpa.html, checkout consent G13); M3 payee sentence and invoice wording; M4 pricing per product; M5 retention periods; M6 Razorpay payee and price rule; M7 go-live per product.
+
+## Owner decision 18 Dec 2026 (chat): Elections standalone list price is USD 69
+
+The owner ruled that the Elections standalone list price is USD 69 (Rs 6,210 at 1 USD = 90 INR), not USD 59. Found by the Gemini P06-001 review and confirmed by the PM: NEXT_ACTIONS.md already lists Rs 6,210 for Elections, and the 17 Dec decision pack shows USD 59 on site/elections.html. Meetings stays USD 39 (Rs 3,510). Work to do (builder, then two audits on the exact commit): change every USD 59 Elections figure on the public pages and in the tests to USD 69, check that the packs still add up (Voter List + Attendance USD 28 + Elections USD 69 = USD 97 list, Rs 8,730), and keep the rupee figures as they are. Not done yet. Source: owner message in the PM session, 18 Dec 2026.
