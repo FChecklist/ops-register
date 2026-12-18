@@ -17,3 +17,7 @@ F-015,S03-DEEPSEEK F01,DeepSeek,P13 Sumeet Vastu,sumeet-vastu app.js,8,scope-gap
 F-016,S03-DEEPSEEK F02,DeepSeek,P13 Sumeet Vastu,sumeet-vastu detect.js,2-3,limit,Major,CONFIRMED (2026-12-18),PM raw code,wall reading handles only horizontal and vertical runs
 F-017,S03-DEEPSEEK F04,DeepSeek,P13 Sumeet Vastu,sumeet-vastu core.js summary(),7-13,edge-case,Major,CONFIRMED in code (2026-12-18),PM raw code,empty list gives Infinity thresholds; caller path not checked
 F-018,S03-DEEPSEEK F03,DeepSeek,P13 Sumeet Vastu,sumeet-vastu geometry.js intersectPolys,89-94,maths,Major,PARTLY (2026-12-18),PM raw code,common area of concave regions may be wrong; function not read by PM
+F-019,S03-META F12,Meta AI,P08 Projexa,ops-register projects/P08/CURRENT_STATUS.md,51;57;58;70;74;78,false-status,Major,CONFIRMED (2026-12-18),PM registry,six rows say DONE VERIFIED or PASS while audit class is Unverified; fix the text
+F-020,S03-META F11,Meta AI,P08 Projexa,ops-register projects/P08 FINAL-STATUS line 46 vs CURRENT_STATUS line 90,46;90,count-conflict,Major,CONFIRMED (2026-12-18),PM registry,R-C17 dropped in one file and owner-initiated in the other; owner decides
+F-021,S03-META F01 F02,Meta AI,P05 and P10,ops-register VERSIONS.csv,-,stale-registry,Minor,CONFIRMED (2026-12-18),PM registry,Lucky Draw 1.6.10 and Vastu Draw 1.2.0 not yet in the registry
+F-022,S03-META F03 to F22,Meta AI,registry,ops-register VERSIONS.csv and projects status files,-,hygiene,Minor,LEAD (not re-checked),-,duplicate and correction rows, version gaps, inconsistent field names, stale status files

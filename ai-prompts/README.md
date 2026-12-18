@@ -75,3 +75,4 @@ Owner made FChecklist/sumeet-vastu public on 18 Dec 2026 (history of 5 commits s
 | S03-META | Meta AI | ai-prompts/SWEEP/prompts/S03-META.md | ai-prompts/SWEEP/replies/S03-META-R.md |
 | S03-COPILOT | Microsoft Copilot | ai-prompts/SWEEP/prompts/S03-COPILOT.md | ai-prompts/SWEEP/replies/S03-COPILOT-R.md |
 | S03-DEEPSEEK | DeepSeek | ai-prompts/SWEEP/replies/S03-DEEPSEEK-R.md | Good; 3 of 4 checked findings confirmed in code |
+| S03-META | Meta AI | ai-prompts/SWEEP/replies/S03-META-R.md | Good; registry count and status findings confirmed |
