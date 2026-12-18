@@ -1,0 +1,3 @@
+run_id,prompt_id,ai,route,device,started_utc,result,reply_record,findings,confirmed,action_taken,notes
+RUN-001,S03-GROK (answered by ChatGPT),ChatGPT,browser (Claude in Chrome new tab; owner account),this laptop,2026-12-18 about 07:00,REPLY OK (partial sweep),ai-prompts/SWEEP/replies/S03-GROK-R-ChatGPT.md,2,2,F-031 known class and F-032 timeout duplicate sent to Housie PR 77 builder,first browser run; about 25 s to answer
+RUN-002,R04-GEMINI-01,Gemini,browser (Claude in Chrome new tab; owner account),this laptop,2026-12-18 about 07:15,NO RESULT,ai-prompts/RUN/replies/R04-GEMINI-01-R.md,0,0,none: Gemini cannot open web addresses,Gemini needs the text pasted or a file attached; next run attaches the four page texts as a file

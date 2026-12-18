@@ -79,3 +79,7 @@ Owner made FChecklist/sumeet-vastu public on 18 Dec 2026 (history of 5 commits s
 | S03-CHATGPT | ChatGPT | ai-prompts/SWEEP/replies/S03-CHATGPT-R.md | Good; 3 of 3 findings confirmed |
 | S03-GEMINI | Gemini | ai-prompts/SWEEP/replies/S03-GEMINI-R.md | Good on contradictions; 2 over-reaches |
 | S03-GROK (by ChatGPT) | ChatGPT via browser | ai-prompts/SWEEP/replies/S03-GROK-R-ChatGPT.md | Partial sweep; 2 of 2 confirmed |
+
+## Browser runs (the project manager sends prompts to the owner's free AI chats through Chrome)
+
+Log: ai-prompts/RUNLOG.csv (one row per run: prompt id, AI, route, device, result, reply record, findings, confirmed, action). Prompts sent only through the browser are stored in ai-prompts/RUN/prompts/ and replies in ai-prompts/RUN/replies/. Findings go into FINDINGS.csv and the scoreboard as before.
