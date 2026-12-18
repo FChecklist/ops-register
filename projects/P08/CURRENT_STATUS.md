@@ -1,3 +1,19 @@
+# RECOUNT 18 Dec 2026 (PM, from the row table below; supersedes the older counts in this file and in FINAL-STATUS-2026-12-13.md)
+
+Method: a script counted the 111 requirement rows of the table below by the class column. The table lists 117 lines because the six Unverified rows (R-48, R-62, R-63, R-A4, R-A6, R-C03) appear twice (once in the main table, once in the evidence table); unique rows are 111. Owner decision of 18 Dec 2026: R-C17 is DROPPED (the status text already said "DROPPED BY OWNER 7 Dec 2026"; its class cell was wrongly Owner-only and is corrected below).
+
+| Class | Count |
+|---|---|
+| Verified by record (complete; tests not re-run) | 83 |
+| Partial | 12 |
+| Implemented but unverified (cited file missing on main) | 6 |
+| Owner-only | 5 |
+| Not implemented | 3 |
+| Dropped by owner (R-C12, R-C17) | 2 |
+| Total | 111 (active 109) |
+
+Rule: where a status text says DONE, VERIFIED, PASS or CONFIRMED LIVE but the class is Unverified (R-48, R-62, R-63, R-A4, R-A6, R-C03), the class column wins: nothing is proven until the cited file is on main and its test runs in CI. Found by the Meta AI registry sweep (S03-META, findings F-019 and F-020 in ai-prompts/FINDINGS.csv).
+
 # P08 current status (as of 12 Dec 2026)
 
 Scope: Sumeet's 111 requirements only (source table `platform.sumeet_requirements`, Supabase project pcrjmlpuqsbocqfwoxod, read by SELECT on 12 Dec 2026). Row ids are the DB ids; the list does not use the R-01..R-111 numbering in every case (it has R-A*, R-B*, R-C*, EXC-ITEM-*).
@@ -87,7 +103,7 @@ Audit evidence: side-session-notes `S-C2/P08-sumeet-111-audit-2026-12-12.csv` (s
 | R-C14 | Scope / Variations | Upload site instruction form | DONE (SCHEMA-ASSUMED-INDUSTRY… | Verified by record | ct:src/app/api/v1/construction/site-instructions/route.test.ts |
 | R-C15 | Export / Share | Save reports as PDF and share to WhatsApp | CLOSED 2026-09-11 (PM): all 7… | Verified by record | ct:src/lib/services/report-share-service.shareable-types.test.ts |
 | R-C16 | Platform: Institution… | CRR (Capture / Recall / Reuse): a generic backend capability. CAPTURE… | DEMOTED 2026-12-10 from CLOSE… | Partial | ct:src/lib/crr/capture.test.ts |
-| R-C17 | Platform: Email Engine | Owner-initiated 2026-09-13 (not from Sumeet's original spec -- tracke… | DROPPED BY OWNER 7 Dec 2026 -… | Owner-only | owner action |
+| R-C17 | Platform: Email Engine | Owner-initiated 2026-09-13 (not from Sumeet's original spec -- tracke… | DROPPED BY OWNER 7 Dec 2026 -… | Dropped| owner action |
 | R-92 | PROJEXA UX / Left-Rig… | Left rail and right pane must stay in sync both ways: (1) pressing an… | CLOSED | Verified by record | projexa:src/components/shell/M24Shell.loaded-chain-reset.test.tsx |
 | R-93 | PROJEXA: BOQ 4 variab… | BOQ must track 4 variables: CONTRACT VALUE (unit numbers + unit price… | DEMOTED 2026-12-10 from CLOSE… | Partial | projexa:src/components/BoqDualViewGrid.tsx |
 | R-94 | PROJEXA: Timelines AN… | A project must show TIMELINES and MILESTONES as two different things,… | DEMOTED 2026-12-10 from CLOSE… | Partial | ct:src/app/api/v1/projexa/milestones/route.test.ts |
