@@ -63,3 +63,14 @@ Owner made FChecklist/sumeet-vastu public on 18 Dec 2026 (history of 5 commits s
 | P13-002 | DeepSeek | ai-prompts/P13/replies/P13-002-R-DeepSeek.md | Questions only, no code |
 | P08-002 | Meta AI | ai-prompts/P08/replies/P08-002-R-Meta.md | Weak on code |
 | P10-002 | Copilot | ai-prompts/P10/replies/P10-002-R-Copilot.md | No evidence |
+
+## Round 3 (strategy ai-prompts/STRATEGY.md, written 2026-12-18 05:40 UTC): one type of work per AI across all products
+
+| Prompt ID | AI | Prompt file | Reply file |
+|---|---|---|---|
+| S03-GROK | Grok | ai-prompts/SWEEP/prompts/S03-GROK.md | ai-prompts/SWEEP/replies/S03-GROK-R.md |
+| S03-CHATGPT | ChatGPT | ai-prompts/SWEEP/prompts/S03-CHATGPT.md | ai-prompts/SWEEP/replies/S03-CHATGPT-R.md |
+| S03-GEMINI | Gemini | ai-prompts/SWEEP/prompts/S03-GEMINI.md | ai-prompts/SWEEP/replies/S03-GEMINI-R.md |
+| S03-DEEPSEEK | DeepSeek | ai-prompts/SWEEP/prompts/S03-DEEPSEEK.md | ai-prompts/SWEEP/replies/S03-DEEPSEEK-R.md |
+| S03-META | Meta AI | ai-prompts/SWEEP/prompts/S03-META.md | ai-prompts/SWEEP/replies/S03-META-R.md |
+| S03-COPILOT | Microsoft Copilot | ai-prompts/SWEEP/prompts/S03-COPILOT.md | ai-prompts/SWEEP/replies/S03-COPILOT-R.md |
