@@ -49,3 +49,7 @@ GitHub Copilot refused the P09 prompt (owner, 18 Dec 2026). P09 is now assigned 
 
 - P13 Sumeet Vastu: DeepSeek. Prompt ai-prompts/P13/prompts/P13-002-DeepSeek.md (the Copilot version P13-002-Copilot.md was removed; it was never sent).
 - P09 Rajat Sir: audited by the project manager session (Haiku auditor P09-A1). Perplexity gave no reply; GitHub Copilot refused. Prompt files P09-002-GitHub.md and P09-003-Perplexity.md are kept for history only.
+
+## Round 3 for P13 (2026-12-18 05:33 UTC)
+
+Owner made FChecklist/sumeet-vastu public on 18 Dec 2026 (history of 5 commits scanned first: no secrets, no env files). Prompt: ai-prompts/P13/prompts/P13-003-DeepSeek.md. Round 2 (P13-002) had no code links because sumeet-spec holds one 708-byte file.
