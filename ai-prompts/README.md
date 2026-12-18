@@ -39,3 +39,8 @@ Reason: in round 1 (4:58 UTC, 18 Dec) Meta AI and one other AI opened only the p
 | P08-001 | Meta AI | ai-prompts/P08/replies/P08-001-R-Meta.md | No evidence (could not open files) |
 | P13-001 | unknown AI | ai-prompts/P13/replies/P13-001-R-Copilot.md | No evidence |
 | P10-001 | Copilot | ai-prompts/P10/replies/P10-001-R-Copilot.md | Could not open the prompt |
+| P06-001 | Gemini | ai-prompts/P06/replies/P06-001-R-Gemini.md | Registry-based, price maths confirmed by PM |
+
+## Change: P09 moved to Perplexity
+
+GitHub Copilot refused the P09 prompt (owner, 18 Dec 2026). P09 is now assigned to Perplexity: ai-prompts/P09/prompts/P09-003-Perplexity.md (P09-002-GitHub.md is kept for history and is not used).
