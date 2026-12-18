@@ -1,10 +1,10 @@
-> ROUND 2 (2026-12-18 05:13 UTC, GitHub UTC). In round 1 some AIs could open only this one file and not the links inside it. So this version carries the registry evidence INSIDE this file and lists RAW file links for the code. If a link still does not open, say exactly which one, and judge only from what is inside this file. Do not invent anything you could not read.
+> ROUND 2, ASSIGNED TO DEEPSEEK (2026-12-18 05:13 UTC, GitHub UTC). In round 1 some AIs could open only this one file and not the links inside it. So this version carries the registry evidence INSIDE this file and lists RAW file links for the code. If a link still does not open, say exactly which one, and judge only from what is inside this file. Do not invent anything you could not read.
 
-# SELF-CONTAINED PROMPT P13-002 for Copilot (Microsoft): Sumeet Vastu (P13)
+# SELF-CONTAINED PROMPT P13-002 for DeepSeek: Sumeet Vastu (P13)
 
 PROMPT ID: P13-002
-STORED AT: ai-prompts/P13/prompts/P13-002-Copilot.md
-YOUR REPLY WILL BE STORED AT: ai-prompts/P13/replies/P13-002-R-Copilot.md
+STORED AT: ai-prompts/P13/prompts/P13-002-DeepSeek.md
+YOUR REPLY WILL BE STORED AT: ai-prompts/P13/replies/P13-002-R-DeepSeek.md
 CLOCK: all times are GitHub UTC (GMT). This prompt was written at 2026-12-18 04:58 UTC. Its GitHub commit time is the official issue time. You cannot see a clock, so copy the issue time and mark your own times 'AI-stated, UTC, unverified'.
 THE BIG PRINCIPLE: everything in the product, website and webpage must be super simple for a human to understand and operate.
 
@@ -56,7 +56,7 @@ Live pages (open them if you can; say if you cannot):
 
 ## HOW TO REPLY (use exactly this format, one reply)
 Line 1: PROMPT ID: P13-002
-Line 2: AI: Copilot (Microsoft) | Model/version you are | Issue time copied: 2026-12-18 04:58 UTC | Your time: <UTC, AI-stated, unverified>
+Line 2: AI: DeepSeek | Model/version you are | Issue time copied: 2026-12-18 04:58 UTC | Your time: <UTC, AI-stated, unverified>
 Then:
 A. VERDICT: ten lines at most.
 B. WHAT IS RIGHT: bullets.
