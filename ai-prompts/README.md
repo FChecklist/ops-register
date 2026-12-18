@@ -29,3 +29,13 @@ Reason: in round 1 (4:58 UTC, 18 Dec) Meta AI and one other AI opened only the p
 | P09-002 | GitHub | ai-prompts/P09/prompts/P09-002-GitHub.md |
 | P10-002 | Copilot | ai-prompts/P10/prompts/P10-002-Copilot.md |
 | P13-002 | Copilot | ai-prompts/P13/prompts/P13-002-Copilot.md |
+
+## Replies saved so far
+
+| Prompt | AI | Record | Result |
+|---|---|---|---|
+| P07-001 | Grok | ai-prompts/P07/replies/P07-001-R-Grok.md | Real evidence; live claims confirmed by PM |
+| P05-001 | ChatGPT | ai-prompts/P05/replies/P05-001-R-ChatGPT.md | Restates registry, no code read |
+| P08-001 | Meta AI | ai-prompts/P08/replies/P08-001-R-Meta.md | No evidence (could not open files) |
+| P13-001 | unknown AI | ai-prompts/P13/replies/P13-001-R-Copilot.md | No evidence |
+| P10-001 | Copilot | ai-prompts/P10/replies/P10-001-R-Copilot.md | Could not open the prompt |
