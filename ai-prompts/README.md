@@ -53,3 +53,13 @@ GitHub Copilot refused the P09 prompt (owner, 18 Dec 2026). P09 is now assigned 
 ## Round 3 for P13 (2026-12-18 05:33 UTC)
 
 Owner made FChecklist/sumeet-vastu public on 18 Dec 2026 (history of 5 commits scanned first: no secrets, no env files). Prompt: ai-prompts/P13/prompts/P13-003-DeepSeek.md. Round 2 (P13-002) had no code links because sumeet-spec holds one 708-byte file.
+
+## Round 2 replies saved
+
+| Prompt | AI | Record | Result |
+|---|---|---|---|
+| P07-002 | Grok | ai-prompts/P07/replies/P07-002-R-Grok.md | Very good, verified |
+| P05-002 | ChatGPT | ai-prompts/P05/replies/P05-002-R-ChatGPT.md | Good, one exact finding verified |
+| P13-002 | DeepSeek | ai-prompts/P13/replies/P13-002-R-DeepSeek.md | Questions only, no code |
+| P08-002 | Meta AI | ai-prompts/P08/replies/P08-002-R-Meta.md | Weak on code |
+| P10-002 | Copilot | ai-prompts/P10/replies/P10-002-R-Copilot.md | No evidence |
