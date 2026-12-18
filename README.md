@@ -31,6 +31,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | ai-prompts/ (README.md, STRATEGY.md, GUARDRAILS.md, TEMPLATE.md, FINDINGS.csv, SCOREBOARD.md, P05..P13/prompts, P05..P13/replies, SWEEP/prompts, SWEEP/replies) | CANONICAL | Prompts for free AI chat models and their saved replies, by product, with prompt ids and GitHub UTC times; history survives model changes |
 | portfolio/SECRET-SCAN-2026-12-18.md | STATE NOTE (18 Dec 2026) | Secret scan of all 57 public repos: what is exposed, what needs rotation (no values) |
 | projects/P11/NUMEROLOGY-LOGIC-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | Numerology logic 1 to 5 for Jyotish Engine and Vastu Draw, open questions |
+| portfolio/STATUS-2026-12-18-PHASE1.md | STATE NOTE (18 Dec 2026) | Phase 1 percent per product P05 to P13 (estimates), what changed, what blocks |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
