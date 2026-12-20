@@ -419,3 +419,5 @@ sumeet-vastu known limits,Junction-to-junction wall gap is silent but disclosed 
 sumeet-vastu 12-zone definition,Owner to confirm the 12-zone definition (CL-SUMV OWNER item),registry late update (PM),OWNER,owner decision,2026-12-17
 owner free-demo rule check,"Owner rule 17 Dec 2026: Townhall, DPDP, Vastu Draw, Rajat Sir, Projexa fixed at 10 of the product's own unit. Not yet verified that non-game products have such a mechanism",registry late update (PM),OPEN,verify in product code,2026-12-17
 owner decisions open (portfolio),Townhall key rotation; price; lawdata CSV; fallback address; GitHub secret for PR 2230; Resend sender,registry late update (PM),OWNER,owner decisions and secret steps,2026-12-17
+Phase 1 payment chain work W1 to W13,See portfolio/PHASE1-PAYMENT-CHAIN-ROADMAP-2026-12-20.md,PM,OPEN,builders and audits; owner decisions D1 to D7,2026-12-20
+"Grok reply and Meta own prompt (P1CHAIN-003, 005)",Owner to paste prompts 003 into Grok and 005 into Meta AI and return the replies,PM,OWNER,owner,2026-12-20
