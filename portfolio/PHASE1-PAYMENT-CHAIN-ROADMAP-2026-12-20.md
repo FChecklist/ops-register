@@ -51,3 +51,28 @@ All percentages are PM estimates, not proof. Nothing here counts as done until t
 
 ## Exit test for 100%
 All of W1 to W13 done; two independent audit passes on each deployed head; live versions match the registry; one test-mode run with duplicate-webhook and recovery cases recorded; third-party review finds no Major; owner decisions D1 to D7 written down.
+
+## Milestones, phases and waves to 100% (added 20 Dec 2026, 11:30 IST)
+
+Completion now: **55%** (console + MoneyPenny credits + IT Services by Rajat Agarwal). Nothing in this chain is deployed yet; the 55% is merged or PR-ready code plus the plan.
+
+| Phase | Wave | Work (roadmap id) | Weight | State |
+|---|---|---|---|---|
+| A. Code ready | A1 | MoneyPenny 0.5.7, IT Services 0.3.2, Townhall 0.3.4 merged (not deployed) | 20% | DONE |
+| A. Code ready | A2 | Console PR 35 (0.4.18) round 15, head 5da94be: tests 1706 pass / 1 timing flake (passes alone), tsc clean; audit pair PAY1-A15/B15 next (W1) | 8% | IN AUDIT QUEUE |
+| A. Code ready | A3 | IT Services PR 14 (0.3.3) credit-order race + dead-row alert; audits PAY3-A1/B1 running (W3, W4) | 7% | IN AUDIT |
+| A. Code ready | A4 | Remove payer-visible "Moneypenny", GSTIN, TAX INVOICE (W2) | 4% | NOT STARTED |
+| B. Proof | B1 | Duplicate-credit end-to-end tests (W5) | 6% | NOT STARTED |
+| B. Proof | B2 | Refund-hold runbook (W6); secret-name reconcile (W7, done, not yet filed) | 3% | W7 DONE |
+| C. Live state and keys | C1 | Read live state: MoneyPenny triggers/version, Townhall TEST_MODE, key presence by name (W8) | 4% | BLOCKED on free disk + test lock |
+| C. Live state and keys | C2 | Fresh random keys: RECONCILE_KEY both workers, ITS_SITE_KEY + ITS-side registration (W9). Values never printed | 5% | NOT STARTED |
+| D. Release | D1 | Deploy IT Services, then MoneyPenny (keep FX cron), then console (W10) | 10% | NOT STARTED |
+| D. Release | D2 | Test-mode end-to-end run (W11) | 8% | NOT STARTED |
+| E. Close | E1 | Architecture refresh + triple sync of versions (W12) | 5% | NOT STARTED |
+| E. Close | E2 | Third-party review + close gate in GATES.md (W13) | 5% | NOT STARTED |
+
+Milestones: M1 all code PRs merged (A2-A4) = 70%; M2 proof written (B) = 79%; M3 keys + live state ready (C) = 88%; M4 deployed and test-mode passed (D) = 100% of build; M5 registry synced and review closed (E). Percent shown counts E inside the 100%.
+
+Fastest order: finish audits (A2, A3) while A4 and B1 are built in parallel; C1 as soon as C: has 3 GB free; then D in one sitting. Estimate: 3-5 working days if no PR needs more than two further audit rounds.
+
+Blockers right now: C: has about 1.4 GB free (below the 1.5 GB working limit); the safe-to-delete repo list is still empty, so no clean repos could be removed yet. Owner decisions D1-D8 stay parked to the end; PM defaults apply.
