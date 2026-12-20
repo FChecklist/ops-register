@@ -421,3 +421,5 @@ owner free-demo rule check,"Owner rule 17 Dec 2026: Townhall, DPDP, Vastu Draw, 
 owner decisions open (portfolio),Townhall key rotation; price; lawdata CSV; fallback address; GitHub secret for PR 2230; Resend sender,registry late update (PM),OWNER,owner decisions and secret steps,2026-12-17
 Phase 1 payment chain work W1 to W13,See portfolio/PHASE1-PAYMENT-CHAIN-ROADMAP-2026-12-20.md,PM,OPEN,builders and audits; owner decisions D1 to D7,2026-12-20
 "Grok reply and Meta own prompt (P1CHAIN-003, 005)",Owner to paste prompts 003 into Grok and 005 into Meta AI and return the replies,PM,OWNER,owner,2026-12-20
+"DPDP build order: close firm invite hole; fix 9 anon RPCs; Monday mail to 09:00 IST + tests + deploy; reply handling; public customer page /p/<token>; dashboard refresh",Review done 20 Dec; PM plan sent to owner; build after payment chain,PM,PLANNED,owner yes before any live DB migration; retention sweep stays OFF until deletion rules approved,2026-12-20
+"IT Services PR 14 round 3 fixes (B2: 5 untrue statements, timeout test)",Builder a314b59e04e51a37b fixing; fresh audit pair after new head,PM,IN PROGRESS,A2 verdict pending,2026-12-20
