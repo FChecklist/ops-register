@@ -34,3 +34,6 @@ Phase 1 is still about 50 percent. Nothing new is live since Vastu Draw 1.2.0. T
 
 ## Owner items still open
 Mail sender and the pre-deploy steps for P09 (in the PR 24 CHANGELOG); lawyer approval of the privacy, terms and tick-box wording (portfolio/LAWYER-BRIEF-2026-12-18.md); DeepSeek sign-in; the parked key rotations; the 12-zone edge question for P13.
+
+## Correction 20 Dec 2026 (P13 row, line 13)
+Line 13 is out of date. The 12-zone table is in the product build (sumeet-vastu zones.js:41-47). Requirement 8 is deferred to a later release (sumeet-vastu README.md:58). After the 20 Dec 2026 reconciliation, checklists/CL-SUMV.csv has 16 YES and 3 NO rows.
