@@ -1,6 +1,6 @@
 # P1CHAIN replies: analysis by the project manager (20 Dec 2026)
 
-Replies are leads, never gates. Time stamps are the paste time in chat; the GitHub commit time of this file is official. Replies seen so far: ChatGPT (P1CHAIN-001), Gemini (002), DeepSeek (004), Meta AI (answered the DeepSeek prompt by mistake; its own prompt 005 is still to be sent). Grok (003) and Copilot (006) not yet received.
+Replies are leads, never gates. Time stamps are the paste time in chat; the GitHub commit time of this file is official. Replies seen so far: ChatGPT (P1CHAIN-001), Gemini (002), DeepSeek (004), Meta AI (answered the DeepSeek prompt by mistake; its own prompt 005 is still to be sent). Copilot (006) received. Grok (003) not yet received.
 
 ## What each AI could open
 - ChatGPT: registry files and code files in four repos (all four repos are PUBLIC: itservices-site, moneypenny, corporate-console, townhall-records). Not the PR 35 generated docs (they are on the PR branch, not master).
@@ -37,3 +37,12 @@ Replies are leads, never gates. Time stamps are the paste time in chat; the GitH
 
 ## Scoring (checked findings only)
 ChatGPT: strongest; several findings confirmed by the PM, one file attribution wrong. Gemini: good documents-versus-behaviour catches; some code claims stale. DeepSeek and Meta: all GUESS, useful as a requirements checklist only.
+
+## Copilot (P1CHAIN-006): analysis
+- Read pasted text only; all findings are GUESS. It wrote 12 Bun test specs with a placeholder harness.
+- Likely failing today: only the /pay/check poll case (T04), which the round-14 audits proved and round 15 fixes. Quote claim (T03) was fixed in round 11. Release visibility (T06, T07) was fixed in round 14 and confirmed by audit A14.
+- Weak tests: T03 and T04 test the default state where the claim never shows; the real bugs need a MoneyPenny failure or a review status. /pay/check is a POST. T05 belongs in a client test because round 15 makes the server return codes only.
+- T11 (refund reversal) fails by design until Phase 2; Phase 1 uses a manual refund hold.
+- Missing: concurrent credit-order race, dead-row alert, second payment on a paid order, refund before delivery.
+- Its plan allocates exactly 24 sequential hours with no audit rounds; most owner questions are code questions the PM answers.
+- Used as a starting spec for W5 in the roadmap.
