@@ -34,10 +34,10 @@ For owner rulings (CL-RULES-*): Live = ruling in force and seen; Built = ruling 
 | CL-RULES-WORDS | Owner rulings: words, names, address, 139 mark, tone | checklists/CL-RULES-WORDS.csv | 15 | 12 | 0 | 3 | 0 | 0 | 0 | 2026-12-02 | BOSS (owner needed on 1) |
 | CL-RULES-MONEY-PROCESS | Owner rulings: prices, payments, audits, mail, process, status words | checklists/CL-RULES-MONEY-PROCESS.csv | 15 | 4 | 0 | 10 | 0 | 1 | 0 | 2026-12-02 | BOSS (owner needed on 3) |
 | CL-VDRW | Vastu Draw / AstroVastu (vastu-draw.pages.dev): commercial release checklist, 100 points from plans/P10-VDRW-commercial-release-plan-2026-12-10.md | checklists/CL-VDRW.csv | 100 | 84 | 0 | 0 | 0 | 7 | 9 | 2026-12-14 | owner (licence, privacy/terms wording, price, deploy) |
-| CL-SUMV | Sumeet Vastu Project P13 (stage 1, mobile web app) | checklists/CL-SUMV.csv | 19 | 0 | 0 | 0 | 0 | 19 | 0 | 2026-12-17 | BUILDER (build), OWNER (12-zone definition) |
+| CL-SUMV | Sumeet Vastu Project P13 (stage 1, mobile web app) | checklists/CL-SUMV.csv | 19 | 16 | 0 | 0 | 0 | 3 | 0 | 2026-12-20 | BUILDER (build), OWNER (12-zone definition) |
 | CL-LALKTB | Jyotish / Lal Kitab Horary (LALKITAB group, code LALKTB): commercial release checklist, 100 points from plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | checklists/CL-LALKTB.csv | 100 | 28 | 0 | 0 | 0 | 39 | 33 | 2026-12-10 | owner (licence, third-party material, hosts, data, deploy) |
 | CL-TOWNHALL-100 | Added to this index on 13 Dec 2026 (it existed as a CSV but had no row) | checklists/CL-TOWNHALL-100.csv | 100 | 29 | 0 | 0 | 0 | 57 | 14 | 2026-12-13 | BOSS |
-| TOTAL | | | 513 | 175 | 3 | 75 | 0 | 192 | 68 | 2026-12-13 | |
+| TOTAL | | | 513 | 191 | 3 | 75 | 0 | 176 | 68 | 2026-12-20 | |
 
 Every checklist row has these columns: point_no (CL-AREA-NN), point, done_means_YES_when, status, version_now, version_history (pointer to version-history.csv rows), release_date, repo, file_path, pr_or_commit, test_file_and_count, audit_ref (audits.csv line numbers), pending_ids (pending.csv items), next_action, owner_needed, last_updated, from_checklist_50.
 
