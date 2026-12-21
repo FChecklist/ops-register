@@ -5,6 +5,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | File | Class | Purpose (read when) |
 |---|---|---|
 | README.md | CANONICAL | this index |
+| project-1526/README.md | CANONICAL | 1526 points completion project (Phase 1): plan, rules, counts, parked points |
+| project-1526/PHASE1-1526-TRACKER.csv | CANONICAL | One row per point of the 1526 points project: status, wave, executor, evidence |
 | HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
 | plans/P10-VDRW-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 10 (Vastu Draw) audit and 100-step commercial release plan |
 | plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 11 (Jyotish / Lal Kitab) audit and 100-step commercial release plan |
