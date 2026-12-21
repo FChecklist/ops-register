@@ -24,7 +24,7 @@ Reply: start your reply with the line `PROMPT ID: GAMES-BRD-TRD-001-GEMINI`
 6. Never say a test passed, a page opened, a payment worked or a build ran unless you saw the output yourself. "Desk-check" means you read the code and walk the flow on paper. Say where it would break.
 7. No legal wording. Where the law matters, write "draft for the owner and a lawyer".
 8. Owner demo links with the count fixed at 100 exist ONLY for AI testing. The public free tier is 10 games (owner decision recorded 17 Dec 2026 in the registry work log; the code enforcement is UNVERIFIED). Never treat the 100-count demo as a product fact.
-9. OUT OF SCOPE: three hidden games (Tic Tac Toe, Snakes and Ladders, Luck By Chance). They exist in the shared engine and are hidden from the public. Do not review them, do not list their rules, do not suggest fixes for them. Ignore their folders.
+9. OUT OF SCOPE: additional games that exist in the shared engine but are hidden from the public. Do not review them, do not list their names or rules, do not suggest fixes for them. Ignore their folders.
 10. Use GET requests only. Never put personal data in a URL or query string.
 
 ## 2. SCOPE
@@ -134,7 +134,7 @@ IMPORTANT: several repos do NOT use `master` as their default branch. Always rea
 - Tools (VERIFIED): tools/conformance.ts, tools/drift.ts, tools/load.ts, tools/shapes.ts, tools/vendor.ts, tools/journey/ (5 files), tools/sim/ (7 files)
 - Tests (VERIFIED by tree): tests/ folders exist for the hidden games (out of scope); no other test folder is listed
 - CI: NO .github folder in this repo (VERIFIED by tree). How the shared tests run is UNVERIFIED.
-- HIDDEN, OUT OF SCOPE (mention only): packages/tictactoe/, packages/snakes/, packages/luck/ and the owner test folders for them.
+- HIDDEN, OUT OF SCOPE: hidden game packages and their owner test folders are excluded from this review and not listed here.
 
 ### 3.7 moneypenny (MoneyPenny credits: the multi-tenant credit ledger and the payment rail)
 - URL: https://github.com/FChecklist/moneypenny

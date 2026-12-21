@@ -40,8 +40,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-20/DPDP-REV-1-firm-customer-publicpage.md | AUDIT REPORT (20 Dec 2026) | Read-only DPDP review: firm registration, customers, multi-customer, customer self-service, public policy page; Critical open invite link |
 | audit-reports/2026-12-20/DPDP-REV-2-mail-replies-timers.md | AUDIT REPORT (20 Dec 2026) | Read-only DPDP review: Monday email (06:00 IST, not deployed), replies, all scheduled processes |
 | portfolio/P1CHAIN-REPLIES-ANALYSIS-2026-12-20.md | STATE NOTE (20 Dec 2026) | PM analysis of the first four AI replies on the Phase 1 payment chain: what was checked, where they agree, new items N1 to N7 |
+| ai-prompts/DPDP/ (GEMINI-DPDP-REVIEW-PROMPT.md, DPDP-BRD.md, DPDP-BRD-GAP.md) | AI PROMPT: Gemini review of DPDP product against the BRD; BRD text; PM gap report (21 Dec 2026) |
+| ai-prompts/GEMINI-GAMES-BRD-TRD-REVIEW-PROMPT.md | AI PROMPT: Gemini review of the games BRD and TRD (home, console, bingo, housie, lucky draw, MoneyPenny credits, IT Services); public repos only, no secrets | 21 Dec 2026 |
 | ai-prompts/RUN/prompts/P1CHAIN-001..006 (six prompts), P1CHAIN-COMMON.md, P1CHAIN-BUNDLE-FOR-GEMINI.md | AI PROMPTS (20 Dec 2026) | Six free-chat AI prompts for Phase 1 payment chain audit and the next 24 hours; common brief; one-file bundle for Gemini |
-| ai-prompts/GEMINI-GAMES-BRD-TRD-REVIEW-PROMPT.md | AI PROMPT (21 Dec 2026) | Gemini review prompt for the games platform: role and rules, repo map (9 repos, default branches), BRD, TRD with file:line citations, current-state table, gap-list task |
 | projects/P13/12-ZONE-DEFINITION-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | 12-zone chakra table read from the owner's image; one edge question open (image file: projects/P13/12-zone-chakra-owner-image-2026-12-18.png) |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
