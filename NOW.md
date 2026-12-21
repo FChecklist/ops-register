@@ -1,3 +1,4 @@
+## CURRENT STATE POINTER (21 Dec 2026): read portfolio/STATUS-2026-12-21.md first (Phase 1 about 50%, all PRs open, nothing merged or deployed).
 # Now (read this first on every 30-minute tick)
 
 ## CURRENT STATE POINTER (17 Dec 2026, evening): read portfolio/STATUS-2026-12-17-EVENING.md and portfolio/PLAN-100-PERCENT-2026-12-17.md first. Live today: Vastu Draw 1.1.0, DPDP 0.2.10, RajatSir 1.4.5; Sumeet Vastu preview 0.1.4. Proven stays 0 of 7.
