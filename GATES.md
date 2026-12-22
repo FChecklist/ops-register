@@ -46,10 +46,10 @@ How to use: answer every question with exactly YES or NO, in order, in writing (
 5. Verdict first line "AUDIT: PASS" or "AUDIT: FAIL", then "Head audited: <sha> (independent session)", findings by severity, not-verified list? NO -> fix the format.
 6. Did I NOT push/merge/deploy? NO -> violation.
 7. 139 RULE: did I check every changed page and e-mail template for the Devanagari १३९ mark (static, no Latin, no other script, not in any dictionary) and run the mark test with a plant? NO -> do.
-Two independent PASS on the same head = the only way to merge. A new commit = both audits again.
+One independent PASS on the same head = the only way to merge (owner decision, 22 Dec 2026, replacing the earlier two-PASS rule). A new commit = a new audit. Any Critical or Major finding is still FAIL, and INCOMPLETE is not PASS.
 
 ## GATE D: DEPLOY (BOSS only, never Vercel; Cloudflare recipes in the product STATE note)
-1. Two independent AUDIT: PASS posted on the PR for the exact head? NO -> STOP.
+1. One independent AUDIT: PASS posted on the PR for the exact head (owner decision, 22 Dec 2026)? NO -> STOP.
 2. Rollback deployment id read from Cloudflare and written down BEFORE deploying? NO -> do it.
 3. Money switches unchanged (PAY_VIA_CONSOLE "0", no DEMO_GAME, SEND_ENABLED exact)? NO -> STOP.
 4. For anything touching Vercel, domains, keys, prices, payments, legal text: did the owner say yes in chat? NO -> STOP, ask the owner.
