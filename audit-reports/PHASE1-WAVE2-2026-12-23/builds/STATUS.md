@@ -109,7 +109,7 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - tambola PR 83: new head a92d5746 (CI green: typecheck and each-file). The three failing test files were wording and one guide title over 70 characters, not regressions; no assertion removed. Round-2 independent audit started.
 - vastu-draw PR 61: round 2 FAIL (1 Major: the hide rule blanks privacy, terms, 404 and sample pages at 1000 px and wider). Builder fixing; round 3 audit follows.
 
-## Update 23 Dec 2026, 17:25 IST
+## Update 23 Dec 2026, 17:12 IST
 - tambola PR 83 (head a92d5746): round-2 independent audit PASS (0 Critical, 0 Major, 4 Medium, 8 Minor); CI green (351 files, 5,152 pass). The Mediums: help-guide body still says "employee ID" (REG-S1316), some organizer-screen labels not renamed (REG-S0209), one AI-prompt page string, pause tick boxes can be under 44 px on wide screens (REG-S0482). About 90 console strings were reworded by the builder; the owner should see them before approving. File: audit-tambola-83-round2.md. 17 rows remain owner decisions.
 - vastu-draw PR 61: round 2 FAIL then round 3 PASS on head e5a4abe8 (files audit-vastu-draw-61-round2-FAIL.md, audit-vastu-draw-61-round3.md). For the owner: 761 to 999 px now gets the phone screen; laptop keyboard keys are gone; bottom-bar buttons touch.
 - bingo PR 38 (head d1dd7f97): CI green; independent audit started. projexa PR 527: required Test job failed on an unrelated 10-second timeout; rerun still running.
