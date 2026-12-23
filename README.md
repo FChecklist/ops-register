@@ -249,6 +249,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/registry-evidence-results.csv | CANONICAL | Row detail of the 92 registry-evidence checks (claim, verdict, evidence, reason) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/held-pass-no-file-cited.txt | CANONICAL | The 6 PASS rows held OPEN because their evidence names no file |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
+| audit-reports/PHASE1-WAVE2-2026-12-23/harness/harness-22-audit.md | CANONICAL | Independent audit (PASS, 0 Major, 4 Medium, 9 Minor) of rulecheck-harness PR 22 on head afe9fc60 and of its 30 PASS rows: 26 confirmed, 4 weak |
+| audit-reports/PHASE1-WAVE2-2026-12-23/harness/harness-22-rows.csv | CANONICAL | Per-row verdicts of that audit (CONFIRMED, WEAK, NOT SUPPORTED) for the 30 PASS rows of the 100-player run |
+| audit-reports/PHASE1-WAVE2-2026-12-23/harness/scenarios-100-ownerA.csv | CANONICAL | Builder verdicts for the 134 rows of the 100-player run 51358534633 under the owner A wording (30 PASS, 0 FAIL, 104 NOT_RUN) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/dp-audit-results-2026-12-23.csv | CANONICAL | Independent read-only audit of 183 rows that needed no owner (past records, settled rules, process rules): 108 PASS, 12 FAIL, 63 NOT_VERIFIABLE; 99 PASS rows moved to AUDITED |
 
