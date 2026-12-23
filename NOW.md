@@ -1,3 +1,5 @@
+## CURRENT STATE POINTER (23 Dec 2026, 30-min tick): read project-1526/PROGRESS-LOG-2026-12-22.csv first. Done today: wave-1 results in PR 350 (head 2fd8ec2, open, not merged); payment-test inventory in PR 350; lane C tracker update 112 rows OPEN to AUDITED in PR 351 (open, not merged; lanes A and B held). Open: owner decisions D3 to D11, partner-laptop and copy-inventory checks still running, Gemini audit not done. Tambola CI red on 1270c5f was recorded on 22 Dec and not re-checked today.
+
 ## CURRENT STATE POINTER (22 Dec 2026, reminder tick): read project-1526/PROGRESS-LOG-2026-12-22.csv first (PR 337). Done today: PR 336 merged (lane D, 86 rows AUDITED, not DONE; merge 6ff8319). Open: PR 338 DPDP 100-step plan (planning only); tambola CI red on 1270c5f (10 AM/PM case failures, owner decision pending); PR 80 gamelog title audit FAIL on release record, fix on same branch; OnePlus reachable over USB + SSH; DPDP points 19-37 text still missing.
 
 ## CURRENT STATE POINTER (21 Dec 2026): read portfolio/STATUS-2026-12-21.md first (Phase 1 about 50%, all PRs open, nothing merged or deployed).
