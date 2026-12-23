@@ -9,7 +9,7 @@ Gate words: Built = PR open. Audited = independent PASS on the exact head with g
 | corporate-luckydraw | 33 | 5293f305907e9eaf1f92596090c7ba6a6aeef74b | typecheck and each-file pass (2,424 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 7 Minor) | 2 / 1 / 3 / 0 |
 | corporate-console | 37 | 183e1837ec947f912460bf1404892c0da4f8ae98 | bun test 1,758 pass, 0 fail; pay proof pass | AUDIT: PASS (0 Critical, 0 Major, 0 Medium, 6 Minor) | 3 / 0 / 6 / 0 |
 | corporate-home | 29 (superseded, see below) | 56adbef | CI green (the informational "outside links" check fails on the base branch too) | not audited: base found to be not what is live | 5 / 2 / 12 / 4 (first pass, on the default branch) |
-| corporate-bingo | 37 | 20bf3abd8c54a8150846be04cf8149c9407cb703 | typecheck, zgame-source, each-file pass | audit running | 4 / 2 / 12 / 1 |
+| corporate-bingo | 37 | 20bf3abd8c54a8150846be04cf8149c9407cb703 | typecheck, zgame-source and each-file pass | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 7 Minor) | 4 / 2 / 12 / 1 |
 | corporate-tambola (web side, 30 rows) | in progress | | | | |
 | corporate-tambola (server side, 31 rows) | 82 | 5a3f6886b429d4531d203b48244c49ad76ca7930 | typecheck and each-file pass (350 files, 5,133 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 6 Minor) | 2 / 0 / 21 / 8 |
 | vastu-draw (mobile-only layout, owner A 23 Dec) | in progress | | | | |
@@ -28,6 +28,7 @@ Files here: `audit-<repo>-<pr>.md` (audit verdict and findings) and `builder-<re
 ## Not verified
 - Fail-before-fix was judged by reading, not by running the base.
 - Nothing live or in a browser was checked.
+- bingo 37, Medium: `tools/sim2/scenarios/ui/s06-lifecycle.mjs:27` still checks that Submit is disabled until a box is ticked; after this PR the button is never disabled, so that browser scenario will report FAIL when next run. sim2 is not run in CI, so CI stayed green. It is a wrong test tool, not a wrong product; fix before sim2 is used as evidence.
 
 ## IMPORTANT: the audited branch is not always what is live (found 23 Dec 2026)
 All wave-2 code audits and fixes are against each repo's default branch. Comparing with the commit live today (from each site's version.json):
