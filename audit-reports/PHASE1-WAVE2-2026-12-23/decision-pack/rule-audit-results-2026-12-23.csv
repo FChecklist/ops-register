@@ -1,0 +1,213 @@
+point_id,batch,verdict,tracker_action,evidence,reason
+P1-139-MARK,DP2-D,NOT_VERIFIABLE,kept OPEN,,needs all 16 live hosts and real e-mails; most hosts not in the folders
+P1-AUD-GAP,DP2-D,NOT_VERIFIABLE,kept OPEN,,"named repos (projexa, compliance-tracker, etc.) are not in the folders"
+P1-BINGO-DATA,DP2-D,PASS,OPEN to AUDITED,corporate-bingo/apps/edge/src/worker.ts:2179 winner override route still exists,
+P1-BINGO-PDF,DP2-D,PASS,OPEN to AUDITED,"corporate-bingo/apps/edge/src/lifecycle.ts:274 report e-mail carries a link, not a PDF",
+P1-G13,DP2-D,NOT_VERIFIABLE,kept OPEN,,"needs GitHub, memory and every part's repo; many not in the folders"
+P1-G14,DP2-D,FAIL,kept OPEN,C:/ct/ops-register-1526/NOW.md:36 monitoring and 7-day watcher NOT done,
+P1-HOU-UX,DP2-D,NOT_VERIFIABLE,kept OPEN,,defects are run-time behaviours needing UAT on a live page
+P1-MINOR-ALL,DP2-D,NOT_VERIFIABLE,kept OPEN,,176 findings across repos not in the folders; no closure list to check
+P1-MNP-FX,DP2-D,NOT_VERIFIABLE,kept OPEN,,needs live Moneypenny /health
+P1-OPS-STALE,DP2-D,FAIL,kept OPEN,"C:/ct/ops-register-1526/NOW.md:1 state pointer dated 23 Dec 2026, not 7 Dec",
+P1-SUMEET-P13,DP2-D,NOT_VERIFIABLE,kept OPEN,,needs the live preview page; repo not in the folders
+REG-S0209,DP2-A,FAIL,kept OPEN,"corporate-console/public/screens/mygames.js:23 heading ""My games""; tambola apps/web/public/console.js:633 ""I understand""",
+REG-S0213,DP2-A,FAIL,kept OPEN,"corporate-tambola/apps/web/public/guide.js:112 ""A personal link plays on one phone only""",
+REG-S0217,DP2-A,FAIL,kept OPEN,corporate-tambola/apps/edge/src/worker.ts:1982 mobile-mode game refuses join without mobile number,
+REG-S0229,DP2-A,NOT_VERIFIABLE,kept OPEN,,Payframe overlay exists (console packages/game-pack/zc-flow.js:803) but housie still serves its own console.html/pay.html; staying on console domain needs live navigation
+REG-S0231,DP2-A,NOT_VERIFIABLE,kept OPEN,,What the payer sees inside the live payframe needs a live payment page
+REG-S0239,DP2-A,FAIL,kept OPEN,"corporate-tambola/apps/edge/src/modes.ts:27 ""Pressing Start has no size limit""",
+REG-S0273,DP2-A,PASS,OPEN to AUDITED,tambola packages/beacon/src/phone-runtime.ts:633 last call window = one call gap; engine/test/surprise.test.ts:168 unawarded listed,
+REG-S0292,DP2-A,PASS,OPEN to AUDITED,tambola apps/edge/src/lifecycle.ts:358 organizer/host/co-host details and AI log kept 365 days,
+REG-S0293,DP2-A,FAIL,kept OPEN,tambola apps/edge/src/lifecycle.ts:5 only winners record remains; gamerecord.ts:2 no seat/ID kept,
+REG-S0299,DP2-A,FAIL,kept OPEN,"corporate-tambola/apps/web/public/console.js:632-633 tick boxes ""I understand that after...""",
+REG-S0300,DP2-A,PASS,OPEN to AUDITED,"tambola apps/web/public/zc.js:1289 customer text says ""Delete"", ""erase"" only in code identifiers",
+REG-S0301,DP2-A,PASS,OPEN to AUDITED,tambola apps/web/public/*.html no we/our; consent.js:14 only approved billing line,
+REG-S0307,DP2-A,PASS,OPEN to AUDITED,"tambola apps/web/public/index.html:114 ""You (the company) give the prizes directly""; no ""100% secure""",
+REG-S0308,DP2-A,PASS,"kept OPEN (PASS, citation not confirmed)","No ""no data is taken"" in any snap2 public folder (grep zero matches)",
+REG-S0338,DP2-A,FAIL,kept OPEN,corporate-bingo/apps/edge/src/people.ts:4 PERSONAL link per listed person plus common link,
+REG-S0388,DP2-D,FAIL,kept OPEN,corporate-bingo/apps/edge/src/worker.ts:2179 override route lets Organizer/Host change a prize winner,
+REG-S0398,DP2-D,NOT_VERIFIABLE,kept OPEN,,required sender is in a memory file not in the folders; addresses redacted in the claim (code: corporate-bingo/apps/edge/wrangler.toml:20)
+REG-S0407,DP2-D,PASS,OPEN to AUDITED,corporate-bingo/KNOWLEDGE.md:6; apps/web/test/console-voice.test.ts:18 guards no I/my strings,
+REG-S0409,DP2-D,PASS,OPEN to AUDITED,corporate-bingo/apps/web/test/wording-guard.test.ts:29 scans pages; grep finds no We/Our/players,
+REG-S0449,DP2-C,FAIL,kept OPEN,"corporate-luckydraw/apps/edge/src/invite-only.ts:8 says ""Your ID list"" (ID alone)","Identifier wording not the full four-group form on Lucky Draw; tambola empid.ts:33 says ""employee ID"" only"
+REG-S0450,DP2-C,FAIL,kept OPEN,"corporate-bingo/apps/web/public/index.html:10 fairness line lacks ""digitally signed""",Bingo fairness line is not the exact line; housie trust.html:21 has it
+REG-S0458,DP2-A,FAIL,kept OPEN,"tambola apps/edge/src/modes.ts:59 ""anyone with the link""; guide.js:112 personal link",
+REG-S0460,DP2-C,FAIL,kept OPEN,corporate-luckydraw/apps/edge/src/people.ts:223 caps family invites at 4 not 1-10,Housie console.js:264 offers only 0 to 4; range 1 to 10 not present
+REG-S0465,DP2-C,FAIL,kept OPEN,"corporate-bingo/apps/web/public/terms.html:34 lists Tic Tac Toe, Luck by Chance rules",Hidden games still listed in game terms contents (same on housie and lucky draw terms)
+REG-S0481,DP2-C,NOT_VERIFIABLE,kept OPEN,,Needs rendered contrast measurement of every text pair in light and dark on all five live sites
+REG-S0482,DP2-C,FAIL,kept OPEN,corporate-tambola/apps/web/public/app.css:299 .tdots button is 14px,Tap target below 44 px (same app.css in bingo and lucky draw)
+REG-S0484,DP2-C,NOT_VERIFIABLE,kept OPEN,,Subjective screen-by-screen judgement and live animation behaviour needed
+REG-S0486,DP2-C,FAIL,kept OPEN,"corporate-bingo/apps/web/public/about.html:46 version line, no /changes link",Bingo footer does not link /changes
+REG-S0487,DP2-C,NOT_VERIFIABLE,kept OPEN,,Needs live walk-through of every game state on every site
+REG-S0488,DP2-C,NOT_VERIFIABLE,kept OPEN,,Needs live error states on every site; not settled by files
+REG-S0491,DP2-C,NOT_VERIFIABLE,kept OPEN,,Needs live in-game screen inspection on housie/bingo/lucky draw
+REG-S0493,DP2-C,FAIL,kept OPEN,corporate-console/public/index.html:18 console has no brand-kit copy or checksum test,Repo search finds no brand kit in console; home default also has none
+REG-S0497,DP2-C,FAIL,kept OPEN,"corporate-tambola/apps/web/public/terms.html:54 names city ""New Delhi""",City named on terms (also bingo terms.html:34 and lucky draw terms.html:34)
+REG-S0503,DP2-C,NOT_VERIFIABLE,kept OPEN,,Storage-before-choice and GPC/DNT need runtime check on all sites; home live 2.6.6 is on unmerged PR 30/31
+REG-S0508,DP2-C,NOT_VERIFIABLE,kept OPEN,,Subjective review of every sentence on five sites; home live 2.6.6 is on unmerged PR 30/31
+REG-S0510,DP2-C,FAIL,kept OPEN,corporate-console/public/index.html:18 console has no language dropdown,Console ships only copy/en.json; no language selector
+REG-S0511,DP2-C,FAIL,kept OPEN,corporate-tambola/apps/web/public/index.html:3 no hreflang anywhere in any repo,Zero hreflang tags found across all five repos
+REG-S0512,DP2-C,NOT_VERIFIABLE,kept OPEN,,Translation review process is an owner/process matter not settled by files
+REG-S0513,DP2-A,FAIL,kept OPEN,"tambola apps/web/public/console.js:583 table header ""Personal link""",
+REG-S0515,DP2-C,NOT_VERIFIABLE,kept OPEN,,No US-market pages exist in these folders to check
+REG-S0516,DP2-C,NOT_VERIFIABLE,kept OPEN,,Spelling decision still open (owner decision)
+REG-S0518,DP2-C,NOT_VERIFIABLE,kept OPEN,,Chat widget source not in these folders; no chat found in any repo
+REG-S0520,DP2-C,NOT_VERIFIABLE,kept OPEN,,Chat widget source and mount not in these folders; no widget script tag found
+REG-S0521,DP2-C,NOT_VERIFIABLE,kept OPEN,,Chat widget source not in these folders; recording behaviour needs runtime
+REG-S0524,DP2-B,NOT_VERIFIABLE,kept OPEN,,Home live line 2.6.6 is on unmerged PR 30/31 (default branch is 2.6.4); no support-message/screenshot feature found in housie apps/edge/src to check on the other sites
+REG-S0550,DP2-A,NOT_VERIFIABLE,kept OPEN,,Open PR count and repo visibility need GitHub; not in snapshot files
+REG-S0551,DP2-A,NOT_VERIFIABLE,kept OPEN,,100M-case smoke run output not in the folders
+REG-S0574,DP2-D,NOT_VERIFIABLE,kept OPEN,,default branch setting and open PR count need GitHub; docs/KNOWLEDGE.md exists in corporate-luckydraw
+REG-S0585,DP2-D,FAIL,kept OPEN,corporate-console/CHANGELOG.md:6 0.5.0 is OD-2; no notify-me string anywhere in repo,
+REG-S0586,DP2-D,NOT_VERIFIABLE,kept OPEN,,open PR count and default branch need GitHub; docs/KNOWLEDGE.md and packages/game-pack/zc-flow.js exist
+REG-S0587,DP2-C,FAIL,kept OPEN,corporate-console/public/gamesbar.js:1 is bar v3; game sites ship v6,"Bar copy differs: games v6, console v3, home default v2"
+REG-S0588,DP2-C,FAIL,kept OPEN,corporate-bingo/apps/web/public/terms.html:34 lists hidden games' rule sections,Hidden games still listed in game-site terms
+REG-S0591,DP2-C,FAIL,kept OPEN,corporate-tambola/apps/web/public/index.html:3 no hreflang; other rules breached,"Standard not fully applied (hreflang, fairness line, address lines fail)"
+REG-S0592,DP2-C,NOT_VERIFIABLE,kept OPEN,,Needs live smoke runs on a phone width; not in files
+REG-S0593,DP2-C,NOT_VERIFIABLE,kept OPEN,,corporate-push and IT Services repos not in these folders
+REG-S0596,DP2-C,NOT_VERIFIABLE,kept OPEN,,Needs live GET of external pages
+REG-S0637,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S0639,DP2-C,FAIL,kept OPEN,"corporate-tambola/apps/web/public/terms.html:54 says ""the seats of the game""","Word ""seats"" used in visible terms text"
+REG-S0641,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; size and position need render; all e-mail templates not fully checkable
+REG-S0642,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S0643,DP2-C,NOT_VERIFIABLE,kept OPEN,,Subjective tone judgement; home live 2.6.6 is on unmerged PR 30/31
+REG-S0647,DP2-C,NOT_VERIFIABLE,kept OPEN,,US sites (Townhall) not in these folders
+REG-S0651,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S0653,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S0656,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S0657,DP2-C,FAIL,kept OPEN,"corporate-home/docs/KNOWLEDGE.md:1 exists only under docs, not root",No KNOWLEDGE.md in home root; release line 2.6.6 not on default branch
+REG-S0659,DP2-C,NOT_VERIFIABLE,kept OPEN,,Needs a live phone journey
+REG-S0695,DP2-A,NOT_VERIFIABLE,kept OPEN,,marketing-ledger merge history not in the folders (shallow clones)
+REG-S0868,DP2-A,PASS,OPEN to AUDITED,"ops-register-1526/state/TAMBOLA-STANDARD-2026-12-02.md:333 99 YES/NO checks, 8 topics; COMPARE files exist",
+REG-S1027,DP2-D,NOT_VERIFIABLE,kept OPEN,,open PR totals over 57 repos need GitHub
+REG-S1161,DP2-D,NOT_VERIFIABLE,kept OPEN,,workstream label with no testable end state; rupee prices remain in corporate-bingo/apps/web/public/pricing.html:4 and CI exists in .github/workflows/tests.yml
+REG-S1163,DP2-D,NOT_VERIFIABLE,kept OPEN,,covers home (unmerged PR 30/31 live line) and ttt/snakes/luck (owner stopped work on these games 23 Dec 2026)
+REG-S1238,DP2-B,NOT_VERIFIABLE,kept OPEN,"corporate-tambola apps/web/test/zc-flow-step4.test.ts:51 (logo needs a name, by rule)",Whether a logo upload still redraws the form and kills Save needs a live console run
+REG-S1243,DP2-B,FAIL,OPEN to AUDITED (finding-style row: FAIL means the defect is gone),packages/beacon/src/control.ts:323 full gap after Resume; test resume-full-gap.test.ts:33 (S06 case),Finding-style: defect is gone (first number after Resume now waits a full gap)
+REG-S1244,DP2-B,NOT_VERIFIABLE,kept OPEN,,Past game event (27/28 Oct); whether the 2-minute delay is now explained needs a live game run
+REG-S1245,DP2-B,NOT_VERIFIABLE,kept OPEN,,Findability of the number board by an organizer needs a live usability run
+REG-S1248,DP2-B,NOT_VERIFIABLE,kept OPEN,,"Prospect's wish (data e-mailed then deleted); needs an owner decision, not a code fact"
+REG-S1250,DP2-B,NOT_VERIFIABLE,kept OPEN,,Past event (replacement free game on 28 Oct); live D1 record not in the snapshot
+REG-S1251,DP2-B,NOT_VERIFIABLE,kept OPEN,,Past event timing (publish 10:39:38 vs 10:30); needs live game logs
+REG-S1252,DP2-B,NOT_VERIFIABLE,kept OPEN,,"Blank prize texts on a copied game need a live clone run; zc-flow-prizes.js:37 saves text empty, not settled by tests"
+REG-S1253,DP2-B,NOT_VERIFIABLE,kept OPEN,,Prospect feedback with no recorded claim point; nothing in code to check
+REG-S1255,DP2-B,NOT_VERIFIABLE,kept OPEN,,Past event (sixth invitee never joined); needs live game data
+REG-S1257,DP2-B,NOT_VERIFIABLE,kept OPEN,,Late public beacon numbers are a live network fact; needs a live game run
+REG-S1288,DP2-B,NOT_VERIFIABLE,kept OPEN,,"Covers all 6 games; owner stopped work on Tic Tac Toe, Snakes and Ladders, Luck by Chance (23 Dec 2026)"
+REG-S1289,DP2-B,NOT_VERIFIABLE,kept OPEN,corporate-bingo vendor/game-core/packages/manifest/src/games.ts:4,"Covers all 6 games (owner stopped work on three, 23 Dec 2026); no test that labels never reach customers"
+REG-S1290,DP2-B,FAIL,kept OPEN,corporate-bingo docs/TEST_HANDOFF.md:56 Bingo has no manual start or host-called numbers,Tambola has caps (control.ts:418; worker.ts:1722) but Bingo lacks the host-called modes
+REG-S1291,DP2-D,NOT_VERIFIABLE,kept OPEN,,"rule covers TTT, Snakes and Luck: owner stopped work on this game (23 Dec 2026); start behaviour also needs run time"
+REG-S1292,DP2-B,NOT_VERIFIABLE,kept OPEN,packages/beacon/src/phone-runtime.ts:81 paused by Organizer or a Host,Covers all 6 games; owner stopped work on three (23 Dec 2026); freeze on phones needs a live run
+REG-S1293,DP2-D,NOT_VERIFIABLE,kept OPEN,,covers Snakes and Luck: owner stopped work on this game (23 Dec 2026)
+REG-S1298,DP2-B,NOT_VERIFIABLE,kept OPEN,corporate-tambola apps/web/public/z.js:877 CLAIM button; claim-ui-pages.test.ts:110,Housie covered; Bingo golden Claim button has no test in corporate-bingo apps/web/test
+REG-S1299,DP2-B,NOT_VERIFIABLE,kept OPEN,,"Covers TTT, Snakes, Luck: owner stopped work on this game (23 Dec 2026); Lucky Draw alone cannot settle the row"
+REG-S1301,DP2-B,NOT_VERIFIABLE,kept OPEN,,Covers all 6 games; owner stopped work on three (23 Dec 2026); row text also truncated
+REG-S1303,DP2-B,FAIL,kept OPEN,corporate-tambola apps/edge/src/clone.ts:7 withPeople copies the old game's people list,Rule says a copy never carries the people list; Housie clone can
+REG-S1304,DP2-A,NOT_VERIFIABLE,kept OPEN,,Simplicity of organizer flow needs live walk; TTT/Snakes/Luck not in folders
+REG-S1305,DP2-B,PASS,OPEN to AUDITED,bingo vendor/game-core/packages/core/src/flow.ts:5-12 six steps; tambola pack/zc-flow.js:15-20 five; zc-flow-shell.test.ts:24,
+REG-S1308,DP2-A,NOT_VERIFIABLE,kept OPEN,,Game durations are run-time behaviour; TTT/Snakes/Luck not in folders
+REG-S1312,DP2-A,FAIL,kept OPEN,"tambola apps/edge/src/empid.ts:8 EMP_CLEAN_FROM_MS = 0, no old game keeps old rule",
+REG-S1315,DP2-A,FAIL,kept OPEN,tambola apps/edge/src/worker.ts:1982 asks mobile; bingo idonly.ts:3 ID-only off unless env set,
+REG-S1316,DP2-A,FAIL,kept OPEN,"corporate-bingo/apps/web/public/zc.js:657 label "">Employee ID"" not full four-word label",
+REG-S1318,DP2-A,NOT_VERIFIABLE,kept OPEN,,Lucky Draw approver screen wording not found; TTT/Snakes/Luck not in folders
+REG-S1320,DP2-B,FAIL,kept OPEN,corporate-tambola apps/web/public/play.js:18 different wording; no 'Move to this phone' anywhere,Required wording and Move-to-this-phone button not present in Housie
+REG-S1321,DP2-A,FAIL,kept OPEN,tambola apps/web/public/terms.html only; line not on join screen below buttons,
+REG-S1334,DP2-C,FAIL,kept OPEN,"corporate-tambola/apps/web/public/terms.html:54 ""it is not a stake, an entry fee""",Stakes line present on game terms (also bingo and lucky draw terms.html:34)
+REG-S1337,DP2-C,FAIL,kept OPEN,corporate-tambola/apps/web/public/terms.html:54 arbitration wording differs from bingo terms.html:34,Terms text not identical across games
+REG-S1338,DP2-C,FAIL,kept OPEN,"corporate-tambola/apps/web/public/terms.html:54 opens ""played with only an employee ID""","Privacy opening lacks ""or e-mail"" and mentions mobile number"
+REG-S1340,DP2-C,FAIL,kept OPEN,corporate-tambola/apps/web/public/terms.html:54 adds visit-counter analytics paragraph after the sentence,More than the one analytics sentence on game terms
+REG-S1341,DP2-A,FAIL,kept OPEN,corporate-console/public/index.html:23 on-screen line adds winners 365 days and billing,
+REG-S1342,DP2-B,FAIL,kept OPEN,corporate-tambola apps/web/public/console.js:15 names kept up to 365 days for reuse,Rule says no saved participant list anywhere; Housie pages still keep one
+REG-S1343,DP2-B,NOT_VERIFIABLE,kept OPEN,,Row text is cut off and covers all products incl. stopped games; full 365-day list cannot be checked
+REG-S1346,DP2-C,FAIL,kept OPEN,"corporate-tambola/apps/web/public/terms.html:54 no ""Personal data is never sold"" line",Good-to-know lines missing on game terms (bingo and lucky draw too)
+REG-S1348,DP2-A,FAIL,kept OPEN,tambola apps/edge/src/lifecycle.ts:351 report has name and mobile of every participant,
+REG-S1349,DP2-A,NOT_VERIFIABLE,kept OPEN,,PDF layout and look need rendered PDFs for all games
+REG-S1351,DP2-C,NOT_VERIFIABLE,kept OPEN,,Game terms comply; home live 2.6.6 is on unmerged PR 30/31
+REG-S1353,DP2-C,NOT_VERIFIABLE,kept OPEN,,Game sites show no erase words; home live 2.6.6 is on unmerged PR 30/31
+REG-S1356,DP2-C,NOT_VERIFIABLE,kept OPEN,,No we/our/us found on game sites; home live 2.6.6 is on unmerged PR 30/31
+REG-S1358,DP2-A,FAIL,kept OPEN,"tambola apps/web/public/fair.html:21 reads ""not even the software"", approved text absent",
+REG-S1359,DP2-A,NOT_VERIFIABLE,kept OPEN,,No phrasebook file in folders; lines found only in tambola zc.js:1202 and fair.html:19
+REG-S1361,DP2-A,FAIL,kept OPEN,"tambola apps/web/public/guide.js:112 ""ask whoever invited you"" uses invite wording",
+REG-S1362,DP2-A,NOT_VERIFIABLE,kept OPEN,,"Whether ""Most chosen"" labels rest on real data needs sales data; TTT/Snakes/Luck not in folders"
+REG-S1375,DP2-A,FAIL,kept OPEN,tambola apps/web/public/zc.js:130 free 10-person game with no DEMO_GAME flag,
+REG-S1380,DP2-A,NOT_VERIFIABLE,kept OPEN,,Scenario run logs and skeptic audit not in the folders
+REG-S1384,DP2-A,NOT_VERIFIABLE,kept OPEN,,Operating routine of a session; not a file claim
+REG-S1385,DP2-A,NOT_VERIFIABLE,kept OPEN,,Release order and flag-flip audits are process history not in the folders
+REG-S1389,DP2-A,FAIL,kept OPEN,tambola apps/web/public/robots.txt:2 Allow: /; index.html has no noindex,
+REG-S1391,DP2-A,NOT_VERIFIABLE,kept OPEN,,Real-site scenario test runs need live sites and run logs
+REG-S1393,DP2-A,NOT_VERIFIABLE,kept OPEN,,Journey run logs and temp repo deletion need GitHub and run logs
+REG-S1394,DP2-A,NOT_VERIFIABLE,kept OPEN,,API credit cap is a billing/owner setting not in the folders
+REG-S1396,DP2-A,NOT_VERIFIABLE,kept OPEN,,Priority order is an owner decision
+REG-S1399,DP2-A,NOT_VERIFIABLE,kept OPEN,,Release sequencing is deploy history not in the folders
+REG-S1405,DP2-A,NOT_VERIFIABLE,kept OPEN,,Commit 1331b09 not in shallow snapshot
+REG-S1411,DP2-B,PASS,OPEN to AUDITED,corporate-tambola apps/web/public/pack/zc-flow.js:15-20; test zc-flow-shell.test.ts:20-28 dashboard locked,
+REG-S1413,DP2-B,FAIL,kept OPEN,corporate-tambola apps/web/public/zc-flow-tambola.js:125 'Numbers come by themselves' / 'You call the numbers',Labels differ from the required 'The game calls the numbers' / 'I call the numbers'
+REG-S1415,DP2-D,FAIL,kept OPEN,corporate-tambola/apps: no 'System validates for you' or 'You validate yourself' text (grep),
+REG-S1416,DP2-B,NOT_VERIFIABLE,kept OPEN,,No code or test found for 'name editable until the first number'; uniqueness under load needs a run
+REG-S1417,DP2-B,FAIL,kept OPEN,"corporate-tambola apps/web/public/zc-flow-prizes.js:2,12 replaces step 3; cash allowed, amounts planner","Housie's own step 3 replaces the tested pack step (gift-only, tags); not obeyed in Housie"
+REG-S1418,DP2-A,FAIL,kept OPEN,"tambola packages/beacon/src/config.ts:299-303 lucky draw after any number 1-89, picks 1/3/5/10",
+REG-S1420,DP2-B,FAIL,kept OPEN,"corporate-tambola apps/web/public/z.js:319 Retro/Modern is a player choice, not step 4",Step 4 (pack/zc-flow.js) has no team name and no Retro/Modern choice
+REG-S1421,DP2-A,FAIL,kept OPEN,"tambola apps/web/public/guide.js:112 personal links, not one same game link",
+REG-S1426,DP2-B,FAIL,kept OPEN,corporate-tambola apps/web/test/zc-flow-tambola.test.ts:69 Super Bumper House 1 to 10 shown,"10 Super Bumper rows are shown, not hidden"
+REG-S1427,DP2-A,NOT_VERIFIABLE,kept OPEN,,Task-scoped rule; z.js edit history not in shallow snapshot
+REG-S1429,DP2-D,PASS,OPEN to AUDITED,"corporate-tambola/apps/edge/src/approvals.ts:7-8 30-min lapse, 15-min cutoff; zc-flow-tambola.js:183 1+4",
+REG-S1430,DP2-B,FAIL,kept OPEN,"corporate-tambola apps/web/public/z.css:311 Modern is a plain white card, black lines",Modern look is not navy + neon
+REG-S1434,DP2-B,NOT_VERIFIABLE,kept OPEN,corporate-tambola apps/edge/src/worker.ts:2209; test claim-window.test.ts:50 (all modes),Housie covered; no Bingo test of the claim-before-next-number rule in corporate-bingo apps/edge/test
+REG-S1436,DP2-B,NOT_VERIFIABLE,kept OPEN,corporate-tambola apps/web/public/z.js:855; test claim-ui-pages.test.ts:345,Housie covered (not in host-called games); Bingo timer (z.js:690) has no test
+REG-S1437,DP2-B,FAIL,kept OPEN,corporate-tambola apps/web/test/zc-flow-step3.test.ts:28 Unlucky still listed; ai-functions.ts:39,Unlucky is not removed (Early 5 ticket-1 rule holds: prize-planner.js:55)
+REG-S1440,DP2-B,NOT_VERIFIABLE,kept OPEN,corporate-tambola apps/web/public/z.js:425 'shared with N other'; zc-flow-prizes.js:124 prize sheet,"Code present but no test covers the shared-with text, equal split or prize sheet; needs a run"
+REG-S1444,DP2-A,NOT_VERIFIABLE,kept OPEN,,Historical description of a 30 Oct form; past state not in snapshot
+REG-S1445,DP2-A,FAIL,kept OPEN,"tambola apps/web/public/pack/zc-flow.js:10 strip lacks ""All game and participant"" wording",
+REG-S1446,DP2-A,NOT_VERIFIABLE,kept OPEN,,Campaign plan and run results not in the folders
+REG-S1447,DP2-A,NOT_VERIFIABLE,kept OPEN,,Rules book file with [T]/[C] tags not in the folders
+REG-S1449,DP2-D,NOT_VERIFIABLE,kept OPEN,,build-order plan across games; owner sequencing decision not settled by files
+REG-S1452,DP2-D,FAIL,kept OPEN,"corporate-bingo/apps/edge/src/people.ts:65 EMP_CLEAN_FROM_MS = 0, not 2099",
+REG-S1454,DP2-B,FAIL,kept OPEN,corporate-bingo apps/edge/src/worker.ts:1456 Host signs pause and resume with own key,A Host pause path exists; pause cap 2000 holds (control.ts:268)
+REG-S1457,DP2-D,NOT_VERIFIABLE,kept OPEN,,branch status needs GitHub and whether migration 0030 is applied needs the live database
+REG-S1459,DP2-D,NOT_VERIFIABLE,kept OPEN,,prize default approval is an owner decision
+REG-S1460,DP2-D,FAIL,kept OPEN,corporate-bingo/apps/edge/src/worker.ts:205-206 B26 game log kept 365 days still in schema,
+REG-S1461,DP2-D,NOT_VERIFIABLE,kept OPEN,,prize default approval is an owner decision; also covers Luck (owner stopped work on this game 23 Dec 2026)
+REG-S1464,DP2-D,NOT_VERIFIABLE,kept OPEN,,cap 100000 exists (corporate-luckydraw/apps/edge/src/worker.ts:1559) but winners shown and e-mailed needs a live run
+REG-S1466,DP2-B,NOT_VERIFIABLE,kept OPEN,corporate-luckydraw apps/edge/src/ledgerc.ts:39 LDR; ledgerc.test.ts:54,"Deploy ids, live domain and D1 binding are live Cloudflare facts not in the snapshot"
+REG-S1471,DP2-D,NOT_VERIFIABLE,kept OPEN,,scenario pass counts need a test run; branch status needs GitHub
+REG-S1472,DP2-D,FAIL,OPEN to AUDITED (finding-style row: FAIL means the defect is gone),corporate-luckydraw/pages/cache-bust.mjs:13 now adds ?v to images; defect fixed (CHANGELOG.md:25),
+REG-S1479,DP2-D,NOT_VERIFIABLE,kept OPEN,,"Pages attachment, CNAME and certificate need Cloudflare/live DNS"
+REG-S1484,DP2-D,NOT_VERIFIABLE,kept OPEN,,scenario pass/fail counts need a test run
+REG-S1487,DP2-B,NOT_VERIFIABLE,kept OPEN,,"'100% data deletion' absent from console pages, but per-game billing and no card data need a payment run"
+REG-S1489,DP2-D,NOT_VERIFIABLE,kept OPEN,,Windows path bugs and gamesbar test failure need a test run
+REG-S1490,DP2-D,NOT_VERIFIABLE,kept OPEN,,future plan item; no end state in files
+REG-S1491,DP2-C,NOT_VERIFIABLE,kept OPEN,,Production deploy state needs live deploy records
+REG-S1493,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S1495,DP2-D,NOT_VERIFIABLE,kept OPEN,,home live line 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S1496,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S1499,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S1501,DP2-C,NOT_VERIFIABLE,kept OPEN,,home live 2.6.6 is on unmerged PR 30/31; default branch is 2.6.4
+REG-S1502,DP2-C,NOT_VERIFIABLE,kept OPEN,,"""Old links"" not defined; home live 2.6.6 is on unmerged PR 30/31"
+REG-S1503,DP2-C,NOT_VERIFIABLE,kept OPEN,,Speed needs live measurement; home live 2.6.6 is on unmerged PR 30/31
+REG-S1505,DP2-C,NOT_VERIFIABLE,kept OPEN,,Funnel flag state and audit are live/owner matters; home live 2.6.6 on unmerged PR
+REG-S1509,DP2-C,FAIL,kept OPEN,corporate-tambola/apps/web/public/gamesbar.js:11 bar VERSION 6 with Lucky Draw a link,"Game sites are on v6, not v3; Lucky Draw is a link"
+REG-S1660,DP2-A,NOT_VERIFIABLE,kept OPEN,,Commit count needs full git history; snapshot is shallow (1 commit)
+REG-S1661,DP2-A,NOT_VERIFIABLE,kept OPEN,,Commit subjects not in shallow snapshot; registry indeed has no 1.9.3 Tambola row
+REG-S1662,DP2-A,NOT_VERIFIABLE,kept OPEN,,Commit subjects not in shallow snapshot; registry has no 1.8.1 Tambola row
+REG-S1663,DP2-A,NOT_VERIFIABLE,kept OPEN,,Commit subjects not in shallow snapshot; registry 1.6.8 row is Lucky Draw only
+REG-S1664,DP2-D,NOT_VERIFIABLE,kept OPEN,,commit count needs full git history; snapshot is a shallow clone
+REG-S1665,DP2-D,NOT_VERIFIABLE,kept OPEN,,commit count needs full git history; snapshot is a shallow clone
+REG-S1668,DP2-D,NOT_VERIFIABLE,kept OPEN,,itservices-site repo is not in the folders
+REG-S1682,DP2-B,NOT_VERIFIABLE,kept OPEN,,Needs a live mode 1 game watched from a Co-host view
+REG-S1683,DP2-B,NOT_VERIFIABLE,kept OPEN,,Needs a live mode 4 game watched from a Co-host view
+REG-S1684,DP2-B,NOT_VERIFIABLE,kept OPEN,,Needs a real phone run by a Host in mode 3
+REG-S1685,DP2-B,NOT_VERIFIABLE,kept OPEN,packages/beacon/test/resume-full-gap.test.ts:70 full gap not in Host-called games,Mode numbering conflicts (modes.ts:2); a Host-called pause/resume needs a live run
+REG-S1686,DP2-B,NOT_VERIFIABLE,kept OPEN,,Needs a real phone run by a Host in mode 4
+REG-S1687,DP2-B,NOT_VERIFIABLE,kept OPEN,packages/beacon/test/resume-full-gap.test.ts:70 full gap not in Host-called games,Mode numbering conflicts (modes.ts:2); a Host-called pause/resume needs a live run
+REG-S1690,DP2-B,FAIL,kept OPEN,"corporate-tambola apps/edge/src/worker.ts:2222 INSERT OR IGNORE, key eid,pid,pattern,round",Not fixed: first stored claim per slot blocks a later honest claim; no door check in Housie
+REG-S1692,DP2-B,NOT_VERIFIABLE,kept OPEN,,Needs a real phone in each of the 4 modes
+REG-S1695,DP2-B,PASS,OPEN to AUDITED,corporate-bingo docs/TEST_HANDOFF.md:56; apps/web/public/pack/zc-flow.js:98 callMode auto only,
+REG-S1696,DP2-B,PASS,OPEN to AUDITED,corporate-bingo docs/TEST_HANDOFF.md:56; apps/web/public/pack/zc-flow.js:98 callMode auto only,
+REG-S1699,DP2-D,NOT_VERIFIABLE,kept OPEN,,needs the report e-mail from a live 100-player game
+REG-S1706,DP2-A,NOT_VERIFIABLE,kept OPEN,,Needs two real phones
+REG-S1707,DP2-A,NOT_VERIFIABLE,kept OPEN,,Needs two real phones
+REG-S1708,DP2-A,NOT_VERIFIABLE,kept OPEN,,Needs a phone with WhatsApp/Teams/Outlook in-app browser
+REG-S1711,DP2-A,NOT_VERIFIABLE,kept OPEN,,Needs a live full game on a desktop browser
+REG-S1714,DP2-A,NOT_VERIFIABLE,kept OPEN,,Needs a live D1 read
+REG-S1718,DP2-D,NOT_VERIFIABLE,kept OPEN,,needs a real phone run of the console
+REG-S1726,DP2-D,NOT_VERIFIABLE,kept OPEN,,moneypenny repo and scheduler are not in the folders
