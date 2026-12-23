@@ -1,0 +1,101 @@
+﻿point_id,builder_verdict,audit_verdict,audit_evidence,notes
+REG-S0577,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: build.mjs:134 consoleGamesBar(hideInGamesBar(...)); visible-games.mjs:25 no Coming soon note; config/games.json hiddenGames; no ""up to 20 people"" in public (gre",gamesbar.js:19 note removed at build only
+REG-S0578,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: public/screens/signin.js:1,29 no agree box, three plain links; public/screens/billing.js:10 NO_REFUND text is the kind 365-day credit sentence; no ""No refund"" i",server auth-core.ts:181 still requires consent=true flag from client
+REG-S0579,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: public/core/intent.js:1,5 ?demo=<game> links open that game create flow",live click not done
+REG-S0582,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: tests/customer-text-guard.test.ts, tests/release-0-4-6.test.ts, CHANGELOG 0.4.6 L195-203; screens/create.js:13 FREE_LINE; no ""free game"" label in public/**",publish step wording not separately checked. Two-audit and register-row part not checkable here.
+REG-S0583,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: mark139 in public/index.html, signin.html, 404.html, pay-link.html, owner-funnel/index.html, chooser.mjs, seo.mjs; sign-in mail functions/_lib/auth-core.ts:229;","invitation mail is sent by the game sites (bridge), not found in this repo"
+REG-S0584,PASS,UNSURE,"pay-core.ts:13,284 and cancel-credit.ts:174,239 do gate on PAY_VIA_MONEYPENNY==='1' (confirmed), BUT corporate-console wrangler.toml:19 sets PAY_VIA_MONEYPENNY = ""1"" with comment 'owner go, 4 Dec 2026: the pay step is open'",builder evidence omits that the shipped config opens the pay step; 'dark' holds only for code default. Whether rule is met depends on live/owner go.
+REG-S0586,FAIL,CONFIRMED,"git origin/HEAD = claude/master-console-complete-882589; gh pr list open = 33,30,10,9,8,7,6,5,3 (9, not 7); docs/KNOWLEDGE.md exists; packages/game-pack/zc-flow.js present",defect evidence real; row rule text not visible to auditor
+REG-S0661,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0678,PASS,CONFIRMED,706f8e60 at CHANGELOG L427 inside 0.2.1 section (L417-428),
+REG-S0680,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0681,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0773,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0774,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0775,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0776,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0777,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0804,PASS,CONFIRMED,"CHANGELOG L249 0.4.2 deploy cf852866; 0.4.3 L236 deploy 6888f90a, 0.4.4 not deployed, 0.4.5 rollback 6888f90a",rollback for 0.4.3 is inferred (no explicit field in 0.4.3 section) but chain is consistent
+REG-S0808,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,merge commit not separately located
+REG-S0846,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,
+REG-S0865,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,game site B2 part is other repos
+REG-S0871,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 2f3ddcf9,
+REG-S0879,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,"consistent with ""id not recorded"""
+REG-S0880,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,consistent
+REG-S0881,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,consistent
+REG-S0883,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,consistent with UNCONFIRMED
+REG-S0885,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,
+REG-S0887,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,audit rounds not checked
+REG-S0891,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: docs/tests-only commits have no deploy,nature of row
+REG-S0892,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: reconcile commits (db99535, aebf9f8) are records-only",
+REG-S0893,PASS,CONFIRMED,7489a57e at CHANGELOG L452 in 0.1.0 section: rollback 7489a57e-72a7-...,
+REG-S0897,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,
+REG-S0901,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,
+REG-S0903,PASS,CONFIRMED,"public/gamesbar.js:1 header canonical copy C:\ct\test-sites\corporate-games-bar; :19 still has Coming soon note, removed at build",no deploy id by design
+REG-S0915,PASS,CONFIRMED,"no checkbox/tick text in public/screens/signin.js, public/signin.js, public/signin.html (grep); screens/signin.js:1 comment 'no agree box ... owner 2 Dec 2026'",builder cited 'signin.js:1' but the comment is in public/screens/signin.js:1 (public/signin.js:1 is an import); auth-core.ts:181 still demands consent===true
+REG-S0917,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: no agree box (see REG-S0915); billing.js:10 kind sentence; no ""No refunds"" in public",
+REG-S0918,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,home 2.2.1 ids are another repo
+REG-S0921,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: config/games.json hiddenGames tictactoe/snakesladders/luckbychance; no ""up to 20 people"" (grep public); built bar via consoleGamesBar",
+REG-S1146,PASS,CONFIRMED,pay-core.ts:284 returns 503 not_open unless PAY_VIA_MONEYPENNY==='1'; message text present,caveat: wrangler.toml:19 sets it to 1 at this sha; the cited gate itself is real
+REG-S1149,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: no agree box at HEAD (see REG-S0915),live read of 2 Dec is superseded by 0.4.4
+REG-S1155,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: visible-games.mjs:25-27 consoleGamesBar drops Coming soon and points icons at console create; tests/gamesbar.test.ts,version bumped to 0.4.x
+REG-S1157,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: sign-in box removed (screens/signin.js:1,29)","server flag remains, see REG-S0915"
+REG-S1162,PASS,UNSURE,"pay-core.ts, billing.js, pay-link.* exist (confirmed) but wrangler.toml:19 sets PAY_VIA_MONEYPENNY=""1"" so 'dark by default' note is not what the config ships",same caveat as REG-S0584
+REG-S1327,FAIL,CONFIRMED,"auth-core.ts:98-99 inserts only consent_ms; migrations/0001_console.sql:8,18 consent_ms INTEGER; grep finds no doc version/hash column",defect present
+REG-S1333,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: grep Ghaziabad|Indirapuram|Uttar Pradesh|Shipra|Gurugram|Noida in public, functions, packages, config: 0 hits; CHANGELOG 0.4.4 test no-address-in-source",jurisdiction wording lives in Home terms
+REG-S1366,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: itservices-site wrangler.toml:9 D1 itservices-payments; site codes TAM BNG TTT SNL LBC DPD COA ITS LDR each present in migrations/functions,
+REG-S1473,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: auth-core.ts:37 CODE_TTL_MS=30 min; :43 SESSION_MS=5 years; normEmail used for hash (:61),live pages.dev and D1 name not read
+REG-S1475,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: public/screens/billing.js:75, control.js:55, createfrom.js:48 show Game ID; features from config/games.json features and core/features.js",
+REG-S1480,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: public/core/intent.js:1 ?game=<game>&eid= opens that game; CHANGELOG 0.4.3 ""console opens at the place it was asked for""",
+REG-S1483,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: grep ""work e-mail"" (case-insensitive) in public: 0 hits",
+REG-S1488,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: functions/report/[[path]].ts, packages/report/src/report.ts, functions/_lib/purge.ts, create flow screens/create.js",
+REG-S1489,FAIL,CONFIRMED,.github/workflows/test.yml:30-32 KNOWN_BASELINE_FAILURES lists both tests,defect present; Windows path bugs not re-run
+REG-S1717,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: packages/game-pack/zc-flow.js:284,467-472 ""Completed"" and ""Please recheck"" states; zc-flow.css:158 styles",colours and all-3-games view not rendered here
+REG-S1719,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: zc-flow.js:803-811 overlay iframe from frame.url with origin and source checks; pay-core.ts:275 PAYFRAME_ORIGIN default itservices-rajat-agarwal.pages.dev,payer-visible words on frame page not rendered
+REG-S1734,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: functions/_lib/cancel-credit.ts:5-8,115-125 cancelledBeforeStart, paidInFull, returnOne asks POST /v1/refund type order; moneypenny returned-expiry.test.js",live cancel not run
+REG-S1735,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: cancel-credit.ts header: one pay_refund row per game, state returned is final, Moneypenny idempotency and nothing_to_return",
+REG-S1736,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: cancel-credit.ts: only games with a pay_order note and paidInFull get credit; cancelledMs >= startMs gets nothing; free/unpaid get nothing,
+REG-S1737,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: cancel-credit.ts: Moneypenny down keeps row due with backoff (MAX_TRIES_BEFORE_SLOW then daily), never given up",
+REG-S1738,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: public/screens/billing.js:99 shows ""valid until <date>"" from validUntilMs per returned credit",
+P1-G3,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: moneypenny test/currency-spend.test.js CS1-CS4 credits pay only own currency; src/spend.js:302 365-day end of IST day; console billing.js:14 CREDIT_CURRENCY tex,live cancel not run
+REG-S0601,PASS,CONFIRMED,settings.js:52 refund_money_enabled def 0; :45 conversion_enabled def 0; wrangler.toml [vars] ITS rail needs ITS_SITE_KEY secret; pay-core.ts:284 gate,caveat: console wrangler.toml:19 has PAY_VIA_MONEYPENNY=1 (not mentioned by builder); the rule part cited (refund/conversion off) holds
+REG-S0603,PASS,CONFIRMED,credit-order.js:11 DEFAULT_PACKS 3400:239900 ... 42100:2949900; settings.js:20 inr_packs,'matches owner table' not independently checkable; amounts equal those in REG-S1029
+REG-S0671,PASS,CONFIRMED,"STATE.md L38 under What is deployed: previous 8f26e747, current 5d8ac727",repo STATE.md header says live is now 0.5.4 (6e7d502f); live version not read
+REG-S0712,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 3d83c556,branch tip numbered 0.2.16 not 0.2.14; merge exists
+REG-S0713,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head 3d83c556,
+REG-S0734,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,STATE.md L57 and CHANGELOG L221 both say NOT deployed
+REG-S0984,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,row is an ITS item; branch conflicts and live deploy source not checked. Two-audit and register-row part not checkable here.
+REG-S1008,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: corporate-console CHANGELOG 0.4.6 L195-203; tests/customer-text-guard.test.ts and tests/release-0-4-6.test.ts exist; public/screens/create.js:13 FREE_LINE=""Free",owner-needed wording sign-off not checked. Two-audit and register-row part not checkable here.
+REG-S1126,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,502 pass claim not re-run by auditor
+REG-S1721,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: src/spend.js:302-305 endOfIstDayAfter(now, s.returned_expiry_days); settings.js:31 returned_expiry_days def 365; test/returned-expiry.test.js; OWNER-DECISIONS.m","only a completed (captured, fully paid) order is returned: 409 hold_not_captured otherwise"
+REG-S1722,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: test/gamepay.test.js:132 GP2 asking again never charges twice; migrations/0006_invoices.sql:42 invoice_one_per_payment unique index; gamepay idempotent-replay t,
+REG-S1724,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: src/invoice/products.js:27-39 per-product brand mailbox, mailReady flag; src/invoice/engine.js:158 MPC-<CODE>-<day>-<seq 6 digits>",real mail sending not exercised
+REG-S1727,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: wrangler.toml:5-12 workers_dev=true with comment; test/wrangler-config.test.js WR1/WR2 pass; corporate-console wrangler.toml:18 MNP_URL = workers.dev address,"ITS MNP_BASE_URL value is a Pages variable, not in repo"
+REG-S1739,PASS,CONFIRMED,returned_expiry_days def 365 settings.js:31; spend.js comment L297-299 counts from cancellation; OWNER-DECISIONS.md ruling 5 Dec quotes cancellation date,"row text says from payment; owner ruling overrides, code follows ruling"
+AUD-MNP-01,NEEDS_FIX,CONFIRMED,render.js:161 'Credits (credit_word)' and :176 'Credit statement · Credits' hard-coded; wallet/gate use currency_name; CHANGELOG 0.5.8 L31 discloses it,problem present; file render.js right (engine.js:116 also)
+AUD-MNP-04,NEEDS_FIX,CONFIRMED,docs/GO-LIVE-PAID-PATH.md:41 MNP_BASE_URL=custom domain vs :151 workers.dev must be used; :146 'No cron trigger' vs wrangler.toml:25-26 [triggers] crons two entries,problem present; file correct
+P1-INV-USD,NEEDS_FIX,CONFIRMED,"render.js:11 SYMBOL {INR:'₹',USD:'$'}; money() L20-25 returns `${sym} ${body}` so '$ 34.00'; no 'US$' in src/invoice",problem present; file correct
+REG-S0608,PASS,CONFIRMED,cited files and lines found at checked sha and match the claim: build.py:228 ALLOWED includes https://startup.rajatsir.com and https://console.corporatetambola.com; build.py:278 frame-ancestors list; test/payframe-allowlist.,deployed header not read. Two-audit and register-row part not checkable here.
+REG-S0609,PASS,CONFIRMED,CHANGELOG 0.2.0; build.py:17 MARK139; bun test run by auditor: 138 pass 0 fail,re-run done
+REG-S0610,PASS,CONFIRMED,bun test 138 pass 0 fail; build.py:185 terms name India and New Delhi seat only,re-run done
+REG-S0611,NEEDS_FIX,CONFIRMED,"build.py:121 'No refund' cell, :127 '2.3 After payment: no refund', :181 'there is no refund after payment' all present",builder file build.py correct (pages are generated from it)
+REG-S0612,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: functions/_testmail.js:9 SELLER = ""IT Services by Rajat Agarwal"" used in receiptOf; test/site-rules.test.js receipt checks",per-product receipt text on the product sites not checked. Two-audit and register-row part not checkable here.
+REG-S0613,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: build.py:17,44 MARK139 first in body; functions/_lib.js MARK139_MAIL/TEXT; test/site-rules.test.js passes",
+REG-S0614,NEEDS_FIX,CONFIRMED,"grep send_email/EmailMessage in functions, wrangler.toml, build.py: no hits; gh: PR #3 'second route through Cloudflare Email' is open",file target build/functions is vague but defect real
+REG-S0615,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,live deploy source not read. Two-audit and register-row part not checkable here.
+REG-S0665,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head a11a5ece,
+REG-S0694,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head a11a5ece,"consistent with ""deploy none"""
+REG-S0710,FAIL,CONFIRMED,"itservices CHANGELOG L58-60: 0.2.0 LIVE from 2 Dec 2026, deploy ab4db358, rollback 51fa2067, PR #6 squash 48434c1 (commit exists)",register row text not visible; repo clearly says live
+REG-S0714,PASS,CONFIRMED,"git a034b7d CHANGELOG.md:5 '## 1.0.1 (26 Nov 2026) - PR #4, NOT deployed, NOT merged'; branch origin/p1/mark-139-2026-11-25 only; master has no 1.0.1",consistent
+REG-S0852,FAIL,UNSURE,CHANGELOG L60 gives 51fa2067 only as 0.2.0 rollback id; PR #5 (78f6cf7) merge exists; no text says 51fa2067 contains the allow-list change,builder inference (51fa2067 = allow-list deploy) not stated in repo; cannot confirm register row 'not deployed' is wrong
+REG-S0853,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,
+REG-S0854,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,
+REG-S0866,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,4 audits not checked here
+REG-S0877,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head a11a5ece,
+REG-S0878,PASS,CONFIRMED,cited commit/merge hashes exist in git log at the clone head a11a5ece,
+REG-S0919,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,home 2.2.1 part is another repo
+REG-S1029,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: itservices-site functions/api/pay/credit-order.js:11 DEFAULT_PACKS amounts equal owner INR table (239900,349900,469900,589900,709900,1179900,1769900,2949900 pai",row text truncated after clause (1); pricing pages not in this repo. Two-audit and register-row part not checkable here.
+REG-S1117,PASS,CONFIRMED,cited ids/sections found in CHANGELOG.md or STATE.md at the checked sha,
+REG-S1729,PASS,CONFIRMED,"cited files and lines found at checked sha and match the claim: build.py:228 ALLOWED and :278 frame-ancestors contain console.corporatetambola.com; build.py:271,284 all other pages frame-ancestors none; test/payframe-allowli",live headers not fetched
+AUD-ITS-02,NEEDS_FIX,CONFIRMED,data.js:13 SUM(CASE ... amount_minor) as revenue_minor no currency split; :27 revenueMinor; static/console.js:22 rev += revenueMinor; CHANGELOG 0.3.0 adds USD orders,problem present; files correct
+AUD-ITS-18,FAIL,CONFIRMED,"migrations/ ends 0015_credit_orders.sql; static/version.json 0.3.2; gh: PR #14 '0.3.3, not deployed' open",defect present

@@ -1,0 +1,92 @@
+point_id,builder_verdict,audit_verdict,audit_evidence,notes
+REG-S0309,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,Right place: pack/zc-flow.js:147 has 6 colours; config.ts:93 and zc.js:586 list 8.
+REG-S0310,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"wrangler.toml:28, claimhold.ts:12, releases.json (apps/edge/src) 1.17.3 all match."
+REG-S0313,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0314,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0319,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"consent.js:37-38 matches; consent.ts text is at line 34, not 33 (off by one). Join pages (play.js:46,114,132,179) still have consent tick boxes; not winner consent. consent.js:14 'I agree' text stale."
+REG-S0320,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,pricing.ts:2 and PACKS 2399/3499/4699 match; old prices found only in a test asserting absence and binary/load-test files.
+REG-S0425,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0440,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,'We do not' appears only in releases.json:797 (release note quoting a sentence); no customer string hit.
+REG-S0441,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"No we/our in html text; only 'US' (US$, US privacy laws) matches."
+REG-S0442,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"Remaining erase hits are identifiers, API paths, comments; buttons say Delete."
+REG-S0443,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0445,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0446,ALREADY_FIXED,REJECTED,"pack/gamelog.html title is 'Game log' (no 'Corporate Housie (Tambola)'); builder's grep -L covered only top-level apps/web/public/*.html, not the pack/ subfolder (44 of 45 pages checked).",
+REG-S0447,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,Free up to 10 people occurs 51 times (incl. releases.json) not 50; 0 hits for old lines.
+REG-S0448,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"No customer text; worker.ts:462 comment contains '100,000' (D1 free cap), so builder's 0-hit count is slightly wrong; substance holds."
+REG-S0449,NEEDS_FIX,UNSURE,"Builder gives no located defect ('not fully swept', needs screen walk); cannot confirm problem present.",
+REG-S0450,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0453,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"Exact phrase absent; variants 'gives the prizes' present (brochure.html:62, trust.html:17)."
+REG-S0459,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0460,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0461,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,config.ts:171 DEMO_CAP=10; test is apps/edge/demo-limit.test.ts.
+REG-S0469,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"console.js live via console.html:51 and first-person strings present. Note: the 89 baseline in console-voice.test.ts is for zc.js, not console.js."
+REG-S0477,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0490,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0492,NEEDS_FIX,UNSURE,"No dropdown in nav.js/site.js, but language pickers exist on game screens (big.js:62, board.js:63, lang/ui.js loaded in z.html, big.html, board.html); requirement scope unclear, 'switched off' note (S0954) not verifiable from repo.",
+REG-S0495,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0506,ALREADY_FIXED,REJECTED,Cited footer text 'Owned and operated by IT Services by Rajat Agarwal. &copy;' exists only in brochure.html:95 (1 of 45 pages); other page footers read 'A product of IT Services by Rajat Agarwal.' Citation does not match 'found in public pages'.,
+REG-S0509,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0510,NEEDS_FIX,UNSURE,Same as S0492: language pickers exist in big.js/board.js; site-level picker absence confirmed but requirement scope unclear.,
+REG-S0511,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"Defect present but builder's count is wrong: hreflang has 0 hits in the whole repo, not 1."
+REG-S0513,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0531,NEEDS_FIX,UNSURE,Absence of the strings confirmed (only docs/RAZORPAY files mention Payment Links) but builder says block may live in console repo; cannot confirm problem belongs here.,
+REG-S0540,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0541,ALREADY_FIXED,REJECTED,Same defect: apps/web/public/pack/gamelog.html <title>Game log</title>; 'all public html titles carry the name' is false (1 of 45 missing).,
+REG-S0542,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0543,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0547,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0548,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0590,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0618,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0622,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0631,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0633,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0634,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0636,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0637,ALREADY_FIXED,REJECTED,Same defect: apps/web/public/pack/gamelog.html <title>Game log</title>; claim 'all titles' false.,
+REG-S0638,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0639,NEEDS_FIX,UNSURE,Builder says seat/place strings 'may remain'; only terms.html has 'seat' (4 hits); no defect located or confirmed.,
+REG-S0641,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0642,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0644,NEEDS_FIX,UNSURE,"console.js has first-person strings (:632-633,:855,:1026) but the cited console-voice.test.ts BASELINE_ZC=89 measures zc.js, not console.js; the test citation does not match the claim.",
+REG-S0645,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0920,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0944,ALREADY_FIXED,REJECTED,Same defect: apps/web/public/pack/gamelog.html <title>Game log</title>; claim 'all public html titles read ...' false.,
+REG-S0951,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0955,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0960,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0962,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,KNOWLEDGE-MAP.md:13 names ticketsKnown; zero other hits in repo.
+REG-S0963,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S0969,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1000,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1158,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1238,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1245,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,Release 1.4.1 and 1.17.3 text match.
+REG-S1292,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1312,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1316,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1319,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1358,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1359,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1360,ALREADY_FIXED,REJECTED,Same: 'Owned and operated by IT Services by Rajat Agarwal.' appears only in brochure.html:95; shared footer on other pages says 'A product of IT Services by Rajat Agarwal.',
+REG-S1363,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1372,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1374,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"Rs 0 appears only in comments (z.js:295, zc.js:132,513, console-adapter.ts); more than the one cited, still no customer text."
+REG-S1386,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1389,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1403,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1405,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1420,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1426,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1434,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1435,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1438,ALREADY_FIXED,UNSURE,apps/web/public/prize-planner.js exists (used by zc-flow-prizes.js) but pack/zc-flow.js has 0 prize-planner references; cited file mismatch and split values unverified by builder.,
+REG-S1623,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,console.js first-person strings present (see S0469).
+REG-S1629,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1632,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+REG-S1642,ALREADY_FIXED,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,
+AUD-HSE-01,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,Inference sound: overridePrize deletes/recreates prize rows only; baseData reads winner table (lifecycle.ts:403) keyed by original seat.
+AUD-HSE-02,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,"lifecycle.ts:340, winners.ts:3-4 and :167 all match."
+AUD-HSE-06,NEEDS_FIX,CONFIRMED,Opened cited files/lines at tree 1270c5f (blob hashes of the extract verified identical to the sha); claim matches.,consent.ts:1-2 and z.js:1122 comments confirmed stale vs consent.js:37-38.
+P1-HOU-UX,NEEDS_FIX,UNSURE,"Mixed item. lifecycle.ts:311,332 confirm report e-mail is a link and release 1.17.2 batches ID adds, but F9, F10-F12, F15 not confirmed and C4 is an owner pick (not a fix).",
