@@ -227,6 +227,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/EXTERNAL-AUDIT-2026-12-23/audit-packet.md | CANONICAL | Sanitized packet sent to external AI reviewers on 23 Dec 2026 (no personal data, no secrets) |
 | audit-reports/EXTERNAL-AUDIT-2026-12-23/chatgpt-reply.md | CANONICAL | ChatGPT review of the packet: CONDITIONAL PASS for the method, NOT READY for commercial release; three live payment risks; gates G1 to G3 |
 | governance/BILLING-SPLIT-PLAN-2026-12-23.md | CANONICAL (plan only) | Plan to split billing and admin code out of itservices-site, moneypenny and corporate-console without changing live flows; owner approvals at each step |
+| audit-reports/WAVE1-2026-12-24/fable-review.md | CANONICAL | Fable UX and code review of 12 product repos against the owner UX standard: summary table, gaps with evidence, 14 owner decisions |
+| audit-reports/WAVE1-2026-12-24/baseline-repos.csv | CANONICAL | Baseline of 60 FChecklist repos: visibility, default branch head, open PRs, workflow files (23 Dec 2026 snapshot) |
+| audit-reports/WAVE1-2026-12-24/pr-triage.csv | CANONICAL | Triage of 267 open PRs across 40 repos: class and check state (heuristic classes) |
+| audit-reports/WAVE1-2026-12-24/reconciliation.md | CANONICAL | Count check of tracker, queue and DPDP steps against the registry source |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
