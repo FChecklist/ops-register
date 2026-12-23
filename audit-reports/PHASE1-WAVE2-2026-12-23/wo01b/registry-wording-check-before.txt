@@ -1,0 +1,69 @@
+PASS phrasebook section 0c exists
+PASS 0c carries P1 refund sentence
+PASS 0c carries P2 non-game refund sentence
+PASS 0c carries P4 free offer
+PASS 0c carries P5 GST line
+PASS 0c carries P6 court seat
+PASS 0c carries P7 See all sizes
+PASS 0c carries retention word
+PASS 0c carries price 10,000
+PASS 0c carries price 250
+PASS P1 sentence recorded once in section 0c
+PASS L6 uses the P1 sentence
+PASS MY6 says "See all sizes" (not "See more sizes")
+PASS MY8 refunds a double charge
+PASS W3 no longer waits for an owner call
+PASS S0066 checks the report link
+PASS S0100 checks the report link
+PASS S0134 checks the report link
+PASS S0168 checks the report link
+PASS S1350 bounce rule uses the report link
+PASS S1296 has no demo or up-to-20 wording
+PASS S1372 has no demo or up-to-20 wording
+PASS S1373 has no demo or up-to-20 wording
+PASS S1374 has no demo or up-to-20 wording
+PASS S1481 has no demo or up-to-20 wording
+PASS S1367 no longer says "no refunds"
+PASS S0499 uses the P1 sentence
+PASS S0532 says "See all sizes"
+PASS S0531 uses the rupee sign only
+PASS CL-RULES-MONEY-PROCESS-01 is the 3 Dec table
+PASS CL-RULES-MONEY-PROCESS-04 carries the P1 sentence
+PASS CL-HOME-03 is the 3 Dec table
+PASS CL-ITSERVICES-04 carries the P2 sentence
+PASS CL-MONEYPENNY-PAYMENTS-07 no longer charges 2,872
+PASS CL-RULES-MONEY-PROCESS version bumped
+PASS CL-HOME version bumped
+PASS CL-RULES-WORDS version bumped
+PASS CL-MONEYPENNY-PAYMENTS version bumped
+PASS CL-ITSERVICES version bumped
+PASS BOSS-PROMPT price line is the 3 Dec table
+PASS INVOICE-SPEC prints "GST is not applicable"
+PASS PROJECTS.json keeps no addresses
+PASS no webmail or personal-company address in any file
+PASS no +91 or wa.me mobile number in any file
+FAIL no e-mail address outside the allowed role mailboxes and fixtures (found at HANDOVER-2026-12-07.md:31)
+FAIL no cut-off address outside the allowed role mailboxes and fixtures (found at checklists/REG-MDFILES.csv:164, checklists/REG-MDFILES.csv:214)
+FAIL no removed mailbox name or personal name outside the allowed role mailboxes and fixtures (found at HANDOVER-2026-12-07.md:31, audit-reports/2026-12-10/steps/P2-infisuite-outlook-excel-100.csv:83, audit-reports/2026-12-20/P09-A20.md:23, checklists/REG-MDFILES.csv:164, checklists/REG-PENDING-BY-PRODUCT.csv:197, checklists/REG-PENDING-BY-PRODUCT.csv:52, checklists/STEPS-1000-GAMES-E2E-2026-12-05.csv:948, checklists/STEPS-1000-SUMMARY-2026-12-05.md:548, dossier/rajatsir-startup.md:123, pending.csv:357, pending.csv:361, plans/P8-startup-coach-commercial-release-plan-2026-12-10.md:155, plans/P8-startup-coach-commercial-release-plan-2026-12-10.md:207, project-1526/PHASE1-COMPLETENESS-REVIEW-2026-12-22.csv:714)
+PASS no ten-digit mobile number outside the allowed role mailboxes and fixtures
+FAIL no split mobile number outside the allowed role mailboxes and fixtures (found at audit-reports/2026-12-20/P09-A20.md:18)
+PASS no +91 or wa.me number outside the allowed role mailboxes and fixtures
+FAIL no partial mobile number outside the allowed role mailboxes and fixtures (found at audit-reports/2026-12-20/P09-A20.md:23)
+FAIL S0442 mirrors Tambola Standard rule W3
+FAIL S0447 mirrors Tambola Standard rule W8
+FAIL S0452 mirrors Tambola Standard rule W13
+FAIL S0454 mirrors Tambola Standard rule W15
+FAIL S0458 mirrors Tambola Standard rule F3
+FAIL S0461 mirrors Tambola Standard rule F6
+FAIL S0466 mirrors Tambola Standard rule F11
+FAIL S0497 mirrors Tambola Standard rule L4
+FAIL S0498 mirrors Tambola Standard rule L5
+FAIL S0603 mirrors checklist point CL-MONEYPENNY-PAYMENTS-07
+FAIL S0611 mirrors checklist point CL-ITSERVICES-04
+FAIL S0633 mirrors checklist point CL-RULES-WORDS-01
+FAIL S0634 mirrors checklist point CL-RULES-WORDS-02
+FAIL S0635 mirrors checklist point CL-RULES-WORDS-03
+FAIL S0638 mirrors checklist point CL-RULES-WORDS-06
+FAIL S0640 mirrors checklist point CL-RULES-WORDS-08
+FAIL S0643 mirrors checklist point CL-RULES-WORDS-11
+46 PASS, 22 FAIL
