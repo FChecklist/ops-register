@@ -285,6 +285,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-C-git-history-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for missing git history or registry rows (3 PASS, 1 FAIL, 5 NOT_VERIFIABLE) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/tickbox-inventory-oneplus-2026-12-23.csv | CANONICAL | Inventory of tick boxes and consent wording in the Housie, Bingo and Lucky Draw web files, produced on the OnePlus |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-tambola-kit.csv | CANONICAL | Per-scenario outcome of the UI run on master 1c2d10e0 with the updated kit: 14 ok, 4 FAIL, 3 ERROR |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/harness-100-players-verdicts.csv | CANONICAL | Verdicts for the 134 decided-A rows from the 100-player run on GitHub Actions (run 51329128801): 22 PASS, 8 FAIL, 104 NOT_RUN; builder report, not yet independently audited |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |
 

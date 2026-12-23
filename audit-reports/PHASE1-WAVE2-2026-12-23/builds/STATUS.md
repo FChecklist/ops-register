@@ -121,3 +121,13 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - bingo PR 38 (head d1dd7f97): independent audit PASS (0 Critical, 0 Major, 2 Medium, 10 Minor); CI green (195 files, 2,668 pass). Mediums: the "Only you see this box" budget sentence is not true (players see the prize lines); OD-3 (three days ahead at 4 pm) reaches only the new screens. File: audit-bingo-38.md. The owner decides who sees the new screens (Bingo still opens the old ones by default).
 - Tracker PR 363 proposes 10 rows AUDITED from merged tambola 83 (REG-S0482 kept OPEN).
 - projexa PR 527: Test job still flaky on AttendanceSheetClient (also failed on main); second rerun running.
+
+## Update 23 Dec 2026, 19:14 IST
+- Work was paused by a usage limit and resumed at 19:10 IST. Real time left to 05:30 IST on 24 Dec: about 10 hours.
+- 100-player run on GitHub Actions (rulecheck-harness draft PR 21, head bb811f86, run 51329128801, against corporate-tambola master d238b3c2): 134 decided-A rows, 22 PASS, 8 FAIL, 104 NOT_RUN. File: harness-100-players-verdicts.csv. These verdicts are the builder's own report and have no independent audit yet; no tracker row is changed from them.
+- The 8 FAIL rows are two product findings. (1) The report PDF lists every player's name and full mobile number and shows winners' full mobile numbers (REG-S0067, S0101, S0135, S0169). (2) With default settings the claim pause never happens in host-call modes because CLAIM_HOLD is off; with it on, all phones pause and each pause ends within 60 seconds (REG-S0090, S0124, S0260, S1688).
+- Started under the owner's standing default A (branch and pull request only, nothing merged or deployed): an Opus builder for the two findings on corporate-tambola (CLAIM_HOLD is a release switch, so the builder must not flip its default without an owner decision); Fable audit round 2 of corporate-tambola PR 84 on the merge-commit head a3e0b364; Fable audit of projexa PR 527 on head 3046e6bd.
+- corporate-tambola PR 84: master merged into its branch (new head a3e0b364, mergeable; builder reports typecheck and each-file green). The only conflict was one comment line in kit.mjs. Not merged: it needs the new audit and the owner's answer.
+- projexa PR 527 (OD-11 dropdowns, version 0.4.0): builder reports CI green on head 3046e6bd after two reruns of failed jobs (the AttendanceSheetClient file also fails on main). Not browser-tested. Not merged.
+- Partner laptop, Windows: corporate-console tests/gamesbar.test.ts at commit e2af242b gave 5 pass, 0 fail. Not yet mapped to REG-S1489 and REG-S1484; the rows' claims and the audited commit need checking first.
+- bingo PR 38 (head d1dd7f97) audit PASS and tracker PR 363 (head 65b6093a, mergeable) still wait for the owner's merge answer.

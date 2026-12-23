@@ -1,0 +1,135 @@
+point_id,verdict,evidence,reason
+REG-S0040,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.BRK-ADD=PASS,
+REG-S0043,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.LIST-100=PASS,
+REG-S0055,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.BRK-SHOWN=PASS,
+REG-S0060,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.TIES=PASS (first game with a tie),
+REG-S0064,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.GREC=PASS,
+REG-S0065,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.WIN-ROWS=PASS P100-M1.WIN-AGREE=PASS,
+REG-S0067,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.PDF=FAIL,report people part lists 89 non-winner names and 100 full mobiles; main part shows winners' full mobiles (11)
+REG-S0068,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.HOST-VIEW=PASS,
+REG-S0069,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step (agreed rules not defined as checks)"
+REG-S0077,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.LIST-100=PASS,
+REG-S0089,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.BRK-SHOWN=PASS,
+REG-S0090,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.CLAIM-PAUSE=FAIL P100-M4.CLAIM-NOTIFY=PASS P100-M4H.CLAIM-PAUSE=PASS,claim pause off at product default (CLAIM_HOLD unset): 0 of 100 phones paused; with CLAIM_HOLD=1 the pause works (H run PASS)
+REG-S0091,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.CLAIM-TRUE=PASS,
+REG-S0092,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.CLAIM-FALSE=PASS,
+REG-S0101,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.PDF=FAIL,report people part lists 93 non-winner names and 100 full mobiles; main part shows winners' full mobiles (7)
+REG-S0102,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.HOST-VIEW=PASS,
+REG-S0103,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step (agreed rules not defined as checks)"
+REG-S0111,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.LIST-100=PASS,
+REG-S0123,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.BRK-SHOWN=PASS,
+REG-S0124,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.CLAIM-PAUSE=FAIL P100-M3.CLAIM-NOTIFY=PASS P100-M3H.CLAIM-PAUSE=PASS,claim pause off at product default (CLAIM_HOLD unset): 0 of 100 phones paused; with CLAIM_HOLD=1 the pause works (H run PASS)
+REG-S0125,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.CLAIM-TRUE=PASS,
+REG-S0126,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.CLAIM-FALSE=PASS,
+REG-S0135,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.PDF=FAIL,report people part lists 94 non-winner names and 100 full mobiles; main part shows winners' full mobiles (6)
+REG-S0136,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.HOST-VIEW=PASS,
+REG-S0142,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M2.BRK-ADD=PASS,
+REG-S0145,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M2.LIST-100=PASS,
+REG-S0157,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M2.BRK-SHOWN=PASS,
+REG-S0169,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M2.PDF=FAIL,report people part lists 94 non-winner names and 100 full mobiles; main part shows winners' full mobiles (6)
+REG-S0170,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M2.HOST-VIEW=PASS,
+REG-S0185,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step (owner report)"
+REG-S0252,PASS,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M1.QUIET=PASS P100-M1.CLAIM-TRUE=PASS,
+REG-S0257,NOT_RUN,none: no harness scenario covers this row,needs a game that reaches number 90 with a claim on it; 100-player games end early when all prizes are won; not built
+REG-S0260,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M4.CLAIM-PAUSE=FAIL P100-M4H.CLAIM-PAUSE=PASS P100-M4H.HOLD-60S=PASS,claim pause off at product default (CLAIM_HOLD unset): 0 of 100 phones paused; with CLAIM_HOLD=1 the pause works (H run PASS)
+REG-S0261,NOT_RUN,none: no harness scenario covers this row,claim review option (off by default) not exercised by the p100 harness; not built
+REG-S0305,NOT_RUN,none: no harness scenario covers this row,"Terms text check, browser/code review; not a 100-player API step"
+REG-S0309,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0311,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0313,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0314,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0316,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0319,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0323,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0325,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0375,NOT_RUN,none: no harness scenario covers this row,"Bingo golden Claim button, browser step on the Bingo product; not in the Housie API harness"
+REG-S0394,NOT_RUN,none: no harness scenario covers this row,rule check on site text or code; not a 100-player API scenario
+REG-S0396,NOT_RUN,none: no harness scenario covers this row,rule check on site text or code; not a 100-player API scenario
+REG-S0421,NOT_RUN,none: no harness scenario covers this row,"needs a live site or live D1 read, not run (production CLAIM_HOLD and live chold rows); harness shows the default with P100-M3/M4.CLAIM-PAUSE"
+REG-S0422,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0423,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0425,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0427,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0429,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0432,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0433,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0435,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0438,NOT_RUN,none: no harness scenario covers this row,"needs a live site or live D1 read, not run (live chold and override rows)"
+REG-S0441,NOT_RUN,none: no harness scenario covers this row,text rule across 5 live sites; not a 100-player API scenario
+REG-S0492,NOT_RUN,none: no harness scenario covers this row,text rule across 5 live sites; not a 100-player API scenario
+REG-S0506,NOT_RUN,none: no harness scenario covers this row,text rule across 5 live sites; not a 100-player API scenario
+REG-S0519,NOT_RUN,none: no harness scenario covers this row,text rule across 5 live sites; not a 100-player API scenario
+REG-S0546,NOT_RUN,none: no harness scenario covers this row,"CI of the corporate-tambola repo (owner-test-free date), not this harness"
+REG-S0562,NOT_RUN,none: no harness scenario covers this row,checklist item about live sites or CI; not a 100-player API scenario
+REG-S0572,NOT_RUN,none: no harness scenario covers this row,checklist item about live sites or CI; not a 100-player API scenario
+REG-S0595,NOT_RUN,none: no harness scenario covers this row,checklist item about live sites or CI; not a 100-player API scenario
+REG-S0633,NOT_RUN,none: no harness scenario covers this row,checklist item about live sites or CI; not a 100-player API scenario
+REG-S0909,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0916,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0931,NOT_RUN,none: no harness scenario covers this row,"owner stopped Tic Tac Toe, Snakes and Ladders, Luck by Chance on 23 Dec 2026"
+REG-S0933,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0938,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0939,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0940,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0942,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0944,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0945,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0946,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0948,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step or a live D1 read"
+REG-S0953,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0956,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0957,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0958,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0960,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0961,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0962,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0963,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0969,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0986,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0989,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S0990,NOT_RUN,none: no harness scenario covers this row,"site text, docs or code change across live sites; not a 100-player API scenario"
+REG-S1164,NOT_RUN,none: no harness scenario covers this row,"owner stopped Tic Tac Toe, Snakes and Ladders, Luck by Chance on 23 Dec 2026"
+REG-S1169,NOT_RUN,none: no harness scenario covers this row,browser walk where the owner submits and types codes; needs the owner
+REG-S1170,NOT_RUN,none: no harness scenario covers this row,no matching 100-player scenario
+REG-S1175,NOT_RUN,none: no harness scenario covers this row,no matching 100-player scenario
+REG-S1277,NOT_RUN,none: no harness scenario covers this row,message to a prospect; needs the owner to send it
+REG-S1278,NOT_RUN,none: no harness scenario covers this row,message to a prospect; needs the owner to send it
+REG-S1279,NOT_RUN,none: no harness scenario covers this row,message to a prospect; needs the owner to send it
+REG-S1319,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1328,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1390,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1395,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1412,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1476,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1478,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1486,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1494,NOT_RUN,none: no harness scenario covers this row,"rule from the owner list about text, docs or settings; not a 100-player API scenario"
+REG-S1617,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1622,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1623,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1625,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1626,NOT_RUN,none: no harness scenario covers this row,"owner stopped Tic Tac Toe, Snakes and Ladders, Luck by Chance on 23 Dec 2026; also an owner ruling note"
+REG-S1627,NOT_RUN,none: no harness scenario covers this row,"owner stopped Tic Tac Toe, Snakes and Ladders, Luck by Chance on 23 Dec 2026; also an owner ruling note"
+REG-S1629,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1630,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1631,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1634,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1639,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1641,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1642,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1643,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1648,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1650,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1651,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1653,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1656,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1658,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1659,NOT_RUN,none: no harness scenario covers this row,"owner ruling or state note, not a test step"
+REG-S1688,FAIL,https://github.com/FChecklist/rulecheck-harness/actions/runs/51329128801 P100-M3.CLAIM-PAUSE=FAIL P100-M4.CLAIM-PAUSE=FAIL P100-M3H.CLAIM-PAUSE=PASS P100-M4H.CLAIM-PAUSE=PASS,claim pause off at product default (CLAIM_HOLD unset): 0 of 100 phones paused; claim pause off at product default (CLAIM_HOLD unset): 0 of 100 phones paused; with CLAIM_HOLD=1 the pause works (H run PASS)
+REG-S1689,NOT_RUN,none: no harness scenario covers this row,size 2000+ paid game; outside the 100-player free scope and needs a payment
+REG-S1704,NOT_RUN,none: no harness scenario covers this row,paid Lucky Draw through console credits; needs a payment
+REG-S1715,NOT_RUN,none: no harness scenario covers this row,"paid sizes 500 to 10,000 bought; needs real purchases"
+P1-CHECKLIST-50,NOT_RUN,none: no harness scenario covers this row,"registry edit, waits for the owner to allow editing"
+P1-SSH-ONEPLUS,NOT_RUN,none: no harness scenario covers this row,needs the OnePlus device
+P1-TOWN-AGREE,NOT_RUN,none: no harness scenario covers this row,"needs an owner decision, not a test step"
+P1-MKTG,NOT_RUN,none: no harness scenario covers this row,live marketing metrics and the owner mailbox; not a test
