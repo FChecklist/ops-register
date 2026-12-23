@@ -137,3 +137,47 @@ Owner wording rules in the added lines: no "I / my" (only the K3 quote inside a 
 - Whether `site.js:24,27` can be reached on any live page was judged from the page sources only (no page has the `payBtn` element).
 - Whether the hosted consent records need a new Terms version for the changed 2.1 and 2.3 text is the owner's question Q1, not judged here.
 - Which checks GitHub treats as required was not read here (the branch-protection request timed out; the PR 41 audit recorded that master has no branch protection). All three jobs of the workflow are green on the exact head.
+
+## Delta audit on 27ab8bb0
+
+DELTA AUDIT: PASS (head 27ab8bb0b83ac9b77d2141040bd82ef7260852cf)
+Head audited: 27ab8bb0b83ac9b77d2141040bd82ef7260852cf (independent session, 24 Dec 2026). Scope: only the change since 1a984444b3b6af383ddb6bd111ab8a497fe53ed4. Read-only; nothing pushed, merged, commented, deployed or edited in any repository.
+
+Finding counts for the delta: Critical 0, Major 0, Medium 0, Minor 2. Both Mediums of the first audit (M1, M2) are closed.
+
+How this was checked
+- Head confirmed through the GitHub API: 27ab8bb0b83ac9b77d2141040bd82ef7260852cf, open, base 94721324d3. One new commit, whose only parent is 1a984444 (no rewrite of the audited history).
+- Tests run here with bun 1.3.14, from outside the clone, one process at a time, dependencies linked in from `C:\ct\bingo` and the links removed afterwards. Mutations were made on a separate worktree of the new head, which was then removed. Logs: `C:\Users\Dell\AppData\Local\Temp\claude\972e491d8bc6c3ad\790b200d-f456-4b98-a8d7-f8f9af120725\scratchpad\p1\audit-clones\bingo-42-notes` (delta.diff, d-billing.log, d-wo12.log, d-cw.log, d-mutA.log, d-mutB.log, d-mutC.log).
+
+Every file changed since 1a984444 (4 files, 6 lines added, 5 removed)
+- `packages/billing/test/billing.test.ts` (lines 153-154): the WO-12 comment is now on its own line; the row of assertions has no comment inside it.
+- `apps/web/public/zc.js` (line 1123): heading text only.
+- `apps/web/public/site.js` (lines 24 and 27): button text and its aria-label only.
+- `apps/web/test/wo12-copy-legal-1-9-3.test.ts` (line 66): one phrase added to the banned list.
+
+(1) M1, closed
+- `billing.test.ts:154` now runs all five assertions. On the new head the file passes: 26 pass, 0 fail.
+- Mutation A (the invoice sentence in `packages/billing/src/index.ts:124` changed by one word): "page 2 is a separate printed page with the terms" FAILS on the `toContain` of the exact sentence; 25 pass, 1 fail.
+- Mutation B (the words "Terms and conditions" placed before the totals in the rendered invoice, `index.ts:192`): the same test FAILS on the order assertion (`toBeGreaterThan`); 25 pass, 1 fail.
+- So both assertions that were switched off at 1a984444 run again and each can fail.
+
+(2) M2, closed
+- `zc.js:1123`: the heading shown with `demo=1` now reads "Free up to 10 people". `site.js:24` (button text) and `site.js:27` (button text and aria-label) now read "Free up to 10 people". No "Start your demo game" is left anywhere in `apps/web/public`.
+- "Start your demo game" is on the banned list (`wo12-copy-legal-1-9-3.test.ts:66`). Mutation C (the old heading put back in `zc.js:1123`): the guard FAILS; 6 pass, 1 fail. On the new head the guard passes 7 of 7, and `customer-words.test.ts` passes 7 of 7 (the builder's reason for not using "Start your free game" is consistent with that test; the failing variant itself was not re-run here).
+- Other "demo game" wording for customers: none reachable. What remains is (a) code comments; (b) `zc.js:1070` and `apps/edge/src/demo.ts:49`, both behind the `DEMO_GAME` flag, which is off and not in the diff; (c) the demo-pass link messages (`zc.js:1246-1247`, `guide.js:151`: "demo link", "Your demo is ready"), which the builder disclosed as a DRAFT owner question in the pull request and left unchanged on purpose. Unchanged from the first audit.
+
+(3) Nothing else changed
+- Version stays 1.9.3: `version.json`, both `package.json`, `releases.json`, `CHANGELOG.md`, `KNOWLEDGE.md`, `site-shell.gen.ts`, the saved-game key and every page are not in the delta; no file says "Version 1.9.2, released". No switch, price, payment, consent or legal file is in the delta.
+- Privacy (counts only): added lines of the delta hold 0 e-mail addresses and 0 digit runs of 10 or more digits. For each of the four files the counts and the values are identical before and after (site.js 0 and 1, zc.js 0 and 14, the guard test 0 and 0, billing.test.ts 10 and 15; the latter are the fixtures that were already there).
+- Trailer of the new commit: "Co-Authored-By: Claude Sonnet 5.5" with the Claude noreply address. All 7 commits of the pull request now carry it.
+- CI on the exact head, run 51416685972 (event pull_request, head 27ab8bb0..., success): typecheck pass, each-file pass (198 files, 2685 passed, 0 failed), zgame-source pass. Read from CI, not run here.
+
+Minor (delta)
+1. `zc.js:1123-1124`: with `demo=1` the heading and the first words of the paragraph under it now both read "Free up to 10 people". Same in the `site.js:27` card (small label and button). Repeated wording, no wrong statement; `site.js` is the old checkout code that no current page reaches.
+2. The banned-phrase check reads `zc.js` only, so the two `site.js` texts fixed here have no guard of their own.
+
+Still open from the first audit (unchanged by this commit): Minor 1 to 7 above, and the builder's owner questions.
+
+Not verified (delta)
+- Nothing live, no real browser; the full suite was read from CI. The local runs did not load the repository's test preload.
+- The updated pull request text was not re-read for this delta.
