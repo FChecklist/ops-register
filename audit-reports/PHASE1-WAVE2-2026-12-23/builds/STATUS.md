@@ -10,7 +10,7 @@ Gate words: Built = PR open. Audited = independent PASS on the exact head with g
 | corporate-console | 37 | 183e1837ec947f912460bf1404892c0da4f8ae98 | bun test 1,758 pass, 0 fail; pay proof pass | AUDIT: PASS (0 Critical, 0 Major, 0 Medium, 6 Minor) | 3 / 0 / 6 / 0 |
 | corporate-home | 29 (superseded, see below) | 56adbef | CI green (the informational "outside links" check fails on the base branch too) | not audited: base found to be not what is live | 5 / 2 / 12 / 4 (first pass, on the default branch) |
 | corporate-bingo | 37 | 20bf3abd8c54a8150846be04cf8149c9407cb703 | typecheck, zgame-source and each-file pass | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 7 Minor) | 4 / 2 / 12 / 1 |
-| corporate-tambola (web side, 30 rows) | in progress | | | | |
+| corporate-tambola (web side, 30 rows) | 83 | 9eababcd5e756ac2dea670f942119fff5394a0b5 (round 1) | typecheck and each-file pass | **AUDIT: FAIL** (0 Critical, 2 Major, 4 Medium, 5 Minor). Fix round in progress; a new head needs a new audit | 13 / 4 / 12 / 1 (round 1) |
 | itservices-site (payment safeguard tests, tests only) | 15 | ce0944e8ae9fc5c27a66908e4abf265ae28e6206 | no CI in this repo; partner-laptop run: 42 new tests pass, same 4 environmental failures as master | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 6 Minor) | tests only: 5 of 5 gaps covered, 6 findings pinned (see payment-safeguard-findings.md) |
 | corporate-tambola (server side, 31 rows) | 82 | 5a3f6886b429d4531d203b48244c49ad76ca7930 | typecheck and each-file pass (350 files, 5,133 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 6 Minor) | 2 / 0 / 21 / 8 |
 | vastu-draw (mobile-only layout, owner A 23 Dec) | in progress | | | | |
@@ -30,6 +30,7 @@ Files here: `audit-<repo>-<pr>.md` (audit verdict and findings) and `builder-<re
 - Fail-before-fix was judged by reading, not by running the base.
 - Nothing live or in a browser was checked.
 - bingo 37, Medium: `tools/sim2/scenarios/ui/s06-lifecycle.mjs:27` still checks that Submit is disabled until a box is ticked; after this PR the button is never disabled, so that browser scenario will report FAIL when next run. sim2 is not run in CI, so CI stayed green. It is a wrong test tool, not a wrong product; fix before sim2 is used as evidence.
+- tambola 83, round 1 FAIL. Major 1: REG-S0482 marked FIX but 27 inline tap sizes of 36 to 40 px remain in 21 files; the new test reads only .css files so it passes anyway. Major 2: REG-S0209 "My crowd" (zc.js:515), "Open my board" (zc.js:968) and "My people" (guide.js) were missed; the builder wrote that "My crowd" was not found at the base, which was wrong. Medium: labels "ID" and "Employee ID" remain (owner-approved wording, should be an owner question); shipped "I understand" tick boxes remain; the 44 px sweep turned display-only number balls into ovals; brochure.pdf still carries the old prizes line. The independent audit caught these; CI alone was green.
 
 ## IMPORTANT: the audited branch is not always what is live (found 23 Dec 2026)
 All wave-2 code audits and fixes are against each repo's default branch. Comparing with the commit live today (from each site's version.json):
