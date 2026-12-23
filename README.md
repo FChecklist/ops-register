@@ -236,6 +236,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-D.csv | CANONICAL | Lane D audit (console, moneypenny, itservices-site): 86 PASS confirmed, AUDITED in PR 336 |
 | governance/BILLING-SPLIT-PLAN-2026-12-23.md | CANONICAL (plan only) | Plan to split billing and admin code out of itservices-site, moneypenny and corporate-console without changing live flows; owner approvals at each step |
 | governance/FABLE-STEPWISE-PLAN-2026-12-23.md | CANONICAL | Fable stepwise completion plan (plan only): reconciles 1,455, the tracker and the 100 DPDP steps; lanes; first 10 actions; blocking decisions D1 to D11 |
+| governance/PLAN-TO-0530-2026-12-23.md | CANONICAL | Completion today (32.1% audited or done, 0% Proven), what the 979 open rows wait for, and the hour-by-hour plan to 05:30 IST on 24 Dec 2026 |
 | audit-reports/WAVE1-2026-12-24/fable-review.md | CANONICAL | Fable UX and code review of 12 product repos against the owner UX standard: summary table, gaps with evidence, 14 owner decisions |
 | audit-reports/WAVE1-2026-12-24/baseline-repos.csv | CANONICAL | Baseline of 60 FChecklist repos: visibility, default branch head, open PRs, workflow files (23 Dec 2026 snapshot) |
 | audit-reports/WAVE1-2026-12-24/pr-triage.csv | CANONICAL | Triage of 267 open PRs across 40 repos: class and check state (heuristic classes) |
