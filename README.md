@@ -255,6 +255,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/dp-audit-results-2026-12-23.csv | CANONICAL | Independent read-only audit of 183 rows that needed no owner (past records, settled rules, process rules): 108 PASS, 12 FAIL, 63 NOT_VERIFIABLE; 99 PASS rows moved to AUDITED |
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/rule-audit-results-2026-12-23.csv | CANONICAL | Independent read-only audit of 212 rule-check rows against the merged default branches of 23 Dec: 16 PASS, 64 FAIL, 132 NOT_VERIFIABLE; the PASS rows with a confirmed citation moved to AUDITED |
+| tools/registry-wording-check.py | CANONICAL (tool) | Read-only check: the fixed sentences sit once in state/TAMBOLA-STANDARD section 0c, the rule and checklist rows carry the settled words, and no personal contact value is in this public repo. Run: python tools/registry-wording-check.py [REV] |
+| audit-reports/PHASE1-WAVE2-2026-12-23/wo01/registry-wording-check-before.txt | EVIDENCE | WO-01 check run on origin/master fb487f0 before the change (fails) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/wo01/registry-wording-check-after.txt | EVIDENCE | WO-01 check run on the WO-01 branch after the change (passes) |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
