@@ -152,7 +152,7 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 | 86 | Ops | Owner access: who can change secrets and the switches (BOOKING_MAIL_LIVE, PAYMENT_LIVE). | OWNER | documented in runbook |
 | 87 | Ops | Ops-register rows added: VERSIONS, releases, pending items closed. | OPEN | this plan + follow-up PR |
 | 88 | Decision | Decision on domain: keep startup.rajatsir.com or move to startupcoach.rajatsir.com. | OWNER | see step 1 |
-| 89 | Decision | Decision on mail recipient for enquiries/alerts (raajat.agarwal vs rajatsiroffice). | OWNER | see step 41 |
+| 89 | Decision | Decision on mail recipient for enquiries/alerts ([contact removed] vs [contact removed]). | OWNER | see step 41 |
 | 90 | Decision | Decision on grievance mailbox and RS-9 chat. | OWNER | see steps 20, 64 |
 | 91 | Decision | Decision on Bangladesh US$ price. | OWNER | see step 15 |
 | 92 | Decision | Decision on retention job schedule (manual or scheduled). | OWNER | see step 44 |
@@ -204,7 +204,7 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 83. [GAP] Rollback procedure tested: previous deployment id and how to restore.
 86. [OWNER] Owner access: who can change secrets and the switches (BOOKING_MAIL_LIVE, PAYMENT_LIVE).
 88. [OWNER] Decision on domain: keep startup.rajatsir.com or move to startupcoach.rajatsir.com.
-89. [OWNER] Decision on mail recipient for enquiries/alerts (raajat.agarwal vs rajatsiroffice).
+89. [OWNER] Decision on mail recipient for enquiries/alerts ([contact removed] vs [contact removed]).
 90. [OWNER] Decision on grievance mailbox and RS-9 chat.
 91. [OWNER] Decision on Bangladesh US$ price.
 92. [OWNER] Decision on retention job schedule (manual or scheduled).
