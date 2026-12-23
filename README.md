@@ -280,6 +280,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-83-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 4 Medium, 8 Minor) of corporate-tambola PR 83 on head a92d5746 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round2-FAIL.md | CANONICAL | Independent audit (FAIL, 1 Major: legal pages blank on laptop widths) of vastu-draw PR 61 on head 52dcd3af |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round3.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 4 Minor) of vastu-draw PR 61 on head e5a4abe8 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-38.md | CANONICAL | Independent audit (PASS, 0 Major, 2 Medium, 10 Minor) of corporate-bingo PR 38 on head d1dd7f97 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-A-missing-repo-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for a missing repo (1 PASS, 3 FAIL, 5 NOT_VERIFIABLE) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-C-git-history-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for missing git history or registry rows (3 PASS, 1 FAIL, 5 NOT_VERIFIABLE) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/tickbox-inventory-oneplus-2026-12-23.csv | CANONICAL | Inventory of tick boxes and consent wording in the Housie, Bingo and Lucky Draw web files, produced on the OnePlus |

@@ -114,3 +114,10 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - vastu-draw PR 61: round 2 FAIL then round 3 PASS on head e5a4abe8 (files audit-vastu-draw-61-round2-FAIL.md, audit-vastu-draw-61-round3.md). For the owner: 761 to 999 px now gets the phone screen; laptop keyboard keys are gone; bottom-bar buttons touch.
 - bingo PR 38 (head d1dd7f97): CI green; independent audit started. projexa PR 527: required Test job failed on an unrelated 10-second timeout; rerun still running.
 - Scenario lane started: a builder is extending the harness to 100 fake players for the 134 decided-A rows (draft PR on rulecheck-harness, run on GitHub Actions).
+
+## Update 23 Dec 2026, 17:20 IST
+- MERGED with owner A (each pinned to its audited head, none deployed): corporate-tambola PR 83 (head a92d5746, merge 3a66f2ec1f); vastu-draw PR 61 (head e5a4abe8, merge b42edea042); ops-register PR 362 (nine rows only about the three dropped games set to EXCLUDED, merge cbe194c6d5).
+- corporate-tambola PR 84 (UI test kit): could not merge, it now conflicts with PR 83 in tools/sim2/scenarios/ui/kit.mjs. A builder is merging master into its branch; the new head needs a new audit.
+- bingo PR 38 (head d1dd7f97): independent audit PASS (0 Critical, 0 Major, 2 Medium, 10 Minor); CI green (195 files, 2,668 pass). Mediums: the "Only you see this box" budget sentence is not true (players see the prize lines); OD-3 (three days ahead at 4 pm) reaches only the new screens. File: audit-bingo-38.md. The owner decides who sees the new screens (Bingo still opens the old ones by default).
+- Tracker PR 363 proposes 10 rows AUDITED from merged tambola 83 (REG-S0482 kept OPEN).
+- projexa PR 527: Test job still flaky on AttendanceSheetClient (also failed on main); second rerun running.
