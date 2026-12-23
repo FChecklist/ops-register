@@ -104,3 +104,49 @@ Commit trailer: all 5 commits end with `Co-Authored-By: Claude Sonnet 5.5 <[the 
 
 ## Auditor's note (my own slip, outside the repository)
 A batch I started on the partner laptop (`C:\work\p1-snap\ld37-mut\mut\run-mut.cmd`) used `bun --cwd … test <file>`, which runs the repo's `test` script (the whole suite) instead of the one file, eleven times in a row. The partner laptop stopped answering over ssh soon after and had not come back when this report was written, so I could not stop the batch or confirm it ended; it may still be busy. I repeated the runs correctly on this laptop (table above). Scratch folders left on the partner: `C:\work\p1-snap\ld37`, `ld37-mut`, `ld37-pristine`, `ld37-logs`, `ld37-head.tar`, `ld37-install.log`, `ld37-run-head.log` (the copy in `ld37` may hold a mutated file if the batch was cut off; it is scratch only). The same slip ran part of the suite once on this laptop in a scratch copy; I stopped those two processes and deleted the scratch copy.
+
+---
+
+# Delta audit on 351d3697
+
+DELTA AUDIT: PASS 351d36971d92663bf468b9a403e2ce1d372e4b8a
+Head audited: 351d36971d92663bf468b9a403e2ce1d372e4b8a (independent session; delta since 11330b71d102ddd6e32a8275c8e7dda20e12c2a9 only)
+
+Head confirmed with `gh pr view 37` (OPEN). One new commit, parent 11330b71 (no force-push, no rewrite). Counts: Critical 0, Major 0, Medium 0, Minor 2.
+
+## Files changed in the delta (8)
+| file | + | - | kind |
+|---|---|---|---|
+| apps/edge/test/wo17-retention-consent-1-7-3.test.ts | 35 | 3 | test |
+| docs/BREACH_RUNBOOK.md | 1 | 1 | doc |
+| docs/CONSOLE_VOICE.md | 1 | 1 | doc |
+| docs/GATES.md | 1 | 1 | doc |
+| docs/OWNER_DESK.md | 1 | 1 | doc |
+| docs/PRIVACY_AND_LIFECYCLE.md | 24 | 24 | doc |
+| docs/RETENTION.md | 0 | 1 | doc |
+| docs/STATE.md | 1 | 1 | doc |
+
+No file under `apps/edge/src`, `apps/web/public`, `packages`, `vendor`, `tools`, config or workflow is touched: no code, switch, price, payment, hand-off, TEST_MODE or secret change. No version file is touched: 1.7.3 stays.
+
+## (1) M1, `docs/RETENTION.md`: FIXED
+The only change is the removal of the blank line. The header (line 7), the separator (line 8) and 22 data rows (lines 9 to 30) now touch. The new test counts exactly 24 touching `|` lines from the header and fails if any row sits after a break, so the old fault would now fail it.
+
+## (2) M2, `docs/PRIVACY_AND_LIFECYCLE.md`: FIXED, two small leftovers (d1)
+- No "two boxes", "ticked in advance", "stays disabled until both are ticked" or "hash of the (exact) wording" is left (searched). Section 1 and the consent row now say: one line below the Join button (`NOTICE_TEXT`), no tick box, the row holds the card id, the point, the game id, the consent wording version, the points, the sha256 of that one line and the time; the server refuses with HTTP 400 `consent-required`. This matches `consent.ts` (`consentMissing` lines 45-50, `recordConsent` 54-57, `wordingHash` line 40) and `consent.js`.
+- Hours against the code: `lifecycle.ts:30` `PURGE_AFTER_MS = 20 h`; `lifecycle.ts:31` `REPORT_LINK_MS = 19 h` ("an hour before the deletion" is true); the reminder is sent from `reportLinkUntil - 6 h` (`lifecycle.ts:411`), that is 13 hours. The doc's 20, 19 and 13 are all correct, and `end + 20 h` matches `personalDeleteAt`.
+- Extra doc fixes, each true and nothing invented: `BREACH_RUNBOOK.md:18` (auto-deleted 20 hours, `PURGE_AFTER_MS`); `GATES.md:9` (request rows go with participant data at 20 h; `erasePersonal` deletes `data_request`, `lifecycle.ts:153`); `OWNER_DESK.md:23` (20-hour deletion; but see d2); `CONSOLE_VOICE.md:13` (point texts in `consent-text.json`, recorded by version, not shown, no tick boxes: the file holds K1 to K7 and K9, so "K1 to K9" is a fair range); `STATE.md:64` ("consent point texts" instead of "tick-box texts").
+
+## (3) Other checks
+- Phone numbers added: 0. E-mail addresses added: 0 (the addresses visible in the diff are unchanged context lines).
+- Mid-line comments: none. The two end-of-line comments I noted before were moved to their own lines; every new comment in the test is a whole line; no assertion is disabled.
+- Existing assertions: none removed or weakened; the 3 removed test lines are the import line (one name added) and the two lines whose comment moved.
+- Trailer: `Co-Authored-By: Claude Sonnet 5.5 <[the Claude noreply address]>`. Correct.
+- CI on the exact head, run 51432021333 (head SHA matches, conclusion success): typecheck pass, each-file pass. Read from CI; I did not rerun the tests on this head.
+
+## Minor
+**d1. `docs/PRIVACY_AND_LIFECYCLE.md:159` and `:174` still say "23-hour"** ("the 23-hour shredding below", "the automatic 23-hour erasure"). The new test looks for `23 h`, `23 hours` and `+ 23 h` only, so the hyphen form slips through. So "every 23 h is now 20 h" is true except for these two places.
+**d2. `docs/OWNER_DESK.md:23` says the alarm rises "more than 30 minutes past" the deletion; the code waits 3 hours** (`admin.ts:92` `OVERDUE_GRACE_MS = 3 * 3_600_000`). Older text, not written by this commit, but it is on the very line the commit edited.
+
+## Not verified in the delta
+- Tests not rerun by me on 351d3697 (CI only). No live site, browser or database.
+- "23 h" also remains in `docs/ROLES_AND_CONSOLE_SPEC_2/3/5.md` (old spec notes) and in the 13 code comments of finding m2; my other Minor findings m1 to m5 were not in this delta's scope and are unchanged.

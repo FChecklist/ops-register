@@ -162,3 +162,41 @@ No finding on (i): all 3 commits end with `Co-Authored-By: Claude Sonnet 5.5 <[t
 - Cloudflare D1 behaviour (a statement that throws after it was applied; `RETURNING` on upsert) was exercised on bun's SQLite stand-in only.
 - The cloud session's own transcript and environment were not read; only its commits, PR and CI.
 - Registry rows (ops-register VERSIONS, tests, releases) and any database version table for 0.5.4: not checked (not part of this PR).
+
+---
+
+## Delta audit on d356a52c915e03a6d938dac24220e11aa0ef999a
+
+DELTA AUDIT: PASS (head d356a52c915e03a6d938dac24220e11aa0ef999a)
+Head audited: d356a52c915e03a6d938dac24220e11aa0ef999a (independent session, 24 Dec 2026). Scope: only the change from the audited head 3e53be6f to this head. Findings in this delta: Critical 0, Major 0, Medium 0, Minor 0. Medium M1 of the first audit (could not merge) is closed; Medium M2 (the unwritten rule) is closed in words (the rule is written; no code change, as suggested). The 11 Minor findings of the first audit stand unchanged (no code was changed).
+
+What the new head is: two commits on top of 3e53be6f: 5a1fdbb (merge of the default branch 92132bd1, which is PR 42 / 0.5.3, into the branch) and d356a52 (docs: the sendRoleInvite rule). The current base tip 92132bd1 is an ancestor of the head. GitHub: not a draft, MERGEABLE, CLEAN.
+
+1. `packages/bridge/src/bridge.ts` and the M1/M2 tests against 3e53be6f.
+   - `bridge.ts`: exactly 2 added lines, 0 removed. Both are whole-line `//` comments (the RULE note in the Adapter comment above `sendRoleInvite`, and the RULE note above the `await ad.sendRoleInvite(...)` call). No code character changed.
+   - `tests/bridge-wo08b.test.ts`: 2 lines changed, both in the record test V1 (title; the pin `["0.5.4", "0.5.2", "0.5.1"]` -> `["0.5.4", "0.5.3", "0.5.2"]`). The ten M1/M2 tests and the M3 test are byte-identical.
+   - All 7 mutation files for the bridge (6 `wo08b-*`, 1 re-pointed `d23-*`) still match the source exactly once at this head.
+   - RUN BY ME at this head: `bridge-wo08b` 12 pass 0 fail, `bridge-d23` 16/0, `bridge` 55/0, `vendor-bridge` 6/0, `payfix12-release` 6/0, `release-0-4-16` 4/0, `release-0-4-17` 1/0, `sitemap-content` 5/0.
+
+2. Release order and pins.
+   - `releases.json`: 0.5.4, 0.5.3, 0.5.2, 0.5.1, 0.5.0, all `releasedAt` null. `package.json` 0.5.4. `CHANGELOG.md` headings 0.5.4 (24 Dec 2026), 0.5.3, 0.5.2, 0.5.1 in that order; `docs/KNOWLEDGE.md` the same.
+   - The 0.5.3 entry (PR 42) is untouched in all three files: against the base tip the only removed lines are the four known ones of PR 41 (the 0.5.2 "too narrow" line and Tests line in CHANGELOG, the 0.5.2 Tests line in KNOWLEDGE, the old 0.5.2 `userNote`) plus `"version": "0.5.3"` in `package.json`.
+   - The false texts are gone: no "held by PR 42", "not in this branch", "does not contain it" or "directly above 0.5.2" anywhere in CHANGELOG, KNOWLEDGE, `releases.json` or the two bridge test files. The 0.5.4 entries now say "sits on top of the unreleased 0.5.3 (WO-07, PR 42) and 0.5.2".
+   - Pins read line by line: `tests/bridge-d23.test.ts` (0.5.4 / 0.5.3 / 0.5.2 at index 2 / 0.5.1; the `you` assertion on the 0.5.2 sentence is removed as it must be; ids read from `rel[2].note`), `tests/bridge-wo08b.test.ts` V1, `tests/wo07-pay-audit.test.ts` (PR 42's own V1 test: 0.5.3 now at index 1, its checks moved with it, none dropped), `payfix12-release`, `release-0-2-2` (full list with 0.5.4 and 0.5.3), `release-0-4-16/17/19`, `release-0-5-0`, `sitemap-content`, `wording-wo03`, and the one-line `package.json` pins of `release-0-4-2` to `-14`. All are index shifts or 0.5.3 -> 0.5.4; the `you` checks on 0.5.0 and 0.5.1 moved to the right index.
+
+3. `docs/CONTRACT_V1.md` section 8(e) now states the rule: "`sendRoleInvite` must throw ONLY when the mail was NOT handed to the mail provider; after a successful hand-over it must not throw", with the reason (a mail uncounted against all three allowances for a removed row) and the order to WO-29, WO-31, WO-32 to check each game's function. The same requirement is in the 0.5.4 CHANGELOG entry and in two comments in `bridge.ts`.
+
+4. CI on this exact head (run 51431821817, event pull_request, headSha d356a52c..., conclusion success): `bun test --isolate` pass (1826 pass, 0 fail, 116 files, read from the job log) and `pay proof (tsc, targeted tests, status dump, mutations)` pass.
+
+5. Nothing else changed.
+   - Files that differ from the audited head and are not simply PR 42's own files arriving by the merge: `docs/CONTRACT_V1.md` (8(e) sentence), `packages/bridge/src/bridge.ts` (2 comment lines), `tests/bridge-wo08b.test.ts` (2 lines of V1). The docs commit d356a52 touches only `CHANGELOG.md`, `docs/CONTRACT_V1.md`, `packages/bridge/src/bridge.ts`.
+   - What the PR now adds to the base (37 files): the 36 of the first audit plus `tests/wo07-pay-audit.test.ts` (pin shift only). No file of PR 42's payment code (`functions/_lib/pay-core.ts`, `packages/game-pack/zc-flow.js`, `public/pay-link.js`) differs from the base tip.
+   - Added lines against the base tip: phone numbers 0; written e-mail addresses 26, all `demo-test.invalid`; non-ASCII characters 0; mid-line `//` fault 0 (the same two false candidates as before; the two new comments are whole lines).
+   - Trailer: both new commits (5a1fdbb, d356a52) end with `Co-Authored-By: Claude Sonnet 5.5 <[the Claude noreply address]>`. Other trailers: 0.
+
+Not verified in this delta:
+- `wo07-pay-audit`, `release-0-2-2`, `release-0-4-19`, `release-0-5-0`, `wording-wo03` and `release-0-4-2`, `-10` to `-14` could not be run on this laptop ("Cannot find package 'happy-dom'", an environment fault, not an assertion); their pins were read line by line and they pass in CI.
+- The full suite, `tsc` and the status dump: CI only. The mutation step in CI runs only when started by hand; I did not re-run the mutations at this head (the code is unchanged and the find texts still match).
+- The probes of the first audit were not re-run (no code change).
+- PR 42's own content was not re-audited here.
+- The drafts of the two public sentences (0.5.2 and 0.5.4) still wait for the owner's words before any deploy stamp.
