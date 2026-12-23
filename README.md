@@ -7,6 +7,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | README.md | CANONICAL | this index |
 | project-1526/README.md | CANONICAL | 1526 points completion project (Phase 1): plan, rules, counts, parked points |
 | project-1526/PHASE1-1526-TRACKER.csv | CANONICAL | One row per point of the 1526 points project: status, wave, executor, evidence |
+| audit-reports/PHASE1-WAVE2-2026-12-23/row-batches/row-batches-A-B1-B2-C-verdicts-2026-12-23.csv | CANONICAL | Independent read-only audit of 271 tracker rows (cloud batch A 58, re-read batches B1 64 and B2 63, never-run batch C 86) against the merged default branches of 23 Dec: 27 PASS, 95 FAIL, 149 NOT_VERIFIABLE; 20 rows moved to AUDITED |
 | HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
 | plans/P10-VDRW-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 10 (Vastu Draw) audit and 100-step commercial release plan |
 | plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 11 (Jyotish / Lal Kitab) audit and 100-step commercial release plan |
@@ -34,6 +35,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | portfolio/SECRET-SCAN-2026-12-18.md | STATE NOTE (18 Dec 2026) | Secret scan of all 57 public repos: what is exposed, what needs rotation (no values) |
 | projects/P11/NUMEROLOGY-LOGIC-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | Numerology logic 1 to 5 for Jyotish Engine and Vastu Draw, open questions |
 | portfolio/STATUS-2026-12-18-PHASE1.md | STATE NOTE (18 Dec 2026) | Phase 1 percent per product P05 to P13 (estimates), what changed, what blocks |
+| portfolio/STATUS-2026-12-23-LAST-12H.md | STATE NOTE (23 Dec 2026, last 12 hours) | Work from 09:48 to about 22:20 IST: 57 merged pull requests by repository (none deployed), open PRs, 51 stale PRs closed, deleted scrap repos, tracker before and after (Proven 0), owner decisions, versions live vs merged, what is not done |
 | portfolio/OWNER-DECISIONS-2026-12-18.md | STATE NOTE (18 Dec 2026) | Owner decisions of 18 Dec: keys parked, 12-zone, privacy contact, mail sender, R-C17, lawyer |
 | portfolio/LAWYER-BRIEF-2026-12-18.md | WORKING BRIEF (draft, 18 Dec 2026) | One lawyer package for P06, P07, P09, P10: questions and facts |
 | portfolio/PAYMENT-ARCHITECTURE.md | STATE NOTE (18 Dec 2026) | How every product takes money: site, brand console, MoneyPenny credits, IT Services, Razorpay. What exists, gaps, plan, owner questions. |
@@ -248,6 +250,70 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/code-audit-results.csv | CANONICAL | Row detail of the 407 code-audit results (claim, verdict, evidence, reason, citation check) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/registry-evidence-results.csv | CANONICAL | Row detail of the 92 registry-evidence checks (claim, verdict, evidence, reason) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/held-pass-no-file-cited.txt | CANONICAL | The 6 PASS rows held OPEN because their evidence names no file |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/STATUS.md | CANONICAL | Wave 2 builds: one fix PR per repo for the 118 FAIL rows, with CI and independent audit per head (living file) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-33.md | CANONICAL | Independent audit (PASS) of corporate-luckydraw PR 33 on head 5293f30 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-console-37.md | CANONICAL | Independent audit (PASS) of corporate-console PR 37 on head 183e183 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-luckydraw.csv | CANONICAL | Builder outcome per row for luckydraw PR 33 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-console.csv | CANONICAL | Builder outcome per row for console PR 37 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-82.md | CANONICAL | Independent audit (PASS) of corporate-tambola PR 82 (server side) on head 5a3f688 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-tambola-TE.csv | CANONICAL | Builder outcome per row for tambola PR 82: 2 fixed, 21 owner decisions with A/B questions, 8 cannot |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-bingo.csv | CANONICAL | Builder outcome per row for bingo PR 37 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-home-first-pass.csv | CANONICAL | First-pass builder outcome for home PR 29 (superseded: base is not the live line) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-37.md | CANONICAL | Independent audit (PASS) of corporate-bingo PR 37 on head 20bf3ab |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-itservices-15.md | CANONICAL | Independent audit (PASS) of itservices-site PR 15 (payment safeguard tests) on head ce0944e |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-itservices-18.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 3 Minor) of itservices-site PR 18 (refund page: one refund sentence, no "no refund") on head f7dd5edb |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-86.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 6 Minor) of corporate-tambola PR 86 (five stale tests fixed, test code only) on head 22b31fc1 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-41.md | CANONICAL | Independent audit of corporate-bingo PR 41 (claim-hold readers, 1.9.2) on head 4c83f558: PASS, 0 Major, 2 Medium, 5 Minor |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-console-39.md | CANONICAL | Independent audit of corporate-console PR 39 (console wording, 0.5.1) on head dcb9b4ea: PASS, 0 Major, 2 Medium, 8 Minor |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-itservices-19.md | CANONICAL | Independent audit of itservices-site PR 19 (Terms section 5 refund sentence, refund page Version 3.1) on head 62d62363: PASS, 0 Major, 2 Medium, 6 Minor |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-36.md | CANONICAL | Independent audit of corporate-luckydraw PR 36 (Lucky Draw wording, 1.7.2): PASS on head 3ca08cfb (0 Major, 2 Medium, 9 Minor) and DELTA PASS on 0a69b3f5 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-moneypenny-23.md | CANONICAL | Independent audit of moneypenny PR 23 (invoice GST line and US$, 0.5.9) on head 147421e1: PASS, 0 Major, 1 Medium (deploy gate), 8 Minor |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-87.md | CANONICAL | Independent audit of corporate-tambola PR 87 (Housie 1.17.19 tick-box follow-up) on head 0d3f07fe: PASS, 0 Major, 0 Medium |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-ops-register-357.md | CANONICAL | Independent audit of ops-register PR 357 (the 12-hour records and audit files) on head 57f79272: PASS, 0 Major, 3 Medium, 8 Minor, and DELTA PASS on 7fd6f93e |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-home-32.md | CANONICAL | Independent audit of corporate-home PR 32 (home wording 2.6.8, stacked on PRs 30 and 31) on head f97f391f: PASS, 0 Major, 0 Medium, 7 Minor |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-ops-register-371.md | CANONICAL | Independent audit of ops-register PR 371 (WO-01 registry sentences) on head a250342f: PASS, 0 Major, 3 Medium, 9 Minor |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/FORECAST-0530-2026-12-23.md | CANONICAL | Forecast to 05:30 IST on 24 Dec 2026: where the 1,352 points stand, pace, what cannot finish and why (written 23 Dec 22:00 IST) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/payment-safeguard-findings.md | CANONICAL | Six payment-path findings pinned by itservices-site PR 15 tests (evidence for ChatGPT risk 2); nothing fixed |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-83-round1-FAIL.md | CANONICAL | Independent audit (FAIL, 2 Major) of corporate-tambola PR 83 round 1, head 9eababc; a fix round follows |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-home-30.md | CANONICAL | Independent audit (PASS on merge mechanics) of corporate-home PR 30, merging the live 2.6.6 line into the default branch; refund-wording decision for the owner |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-home-31.md | CANONICAL | Independent audit (PASS) of corporate-home PR 31, the fixes stacked on PR 30 (2.6.7) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-home-live.csv | CANONICAL | Builder outcome per row for home PR 31 (24 rows) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round1.md | CANONICAL | Independent audit (PASS, 2 Medium) of vastu-draw PR 61 round 1, head c9145e9; a fix round follows |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-townhall-39.md | CANONICAL | Independent audit (PASS, 3 Medium) of townhall-records PR 39 (OD-8, OD-9) on head 63c8c66 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-townhall.csv | CANONICAL | Builder outcome for the Townhall UX decisions: OD-8 and OD-9 built, OD-7 owner decision |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-console-38.md | CANONICAL | Independent audit (PASS, 2 Medium) of corporate-console PR 38 (OD-2) on head ac87f4e |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-dpdp-60.md | CANONICAL | Independent audit (PASS, 2 Medium) of veridian-dpdp PR 60 (OD-10, 3 of 7 fields) on head 1b2bb8d |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-console.csv | CANONICAL | Builder outcome for console OD-2 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-dpdp.csv | CANONICAL | Builder outcome for DPDP OD-10: 3 built, 5 owner decisions with A/B |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-rajatsir-28-round1.md | CANONICAL | Independent audit (PASS, 3 Medium) of rajatsir-site PR 28 round 1, head f6d95af |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-rajatsir-28-round2.md | CANONICAL | Independent audit (PASS, 3 Medium) of rajatsir-site PR 28 round 2, head e57e033 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-rajatsir.csv | CANONICAL | Builder outcome for Rajat Sir OD-12: 4 built, 2 owner decisions |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84.md | CANONICAL | Independent audit (PASS, 1 Medium) of corporate-tambola PR 84, the UI test kit for the no-tick-box consent, on head 3e474e4 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84-round2.md | CANONICAL | Independent round-2 audit (PASS, 0 Major, 1 Medium, 7 Minor) of corporate-tambola PR 84 on the merge-commit head a3e0b364 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-85.md | CANONICAL | Independent audit (PASS, 0 Major, 3 Medium, 7 Minor) of corporate-tambola PR 85 (Housie 1.17.18, no confirmation tick boxes) on head 5f580c47 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/aud-recheck-2026-12-23.csv | CANONICAL | Re-check of the 35 docs-and-CI audit-fix rows on current default branches: 30 STILL-TRUE, 2 FIXED, 3 NOT_VERIFIABLE; five STILL-TRUE fixes need the owner |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-projexa-527.md | CANONICAL | Independent audit (PASS, 0 Major, 5 Medium, 8 Minor) of projexa PR 527 (OD-11 dropdowns) on head 3046e6bd |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/console-windows-run-2026-12-23.csv | CANONICAL | Per-file results of every corporate-console test file run under Windows on the partner laptop at commit e2af242b: 112 files, 1,766 pass, 0 fail |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/tambola-windows-run-2026-12-23.csv | CANONICAL | Per-file results of every corporate-tambola test file run under Windows on the partner laptop at master 7c936a3f: 359 files, 5,183 pass, 11 fail in 5 files |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/tambola-uncovered-investigation-2026-12-23.md | CANONICAL | Investigation of five corporate-tambola tests outside the each-file CI job that fail on Windows and Linux (TT-01, TT-02, CRD-10, CRD-11, capacity): all five are stale tests, no product defect; fix is test code only |
+| audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/decision-pack-2026-12-23.md | CANONICAL | Owner decision pack: 617 open rows kept for the owner sorted into 30 questions (two options each, A recommended), 8 owner actions, 278 rows that need no owner, 2 unclear |
+| audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/decision-pack-2026-12-23.csv | CANONICAL | One row per tracker row in the decision pack: point_id, kind, group, product, reason |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round1-FAIL.md | CANONICAL | Independent audit (FAIL: 1 Major, 1 Medium, 6 Minor) of corporate-luckydraw PR 34 on head d5d3d045; e-mail addresses redacted |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 10 Minor) of corporate-luckydraw PR 34 on head 6e7fd142; addresses redacted |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-35.md | CANONICAL | Independent audit (PASS, 0 Major, 3 Medium, 8 Minor) of corporate-luckydraw PR 35 (no tick-box confirmations, 1.7.1) on head 1e61b397 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-83-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 4 Medium, 8 Minor) of corporate-tambola PR 83 on head a92d5746 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round2-FAIL.md | CANONICAL | Independent audit (FAIL, 1 Major: legal pages blank on laptop widths) of vastu-draw PR 61 on head 52dcd3af |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round3.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 4 Minor) of vastu-draw PR 61 on head e5a4abe8 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-38.md | CANONICAL | Independent audit (PASS, 0 Major, 2 Medium, 10 Minor) of corporate-bingo PR 38 on head d1dd7f97 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-39.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 3 Minor) of corporate-bingo PR 39 (docs and CI fixes AUD-BNG-01, 04, 06) on head 7bd76701 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-40.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 7 Minor) of corporate-bingo PR 40 (no tick-box confirmations, 1.9.1) on head 22a7cd30 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-gamecore-3.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 11 Minor) of corporate-game-core PR 3 (version docs, CI, Lucky Draw test, workflow limited to kept games) on head 5a31baa6 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-A-missing-repo-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for a missing repo (1 PASS, 3 FAIL, 5 NOT_VERIFIABLE) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-C-git-history-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for missing git history or registry rows (3 PASS, 1 FAIL, 5 NOT_VERIFIABLE) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/tickbox-inventory-oneplus-2026-12-23.csv | CANONICAL | Inventory of tick boxes and consent wording in the Housie, Bingo and Lucky Draw web files, produced on the OnePlus |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-tambola-kit.csv | CANONICAL | Per-scenario outcome of the UI run on master 1c2d10e0 with the updated kit: 14 ok, 4 FAIL, 3 ERROR |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-tambola-report-fix.csv | CANONICAL | Builder result for the 8 rows of the two 100-player findings (report PDF personal data; claim pause): 0 FIX, 1 ALREADY-OK, 7 OWNER-DECISION; no pull request opened |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/harness-100-players-verdicts.csv | CANONICAL | Verdicts for the 134 decided-A rows from the 100-player run on GitHub Actions (run 51329128801): 22 PASS, 8 FAIL, 104 NOT_RUN; builder report, not yet independently audited |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
 | audit-reports/PHASE1-WAVE2-2026-12-23/harness/harness-22-audit.md | CANONICAL | Independent audit (PASS, 0 Major, 4 Medium, 9 Minor) of rulecheck-harness PR 22 on head afe9fc60 and of its 30 PASS rows: 26 confirmed, 4 weak |
 | audit-reports/PHASE1-WAVE2-2026-12-23/harness/harness-22-rows.csv | CANONICAL | Per-row verdicts of that audit (CONFIRMED, WEAK, NOT SUPPORTED) for the 30 PASS rows of the 100-player run |
@@ -256,6 +322,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/dp-audit-results-2026-12-23.csv | CANONICAL | Independent read-only audit of 183 rows that needed no owner (past records, settled rules, process rules): 108 PASS, 12 FAIL, 63 NOT_VERIFIABLE; 99 PASS rows moved to AUDITED |
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/rule-audit-results-2026-12-23.csv | CANONICAL | Independent read-only audit of 212 rule-check rows against the merged default branches of 23 Dec: 16 PASS, 64 FAIL, 132 NOT_VERIFIABLE; the PASS rows with a confirmed citation moved to AUDITED |
 | tools/registry-wording-check.py | CANONICAL (tool) | Read-only check: the fixed sentences sit once in state/TAMBOLA-STANDARD section 0c, the rule and checklist rows carry the settled words, and no personal contact value is in this public repo (WO-01B: any outside address, cut-off or removed mailbox names, ten-digit, split and partial mobile numbers, and the STEPS-1000 mirror rows; reports file and line only). Run: python tools/registry-wording-check.py [REV] or --self-test |
+| audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/work-orders-2026-12-23.md | CANONICAL | Builder work orders for the 30 decision-pack answers (owner A for all, 23 Dec 2026): 49 orders in 3 waves, owner-go list, wording the owner still has to supply, conflicts |
+| audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/work-orders-2026-12-23.csv | CANONICAL | The 49 work orders as a table: repo, branch, decisions, point_ids, risk, effort, dependencies, tasks, do-not-touch |
+| audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/stale-prs-closed-2026-12-23.csv | CANONICAL | The 51 stale open pull requests (no activity since before 1 Dec 2026) in tambola, bingo, luckydraw, home and console closed on the owner answer A to D-27, with their last update date; branches kept, reopenable |
+| tools/registry-wording-check.py | CANONICAL (tool) | Read-only check: the fixed sentences sit once in state/TAMBOLA-STANDARD section 0c, the rule and checklist rows carry the settled words, and no personal contact value is in this public repo. Run: python tools/registry-wording-check.py [REV] |
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01/registry-wording-check-before.txt | EVIDENCE | WO-01 check run on origin/master fb487f0 before the change (fails) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01/registry-wording-check-after.txt | EVIDENCE | WO-01 check run on the WO-01 branch after the change (passes) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01b/registry-wording-check-before.txt | EVIDENCE | WO-01B widened check run on master 8be71ae before the change (fails: contact leftovers and 17 mirror rows) |

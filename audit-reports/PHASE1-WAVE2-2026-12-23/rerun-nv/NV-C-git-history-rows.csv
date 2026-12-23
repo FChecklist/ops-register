@@ -1,0 +1,10 @@
+point_id,verdict,evidence,reason
+REG-S1668,NOT_VERIFIABLE,,"Count is pinned to the its022 detached head (b92dd16); flat default-branch log cannot give its ancestry: approx 26 non-merge/27 all up to b92dd16, 40 lines on default today (snap-history/itservices-site-log-since-21oct.txt:14)"
+REG-S1664,NOT_VERIFIABLE,,"Count is pinned to origin/master fetched 5 Dec (head fde13e1); flat log gives approx 160 non-merge/174 all up to fde13e1, not exactly 158; default today has 396 lines (corporate-bingo log line 223)"
+REG-S1491,FAIL,snap-registry/VERSIONS.csv:63 home live is 2.6.6 commit 7e873b1; 709f1d7 absent from home log,"Claim says 709f1d7 is production today; registry shows 2.6.6 (7e873b1) and the since-21-Oct home log has none of c2f9d88/7d59872/9bfcf3e/709f1d7"
+REG-S1665,NOT_VERIFIABLE,,"Count is pinned to non-default branch feat/luckydraw-on-engine (head not named in snapshots); only default-branch log exists (277 lines today)"
+REG-S1447,NOT_VERIFIABLE,,"No [T]/[C]-tagged rules book in snap corporate-tambola text files; cited source h1101/decisions-72h-checklist.md is absent and docs/Corporate_Tambola_Roles_and_Rules.xlsx is binary"
+REG-S1660,NOT_VERIFIABLE,,"Count is pinned to non-default branch housie-1.17.4-occasions (head 6118309); flat default log gives approx 557 non-merge/635 all up to 6118309, not 547; default today has 748 lines"
+REG-S1661,PASS,corporate-tambola log:175 12d46a6 subject names release 1.9.3; no tambola 1.9.3 row in VERSIONS/version-history/releases,Gap still exists: version in commit subjects with no matching tambola/housie register row
+REG-S1662,PASS,corporate-tambola log:407 4a17105 'Tambola 1.8.1'; no tambola 1.8.1 row in VERSIONS/version-history/releases,Gap still exists: only a Bingo 1.8.1 mention at releases.csv:118
+REG-S1663,PASS,corporate-tambola log:495 d02f040 '1.6.8'; register 1.6.8 rows are luckydraw only (VERSIONS.csv:65),Gap still exists: no tambola/housie 1.6.8 row in the three register files

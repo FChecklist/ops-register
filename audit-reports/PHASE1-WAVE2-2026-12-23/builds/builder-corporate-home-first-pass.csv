@@ -1,0 +1,24 @@
+point_id,outcome,files,test,note
+REG-S1163,OWNER-DECISION,,,"A (rec): home keeps sending nothing (consent.js:6); count visitors by source from console from=home. B: add GPC/DNT-respecting beacon to home (needs endpoint, privacy text, switch). ttt/snakes repos not here."
+REG-S0587,CANNOT,gamesbar.js;gamesbar.css,tests/audit-fails-2026-12-23.mjs,Home part FIXED in PR 29 (v6 = bingo/tambola/luckydraw bytes). Console still v3 (corporate-console repo); source repo FChecklist/corporate-games-bar does not exist on GitHub.
+REG-S0588,FIX,gamesbar.js;tools/build.mjs;tools/visible-games.mjs;tests/bar-render.mjs,tests/audit-fails-2026-12-23.mjs (bar group); tests/cases.mjs T02,"Bar source no longer lists TTT/Snakes/Luck; rendered bar on home lists tambola,bingo,draw only."
+REG-S0593,CANNOT,,,Button ON is in bingo/luckydraw pwa.js (other repos); corporate-push has only README/SPEC/docs; home part is REG-S0656.
+REG-S0651,OWNER-DECISION,,,Superseded by owner order 4 Dec 2026 (2.6.3: paying is open; T31 forbids 'not open yet'). A (rec): mark row superseded. B: revert to 'not open yet'.
+REG-S0653,FIX,gamesbar.js;gamesbar.css;*.html (?v=6);tests/gamesbar-checksum.mjs,tests/audit-fails-2026-12-23.mjs (bar group),Links via console from=home; copy = 3 game sites (sha pins).
+REG-S0656,CANNOT,,,corporate-push has no opt-in API/client to wire (README/SPEC only); home promises it sends nothing (consent.js:6). Needs push contract + owner OK.
+REG-S0657,CANNOT,,,Default branch and PR triage are GitHub admin actions; KNOWLEDGE.md root move conflicts with tests/cases-v2.mjs:288 and tools/build.mjs:103 (owner choice).
+REG-S1334,OWNER-DECISION,,,"Adult lines removed (S1501). Left: 'never pay or stake money' (index:140, pricing:236, llms:25, terms:36 legal) and who-joins lines. A (rec): drop stake words outside legal text, keep invite-by-ID lines. B: remove all."
+REG-S1337,OWNER-DECISION,,,"Legal text, single source in game-core. A (rec): vendor game-core text into home in a separate legal PR with drift test. B: keep home summary page."
+REG-S1338,OWNER-DECISION,,,"privacy.html is the privacy notice (Grievance Officer, DPB): legal text. Follows S1337 A."
+REG-S1340,OWNER-DECISION,,,Legal text; 'Navigation data is collected' would be untrue on home today; tied to S1163.
+REG-S1346,OWNER-DECISION,,,Legal privacy text; follows S1337 A.
+REG-S1351,OWNER-DECISION,,,Legal privacy text; follows S1337 A.
+REG-S1493,OWNER-DECISION,,,Home title never was '...in India' (git log -G title: one title since 8a294e5); 'we' line already gone. A (rec): keep current title. B: retitle 'Virtual team building games' (title/meta/OG/JSON-LD).
+REG-S1496,FIX,index.html;site.css;*.html (site.css?v=11);sw.js,tests/audit-fails-2026-12-23.mjs (reading links group),"Three links under main button to /terms#terms, #privacy, #game-rules; no tick box."
+REG-S1499,OWNER-DECISION,,,Conflicts with CL-GAMES-COMMON-02 and 2 Dec ruling. A (rec): superseded by v6 (3 games via console). B: build v4-home with six.
+REG-S1501,FIX,index.html;for-hr.html;llms.txt,tests/audit-fails-2026-12-23.mjs (age group); T26 G-8; T28,Adult lines removed; we/our/us and no-address still pinned; pin counts 80/40/9 not verified.
+REG-S1505,OWNER-DECISION,,,"Legal privacy text, sentence untrue today; GPC/DNT already respected (consent.js:17-21)."
+REG-S1495,ALREADY-OK,,tests/visible-games.mjs,"Cards/logos to console demo=<game> (index.html:82,83,87,110,111,115); hidden cards kept in source, removed by build (tools/visible-games.mjs:8; tools/build.mjs:67,91)."
+REG-S0450,FIX,index.html;llms.txt,tests/audit-fails-2026-12-23.mjs (fairness group),Adds 'digitally signed' sentence (Housie/Bingo use drand); never 'encrypted'.
+REG-S0465,ALREADY-OK,,tests/visible-games.mjs,"Shipped build already offered only 3 (tools/build.mjs:67,91); bar source now lists only 3 too (PR 29)."
+REG-S0493,OWNER-DECISION,,,"Home does not use the brand kit (own site.css, Retro/Modern); vendoring changes every page look; console another repo. A (rec): separate design PR vendoring kit + checksum test. B: exempt home."
