@@ -276,6 +276,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-rajatsir.csv | CANONICAL | Builder outcome for Rajat Sir OD-12: 4 built, 2 owner decisions |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84.md | CANONICAL | Independent audit (PASS, 1 Medium) of corporate-tambola PR 84, the UI test kit for the no-tick-box consent, on head 3e474e4 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round1-FAIL.md | CANONICAL | Independent audit (FAIL: 1 Major, 1 Medium, 6 Minor) of corporate-luckydraw PR 34 on head d5d3d045; e-mail addresses redacted |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 10 Minor) of corporate-luckydraw PR 34 on head 6e7fd142; addresses redacted |
+| audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-A-missing-repo-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for a missing repo (1 PASS, 3 FAIL, 5 NOT_VERIFIABLE) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-C-git-history-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for missing git history or registry rows (3 PASS, 1 FAIL, 5 NOT_VERIFIABLE) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/tickbox-inventory-oneplus-2026-12-23.csv | CANONICAL | Inventory of tick boxes and consent wording in the Housie, Bingo and Lucky Draw web files, produced on the OnePlus |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-tambola-kit.csv | CANONICAL | Per-scenario outcome of the UI run on master 1c2d10e0 with the updated kit: 14 ok, 4 FAIL, 3 ERROR |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |

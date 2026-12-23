@@ -78,7 +78,7 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 | OD-2 Prefill the game radio | Console | corporate-console PR 38 (head ac87f4e3) | built; CI green (1,766 tests); AUDIT: PASS (0 Critical, 0 Major, 2 Medium, 6 Minor) |
 | OD-3 Prefill date and time | Housie, Bingo | bingo PR 38; tambola: waits for PR 83 | bingo: built, CI running |
 | OD-4 Budget planner in Bingo | Bingo | corporate-bingo PR 38 | built, CI running; Bingo still opens the old screens by default, so the new Quick start and planner show only with ?flow=new; owner decides who sees them |
-| OD-5 Prize dropdown per winner | Lucky Draw | corporate-luckydraw PR 34 (head 6e7fd142) | built; CI green (184 files, 2439 pass); round-1 audit FAIL fixed; round-2 audit running |
+| OD-5 Prize dropdown per winner | Lucky Draw | corporate-luckydraw PR 34 (head 6e7fd142) | built; CI green (184 files, 2439 pass); round-1 audit FAIL fixed; round-2 independent audit (Fable): PASS (0 Critical, 0 Major, 0 Medium, 10 Minor); owner still records the OD-1 budget answer (A: one-answer Quick start) |
 | OD-6 Prefill e-mail from sign-in | Housie, Bingo, Lucky Draw | bingo PR 38 and luckydraw PR 34 built; tambola waits for PR 83 | built; luckydraw round-2 audit running |
 | OD-7 Four product cards | Townhall | townhall-records PR 39 (not built) | NOT BUILT: Voter list and Attendance need their own event kinds and in-app prices (website: $19 each against $39 for a Meeting). Owner gives the prices (A) or they start as a Meeting (B) |
 | OD-8 Reason dropdowns | Townhall | townhall-records PR 39 | built; AUDIT: PASS (head 63c8c667); the usual-reason lists need owner approval before deploy |
@@ -95,3 +95,10 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - luckydraw PR 34 round 1 (head d5d3d045): independent audit FAIL: 1 Major (the console erase left the sealed organizer e-mail behind), 1 Medium (undeclared use of the kept address), 6 Minor. File: audit-luckydraw-34-round1-FAIL.md (addresses redacted).
 - Snapshots fetched for the rows that were NOT_VERIFIABLE for a missing repo: corporate-tic-tac-toe 4ee955cb, corporate-snakes-and-ladders 0f824e5d, corporate-luck-by-chance 4fb7af39, moneypenny 3d83c556, moneypenny-chat eadca041. Two independent auditors are re-checking 18 rows (9 missing-repo rows, 9 git-history rows).
 - Devices: partner laptop (192.168.50.2) reachable, running the Tic Tac Toe and Snakes test suites with bun. OnePlus reachable over ssh but cannot reach github.com, so no work on it yet.
+
+## Update 23 Dec 2026, 17:20 IST
+- luckydraw PR 34 round 2 on head 6e7fd142: independent audit PASS (file audit-luckydraw-34-round2.md). Ready for the owner's merge answer; pinned merge on that head only.
+- Owner order 17:10 IST: no more work on Tic Tac Toe, Snakes and Ladders, Luck by Chance (the games are Housie, Bingo, Lucky Draw). Their test runs on the partner laptop were stopped. Rows REG-S1109, S1111, S1114 recorded as "owner stopped work on this game". The 32 tracker rows that mention those games are listed for the owner's decision; none are excluded yet.
+- Re-check of the 18 not-verifiable rows (rerun-nv/): missing-repo rows 1 PASS, 3 FAIL, 5 NOT_VERIFIABLE; git-history rows 3 PASS, 1 FAIL, 5 NOT_VERIFIABLE. Tracker mapping follows the citation check; no tracker status changed by this commit.
+- OnePlus (Termux, 7.4 GB): first job done. Tick-box inventory of the Housie, Bingo and Lucky Draw web files: rerun-nv/tickbox-inventory-oneplus-2026-12-23.csv (282 hits, 232 in product code).
+- vastu-draw PR 61 fix round pushed (head 52dcd3af, CI green, 4 checks); independent round-2 audit running.
