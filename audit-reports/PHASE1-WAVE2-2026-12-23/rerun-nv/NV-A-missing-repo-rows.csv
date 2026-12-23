@@ -1,0 +1,10 @@
+point_id,verdict,evidence,reason
+REG-S1293,NOT_VERIFIABLE,"corporate-bingo/apps/edge/src/worker.ts:1400,1443 Host key/offer path exists; control.ts:268 cap 2000 remains","Bingo Host pause path is present, but 'old caps removed' is undefined and a 2000-participant pause cap still applies (worker.ts:1438); Snakes and Luck parts are out of scope (owner stopped those games 23 Dec 2026)"
+REG-S1291,PASS,"corporate-luckydraw/apps/edge/src/draw.ts:40,140 auto/manual; apps/web/public/z.js:46 time shown both","Judged Lucky Draw part only: auto at set time or manual Start by Organizer/Host, time shown in both; TTT, Snakes and Luck are out of scope (owner stopped those games 23 Dec 2026)"
+REG-S1109,NOT_VERIFIABLE,,owner stopped work on this game 23 Dec 2026
+REG-S1111,NOT_VERIFIABLE,,owner stopped work on this game 23 Dec 2026
+REG-S1114,NOT_VERIFIABLE,,owner stopped work on this game 23 Dec 2026
+REG-S0518,FAIL,"moneypenny-chat/README.md:2 only file, no chat code; options named differently","No chat widget exists in home, console, tambola, bingo or luckydraw snapshots; luckydraw test id-invite-pages.test.ts:155 forbids a chat widget"
+REG-S0520,FAIL,"corporate-luckydraw/apps/web/test/id-invite-pages.test.ts:155 forbids chat widget on every page","No widget script tag or default-off flag found on organizer, host or help-desk screens in any of the five site snapshots"
+REG-S0641,FAIL,"itservices-site/static/visitors.html:1 page has no १३९ mark","Mark is present (6px bold, top centre, first body element, mail MAIL_MARK in brand.ts:45) on game sites, but not on every product page"
+REG-S1301,NOT_VERIFIABLE,,"Claim covers all 6 games (elimination late-join rules live in TTT, Snakes and Luck, now out of scope by owner 23 Dec 2026) and the claim text is truncated"

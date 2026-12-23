@@ -1,0 +1,25 @@
+point_id,outcome,files,test,note
+REG-S1163,OWNER-DECISION,,,"Re-checked on live 2.6.6: consent.js unchanged by the merge; home sends nothing (consent.js:6). A (rec): count visitors by source from console from=home. B: add GPC/DNT-respecting beacon to home (needs endpoint, privacy text, switch). ttt/snakes repos not here."
+REG-S0587,CANNOT,gamesbar.js;gamesbar.css,tests/audit-fails-2026-12-23.mjs (bar group),"Home part FIXED on the live line (live 2.6.6 still had bar v2; now v6 = bingo/tambola/luckydraw bytes). Console still v3 (corporate-console repo); source repo FChecklist/corporate-games-bar does not exist on GitHub."
+REG-S0588,FIX,gamesbar.js;tools/build.mjs;tools/visible-games.mjs;tests/bar-render.mjs,tests/audit-fails-2026-12-23.mjs (bar group); tests/cases.mjs T02,"Gap real on live 2.6.6 (bar v2 source lists TTT/Snakes/Luck). Bar source now lists tambola,bingo,draw only."
+REG-S0593,CANNOT,,,Button ON is in bingo/luckydraw pwa.js (other repos); corporate-push has only README/SPEC/docs; home part is REG-S0656.
+REG-S0651,OWNER-DECISION,,,Superseded by owner order 4 Dec 2026 (2.6.3: paying is open; T31 forbids 'not open yet'); same on live 2.6.6. A (rec): mark row superseded. B: revert to 'not open yet'.
+REG-S0653,FIX,gamesbar.js;gamesbar.css;*.html (gamesbar ?v=6);tests/gamesbar-checksum.mjs,tests/audit-fails-2026-12-23.mjs (bar group),"Gap real on live 2.6.6 (gamesbar ?v=3/?v=4, v2 copy). Links via console from=home; copy = 3 game sites (sha pins)."
+REG-S0656,CANNOT,,,corporate-push has no opt-in API/client to wire (README/SPEC only); home promises it sends nothing (consent.js:6). Needs push contract + owner OK.
+REG-S0657,CANNOT,,,"Default branch and PR triage are GitHub admin actions (merge PR 30 brings the live line into home-bar-qa, owner merges); KNOWLEDGE.md root move conflicts with tests/cases-v2.mjs:289 and tools/build.mjs:105 (owner choice)."
+REG-S1334,OWNER-DECISION,,,"Adult lines removed (S1501). Left on live line: 'never pay or stake money' (index.html:141, llms.txt:26, terms.html:36 legal) and who-joins lines. A (rec): drop stake words outside legal text, keep invite-by-ID lines. B: remove all."
+REG-S1337,OWNER-DECISION,,,"Legal text, single source in game-core. A (rec): vendor game-core text into home in a separate legal PR with drift test. B: keep home summary page."
+REG-S1338,OWNER-DECISION,,,"privacy.html is the privacy notice (Grievance Officer, DPB): legal text. Follows S1337 A."
+REG-S1340,OWNER-DECISION,,,Legal text; 'Navigation data is collected' would be untrue on home today; tied to S1163.
+REG-S1346,OWNER-DECISION,,,Legal privacy text; follows S1337 A.
+REG-S1351,OWNER-DECISION,,,Legal privacy text; follows S1337 A.
+REG-S1493,OWNER-DECISION,,,"Live title unchanged ('Corporate Games | Online games for company events', index.html:4), never '...in India'. A (rec): keep current title. B: retitle 'Virtual team building games' (title/meta/OG/JSON-LD)."
+REG-S1496,FIX,index.html;site.css;*.html (site.css?v=12);sw.js (home-v21),tests/audit-fails-2026-12-23.mjs (reading links group),"Gap real on live 2.6.6 (no read-links). Three links under main button to /terms#terms, #privacy, #game-rules; no tick box. site.css?v=12 because live already uses v=11."
+REG-S1499,OWNER-DECISION,,,Conflicts with CL-GAMES-COMMON-02 and 2 Dec ruling. A (rec): superseded by v6 (3 games via console). B: build v4-home with six.
+REG-S1501,FIX,index.html;for-hr.html;llms.txt,tests/audit-fails-2026-12-23.mjs (age group); T26 G-8; T28,"Gap real on live 2.6.6 (adult lines in index.html, for-hr.html, llms.txt). Removed; we/our/us and no-address still pinned."
+REG-S1505,OWNER-DECISION,,,"Legal privacy text, sentence untrue today; GPC/DNT already respected (consent.js:17-21, unchanged on live)."
+REG-S1495,ALREADY-OK,,tests/visible-games.mjs,"True on live 2.6.6: cards/logos to console demo=<game> (live index.html:81,82,86,109,110,114); hidden cards kept in source, removed by build (tools/visible-games.mjs:8; tools/build.mjs unchanged by the merge)."
+REG-S0450,FIX,index.html;llms.txt,tests/audit-fails-2026-12-23.mjs (fairness group),"Gap real on live 2.6.6 (no signed sentence). Adds 'digitally signed' sentence (Housie/Bingo use drand); never 'encrypted'."
+REG-S0465,ALREADY-OK,,tests/visible-games.mjs,"True on live 2.6.6: shipped build offered only 3 (tools/build.mjs hides them); bar source now lists only 3 too (this PR)."
+REG-S0493,OWNER-DECISION,,,"Home does not use the brand kit (own site.css, Retro/Modern); vendoring changes every page look; console another repo. A (rec): separate design PR vendoring kit + checksum test. B: exempt home."
+GATEB-07-MARK139,FIX,*.html (11 pages);tests/cases-v2.mjs T27;tests/falsify.mjs T27,tests/audit-fails-2026-12-23.mjs (mark group); tests/cases-v2.mjs T27,"Live finding 23 Dec 2026, Gate B item 7: live mark had lang=hi but no translate=no and no class notranslate. Now <div class=""mark139 notranslate"" lang=""hi"" translate=""no"" aria-hidden=""true""> on all 11 pages; T27 requires all three; 2 new falsify breaks."

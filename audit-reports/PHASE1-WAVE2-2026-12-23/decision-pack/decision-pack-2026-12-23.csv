@@ -1,0 +1,618 @@
+point_id,kind,group_id,group_title,product,one_line_reason
+REG-S0018,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,testing,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0024,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,testing,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0027,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,testing,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0030,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,testing,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S0032,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,testing,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S0066,DECISION,D-09,Report PDF: attach it or send a link,modes,E-mail content and promise wording.
+REG-S0100,DECISION,D-09,Report PDF: attach it or send a link,modes,E-mail content and promise wording.
+REG-S0134,DECISION,D-09,Report PDF: attach it or send a link,modes,E-mail content and promise wording.
+REG-S0168,DECISION,D-09,Report PDF: attach it or send a link,modes,E-mail content and promise wording.
+REG-S0173,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,itservices,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0176,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,console,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0177,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,console,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0178,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,housie,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0179,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,razorpay,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0180,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,razorpay,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0181,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,housie,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0182,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,housie,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0183,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,housie,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0184,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,housie,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0201,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0204,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0205,DECISION,D-07,Which price list the games use,housie,Price list choice (money).
+REG-S0224,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,ticket,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0227,DECISION,D-04,Switch payments on for paid games,housie,"Payment switch-on (money, live setting)."
+REG-S0228,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0230,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0233,DECISION,D-04,Switch payments on for paid games,housie,"Payment switch-on (money, live setting)."
+REG-S0234,DECISION,D-04,Switch payments on for paid games,housie,"Payment switch-on (money, live setting)."
+REG-S0236,DECISION,D-18,Invoice tax line (GST),housie,"Invoice tax line (money, legal)."
+REG-S0281,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0288,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0289,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0291,DECISION,D-15,How long personal data is kept,ticket,Data retention wording (legal).
+REG-S0294,DECISION,D-15,How long personal data is kept,housie,Data retention wording (legal).
+REG-S0303,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0304,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0310,DECISION,D-13,Claim pause: switch it on,claims,Claim pause live switch (deploy).
+REG-S0312,DECISION,D-09,Report PDF: attach it or send a link,housie,E-mail content and promise wording.
+REG-S0315,DECISION,D-25,Joining by ID: what details are asked,housie,Personal data question (legal).
+REG-S0317,DECISION,D-08,Old own checkout code in the games,razorpay,Removes payment code and a live payment webhook (money).
+REG-S0318,DECISION,D-15,How long personal data is kept,housie,Data retention wording (legal).
+REG-S0320,DECISION,D-07,Which price list the games use,housie,Price list choice (money).
+REG-S0322,DECISION,D-22,How tied winners are settled,claims,Game rule choice for ties.
+REG-S0324,DECISION,D-13,Claim pause: switch it on,claims,Claim pause live switch (deploy).
+REG-S0326,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,bingo,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0327,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,bingo,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0351,DECISION,D-26,Bingo guest rules,bingo,Bingo guest rule choice.
+REG-S0352,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0353,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0356,DECISION,D-08,Old own checkout code in the games,razorpay,Removes payment code and a live payment webhook (money).
+REG-S0357,DECISION,D-04,Switch payments on for paid games,bingo,"Payment switch-on (money, live setting)."
+REG-S0361,DECISION,D-06,One refund sentence everywhere,bingo,Refund wording (legal).
+REG-S0372,DECISION,D-05,Free game and rehearsal limits wording,unique-link,Customer wording about the free tier and rehearsals.
+REG-S0397,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,bingo,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0424,DECISION,D-25,Joining by ID: what details are asked,modes,Personal data question (legal).
+REG-S0426,DECISION,D-09,Report PDF: attach it or send a link,bingo,E-mail content and promise wording.
+REG-S0428,DECISION,D-08,Old own checkout code in the games,razorpay,Removes payment code and a live payment webhook (money).
+REG-S0430,DECISION,D-26,Bingo guest rules,bingo,Bingo guest rule choice.
+REG-S0431,DECISION,D-16,Contact details and sender addresses,bingo,Personal contact details and e-mail sending.
+REG-S0434,DECISION,D-15,How long personal data is kept,breaks,Data retention wording (legal).
+REG-S0442,DECISION,D-15,How long personal data is kept,rules,Data retention wording (legal).
+REG-S0444,DECISION,D-12,Settle the house-style word rules,rules,House-style wording question.
+REG-S0445,AUTOMATABLE-NOW,AN-CUR,Currency and payee sentence fixes,rules,"Applies the settled currency rule (₹ for India, US$ for the US, never USD); no new wording choice."
+REG-S0452,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0455,DECISION,D-12,Settle the house-style word rules,rules,House-style wording question.
+REG-S0462,DECISION,D-06,One refund sentence everywhere,rules,Refund wording (legal).
+REG-S0466,DECISION,D-15,How long personal data is kept,rules,Data retention wording (legal).
+REG-S0467,DECISION,D-10,Paid game checkout rules,rules,Money rules on the checkout screen.
+REG-S0477,DECISION,D-24,Consent: tick box or no tick box,rules,Consent wording (legal).
+REG-S0479,DECISION,D-20,How Lucky Draw opens to new visitors,rules,Product choice that needs a secret key and a live switch.
+REG-S0489,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0494,DECISION,D-14,Legal document: one page for all sites,rules,Legal text going live.
+REG-S0499,DECISION,D-06,One refund sentence everywhere,rules,Refund wording (legal).
+REG-S0500,DECISION,D-18,Invoice tax line (GST),razorpay,"Invoice tax line (money, legal)."
+REG-S0502,DECISION,D-14,Legal document: one page for all sites,razorpay,Legal text going live.
+REG-S0514,AUTOMATABLE-NOW,AN-CUR,Currency and payee sentence fixes,rules,"Applies the settled currency rule (₹ for India, US$ for the US, never USD); no new wording choice."
+REG-S0517,DECISION,D-03,Moneypenny chat: which build goes on the sites,rules,Chat build choice; the chat talks about prices and money.
+REG-S0522,DECISION,D-03,Moneypenny chat: which build goes on the sites,razorpay,Chat build choice; the chat talks about prices and money.
+REG-S0523,DECISION,D-03,Moneypenny chat: which build goes on the sites,rules,Chat build choice; the chat talks about prices and money.
+REG-S0526,DECISION,D-03,Moneypenny chat: which build goes on the sites,rules,Chat build choice; the chat talks about prices and money.
+REG-S0528,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0529,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0530,DECISION,D-10,Paid game checkout rules,rules,Money rules on the checkout screen.
+REG-S0531,DECISION,D-10,Paid game checkout rules,rules,Money rules on the checkout screen.
+REG-S0532,DECISION,D-07,Which price list the games use,rules,Price list choice (money).
+REG-S0533,DECISION,D-18,Invoice tax line (GST),rules,"Invoice tax line (money, legal)."
+REG-S0534,DECISION,D-10,Paid game checkout rules,rules,Money rules on the checkout screen.
+REG-S0536,DECISION,D-21,Payments from outside India,razorpay,Foreign payment route (money).
+REG-S0538,DECISION,D-10,Paid game checkout rules,rules,Money rules on the checkout screen.
+REG-S0540,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,housie,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0543,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,ticket,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0544,DECISION,D-08,Old own checkout code in the games,razorpay,Removes payment code and a live payment webhook (money).
+REG-S0549,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,ticket,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S0553,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,bingo,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0554,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,bingo,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0556,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,bingo,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0559,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,bingo,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0560,DECISION,D-08,Old own checkout code in the games,razorpay,Removes payment code and a live payment webhook (money).
+REG-S0563,OWNER-ACTION,OA-02,₹1-equivalent real payment in US$,bingo,Only the owner can do this step: pay a small us$ amount yourself through the same chain with an international card; check there is no gst line.
+REG-S0565,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,luckydraw,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0575,DECISION,D-08,Old own checkout code in the games,luckydraw,Removes payment code and a live payment webhook (money).
+REG-S0576,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,console,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0581,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,console,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S0584,DECISION,D-04,Switch payments on for paid games,console,"Payment switch-on (money, live setting)."
+REG-S0589,DECISION,D-07,Which price list the games use,home,Price list choice (money).
+REG-S0590,DECISION,D-05,Free game and rehearsal limits wording,card,Customer wording about the free tier and rehearsals.
+REG-S0594,DECISION,D-08,Old own checkout code in the games,razorpay,Removes payment code and a live payment webhook (money).
+REG-S0598,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,modes,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0599,DECISION,D-03,Moneypenny chat: which build goes on the sites,moneypenny,Chat build choice; the chat talks about prices and money.
+REG-S0600,DECISION,D-03,Moneypenny chat: which build goes on the sites,moneypenny,Chat build choice; the chat talks about prices and money.
+REG-S0602,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0605,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0607,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,moneypenny,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0611,DECISION,D-06,One refund sentence everywhere,itservices,Refund wording (legal).
+REG-S0614,DECISION,D-16,Contact details and sender addresses,itservices,Personal contact details and e-mail sending.
+REG-S0617,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,itservices,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S0618,DECISION,D-07,Which price list the games use,rules,Price list choice (money).
+REG-S0619,DECISION,D-11,Rajat Sir payments and Bangladesh,rules,Payment route and legal text for Rajat Sir.
+REG-S0620,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0621,DECISION,D-06,One refund sentence everywhere,rules,Refund wording (legal).
+REG-S0622,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0623,AUTOMATABLE-NOW,AN-PROC,Standing process rules,rules,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S0624,AUTOMATABLE-NOW,AN-PROC,Standing process rules,rules,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S0625,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0626,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0627,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0628,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0629,AUTOMATABLE-NOW,AN-PROC,Standing process rules,rules,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S0630,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0631,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0632,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0635,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0636,AUTOMATABLE-NOW,AN-CUR,Currency and payee sentence fixes,rules,"Applies the settled currency rule (₹ for India, US$ for the US, never USD); no new wording choice."
+REG-S0640,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0644,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0645,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,rules,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0648,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,home,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0649,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,home,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0650,DECISION,D-07,Which price list the games use,home,Price list choice (money).
+REG-S0652,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,home,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0655,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,home,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S0674,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,audit,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0675,AUTOMATABLE-NOW,AN-REC,Past records,moneypenny,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0676,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0679,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0684,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0685,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0690,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0691,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0696,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0702,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0705,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0710,AUTOMATABLE-NOW,AN-REC,Past records,itservices,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0711,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0716,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0732,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0733,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0740,AUTOMATABLE-NOW,AN-REC,Past records,moneypenny,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0750,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0751,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0800,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0801,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0802,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0803,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0814,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0843,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0844,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0845,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0847,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0849,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0850,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0851,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0852,AUTOMATABLE-NOW,AN-REC,Past records,itservices,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0855,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0856,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0857,AUTOMATABLE-NOW,AN-REC,Past records,itservices,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0858,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0859,AUTOMATABLE-NOW,AN-REC,Past records,itservices,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0861,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0862,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0863,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0864,AUTOMATABLE-NOW,AN-REC,Past records,itservices,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0867,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0869,AUTOMATABLE-NOW,AN-REC,Past records,moneypenny,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0882,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0884,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0886,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0889,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0890,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0894,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0898,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0899,AUTOMATABLE-NOW,AN-REC,Past records,itservices,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0900,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0905,AUTOMATABLE-NOW,AN-REC,Past records,console,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0906,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0907,DECISION,D-14,Legal document: one page for all sites,bingo,Legal text going live.
+REG-S0908,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,bingo,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0910,DECISION,D-21,Payments from outside India,bingo,Foreign payment route (money).
+REG-S0912,DECISION,D-14,Legal document: one page for all sites,bingo,Legal text going live.
+REG-S0920,DECISION,D-23,Role invitation mail limits,unique-link,Choice between fixing or switching off invitations.
+REG-S0922,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0934,DECISION,D-17,Keep optional extras off in Phase 1,home,Optional extra; owner go needed to build or switch on.
+REG-S0935,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0941,DECISION,D-07,Which price list the games use,luckydraw,Price list choice (money).
+REG-S0943,DECISION,D-12,Settle the house-style word rules,housie,House-style wording question.
+REG-S0947,OWNER-ACTION,OA-07,Reply to customers and prospects,housie,Only the owner can do this step: send the replies yourself (or approve the exact text): the 27 november customer question and the two sign-in tips for the prospect.
+REG-S0949,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,luckydraw,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0951,DECISION,D-04,Switch payments on for paid games,housie,"Payment switch-on (money, live setting)."
+REG-S0952,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,bingo,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0954,DECISION,D-17,Keep optional extras off in Phase 1,housie,Optional extra; owner go needed to build or switch on.
+REG-S0955,AUTOMATABLE-NOW,AN-REC,Past records,ticket,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0959,DECISION,D-17,Keep optional extras off in Phase 1,housie,Optional extra; owner go needed to build or switch on.
+REG-S0964,DECISION,D-05,Free game and rehearsal limits wording,unique-link,Customer wording about the free tier and rehearsals.
+REG-S0967,DECISION,D-23,Role invitation mail limits,luckydraw,Choice between fixing or switching off invitations.
+REG-S0968,DECISION,D-20,How Lucky Draw opens to new visitors,luckydraw,Product choice that needs a secret key and a live switch.
+REG-S0970,AUTOMATABLE-NOW,AN-REC,Past records,ticket,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0971,AUTOMATABLE-NOW,AN-REC,Past records,ticket,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0972,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S0987,DECISION,D-20,How Lucky Draw opens to new visitors,unique-link,Product choice that needs a secret key and a live switch.
+REG-S0988,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,luckydraw,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S0996,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S0997,DECISION,D-21,Payments from outside India,razorpay,Foreign payment route (money).
+REG-S0998,DECISION,D-11,Rajat Sir payments and Bangladesh,moneypenny,Payment route and legal text for Rajat Sir.
+REG-S0999,DECISION,D-04,Switch payments on for paid games,moneypenny,"Payment switch-on (money, live setting)."
+REG-S1000,DECISION,D-05,Free game and rehearsal limits wording,card,Customer wording about the free tier and rehearsals.
+REG-S1001,DECISION,D-11,Rajat Sir payments and Bangladesh,moneypenny,Payment route and legal text for Rajat Sir.
+REG-S1002,DECISION,D-11,Rajat Sir payments and Bangladesh,razorpay,Payment route and legal text for Rajat Sir.
+REG-S1003,DECISION,D-03,Moneypenny chat: which build goes on the sites,moneypenny,Chat build choice; the chat talks about prices and money.
+REG-S1004,DECISION,D-03,Moneypenny chat: which build goes on the sites,moneypenny,Chat build choice; the chat talks about prices and money.
+REG-S1005,DECISION,D-08,Old own checkout code in the games,razorpay,Removes payment code and a live payment webhook (money).
+REG-S1006,DECISION,D-03,Moneypenny chat: which build goes on the sites,moneypenny,Chat build choice; the chat talks about prices and money.
+REG-S1007,DECISION,D-05,Free game and rehearsal limits wording,moneypenny,Customer wording about the free tier and rehearsals.
+REG-S1010,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1011,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1012,DECISION,D-11,Rajat Sir payments and Bangladesh,moneypenny,Payment route and legal text for Rajat Sir.
+REG-S1015,DECISION,D-28,Townhall and voter list opening,card,Opening a paid product to the public.
+REG-S1017,DECISION,D-11,Rajat Sir payments and Bangladesh,moneypenny,Payment route and legal text for Rajat Sir.
+REG-S1018,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1019,DECISION,D-23,Role invitation mail limits,moneypenny,Choice between fixing or switching off invitations.
+REG-S1020,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1021,DECISION,D-03,Moneypenny chat: which build goes on the sites,moneypenny,Chat build choice; the chat talks about prices and money.
+REG-S1022,DECISION,D-29,API Hub and Partner Circle,moneypenny,Deploy and payout choice.
+REG-S1025,DECISION,D-03,Moneypenny chat: which build goes on the sites,moneypenny,Chat build choice; the chat talks about prices and money.
+REG-S1033,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,audit,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1034,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,audit,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1035,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,audit,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1043,AUTOMATABLE-NOW,AN-REC,Past records,testing,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1046,AUTOMATABLE-NOW,AN-REC,Past records,testing,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1053,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1065,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1079,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1107,AUTOMATABLE-NOW,AN-REC,Past records,luckydraw,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1112,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1116,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1120,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1121,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1122,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1127,AUTOMATABLE-NOW,AN-REC,Past records,moneypenny,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1128,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1129,DECISION,D-04,Switch payments on for paid games,housie,"Payment switch-on (money, live setting)."
+REG-S1132,UNCLEAR,UC,Unclear,housie,Same scheduler step as S1221; unclear whether the record or the timer change is wanted.
+REG-S1133,AUTOMATABLE-NOW,AN-REC,Past records,itservices,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1134,AUTOMATABLE-NOW,AN-REC,Past records,moneypenny,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1142,DECISION,D-07,Which price list the games use,luckydraw,Price list choice (money).
+REG-S1143,DECISION,D-20,How Lucky Draw opens to new visitors,luckydraw,Product choice that needs a secret key and a live switch.
+REG-S1145,DECISION,D-05,Free game and rehearsal limits wording,bingo,Customer wording about the free tier and rehearsals.
+REG-S1150,DECISION,D-21,Payments from outside India,bingo,Foreign payment route (money).
+REG-S1151,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,housie,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1153,DECISION,D-17,Keep optional extras off in Phase 1,housie,Optional extra; owner go needed to build or switch on.
+REG-S1154,DECISION,D-27,Clean up stale pull requests and Cloudflare projects,luckydraw,Closing work and deleting projects needs owner confirmation.
+REG-S1158,DECISION,D-23,Role invitation mail limits,unique-link,Choice between fixing or switching off invitations.
+REG-S1162,DECISION,D-04,Switch payments on for paid games,console,"Payment switch-on (money, live setting)."
+REG-S1165,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,console,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S1166,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,moneypenny,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1167,DECISION,D-04,Switch payments on for paid games,razorpay,"Payment switch-on (money, live setting)."
+REG-S1168,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1171,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,ticket,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S1173,AUTOMATABLE-NOW,AN-PROC,Standing process rules,console,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1174,DECISION,D-20,How Lucky Draw opens to new visitors,console,Product choice that needs a secret key and a live switch.
+REG-S1176,DECISION,D-07,Which price list the games use,console,Price list choice (money).
+REG-S1177,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,razorpay,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1178,AUTOMATABLE-NOW,AN-PROC,Standing process rules,audit,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1180,AUTOMATABLE-NOW,AN-PROC,Standing process rules,audit,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1181,AUTOMATABLE-NOW,AN-PROC,Standing process rules,audit,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1182,AUTOMATABLE-NOW,AN-PROC,Standing process rules,audit,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1183,AUTOMATABLE-NOW,AN-PROC,Standing process rules,audit,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1184,AUTOMATABLE-NOW,AN-PROC,Standing process rules,audit,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1190,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,itservices,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1191,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,moneypenny,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1192,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1201,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,modes,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1202,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,console,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1203,DECISION,D-13,Claim pause: switch it on,claims,Claim pause live switch (deploy).
+REG-S1205,DECISION,D-22,How tied winners are settled,claims,Game rule choice for ties.
+REG-S1208,AUTOMATABLE-NOW,AN-REC,Past records,claims,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1209,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,console,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1210,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,console,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1211,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,console,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1212,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,console,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1215,DECISION,D-18,Invoice tax line (GST),moneypenny,"Invoice tax line (money, legal)."
+REG-S1216,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,moneypenny,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1221,UNCLEAR,UC,Unclear,moneypenny,Ledger reconcile runs only a few times a day; the fix (move the timer) touches the payment ledger and needs a cadence choice not in any rule.
+REG-S1224,DECISION,D-30,Credits service address,itservices,Infrastructure choice.
+REG-S1226,AUTOMATABLE-NOW,AN-REC,Past records,console,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1227,DECISION,D-04,Switch payments on for paid games,housie,"Payment switch-on (money, live setting)."
+REG-S1228,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,housie,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1229,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,luckydraw,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1230,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,bingo,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1231,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,rules,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S1232,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,rules,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1233,DECISION,D-13,Claim pause: switch it on,rules,Claim pause live switch (deploy).
+REG-S1236,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,console,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1256,DECISION,D-09,Report PDF: attach it or send a link,sneha,E-mail content and promise wording.
+REG-S1269,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,sneha,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1270,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,sneha,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1272,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,sneha,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1275,OWNER-ACTION,OA-07,Reply to customers and prospects,sneha,Only the owner can do this step: send the replies yourself (or approve the exact text): the 27 november customer question and the two sign-in tips for the prospect.
+REG-S1276,OWNER-ACTION,OA-07,Reply to customers and prospects,sneha,Only the owner can do this step: send the replies yourself (or approve the exact text): the 27 november customer question and the two sign-in tips for the prospect.
+REG-S1296,DECISION,D-05,Free game and rehearsal limits wording,housie,Customer wording about the free tier and rehearsals.
+REG-S1302,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1322,DECISION,D-25,Joining by ID: what details are asked,unique-link,Personal data question (legal).
+REG-S1323,DECISION,D-14,Legal document: one page for all sites,console,Legal text going live.
+REG-S1324,DECISION,D-14,Legal document: one page for all sites,home,Legal text going live.
+REG-S1327,DECISION,D-24,Consent: tick box or no tick box,console,Consent wording (legal).
+REG-S1329,DECISION,D-19,Legal clauses: betting clause and court seat,home,Legal clause choice.
+REG-S1330,DECISION,D-19,Legal clauses: betting clause and court seat,home,Legal clause choice.
+REG-S1331,DECISION,D-19,Legal clauses: betting clause and court seat,home,Legal clause choice.
+REG-S1335,DECISION,D-19,Legal clauses: betting clause and court seat,housie,Legal clause choice.
+REG-S1336,DECISION,D-19,Legal clauses: betting clause and court seat,housie,Legal clause choice.
+REG-S1339,DECISION,D-14,Legal document: one page for all sites,home,Legal text going live.
+REG-S1350,DECISION,D-09,Report PDF: attach it or send a link,housie,E-mail content and promise wording.
+REG-S1354,DECISION,D-12,Settle the house-style word rules,home,House-style wording question.
+REG-S1355,DECISION,D-12,Settle the house-style word rules,home,House-style wording question.
+REG-S1357,DECISION,D-06,One refund sentence everywhere,housie,Refund wording (legal).
+REG-S1360,DECISION,D-16,Contact details and sender addresses,housie,Personal contact details and e-mail sending.
+REG-S1363,AUTOMATABLE-NOW,AN-CUR,Currency and payee sentence fixes,housie,"Applies the settled currency rule (₹ for India, US$ for the US, never USD); no new wording choice."
+REG-S1364,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,razorpay,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1365,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,card,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1367,DECISION,D-10,Paid game checkout rules,modes,Money rules on the checkout screen.
+REG-S1368,DECISION,D-10,Paid game checkout rules,housie,Money rules on the checkout screen.
+REG-S1369,DECISION,D-06,One refund sentence everywhere,housie,Refund wording (legal).
+REG-S1371,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,razorpay,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1372,DECISION,D-05,Free game and rehearsal limits wording,housie,Customer wording about the free tier and rehearsals.
+REG-S1373,DECISION,D-05,Free game and rehearsal limits wording,housie,Customer wording about the free tier and rehearsals.
+REG-S1374,DECISION,D-05,Free game and rehearsal limits wording,housie,Customer wording about the free tier and rehearsals.
+REG-S1376,AUTOMATABLE-NOW,AN-PROC,Standing process rules,housie,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1378,AUTOMATABLE-NOW,AN-PROC,Standing process rules,housie,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1379,AUTOMATABLE-NOW,AN-PROC,Standing process rules,breaks,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1381,AUTOMATABLE-NOW,AN-PROC,Standing process rules,housie,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1382,AUTOMATABLE-NOW,AN-PROC,Standing process rules,housie,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1383,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1387,AUTOMATABLE-NOW,AN-PROC,Standing process rules,unique-link,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1388,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1392,AUTOMATABLE-NOW,AN-PROC,Standing process rules,housie,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1397,AUTOMATABLE-NOW,AN-PROC,Standing process rules,housie,Standing process rule; met by each session following the gates (owner changed two audits to one PASS on 22 Dec).
+REG-S1400,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1401,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1402,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1403,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1406,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1407,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,housie,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+REG-S1408,AUTOMATABLE-NOW,AN-REC,Past records,housie,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1410,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1414,DECISION,D-01,Retire the old Housie 1.9.0 test list,ticket,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1422,DECISION,D-01,Retire the old Housie 1.9.0 test list,claims,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1423,DECISION,D-10,Paid game checkout rules,claims,Money rules on the checkout screen.
+REG-S1424,DECISION,D-01,Retire the old Housie 1.9.0 test list,card,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1448,DECISION,D-17,Keep optional extras off in Phase 1,ticket,Optional extra; owner go needed to build or switch on.
+REG-S1450,DECISION,D-22,How tied winners are settled,bingo,Game rule choice for ties.
+REG-S1453,AUTOMATABLE-NOW,AN-REC,Past records,bingo,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1455,DECISION,D-26,Bingo guest rules,bingo,Bingo guest rule choice.
+REG-S1456,DECISION,D-12,Settle the house-style word rules,bingo,House-style wording question.
+REG-S1468,AUTOMATABLE-NOW,AN-REC,Past records,modes,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1481,DECISION,D-05,Free game and rehearsal limits wording,console,Customer wording about the free tier and rehearsals.
+REG-S1497,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,home,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1498,AUTOMATABLE-NOW,AN-REC,Past records,home,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1500,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,home,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1504,DECISION,D-17,Keep optional extras off in Phase 1,home,Optional extra; owner go needed to build or switch on.
+REG-S1508,OWNER-ACTION,OA-06,Cloudflare dashboard setting,home,Only the owner can do this step: sign in to cloudflare and switch off e-mail address obfuscation for the home zone.
+REG-S1510,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1514,DECISION,D-01,Retire the old Housie 1.9.0 test list,razorpay,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1516,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1522,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1523,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1524,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1525,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1526,DECISION,D-01,Retire the old Housie 1.9.0 test list,ticket,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1527,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1528,DECISION,D-01,Retire the old Housie 1.9.0 test list,modes,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1529,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1530,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1531,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1532,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1533,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1534,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1535,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1536,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1537,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1538,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1539,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1540,DECISION,D-01,Retire the old Housie 1.9.0 test list,modes,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1541,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1542,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1543,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1544,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1545,DECISION,D-01,Retire the old Housie 1.9.0 test list,ticket,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1546,DECISION,D-01,Retire the old Housie 1.9.0 test list,ticket,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1547,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1548,DECISION,D-01,Retire the old Housie 1.9.0 test list,breaks,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1549,DECISION,D-01,Retire the old Housie 1.9.0 test list,breaks,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1550,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1551,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1552,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1553,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1554,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1555,DECISION,D-01,Retire the old Housie 1.9.0 test list,unique-link,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1556,DECISION,D-01,Retire the old Housie 1.9.0 test list,unique-link,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1557,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1558,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1559,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1560,DECISION,D-01,Retire the old Housie 1.9.0 test list,claims,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1561,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1562,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1563,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1564,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1565,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1566,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1567,DECISION,D-01,Retire the old Housie 1.9.0 test list,card,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1568,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1569,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1570,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1571,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1572,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1573,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1574,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1575,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1576,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1601,DECISION,D-01,Retire the old Housie 1.9.0 test list,modes,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1602,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1608,DECISION,D-01,Retire the old Housie 1.9.0 test list,breaks,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1609,DECISION,D-01,Retire the old Housie 1.9.0 test list,claims,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1610,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1611,DECISION,D-01,Retire the old Housie 1.9.0 test list,card,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1612,DECISION,D-01,Retire the old Housie 1.9.0 test list,ticket,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1613,DECISION,D-01,Retire the old Housie 1.9.0 test list,claims,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1614,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1615,DECISION,D-01,Retire the old Housie 1.9.0 test list,modes,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1616,DECISION,D-01,Retire the old Housie 1.9.0 test list,housie,Part of the old Housie 1.9.0 live test list that needs the owner's sign-in.
+REG-S1618,AUTOMATABLE-NOW,AN-REC,Past records,sneha,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1619,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1620,AUTOMATABLE-NOW,AN-REC,Past records,claims,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1621,AUTOMATABLE-NOW,AN-REC,Past records,razorpay,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1624,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1628,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1632,AUTOMATABLE-NOW,AN-REC,Past records,ticket,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1633,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1635,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1636,AUTOMATABLE-NOW,AN-REC,Past records,razorpay,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1637,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1638,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1640,DECISION,D-13,Claim pause: switch it on,claims,Claim pause live switch (deploy).
+REG-S1644,AUTOMATABLE-NOW,AN-REC,Past records,razorpay,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1645,AUTOMATABLE-NOW,AN-REC,Past records,razorpay,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1646,AUTOMATABLE-NOW,AN-REC,Past records,razorpay,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1647,AUTOMATABLE-NOW,AN-REC,Past records,razorpay,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1649,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1652,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1654,AUTOMATABLE-NOW,AN-REC,Past records,claims,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1655,AUTOMATABLE-NOW,AN-REC,Past records,rules,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1667,AUTOMATABLE-NOW,AN-REC,Past records,console,"Past record (release, deploy, merge, version, tick or state note); only a read-only check against the registry and live version."
+REG-S1670,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,modes,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1671,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,modes,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1672,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,modes,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1673,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,modes,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1674,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1675,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1676,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1677,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1678,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1679,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1680,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1681,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,ticket,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1691,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,claims,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1693,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,breaks,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1697,DECISION,D-13,Claim pause: switch it on,claims,Claim pause live switch (deploy).
+REG-S1698,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,bingo,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1700,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,bingo,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1701,OWNER-ACTION,OA-02,₹1-equivalent real payment in US$,razorpay,Only the owner can do this step: pay a small us$ amount yourself through the same chain with an international card; check there is no gst line.
+REG-S1702,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,card,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1703,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,luckydraw,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S1710,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,housie,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1712,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,housie,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1713,DECISION,D-22,How tied winners are settled,housie,Game rule choice for ties.
+REG-S1716,AUTOMATABLE-NOW,AN-DEMO,Free game tests with demo links,housie,"Free game test (10 people or fewer) runnable with the AI-only demo links; no money, no sign-in code."
+REG-S1720,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,moneypenny,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1723,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,moneypenny,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+REG-S1725,DECISION,D-18,Invoice tax line (GST),moneypenny,"Invoice tax line (money, legal)."
+REG-S1731,AUTOMATABLE-NOW,AN-RULE,Settled rule checks,home,"Settled owner rule; a read-only check of code or live pages, no new choice."
+REG-S1733,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,audit,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+REG-S1740,DECISION,D-06,One refund sentence everywhere,rules,Refund wording (legal).
+AUD-CON-01,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-02,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-03,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-04,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-05,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-06,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-07,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-08,DECISION,D-02,Fix audit findings in money and legal code,console,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CON-09,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,console,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-MNP-01,DECISION,D-02,Fix audit findings in money and legal code,moneypenny,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-MNP-03,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,moneypenny,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-MNP-04,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,moneypenny,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-ITS-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,itservices,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-ITS-02,DECISION,D-02,Fix audit findings in money and legal code,itservices,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-ITS-18,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,itservices,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-XCH-01,DECISION,D-02,Fix audit findings in money and legal code,itservices+moneypenny,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-HSE-01,DECISION,D-02,Fix audit findings in money and legal code,housie,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-HSE-02,DECISION,D-02,Fix audit findings in money and legal code,housie,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-HSE-03,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,housie,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-HSE-04,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,housie,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-HSE-05,DECISION,D-02,Fix audit findings in money and legal code,housie,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-HSE-06,DECISION,D-02,Fix audit findings in money and legal code,housie,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-HSE-07,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,housie,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-BNG-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,bingo,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-BNG-02,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,bingo,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-BNG-03,DECISION,D-02,Fix audit findings in money and legal code,bingo,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-BNG-04,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,bingo,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-BNG-05,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,bingo,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-BNG-06,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,bingo,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-HOM-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,home,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-HOM-02,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,home,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-HOM-03,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,home,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-LKD-02,DECISION,D-02,Fix audit findings in money and legal code,luckydraw,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-LKD-03,DECISION,D-02,Fix audit findings in money and legal code,luckydraw,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-LKD-04,DECISION,D-02,Fix audit findings in money and legal code,luckydraw,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-LKD-05,DECISION,D-02,Fix audit findings in money and legal code,luckydraw,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-LKD-06,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,luckydraw,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-LKD-07,DECISION,D-02,Fix audit findings in money and legal code,luckydraw,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-LKD-08,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,luckydraw,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-GCR-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,game-core,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-GCR-02,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,game-core,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-GCR-03,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,game-core,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-GCR-04,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,game-core,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-TWN-02,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-03,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-04,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-05,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-06,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-07,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,townhall-records,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-TWN-08,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-09,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-10,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,townhall-records,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-TWN-11,DECISION,D-02,Fix audit findings in money and legal code,townhall-records,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-TWN-22,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,townhall-records,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-VTR-01,DECISION,D-02,Fix audit findings in money and legal code,voter-list,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-VTR-02,DECISION,D-02,Fix audit findings in money and legal code,voter-list,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-VTR-03,DECISION,D-02,Fix audit findings in money and legal code,voter-list,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-DPD-01,DECISION,D-02,Fix audit findings in money and legal code,veridian-dpdp,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-DPD-02,DECISION,D-02,Fix audit findings in money and legal code,veridian-dpdp,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-DPD-03,DECISION,D-02,Fix audit findings in money and legal code,veridian-dpdp,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-DPD-04,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,veridian-dpdp,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-DPD-05,DECISION,D-02,Fix audit findings in money and legal code,veridian-dpdp,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-DPD-06,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,veridian-dpdp,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-PRJ-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,projexa,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-PRJ-02,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,projexa,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-PRJ-03,DECISION,D-02,Fix audit findings in money and legal code,projexa,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-PRJ-04,DECISION,D-02,Fix audit findings in money and legal code,projexa,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-CTK-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,compliance-tracker,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-CTK-02,DECISION,D-02,Fix audit findings in money and legal code,compliance-tracker,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-RJS-01,DECISION,D-02,Fix audit findings in money and legal code,rajatsir-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-RJS-03,DECISION,D-02,Fix audit findings in money and legal code,rajatsir-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-RJS-04,DECISION,D-02,Fix audit findings in money and legal code,rajatsir-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-RJS-05,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,rajatsir-site,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-RJS-06,DECISION,D-02,Fix audit findings in money and legal code,rajatsir-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-RJS-07,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,rajatsir-site,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-RJS-08,DECISION,D-02,Fix audit findings in money and legal code,rajatsir-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-RJS-23,DECISION,D-02,Fix audit findings in money and legal code,rajatsir-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-SCS-01,DECISION,D-02,Fix audit findings in money and legal code,startup-coach-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-SCS-03,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,startup-coach-site,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-SCS-05,DECISION,D-02,Fix audit findings in money and legal code,startup-coach-site,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-VDR-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,vastu-draw,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+AUD-SUM-01,DECISION,D-02,Fix audit findings in money and legal code,sumeet-vastu,"Audit fix touches payment, invoice, consent, legal text or personal data; needs owner go."
+AUD-XPD-01,DECISION,D-16,Contact details and sender addresses,cross,Personal contact details and e-mail sending.
+AUD-REG-01,AUTOMATABLE-NOW,AN-AUDDOC,Audit fixes in docs and CI,registry,"Audit finding in docs, version files, CI or pull request text only; fix in a PR, no money or legal text."
+P1-G1,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,Payments,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+P1-G2,OWNER-ACTION,OA-02,₹1-equivalent real payment in US$,Payments,Only the owner can do this step: pay a small us$ amount yourself through the same chain with an international card; check there is no gst line.
+P1-G4,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,UAT,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+P1-G5,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,All,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+P1-G6,OWNER-ACTION,OA-08,Pilot and soft launch with real companies,UAT,"Only the owner can do this step: pick a few known companies, run the pilot with about 10 phones per game, then a 7-day soft launch with a daily check."
+P1-G7,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,UAT,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+P1-G9,DECISION,D-24,Consent: tick box or no tick box,Legal,Consent wording (legal).
+P1-G10,OWNER-ACTION,OA-03,Signed-in walks that need your sign-in code,Payments,"Only the owner can do this step: type your own sign-in code and walk the console journeys (sign in, create, publish, play, result, billing, hand-off) while a tester records."
+P1-G12,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,Home / Bingo,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+P1-G15,OWNER-ACTION,OA-08,Pilot and soft launch with real companies,All,"Only the owner can do this step: pick a few known companies, run the pilot with about 10 phones per game, then a 7-day soft launch with a daily check."
+P1-PAYFIX1,OWNER-ACTION,OA-04,Approve audited pull requests,Console,Only the owner can do this step: read the audit result and say go for merge and deploy.
+P1-PRJ-526,OWNER-ACTION,OA-04,Approve audited pull requests,PROJEXA,Only the owner can do this step: read the audit result and say go for merge and deploy.
+P1-RJS-24,OWNER-ACTION,OA-04,Approve audited pull requests,Rajat Sir,Only the owner can do this step: read the audit result and say go for merge and deploy.
+P1-REFUND-8,DECISION,D-06,One refund sentence everywhere,Refund wording,Refund wording (legal).
+P1-P09-LEGAL,DECISION,D-11,Rajat Sir payments and Bangladesh,Rajat Sir,Payment route and legal text for Rajat Sir.
+P1-PAYEE,AUTOMATABLE-NOW,AN-CUR,Currency and payee sentence fixes,Housie / Bingo / Lucky Draw,"Applies the settled currency rule (₹ for India, US$ for the US, never USD); no new wording choice."
+P1-BINGO-CLAIM,DECISION,D-13,Claim pause: switch it on,Bingo,Claim pause live switch (deploy).
+P1-INV-USD,AUTOMATABLE-NOW,AN-CUR,Currency and payee sentence fixes,Moneypenny,"Applies the settled currency rule (₹ for India, US$ for the US, never USD); no new wording choice."
+P1-UNPUSHED,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,Repos,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+P1-MNP-CHAT,DECISION,D-03,Moneypenny chat: which build goes on the sites,Moneypenny,Chat build choice; the chat talks about prices and money.
+P1-RZP-WH,OWNER-ACTION,OA-01,₹1 real payment in rupees and the paid game run,Payments,"Only the owner can do this step: approve the ₹1 test pack, pay ₹1 yourself through console, moneypenny credits, it services and razorpay, then let the testers play the paid game, check deletion after 24 hours and restore prices."
+P1-RZP-LEGACY,DECISION,D-08,Old own checkout code in the games,Housie,Removes payment code and a live payment webhook (money).
+P1-CF-403,DECISION,D-30,Credits service address,IT Services,Infrastructure choice.
+P1-LD-WORDS,DECISION,D-12,Settle the house-style word rules,Lucky Draw,House-style wording question.
+P1-REFUND-ONE,DECISION,D-06,One refund sentence everywhere,All products,Refund wording (legal).
+P1-CONTACT,DECISION,D-16,Contact details and sender addresses,All products,Personal contact details and e-mail sending.
+P1-DELETE-8GB,OWNER-ACTION,OA-05,Confirm the disk deletion list,Disk,Only the owner can do this step: read the exact list of approved paths and say yes before deletion.
+P1-TOWN-T0,DECISION,D-28,Townhall and voter list opening,Townhall,Opening a paid product to the public.
+P1-DPDP-P7,DECISION,D-16,Contact details and sender addresses,DPDP,Personal contact details and e-mail sending.
+P1-RJS-P9,DECISION,D-11,Rajat Sir payments and Bangladesh,Rajat Sir,Payment route and legal text for Rajat Sir.
+P1-VASTU-P10,AUTOMATABLE-NOW,AN-FIX,Builder fixes and checks,Vastu Draw,"Bug fix or builder task with no money, legal or wording choice; deploy stays behind the normal gates."
+P1-MNP-APIHUB,DECISION,D-29,API Hub and Partner Circle,API hub / Moneypenny,Deploy and payout choice.
+P1-CF-STRAY,DECISION,D-27,Clean up stale pull requests and Cloudflare projects,Cloudflare,Closing work and deleting projects needs owner confirmation.

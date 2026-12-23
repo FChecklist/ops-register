@@ -1,0 +1,52 @@
+repo,pr,updated,title,result
+corporate-tambola,41,2026-11-25,Mark 139 at the top centre of every page (6px bold),already CLOSED
+corporate-tambola,40,2026-11-25,1.13.0: game alerts (notify me when this game begins)  built and DARK,already CLOSED
+corporate-tambola,39,2026-11-25,Release 1.12.0: new prices with three cups (Small 2 999 / Medium 4 999,already CLOSED
+corporate-tambola,37,2026-11-21,1.11.0: mail lanes + Resend quota handling (PR 34)  Host number fix + ,already CLOSED
+corporate-tambola,36,2026-11-21,Release 1.10.2: PRs #22  #23  #25 stacked on 1.10.1,already CLOSED
+corporate-tambola,35,2026-11-20,250x10: ten 250-player games; fix Host number-picking hole  ordinal na,already CLOSED
+corporate-tambola,34,2026-11-20,Mail: two lanes  warm-up  send counter + 80% alert  delivery state per,already CLOSED
+corporate-tambola,33,2026-11-20,docs: RCA mail deliverability (accepted by Resend  not seen in inbox),already CLOSED
+corporate-tambola,31,2026-11-22,docs: 1.9.1 deploy record and live refusal reason,already CLOSED
+corporate-tambola,29,2026-11-20,Smoke test 20 Nov: owner steps 15 to 20 in all four start formats (698,already CLOSED
+corporate-tambola,28,2026-11-20,docs: KNOWLEDGE.md  CHANGELOG.md  VERSIONING-TODO.md (20 Nov 2026),already CLOSED
+corporate-tambola,27,2026-11-20,P1: Corporate Tambola full-lifecycle tests for all four start formats ,already CLOSED
+corporate-tambola,25,2026-11-20,The limited AI key (cta_) may make the pay link,already CLOSED
+corporate-tambola,23,2026-11-20,F28: scratch card in the finale is revealed before the game ends (auto,already CLOSED
+corporate-tambola,22,2026-11-20,Prize names: one shared ordinal helper (21st  22nd  23rd; 11th to 13th,already CLOSED
+corporate-tambola,21,2026-11-17,docs: evidence and release state  17 Nov 2026,already CLOSED
+corporate-tambola,19,2026-11-16,V2: remove an always-false ga check in clone keys (type error found by,already CLOSED
+corporate-tambola,13,2026-11-19,Tambola V2: twelve owner-approved changes (not deployed; docs/KNOWLEDG,already CLOSED
+corporate-tambola,12,2026-11-14,errorlog pull: default to housie.corporatetambola.com,already CLOSED
+corporate-tambola,8,2026-10-30,Tests for rc 1.8.5 (8cac314): R-end fixes  7 browser-check-2 checks  9,already CLOSED
+corporate-tambola,7,2026-10-30,SEO  social and AI-search pass for the public pages,already CLOSED
+corporate-tambola,6,2026-10-30,Tests: Tambola 1.9.0 prizes retest after fix round 1,already CLOSED
+corporate-tambola,5,2026-10-30,Tambola rc 1.8.5 final tests: typecheck 0  audit fixes A to H  cleanin,already CLOSED
+corporate-tambola,4,2026-10-30,Tests for Tambola 1.9.0 prizes (report: 5 product bugs found  57 break,already CLOSED
+corporate-tambola,3,2026-10-30,Tests for rc/tambola-1.8.5 (test author deliverable),already CLOSED
+corporate-tambola,2,2026-10-26,Join limit: let one address (an office or hall) seat a whole paid game,already CLOSED
+corporate-tambola,1,2026-10-26,Cloud load-test results 2026-10-26 (work in progress),already CLOSED
+corporate-bingo,12,2026-11-25,Mark 139 at the top centre of every page (6px bold),already CLOSED
+corporate-bingo,11,2026-11-25,Bingo 1.6.0: notify me when this game begins (off until switched on),already CLOSED
+corporate-bingo,10,2026-11-20,docs: KNOWLEDGE.md  CHANGELOG.md  VERSIONING-TODO.md (20 Nov 2026),already CLOSED
+corporate-bingo,7,2026-11-05,RUNNER_KEY: test sign-in  owner-test price and join-guard skip only wi,already CLOSED
+corporate-bingo,6,2026-10-30,Bingo 1.4.1 v3 tests: employee-ID rules  1M matrix  defects D1/D2,already CLOSED
+corporate-bingo,5,2026-10-30,Tests for Bingo 1.4.1 audit fixes (with TESTER_REPORT),already CLOSED
+corporate-bingo,4,2026-10-30,Tests: fix Bingo run 5 failures (0030 migration  idKind  pack todo cla,already CLOSED
+corporate-bingo,3,2026-10-30,Cloud run 4 results: release/bingo-1.4.0 at 84eabfe,already CLOSED
+corporate-bingo,2,2026-10-30,docs: cloud run 3 results (release/bingo-1.4.0 @ 969630e),already CLOSED
+corporate-bingo,1,2026-10-29,QA pass 29 Oct 2026: 34 defects fixed with failing-then-passing tests ,already CLOSED
+corporate-luckydraw,6,2026-11-25,Mark 139 at the top centre of every page (6px bold),CLOSED
+corporate-luckydraw,5,2026-11-25,1.6.0: Notify me when this game begins (built  switched OFF),already CLOSED
+corporate-luckydraw,4,2026-11-20,docs: KNOWLEDGE.md  CHANGELOG.md  VERSIONING-TODO.md (20 Nov 2026),already CLOSED
+corporate-luckydraw,1,2026-11-05,RUNNER_KEY: test sign-in  owner-test price and join-guard skip only wi,already CLOSED
+corporate-home,9,2026-11-25,Mark 139 at the top centre of every page (6px bold),already CLOSED
+corporate-home,8,2026-11-25,Home 2.3.0: notify me (corporate-push opt-in)  shipped dark,already CLOSED
+corporate-home,5,2026-11-20,Smoke test of home steps 1 and 3 (first and repeat visit): 493-cell ma,already CLOSED
+corporate-home,2,2026-11-20,SEO  social and AI-search pass for home.corporatetambola.com,already CLOSED
+corporate-console,10,2026-11-25,Mark 139 at the top centre of every page (6px bold),already CLOSED
+corporate-console,9,2026-11-25,Console 0.5.0: notify-me block on the organizer's Home  shipped dark,already CLOSED
+corporate-console,8,2026-11-27,Console 0.4.0: stay signed in (GET /api/me for Home and the games),already CLOSED
+corporate-console,7,2026-11-22,Console 0.3.1 (on 0.3.0): a cookie decline ends the offline worker and,already CLOSED
+corporate-console,6,2026-11-21,Console 0.2.2: cookie banner  six-step banner  plain errors  SEO and A,already CLOSED
+corporate-console,3,2026-11-20,docs: KNOWLEDGE.md  CHANGELOG.md  VERSIONING-TODO.md (20 Nov 2026),CLOSED
