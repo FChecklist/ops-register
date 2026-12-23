@@ -52,7 +52,7 @@ Each row also holds: logo file, tagline, default currency hint. Codes come from 
 - Type is fixed by the **payment currency only**: INR → Indian series; any other (e.g. USD for Bingo USA, HOA USA) → foreign series.
 - Foreign invoices show amounts in that currency with its symbol, plus an **INR equivalent** and the exchange rate used (named source and date). If the rate is not available, store empty and flag it — never invent one.
 - The invoice details box says "Invoice type: Indian (INR)" or "Foreign currency". Reports and exports list the two series separately, never mixed.
-- **Tax lines:** none until the owner decides GST (domestic GST; export of services / LUT for foreign). Then the title becomes "Tax Invoice" and lines are added to both series.
+- **Tax line (owner answer A on D-18, 23 Dec 2026):** every invoice, in both series, prints "GST is not applicable". (Before 23 Dec: no tax line until the owner decided GST.)
 
 ## 5. Layout (same for every product)
 Header (brand logo + name, INVOICE, PAID IN FULL) → Invoice details → Billed to (name, e-mail, account ID; no postal address) → Item box (per product table) → Payment received (paid on, made through Razorpay, payee IT Services by Rajat Agarwal, Razorpay transaction no., date, time IST, amount) → What was sold (qty, unit price, amount, Sub-total, Discount, Total, Amount paid, Balance due) → Credit statement in Moneypenny Credits (opening, purchased, applied to item with its MPC transaction ID, closing, rate line) → "In short" sentence → Footer ("<BRAND> is a brand owned by IT SERVICES BY RAJAT AGARWAL", website, brand mailbox, India, १३९, "This invoice is issued after payment is received and is made by computer.").

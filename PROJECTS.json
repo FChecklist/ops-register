@@ -320,12 +320,9 @@
 
                                  ],
     "emails":  [
-                   "raajat.agarwal@gmail.com",
-                   "tina@lucifertech.com",
-                   "rajatkamalagarwal@gmail.com",
-                   "rajatoagarwal@gmail.com",
-                   "rajatsiroffice@gmail.com"
+
                ],
+    "emails_note":  "23 Dec 2026 (owner answer A on D-16, audit finding AUD-XPD-01): no contact address is kept in this public file. Each product has one contact address on its own contact page; senders are set by environment variable names in each product repo, never by value here.",
     "repos_not_yet_mapped":  [
 
                              ],

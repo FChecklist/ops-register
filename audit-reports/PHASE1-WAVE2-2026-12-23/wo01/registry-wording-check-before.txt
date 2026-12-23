@@ -1,0 +1,45 @@
+FAIL phrasebook section 0c exists
+FAIL 0c carries P1 refund sentence
+FAIL 0c carries P2 non-game refund sentence
+FAIL 0c carries P4 free offer
+FAIL 0c carries P5 GST line
+FAIL 0c carries P6 court seat
+FAIL 0c carries P7 See all sizes
+FAIL 0c carries retention word
+FAIL 0c carries price 10,000
+FAIL 0c carries price 250
+FAIL P1 sentence recorded once in section 0c
+FAIL L6 uses the P1 sentence
+FAIL MY6 says "See all sizes" (not "See more sizes")
+FAIL MY8 refunds a double charge
+FAIL W3 no longer waits for an owner call
+FAIL S0066 checks the report link
+FAIL S0100 checks the report link
+FAIL S0134 checks the report link
+FAIL S0168 checks the report link
+FAIL S1350 bounce rule uses the report link
+FAIL S1296 has no demo or up-to-20 wording
+FAIL S1372 has no demo or up-to-20 wording
+FAIL S1373 has no demo or up-to-20 wording
+FAIL S1374 has no demo or up-to-20 wording
+FAIL S1481 has no demo or up-to-20 wording
+FAIL S1367 no longer says "no refunds"
+FAIL S0499 uses the P1 sentence
+FAIL S0532 says "See all sizes"
+FAIL S0531 uses the rupee sign only
+FAIL CL-RULES-MONEY-PROCESS-01 is the 3 Dec table
+FAIL CL-RULES-MONEY-PROCESS-04 carries the P1 sentence
+FAIL CL-HOME-03 is the 3 Dec table
+FAIL CL-ITSERVICES-04 carries the P2 sentence
+FAIL CL-MONEYPENNY-PAYMENTS-07 no longer charges 2,872
+FAIL CL-RULES-MONEY-PROCESS version bumped
+FAIL CL-HOME version bumped
+FAIL CL-RULES-WORDS version bumped
+FAIL CL-MONEYPENNY-PAYMENTS version bumped
+FAIL CL-ITSERVICES version bumped
+FAIL BOSS-PROMPT price line is the 3 Dec table
+FAIL INVOICE-SPEC prints "GST is not applicable"
+FAIL PROJECTS.json keeps no addresses
+FAIL no webmail or personal-company address in any file
+FAIL no +91 or wa.me mobile number in any file
+0 PASS, 44 FAIL

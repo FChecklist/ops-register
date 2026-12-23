@@ -39,7 +39,7 @@ Register rows that are STALE (they disagree with live): products.csv says 0.1.0;
 | /dpdp-firm/ | 200 | CA/CS firm page: "DPDP compliance for all your clients, in one place"; Start free; prices Rs 99 first 3 months, Rs 999/month, Rs 50 per further client |
 | /about/ /ai-assistant/ /partner/ /partner/terms/ | 200 | About; free AI assistant explainer; Become a Sales Partner (commission when a referred organisation pays); partner terms |
 | /pricing/ | 200 | Pricing v1.0 effective 1 Oct 2026, INR, no GST; Professional plan; pay by UPI/card/net banking/wallet via Razorpay or bank transfer |
-| /terms/ /privacy/ /disclaimer/ /refund/ /shipping/ /contact/ /subprocessors/ | 200 | Legal set; contact dpdp@veridian-aios.com, +91 96503 97480; grievance officer Rajat Agarwal |
+| /terms/ /privacy/ /disclaimer/ /refund/ /shipping/ /contact/ /subprocessors/ | 200 | Legal set; contact dpdp@veridian-aios.com, [redacted phone]; grievance officer Rajat Agarwal |
 | /app/ | 200 | Single-page app shell only (1678 bytes); sign-in screen is rendered by JS - **not walked** (no login allowed) |
 | /dpdp-institution/ | 302 -> /partner/ | By design (organisation door off) |
 | /version.json /robots.txt /sitemap.xml /llms.txt /manifest.webmanifest /sw.js | 200 | 0.2.1; named bots allowed, private prefixes disallowed; 14 urls; AI summary; PWA files |
