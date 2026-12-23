@@ -226,6 +226,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/SCRAP-DELETE-LIST-2026-12-23/delete-list.csv | CANONICAL (pending owner yes) | Exact list of scrap repos and files (Infisuite, SAP, Odoo, Zoho, Cityline, Billstack, BharatNet reverse-engineering) to delete after owner confirmation: 4 repos, 58 files |
 | audit-reports/EXTERNAL-AUDIT-2026-12-23/audit-packet.md | CANONICAL | Sanitized packet sent to external AI reviewers on 23 Dec 2026 (no personal data, no secrets) |
 | audit-reports/EXTERNAL-AUDIT-2026-12-23/chatgpt-reply.md | CANONICAL | ChatGPT review of the packet: CONDITIONAL PASS for the method, NOT READY for commercial release; three live payment risks; gates G1 to G3 |
+| audit-reports/RULECHECK-LANES-2026-12-22/lanes-ab-rescope.md | CANONICAL | Lanes A and B re-scoped against corporate-tambola master: 80 rows must be re-audited, 114 carry candidates, 96 no-file rows; no tracker change |
+| audit-reports/RULECHECK-LANES-2026-12-22/lanes-ab-rescope.csv | CANONICAL | Row-level re-scope for lanes A and B (290 rows): point_id, audit verdict, class, changed files cited |
+| audit-reports/RULECHECK-LANES-2026-12-22/reaudit-master-1c2d10e0.md | CANONICAL | Independent re-audit of the 80 changed-file rows on corporate-tambola master 1c2d10e0: 59 PASS, 15 FAIL, 6 NOT_VERIFIABLE; no tracker change |
+| audit-reports/RULECHECK-LANES-2026-12-22/reaudit-master-1c2d10e0.csv | CANONICAL | Row detail of the master 1c2d10e0 re-audit (80 rows: claim, verdict, evidence, reason) |
 | audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-A.csv | CANONICAL | Lane A audit (corporate-tambola 1270c5f): 186 PASS confirmed, 11 FAIL, 2 unsure. Held: not in tracker |
 | audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-B.csv | CANONICAL | Lane B audit (corporate-tambola 1270c5f): 62 already-fixed confirmed, 15 need fix. Held: not in tracker |
 | audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-C.csv | CANONICAL | Lane C audit (bingo, luckydraw, home): 112 PASS confirmed set AUDITED in tracker (status only) |
