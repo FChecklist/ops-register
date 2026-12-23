@@ -46,3 +46,22 @@ All wave-2 code audits and fixes are against each repo's default branch. Compari
 | corporate-home | 7e873b11 (2.6.6) | a3427830 (default branch home-bar-qa, 2.6.4) | DIVERGED: live has 6 commits the default branch lacks; the default branch has 10 live lacks; 24 files differ |
 Meaning: for bingo, luckydraw and tambola the audit and the fixes describe the NEXT version, not what is deployed. For home, the live line (branches `fix/home-266-on-265` and `home-2.6.5-open-console`, both from closed PRs) was never merged into the default branch. Home PR 29 therefore does not match live. Under the owner's standing A default, a builder is merging the live line into the default branch (a merge PR) and re-doing the home fixes on top as 2.6.7 (a stacked PR); PR 29 will be closed as superseded.
 Also found live (not in any audited code): the 139 mark on live home pages has `lang=hi` but lacks `translate="no"` and `notranslate`.
+- vastu-draw 61, round 1 PASS (0 Critical, 0 Major, 2 Medium, 9 Minor). Medium 1: two phone rules (`tr[data-obj]` cursor and `#find` width) lived in the unloaded laptop.css, so the step 4 search box is no longer full width. Medium 2: the V2 tap-target test measures height only and omits the object rows (about 40 px) and several sheets, so V2 is only partly proven. Fix round started on the same branch; a new head needs a new audit. Also noted: widths from 761 to 999 px now get the phone screen; V4 pinch zoom is an owner decision (A keep off).
+
+## The 14 UX decisions (owner A, 23 Dec 2026) and where each stands
+| Decision | Product | Repo and PR | State |
+|---|---|---|---|
+| OD-1 Quick start (traditional game) | Housie, Bingo, Lucky Draw | bingo and luckydraw: builders working; tambola: waits for web PR 83 to merge | building |
+| OD-2 Prefill the game radio | Console | corporate-console PR 38 | PR open, audit not started |
+| OD-3 Prefill date and time | Housie, Bingo | bingo: builder working; tambola: waits for PR 83 | building |
+| OD-4 Budget planner in Bingo | Bingo | corporate-bingo (builder working) | building |
+| OD-5 Prize dropdown per winner | Lucky Draw | corporate-luckydraw (builder working) | building |
+| OD-6 Prefill e-mail from sign-in | Housie, Bingo, Lucky Draw | bingo and luckydraw: builders working; tambola waits for PR 83 | building |
+| OD-7 Four product cards | Townhall | townhall-records PR 39 | PR open, audit not started |
+| OD-8 Reason dropdowns | Townhall | townhall-records PR 39 | PR open, audit not started |
+| OD-9 "Not yet registered" tick box | Townhall | townhall-records PR 39 | PR open, audit not started |
+| OD-10 DPDP dropdowns | DPDP | veridian-dpdp (builder working) | building |
+| OD-11 Projexa master-list dropdowns | Projexa | projexa (builder working) | building |
+| OD-12 Topic dropdown | Rajat Sir | rajatsir-site PR 28 | PR open, audit and partner-laptop test run in progress |
+| OD-13 Vastu Draw hidden at laptop width (A as recommended by the PM: hide, as Sumeet Vastu) | Vastu Draw | vastu-draw PR 61 | audit round 1 PASS (2 Medium); fix round under way |
+| OD-14 Sumeet Vastu confirm ticks stay empty | Sumeet Vastu | none | accepted by the owner (A): recorded as an allowed exception to R4 (they are the person's own check of the drawing); no build |
