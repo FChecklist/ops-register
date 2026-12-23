@@ -131,3 +131,6 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - projexa PR 527 (OD-11 dropdowns, version 0.4.0): builder reports CI green on head 3046e6bd after two reruns of failed jobs (the AttendanceSheetClient file also fails on main). Not browser-tested. Not merged.
 - Partner laptop, Windows: corporate-console tests/gamesbar.test.ts at commit e2af242b gave 5 pass, 0 fail. Not yet mapped to REG-S1489 and REG-S1484; the rows' claims and the audited commit need checking first.
 - bingo PR 38 (head d1dd7f97) audit PASS and tracker PR 363 (head 65b6093a, mergeable) still wait for the owner's merge answer.
+
+## Update 23 Dec 2026, 19:17 IST
+- corporate-tambola PR 84 (UI test kit, no tick boxes): round-2 independent audit PASS on the merge-commit head a3e0b364 (0 Critical, 0 Major, 1 Medium carried over from round 1, 7 Minor). CI on that head: typecheck and each-file green. One new Minor: the Chrome scenario run was done on the old head and has not been rerun on the merged head. File: audit-tambola-84-round2.md. Not merged; waits for the owner's merge answer.

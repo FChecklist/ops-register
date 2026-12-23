@@ -275,6 +275,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-rajatsir-28-round2.md | CANONICAL | Independent audit (PASS, 3 Medium) of rajatsir-site PR 28 round 2, head e57e033 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-rajatsir.csv | CANONICAL | Builder outcome for Rajat Sir OD-12: 4 built, 2 owner decisions |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84.md | CANONICAL | Independent audit (PASS, 1 Medium) of corporate-tambola PR 84, the UI test kit for the no-tick-box consent, on head 3e474e4 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84-round2.md | CANONICAL | Independent round-2 audit (PASS, 0 Major, 1 Medium, 7 Minor) of corporate-tambola PR 84 on the merge-commit head a3e0b364 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round1-FAIL.md | CANONICAL | Independent audit (FAIL: 1 Major, 1 Medium, 6 Minor) of corporate-luckydraw PR 34 on head d5d3d045; e-mail addresses redacted |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 10 Minor) of corporate-luckydraw PR 34 on head 6e7fd142; addresses redacted |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-83-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 4 Medium, 8 Minor) of corporate-tambola PR 83 on head a92d5746 |
