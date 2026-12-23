@@ -276,6 +276,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-rajatsir.csv | CANONICAL | Builder outcome for Rajat Sir OD-12: 4 built, 2 owner decisions |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84.md | CANONICAL | Independent audit (PASS, 1 Medium) of corporate-tambola PR 84, the UI test kit for the no-tick-box consent, on head 3e474e4 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84-round2.md | CANONICAL | Independent round-2 audit (PASS, 0 Major, 1 Medium, 7 Minor) of corporate-tambola PR 84 on the merge-commit head a3e0b364 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-85.md | CANONICAL | Independent audit (PASS, 0 Major, 3 Medium, 7 Minor) of corporate-tambola PR 85 (Housie 1.17.18, no confirmation tick boxes) on head 5f580c47 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/aud-recheck-2026-12-23.csv | CANONICAL | Re-check of the 35 docs-and-CI audit-fix rows on current default branches: 30 STILL-TRUE, 2 FIXED, 3 NOT_VERIFIABLE; five STILL-TRUE fixes need the owner |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-projexa-527.md | CANONICAL | Independent audit (PASS, 0 Major, 5 Medium, 8 Minor) of projexa PR 527 (OD-11 dropdowns) on head 3046e6bd |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/console-windows-run-2026-12-23.csv | CANONICAL | Per-file results of every corporate-console test file run under Windows on the partner laptop at commit e2af242b: 112 files, 1,766 pass, 0 fail |
