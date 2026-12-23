@@ -258,6 +258,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-bingo.csv | CANONICAL | Builder outcome per row for bingo PR 37 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-home-first-pass.csv | CANONICAL | First-pass builder outcome for home PR 29 (superseded: base is not the live line) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-37.md | CANONICAL | Independent audit (PASS) of corporate-bingo PR 37 on head 20bf3ab |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-itservices-15.md | CANONICAL | Independent audit (PASS) of itservices-site PR 15 (payment safeguard tests) on head ce0944e |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/payment-safeguard-findings.md | CANONICAL | Six payment-path findings pinned by itservices-site PR 15 tests (evidence for ChatGPT risk 2); nothing fixed |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.

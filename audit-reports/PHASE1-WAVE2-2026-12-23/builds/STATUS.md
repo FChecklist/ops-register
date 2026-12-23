@@ -11,6 +11,7 @@ Gate words: Built = PR open. Audited = independent PASS on the exact head with g
 | corporate-home | 29 (superseded, see below) | 56adbef | CI green (the informational "outside links" check fails on the base branch too) | not audited: base found to be not what is live | 5 / 2 / 12 / 4 (first pass, on the default branch) |
 | corporate-bingo | 37 | 20bf3abd8c54a8150846be04cf8149c9407cb703 | typecheck, zgame-source and each-file pass | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 7 Minor) | 4 / 2 / 12 / 1 |
 | corporate-tambola (web side, 30 rows) | in progress | | | | |
+| itservices-site (payment safeguard tests, tests only) | 15 | ce0944e8ae9fc5c27a66908e4abf265ae28e6206 | no CI in this repo; partner-laptop run: 42 new tests pass, same 4 environmental failures as master | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 6 Minor) | tests only: 5 of 5 gaps covered, 6 findings pinned (see payment-safeguard-findings.md) |
 | corporate-tambola (server side, 31 rows) | 82 | 5a3f6886b429d4531d203b48244c49ad76ca7930 | typecheck and each-file pass (350 files, 5,133 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 6 Minor) | 2 / 0 / 21 / 8 |
 | vastu-draw (mobile-only layout, owner A 23 Dec) | in progress | | | | |
 
