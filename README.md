@@ -230,6 +230,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/RULECHECK-LANES-2026-12-22/lanes-ab-rescope.csv | CANONICAL | Row-level re-scope for lanes A and B (290 rows): point_id, audit verdict, class, changed files cited |
 | audit-reports/RULECHECK-LANES-2026-12-22/reaudit-master-1c2d10e0.md | CANONICAL | Independent re-audit of the 80 changed-file rows on corporate-tambola master 1c2d10e0: 59 PASS, 15 FAIL, 6 NOT_VERIFIABLE; no tracker change |
 | audit-reports/RULECHECK-LANES-2026-12-22/reaudit-master-1c2d10e0.csv | CANONICAL | Row detail of the master 1c2d10e0 re-audit (80 rows: claim, verdict, evidence, reason) |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-A.csv | CANONICAL | Lane A audit (corporate-tambola 1270c5f): 186 PASS confirmed, 11 FAIL, 2 unsure. Held: not in tracker |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-B.csv | CANONICAL | Lane B audit (corporate-tambola 1270c5f): 62 already-fixed confirmed, 15 need fix. Held: not in tracker |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-C.csv | CANONICAL | Lane C audit (bingo, luckydraw, home): 112 PASS confirmed set AUDITED in tracker (status only) |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-D.csv | CANONICAL | Lane D audit (console, moneypenny, itservices-site): 86 PASS confirmed, AUDITED in PR 336 |
 | governance/BILLING-SPLIT-PLAN-2026-12-23.md | CANONICAL (plan only) | Plan to split billing and admin code out of itservices-site, moneypenny and corporate-console without changing live flows; owner approvals at each step |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
