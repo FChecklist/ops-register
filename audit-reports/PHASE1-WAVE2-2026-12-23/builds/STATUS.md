@@ -240,3 +240,8 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 ## Update 23 Dec 2026, 21:44 IST
 - MERGED on the owner's A for all, pinned to its audited head, not deployed: itservices-site PR 18 (head f7dd5edb, merge dea7fed0f8; refund page gives the one refund sentence "with your account", no "no refund"; version 0.3.3). Do not deploy the refund page alone: the Terms page section 5 still says "there is no refund after payment" until the follow-up pull request merges.
 - Owner A answers recorded: refund page section 3 "Custom software" stays as it is; a follow-up pull request puts the same sentence on the Terms page section 5 and sets the refund page to Version 3.1 with the effective date set at deploy (the builder must not invent a date). The follow-up builder is running.
+
+## Update 23 Dec 2026, 21:48 IST
+- corporate-tambola PR 86 (five stale tests, test code only, head 22b31fc1): independent Fable audit PASS (0 Critical, 0 Major, 1 Medium, 6 Minor). No assertion removed or loosened; TT-01 got three added assertions; product code untouched. GitHub shows OPEN, MERGEABLE on that head; CI typecheck and each-file green (each-file on its second attempt).
+- The one Medium is about CI, not this pull request: apps/edge/test/param-people.test.ts:18-24 is flaky (a random sealed value can contain the four characters 7911). It needs its own small pull request. No CI run exists for this head on top of the current master (6b6455e23c); GitHub reports it clean.
+- Owner merge question for PR 86 is open. Nothing is deployed.
