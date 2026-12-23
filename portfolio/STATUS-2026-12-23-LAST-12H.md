@@ -142,7 +142,7 @@ Nothing was deployed today, so every live version is unchanged. The live values 
 - **Proven is 0.** Nothing was checked live in a browser with sign-in.
 - Builders were still running at the time of this note: Housie 87 and the tests/ and tools/ CI pull request.
 - **The DPDP-100 cloud session is unreadable from here.** Its progress is unverified.
-- Five audit reports (bingo 41, console 39, itservices 19, home 32, ops-register 371) exist only in the PM's local folder. They are not yet saved in the registry.
+- Five audit reports (bingo 41, console 39, itservices 19, home 32, ops-register 371) exist only in the PM's local folder. They are now saved in audit-reports/PHASE1-WAVE2-2026-12-23/builds/ (audit-bingo-41.md, audit-console-39.md, audit-itservices-19.md, audit-home-32.md, audit-ops-register-371.md).
 - No audit file was found for rulecheck-harness 19, veridian-ai-os 24 or veridian-scripts 450.
 - The tambola Windows run had 11 failures. 5 of them were stale tests (fixed in PR 86). The other 6 (pages.test.ts 4, private-site.test.ts 2) are not judged.
 - The flaky `apps/edge/test/param-people.test.ts` needs its own small pull request.
