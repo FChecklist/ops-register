@@ -244,6 +244,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/WAVE1-2026-12-24/copies-inventory.md | CANONICAL | Read-only inventory of the eight local copies: size, uncommitted files, unpushed commits (nothing changed) |
 | audit-reports/WAVE1-2026-12-24/copies-secret-scan.md | CANONICAL | Secret-pattern scan of the three Downloads copies: counts and classes only, no values; stash 0 and the two untracked folders need owner review |
 | audit-reports/COMBINED-AUDIT-2026-12-23/combined-audit.md | CANONICAL | Combined audit: ChatGPT (conditional pass, not ready for commercial release) and Fable UX review (12 repos, OD-1 to OD-14). Gemini missing; no reply was ever returned |
+| audit-reports/PHASE1-WAVE2-2026-12-23/SUMMARY.md | CANONICAL | Wave 2: independent verification of the 416 automatable open rows: 169 PASS, 118 FAIL, 120 still NOT_VERIFIABLE; 163 rows to AUDITED |
+| audit-reports/PHASE1-WAVE2-2026-12-23/code-audit-results.csv | CANONICAL | Row detail of the 407 code-audit results (claim, verdict, evidence, reason, citation check) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/registry-evidence-results.csv | CANONICAL | Row detail of the 92 registry-evidence checks (claim, verdict, evidence, reason) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/held-pass-no-file-cited.txt | CANONICAL | The 6 PASS rows held OPEN because their evidence names no file |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.

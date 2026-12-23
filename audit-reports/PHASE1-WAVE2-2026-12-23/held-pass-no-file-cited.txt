@@ -1,0 +1,7 @@
+PASS rows from the code audit whose evidence names no file (negative searches). Left OPEN until a second reader checks them.
+REG-S1353
+REG-S1356
+REG-S0308
+REG-S1405
+REG-S1695
+REG-S1696
