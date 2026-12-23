@@ -74,17 +74,24 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 ## The 14 UX decisions (owner A, 23 Dec 2026) and where each stands
 | Decision | Product | Repo and PR | State |
 |---|---|---|---|
-| OD-1 Quick start (traditional game) | Housie, Bingo, Lucky Draw | bingo and luckydraw: builders working; tambola: waits for web PR 83 to merge | building |
+| OD-1 Quick start (traditional game) | Housie, Bingo, Lucky Draw | bingo PR 38 (head d1dd7f9 after a one-file CI fix, CI running); luckydraw PR 34 (head 6e7fd142, CI green); tambola: waits for web PR 83 to merge | bingo: built, CI running; luckydraw: round-1 audit FAIL (1 Major, 1 Medium), fixed, round-2 audit running |
 | OD-2 Prefill the game radio | Console | corporate-console PR 38 (head ac87f4e3) | built; CI green (1,766 tests); AUDIT: PASS (0 Critical, 0 Major, 2 Medium, 6 Minor) |
-| OD-3 Prefill date and time | Housie, Bingo | bingo: builder working; tambola: waits for PR 83 | building |
-| OD-4 Budget planner in Bingo | Bingo | corporate-bingo (builder working) | building |
-| OD-5 Prize dropdown per winner | Lucky Draw | corporate-luckydraw (builder working) | building |
-| OD-6 Prefill e-mail from sign-in | Housie, Bingo, Lucky Draw | bingo and luckydraw: builders working; tambola waits for PR 83 | building |
+| OD-3 Prefill date and time | Housie, Bingo | bingo PR 38; tambola: waits for PR 83 | bingo: built, CI running |
+| OD-4 Budget planner in Bingo | Bingo | corporate-bingo PR 38 | built, CI running; Bingo still opens the old screens by default, so the new Quick start and planner show only with ?flow=new; owner decides who sees them |
+| OD-5 Prize dropdown per winner | Lucky Draw | corporate-luckydraw PR 34 (head 6e7fd142) | built; CI green (184 files, 2439 pass); round-1 audit FAIL fixed; round-2 audit running |
+| OD-6 Prefill e-mail from sign-in | Housie, Bingo, Lucky Draw | bingo PR 38 and luckydraw PR 34 built; tambola waits for PR 83 | built; luckydraw round-2 audit running |
 | OD-7 Four product cards | Townhall | townhall-records PR 39 (not built) | NOT BUILT: Voter list and Attendance need their own event kinds and in-app prices (website: $19 each against $39 for a Meeting). Owner gives the prices (A) or they start as a Meeting (B) |
 | OD-8 Reason dropdowns | Townhall | townhall-records PR 39 | built; AUDIT: PASS (head 63c8c667); the usual-reason lists need owner approval before deploy |
 | OD-9 "Not yet registered" tick box | Townhall | townhall-records PR 39 | built; AUDIT: PASS (head 63c8c667) |
 | OD-10 DPDP dropdowns | DPDP | veridian-dpdp PR 60 (head 1b2bb8d4) | 3 of 7 fields built; CI green; AUDIT: PASS (0 Critical, 0 Major, 2 Medium, 8 Minor); 5 fields held for owner decision |
-| OD-11 Projexa master-list dropdowns | Projexa | projexa (builder working) | building |
+| OD-11 Projexa master-list dropdowns | Projexa | projexa PR 527 (head 3046e6bd) | built as option A; Test job 8,214 of 8,215 pass (1 timeout in a file this PR does not touch), rerun pending; owner decides per-company list table |
 | OD-12 Topic dropdown | Rajat Sir | rajatsir-site PR 28 (head e57e033c) | built; no CI on the repo; AUDIT round 2: PASS (0 Critical, 0 Major, 3 Medium, 7 Minor); suite run by the PM at that head: 223 pass, 0 fail |
 | OD-13 Vastu Draw hidden at laptop width (A as recommended by the PM: hide, as Sumeet Vastu) | Vastu Draw | vastu-draw PR 61 | audit round 1 PASS (2 Medium); fix round under way |
 | OD-14 Sumeet Vastu confirm ticks stay empty | Sumeet Vastu | none | accepted by the owner (A): recorded as an allowed exception to R4 (they are the person's own check of the drawing); no build |
+
+## Update 23 Dec 2026, 17:00 IST
+- Clock correction: the plan file in PR 360 was first timed from a UTC reading ("11:10"). The real time was 16:37 IST. It is re-based; 13 h 45 m remained at 16:45.
+- tambola PR 83 (head 5662a834): CI each-file FAIL on three test files that still expect the old wording (guide.test.ts, pages.test.ts, pay-via-console-zc-1-17-4.test.ts); builder is fixing and will push. The previous head 9eababcd was green. 17 owner decisions are listed in the builder CSV.
+- luckydraw PR 34 round 1 (head d5d3d045): independent audit FAIL: 1 Major (the console erase left the sealed organizer e-mail behind), 1 Medium (undeclared use of the kept address), 6 Minor. File: audit-luckydraw-34-round1-FAIL.md (addresses redacted).
+- Snapshots fetched for the rows that were NOT_VERIFIABLE for a missing repo: corporate-tic-tac-toe 4ee955cb, corporate-snakes-and-ladders 0f824e5d, corporate-luck-by-chance 4fb7af39, moneypenny 3d83c556, moneypenny-chat eadca041. Two independent auditors are re-checking 18 rows (9 missing-repo rows, 9 git-history rows).
+- Devices: partner laptop (192.168.50.2) reachable, running the Tic Tac Toe and Snakes test suites with bun. OnePlus reachable over ssh but cannot reach github.com, so no work on it yet.
