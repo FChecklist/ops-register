@@ -261,6 +261,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-itservices-15.md | CANONICAL | Independent audit (PASS) of itservices-site PR 15 (payment safeguard tests) on head ce0944e |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-itservices-18.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 3 Minor) of itservices-site PR 18 (refund page: one refund sentence, no "no refund") on head f7dd5edb |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-86.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 6 Minor) of corporate-tambola PR 86 (five stale tests fixed, test code only) on head 22b31fc1 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/FORECAST-0530-2026-12-23.md | CANONICAL | Forecast to 05:30 IST on 24 Dec 2026: where the 1,352 points stand, pace, what cannot finish and why (written 23 Dec 22:00 IST) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/payment-safeguard-findings.md | CANONICAL | Six payment-path findings pinned by itservices-site PR 15 tests (evidence for ChatGPT risk 2); nothing fixed |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-83-round1-FAIL.md | CANONICAL | Independent audit (FAIL, 2 Major) of corporate-tambola PR 83 round 1, head 9eababc; a fix round follows |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-home-30.md | CANONICAL | Independent audit (PASS on merge mechanics) of corporate-home PR 30, merging the live 2.6.6 line into the default branch; refund-wording decision for the owner |
