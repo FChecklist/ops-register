@@ -1,0 +1,39 @@
+DPDP 100-step roll-out and completion plan - summary (22 Dec 2026)
+Planning only. Nothing was changed: no code, branch, PR, database, deploy, e-mail or payment.
+Steps file: C:\ct\dpdp\plan\DPDP-100-STEPS.csv (100 rows, all status OPEN, in dependency order)
+
+Heads used: veridian-dpdp main 4b4411ee10d32efb24b13efe878bf8b93441e2c4; compliance-tracker PR 59 head 1055271
+(branch pr56-rebased-2026-12-21, open); compliance-tracker main 800fc7c1.
+Proposed migrations 0764 to 0769 are NOT applied anywhere. Owner rule kept: old dpdp.event rows unchanged, new events only.
+
+COUNTS BY LANE
+CODE  44
+TEST  32
+OWNER 24
+Total 100
+
+POINTS NOT YET REVIEWED
+Points 19 to 37: the text of these points is not in any file supplied (the process file lists only 1 to 18),
+and no review has covered them. DPDP-001 asks the owner for the text; DPDP-073 to DPDP-076 review them;
+DPDP-077 audits that review; DPDP-079 and DPDP-080 only make changes the audited review lists.
+Points 1 to 18 were reviewed twice and audited; their live-database facts (T10, T12, T13, T15, T21, T22, T23, T43, T60)
+are still unverifiable and are settled by DPDP-088.
+
+STEPS THAT NEED OWNER DECISIONS (lane OWNER, 24 steps)
+Early decisions: DPDP-001 (text of points 19-37), DPDP-003 (six or seven groups), DPDP-004 (contact type wording),
+DPDP-005 (e-mail safety rule), DPDP-007 (audit rule), DPDP-020 (merge PR 59).
+Legal or public wording: DPDP-035 (policy text), DPDP-045 (public page and first publish), DPDP-069 (four e-mails),
+DPDP-078 (items flagged for points 19-37).
+Production: DPDP-087 to DPDP-100 (merge, read-only checks and backup, apply 0764/0768, 0765, 0766/0769,
+new migrations, deploy, 0767 at 09:00 IST, walk-through, back-fill, first Monday run, version record, merges, ownership).
+
+KNOWN RISKS CARRIED INTO THE PLAN
+- 0767 puts the Monday digest at 03:30 UTC, the same minute as the daily legal-clock job: DPDP-011 checks this before DPDP-094.
+- 0765 clears plaintext tokens and cannot be reversed without a backup: DPDP-088 comes first.
+- The PR 59 database tests do not yet cover 0766 or 0767 and use a partial copy of the production chain: DPDP-009, DPDP-010, DPDP-012.
+- Grievance wording (14-day reply, 90-day resolution) stays protected by grievance-wording.test.ts: DPDP-014, DPDP-044.
+- Several steps are written from the audit and the two reviews only. Nothing here says a point is done; every row is OPEN.
+
+HOW TO RUN IT
+CODE and TEST steps are sized for one Haiku 5.5 medium agent in one sitting. Planned file names and migration numbers
+(0770 to 0782) are proposals and are marked 'planned'.
