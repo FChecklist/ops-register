@@ -1,0 +1,31 @@
+point_id,verdict,evidence,reason
+REG-S0040,CONFIRMED,"results/p100-run-51358534633-P100-M1.txt line 6: BRK-ADD PASS, break after 12 in phone settings and summary",direct read-back
+REG-S0043,CONFIRMED,"results/p100-run-51358534633-P100-M1.txt line 3: LIST-100 PASS, total 100, dbCount 100, 75 ms",direct count
+REG-S0055,CONFIRMED,"results/p100-run-51358534633-P100-M1.txt line 11: BRK-SHOWN PASS, phones 100/100 at log length 12",direct count
+REG-S0060,CONFIRMED,"results/p100-run-51358534633-P100-M1T1.txt line 43: M1T2 TIES PASS, early5#1@9 x3; lines 19 (M1T1) and M1.txt 19 no tie","three tickets share one position, recounted; ""no tie"" in M1 and M1T1 is taken from the store only (Medium finding 3)"
+REG-S0064,CONFIRMED,"results/p100-run-51358534633-P100-M1.txt line 22: GREC PASS, rows 1, joined 100, winnerPositions 7, personalItems 0",direct read of game_record
+REG-S0065,CONFIRMED,results/p100-run-51358534633-P100-M1.txt lines 12 and 20: WIN-AGREE groups 1; WIN-ROWS 7/7/7/7,"phones, public results and store agree"
+REG-S0067,CONFIRMED,"results/p100-run-51358534633-P100-M1.json pdf: main 85410B, people 30184B, 100 list names, offList 0, e-mails 0, IP 0, devices 0","new check reads the text (100 names, 6 of 6 winners found); mobiles read count not recorded (Medium finding 1)"
+REG-S0068,WEAK,"results/p100-run-51358534633-P100-M1.txt line 21: host total 100; cohost participants 403, summary 403, results 403","Host half supported; Co-host was refused everywhere, so ""sees no mobiles"" proves nothing (Medium finding 4)"
+REG-S0077,CONFIRMED,"results/p100-run-51358534633-P100-M4.txt line 3: LIST-100 PASS, total 100, dbCount 100, 71 ms",direct count
+REG-S0089,CONFIRMED,"results/p100-run-51358534633-P100-M4.txt line 12: BRK-SHOWN PASS, phones 100/100 at log length 12",direct count
+REG-S0090,CONFIRMED,"results/p100-run-51358534633-P100-M4.json claimPause: presses 70, refused 0, stops 0, pausedMax 0, numbersDuringCheck 3200 on 100 phones; notify 100/100","owner answer for host calls measured with real claims and presses; CLAIM_HOLD ""1"" from deploy config"
+REG-S0091,CONFIRMED,"results/p100-run-51358534633-P100-M4.txt line 14: CLAIM-TRUE PASS, 7 winners recounted against 357 public claims",independent recount
+REG-S0092,CONFIRMED,"results/p100-run-51358534633-P100-M4.txt line 15: CLAIM-FALSE PASS, phone answer ok false, sent false; forgedWon false",forged claim stored (HTTP 200) but never won
+REG-S0101,CONFIRMED,"results/p100-run-51358534633-P100-M4.json pdf: main 99936B, 100 list names, 5 of 5 winners, offList 0, e-mails 0, IP 0, devices 0",same as REG-S0067
+REG-S0102,WEAK,"results/p100-run-51358534633-P100-M4.txt line 20: host total 100; cohost participants 403, summary 403, results 403",same as REG-S0068
+REG-S0111,CONFIRMED,"results/p100-run-51358534633-P100-M3.txt line 3: LIST-100 PASS, total 100, dbCount 100, 70 ms",direct count
+REG-S0123,CONFIRMED,"results/p100-run-51358534633-P100-M3.txt line 13: BRK-SHOWN PASS, phones 100/100 at log length 12",direct count
+REG-S0124,CONFIRMED,"results/p100-run-51358534633-P100-M3.json claimPause: presses 67, refused 0, stops 0, pausedMax 0, numbersDuringCheck 2900 on 100 phones; notify 100/100",owner answer for host calls measured with real claims and presses
+REG-S0125,CONFIRMED,"results/p100-run-51358534633-P100-M3.txt line 15: CLAIM-TRUE PASS, 7 winners recounted against 285 public claims",independent recount
+REG-S0126,CONFIRMED,"results/p100-run-51358534633-P100-M3.txt line 16: CLAIM-FALSE PASS, phone answer ok false, sent false; forgedWon false",forged claim stored but never won
+REG-S0135,CONFIRMED,"results/p100-run-51358534633-P100-M3.json pdf: main 88271B, 100 list names, 6 of 6 winners, offList 0, e-mails 0, IP 0, devices 0",same as REG-S0067
+REG-S0136,WEAK,"results/p100-run-51358534633-P100-M3.txt line 21: host total 100; cohost participants 403, summary 403, results 403",same as REG-S0068
+REG-S0142,CONFIRMED,"results/p100-run-51358534633-P100-M2.txt line 6: BRK-ADD PASS, break after 12 in phone settings and summary",direct read-back
+REG-S0145,CONFIRMED,"results/p100-run-51358534633-P100-M2.txt line 3: LIST-100 PASS, total 100, dbCount 100, 74 ms",direct count
+REG-S0157,CONFIRMED,"results/p100-run-51358534633-P100-M2.txt line 12: BRK-SHOWN PASS, phones 100/100 at log length 12",direct count
+REG-S0169,CONFIRMED,"results/p100-run-51358534633-P100-M2.json pdf: main 94604B, 100 list names, 6 of 6 winners, offList 0, e-mails 0, IP 0, devices 0",same as REG-S0067
+REG-S0170,WEAK,"results/p100-run-51358534633-P100-M2.txt line 21: host total 100; cohost participants 403, summary 403, results 403",same as REG-S0068
+REG-S0252,CONFIRMED,"results/p100-run-51358534633-P100-M1.txt lines 18 and 13: QUIET marks 0, claims 0, won 0; CLAIM-TRUE 7 winners",direct read of the quiet phone and the store
+REG-S0260,CONFIRMED,"results/p100-run-51358534633-P100-M1.json and M2.json claimPause: holds 11 and 12, longest 60 s, 100 phones, numbersDuringCheck 0",pause measured on all phones; every pause ran exactly 60 s; evidence now from modes 1 and 2 (was mode 4)
+REG-S1688,CONFIRMED,"results/p100-run-51358534633-P100-M3.txt lines 17-18 and M4.txt lines 16-17: NO-AUTO-HOLD and CLAIM-NOTIFY PASS, refused 0, notify 100/100",same numbers as REG-S0090 and REG-S0124
