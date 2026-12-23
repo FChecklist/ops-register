@@ -48,6 +48,13 @@ Meaning: for bingo, luckydraw and tambola the audit and the fixes describe the N
 Also found live (not in any audited code): the 139 mark on live home pages has `lang=hi` but lacks `translate="no"` and `notranslate`.
 - vastu-draw 61, round 1 PASS (0 Critical, 0 Major, 2 Medium, 9 Minor). Medium 1: two phone rules (`tr[data-obj]` cursor and `#find` width) lived in the unloaded laptop.css, so the step 4 search box is no longer full width. Medium 2: the V2 tap-target test measures height only and omits the object rows (about 40 px) and several sheets, so V2 is only partly proven. Fix round started on the same branch; a new head needs a new audit. Also noted: widths from 761 to 999 px now get the phone screen; V4 pinch zoom is an owner decision (A keep off).
 
+## townhall-records PR 39 (OD-8 and OD-9 built, OD-7 not)
+Head 63c8c667a9afa6a4049febfaac82050d38170ce2. AUDIT: PASS (0 Critical, 0 Major, 3 Medium, 5 Minor). CI: workflow `test` passed on the exact head, push run 51311513841 and pull_request run 51311849896 (1,458 pass, 0 fail; the 8 new tests pass). Version 0.4.0, not deployed.
+- Medium 1 (owner decision before deploy): four of the usual reasons the builder wrote state authority or law on the signed public record (`desk-setup.js:22-23`), the heaviest being "The value is corrected to match the law", plus "The society's bye-laws say so", "The general body decided this" / "The committee decided this" and the milder "The committee asked for this change". The owner approves or edits the lists.
+- Medium 2: the rules reason and the list-replacement reason are covered only by a source-text check; the schedule and one-flat reasons run through the real screen and the signed log.
+- Medium 3: `apps/api/public/assets/ui-hi.json` (1,860 entries) now lacks Hindi for 29 new strings (10 screen strings and 19 usual reasons); two old Hindi entries are orphans; no test guards this.
+- OD-9 is one tick box that fills and locks the registration field; it is not a consent box and the terms code is untouched, so the separate open agree-box question is not decided here.
+
 ## The 14 UX decisions (owner A, 23 Dec 2026) and where each stands
 | Decision | Product | Repo and PR | State |
 |---|---|---|---|
@@ -57,9 +64,9 @@ Also found live (not in any audited code): the 139 mark on live home pages has `
 | OD-4 Budget planner in Bingo | Bingo | corporate-bingo (builder working) | building |
 | OD-5 Prize dropdown per winner | Lucky Draw | corporate-luckydraw (builder working) | building |
 | OD-6 Prefill e-mail from sign-in | Housie, Bingo, Lucky Draw | bingo and luckydraw: builders working; tambola waits for PR 83 | building |
-| OD-7 Four product cards | Townhall | townhall-records PR 39 | PR open, audit not started |
-| OD-8 Reason dropdowns | Townhall | townhall-records PR 39 | PR open, audit not started |
-| OD-9 "Not yet registered" tick box | Townhall | townhall-records PR 39 | PR open, audit not started |
+| OD-7 Four product cards | Townhall | townhall-records PR 39 (not built) | NOT BUILT: Voter list and Attendance need their own event kinds and in-app prices (website: $19 each against $39 for a Meeting). Owner gives the prices (A) or they start as a Meeting (B) |
+| OD-8 Reason dropdowns | Townhall | townhall-records PR 39 | built; AUDIT: PASS (head 63c8c667); the usual-reason lists need owner approval before deploy |
+| OD-9 "Not yet registered" tick box | Townhall | townhall-records PR 39 | built; AUDIT: PASS (head 63c8c667) |
 | OD-10 DPDP dropdowns | DPDP | veridian-dpdp (builder working) | building |
 | OD-11 Projexa master-list dropdowns | Projexa | projexa (builder working) | building |
 | OD-12 Topic dropdown | Rajat Sir | rajatsir-site PR 28 | PR open, audit and partner-laptop test run in progress |

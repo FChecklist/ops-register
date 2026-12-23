@@ -265,6 +265,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-home-31.md | CANONICAL | Independent audit (PASS) of corporate-home PR 31, the fixes stacked on PR 30 (2.6.7) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-home-live.csv | CANONICAL | Builder outcome per row for home PR 31 (24 rows) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round1.md | CANONICAL | Independent audit (PASS, 2 Medium) of vastu-draw PR 61 round 1, head c9145e9; a fix round follows |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-townhall-39.md | CANONICAL | Independent audit (PASS, 3 Medium) of townhall-records PR 39 (OD-8, OD-9) on head 63c8c66 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-townhall.csv | CANONICAL | Builder outcome for the Townhall UX decisions: OD-8 and OD-9 built, OD-7 owner decision |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |
 
