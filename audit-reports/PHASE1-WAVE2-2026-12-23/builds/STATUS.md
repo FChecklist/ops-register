@@ -96,14 +96,14 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - Snapshots fetched for the rows that were NOT_VERIFIABLE for a missing repo: corporate-tic-tac-toe 4ee955cb, corporate-snakes-and-ladders 0f824e5d, corporate-luck-by-chance 4fb7af39, moneypenny 3d83c556, moneypenny-chat eadca041. Two independent auditors are re-checking 18 rows (9 missing-repo rows, 9 git-history rows).
 - Devices: partner laptop (192.168.50.2) reachable, running the Tic Tac Toe and Snakes test suites with bun. OnePlus reachable over ssh but cannot reach github.com, so no work on it yet.
 
-## Update 23 Dec 2026, 17:20 IST
+## Update 23 Dec 2026, 16:53 IST
 - luckydraw PR 34 round 2 on head 6e7fd142: independent audit PASS (file audit-luckydraw-34-round2.md). Ready for the owner's merge answer; pinned merge on that head only.
 - Owner order 17:10 IST: no more work on Tic Tac Toe, Snakes and Ladders, Luck by Chance (the games are Housie, Bingo, Lucky Draw). Their test runs on the partner laptop were stopped. Rows REG-S1109, S1111, S1114 recorded as "owner stopped work on this game". The 32 tracker rows that mention those games are listed for the owner's decision; none are excluded yet.
 - Re-check of the 18 not-verifiable rows (rerun-nv/): missing-repo rows 1 PASS, 3 FAIL, 5 NOT_VERIFIABLE; git-history rows 3 PASS, 1 FAIL, 5 NOT_VERIFIABLE. Tracker mapping follows the citation check; no tracker status changed by this commit.
 - OnePlus (Termux, 7.4 GB): first job done. Tick-box inventory of the Housie, Bingo and Lucky Draw web files: rerun-nv/tickbox-inventory-oneplus-2026-12-23.csv (282 hits, 232 in product code).
 - vastu-draw PR 61 fix round pushed (head 52dcd3af, CI green, 4 checks); independent round-2 audit running.
 
-## Update 23 Dec 2026, 17:55 IST
+## Update 23 Dec 2026, 17:00 IST
 - MERGED with owner A: corporate-luckydraw PR 34 (OD-1, OD-5, OD-6; version 1.7.0) into feat/luckydraw-on-engine-2026-10-31, pinned to the audited head 6e7fd1428edbe3f62c819c9e5578e51b3ce79d33 (merge commit ebf151a0). Round-2 independent audit PASS, CI green (184 files, 2,439 pass). Not deployed. Owner A also recorded for the OD-1 budget question: Lucky Draw keeps one answer in its Quick start.
 - MERGED with owner A: ops-register PR 361 (removes the two deleted scrap repos from the registry; merge commit ca21ad7).
 - tambola PR 83: new head a92d5746 (CI green: typecheck and each-file). The three failing test files were wording and one guide title over 70 characters, not regressions; no assertion removed. Round-2 independent audit started.
