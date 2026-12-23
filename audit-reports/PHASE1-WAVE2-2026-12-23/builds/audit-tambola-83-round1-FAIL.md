@@ -98,7 +98,7 @@ Workflow "tests" (the only workflow, .github/workflows/tests.yml), run 513026951
 | REG-S0486 | OWNER-DECISION | CONFIRMED | Version line is added at build (pages/build.mjs:47-48); no /changes page exists here; releases.json is off limits for this PR. |
 | REG-S0490 | ALREADY-OK | CONFIRMED | Source "index, follow" meta is replaced at build (pages/private-site.mjs:21-24); unchanged from base. |
 | REG-S0497 | OWNER-DECISION | CONFIRMED | terms.html:54 arbitration seat is a legal clause; legal text is off limits. |
-| REG-S0501 | ALREADY-OK | CONFIRMED | terms.html:54 section 7.1 reads "Grievance Officer: Rajat Agarwal. E-mail hello@corporatetambola.com with the subject Grievance."; file unchanged. Redacted mailbox in the claim not comparable. |
+| REG-S0501 | ALREADY-OK | CONFIRMED | terms.html:54 section 7.1 carries the grievance-officer line (name and mailbox redacted here); file unchanged. Redacted mailbox in the claim not comparable. |
 | REG-S0521 | OWNER-DECISION | CONFIRMED | Needs a new OK-tap notice and a change to the documented GPC design (v.js:3); retention is server side. |
 | REG-S0639 | OWNER-DECISION | CONFIRMED | "one seat or entry" is in terms.html:54 section 9.1; legal text. |
 | REG-S0642 | FIX | NEEDS OWNER | Same as REG-S0299; consent.js K1-K6 sentences rightly left alone (hashed proof text). |
