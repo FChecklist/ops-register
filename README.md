@@ -255,6 +255,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-console.csv | CANONICAL | Builder outcome per row for console PR 37 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-82.md | CANONICAL | Independent audit (PASS) of corporate-tambola PR 82 (server side) on head 5a3f688 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-tambola-TE.csv | CANONICAL | Builder outcome per row for tambola PR 82: 2 fixed, 21 owner decisions with A/B questions, 8 cannot |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-bingo.csv | CANONICAL | Builder outcome per row for bingo PR 37 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-home-first-pass.csv | CANONICAL | First-pass builder outcome for home PR 29 (superseded: base is not the live line) |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.

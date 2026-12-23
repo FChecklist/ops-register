@@ -8,8 +8,8 @@ Gate words: Built = PR open. Audited = independent PASS on the exact head with g
 |---|---|---|---|---|---|
 | corporate-luckydraw | 33 | 5293f305907e9eaf1f92596090c7ba6a6aeef74b | typecheck and each-file pass (2,424 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 7 Minor) | 2 / 1 / 3 / 0 |
 | corporate-console | 37 | 183e1837ec947f912460bf1404892c0da4f8ae98 | bun test 1,758 pass, 0 fail; pay proof pass | AUDIT: PASS (0 Critical, 0 Major, 0 Medium, 6 Minor) | 3 / 0 / 6 / 0 |
-| corporate-home | in progress | | | | |
-| corporate-bingo | in progress | | | | |
+| corporate-home | 29 (superseded, see below) | 56adbef | CI green (the informational "outside links" check fails on the base branch too) | not audited: base found to be not what is live | 5 / 2 / 12 / 4 (first pass, on the default branch) |
+| corporate-bingo | 37 | 20bf3abd8c54a8150846be04cf8149c9407cb703 | typecheck, zgame-source, each-file pass | audit running | 4 / 2 / 12 / 1 |
 | corporate-tambola (web side, 30 rows) | in progress | | | | |
 | corporate-tambola (server side, 31 rows) | 82 | 5a3f6886b429d4531d203b48244c49ad76ca7930 | typecheck and each-file pass (350 files, 5,133 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 6 Minor) | 2 / 0 / 21 / 8 |
 | vastu-draw (mobile-only layout, owner A 23 Dec) | in progress | | | | |
@@ -28,3 +28,14 @@ Files here: `audit-<repo>-<pr>.md` (audit verdict and findings) and `builder-<re
 ## Not verified
 - Fail-before-fix was judged by reading, not by running the base.
 - Nothing live or in a browser was checked.
+
+## IMPORTANT: the audited branch is not always what is live (found 23 Dec 2026)
+All wave-2 code audits and fixes are against each repo's default branch. Comparing with the commit live today (from each site's version.json):
+| Repo | Live commit | Audited head | Relation |
+|---|---|---|---|
+| corporate-bingo | 2c7bb228ae14 (1.8.12) | 31e2fbbd | live is an ancestor; the audited head has 6 undeployed commits |
+| corporate-luckydraw | e9f87e0b8f6c (1.6.10) | 449cebfe | live is an ancestor; the audited head has 5 undeployed commits |
+| corporate-tambola (housie) | c91e05695abd (1.17.16) | 1c2d10e0 | live is an ancestor; the audited head has 17 undeployed commits |
+| corporate-home | 7e873b11 (2.6.6) | a3427830 (default branch home-bar-qa, 2.6.4) | DIVERGED: live has 6 commits the default branch lacks; the default branch has 10 live lacks; 24 files differ |
+Meaning: for bingo, luckydraw and tambola the audit and the fixes describe the NEXT version, not what is deployed. For home, the live line (branches `fix/home-266-on-265` and `home-2.6.5-open-console`, both from closed PRs) was never merged into the default branch. Home PR 29 therefore does not match live. Under the owner's standing A default, a builder is merging the live line into the default branch (a merge PR) and re-doing the home fixes on top as 2.6.7 (a stacked PR); PR 29 will be closed as superseded.
+Also found live (not in any audited code): the 139 mark on live home pages has `lang=hi` but lacks `translate="no"` and `notranslate`.
