@@ -55,11 +55,15 @@ Head 63c8c667a9afa6a4049febfaac82050d38170ce2. AUDIT: PASS (0 Critical, 0 Major,
 - Medium 3: `apps/api/public/assets/ui-hi.json` (1,860 entries) now lacks Hindi for 29 new strings (10 screen strings and 19 usual reasons); two old Hindi entries are orphans; no test guards this.
 - OD-9 is one tick box that fills and locks the registration field; it is not a consent box and the terms code is untouched, so the separate open agree-box question is not decided here.
 
+## corporate-console PR 38 (OD-2) and veridian-dpdp PR 60 (OD-10)
+- console 38, head ac87f4e30a14e0cc5ffca9f55da4caf54835c728: AUDIT: PASS. CI: bun test 1,766 pass, 0 fail; pay proof green. Medium 1: nobody ran the five new mutation files (the CI mutation step was skipped on this head); judged by reading only. Medium 2: the "game site they came from" half is unproven: the console's own pages send `Referrer-Policy: no-referrer` and no evidence shows the game sites send `?from=<game>`; the link half (`#/create/<id>`) works on its own. Minor: an arriving `?from=<game>` stays in the address bar, so a reload after sign-out ticks it again. No payment code touched; no assertion weakened; version 0.5.0, not deployed.
+- dpdp 60, head 1b2bb8d4b3274fd70b2e308d4ab09e0f7aceba71: AUDIT: PASS. CI: dpdp-app and dpdp-app-e2e both green (run 51312146893). Built: "Where it is kept", "Who looks after it?", "Where the original is kept" (dropdown of the old placeholder's words plus "Other (write it)", stored text unchanged). Held for owner decision: why you hold it; who else receives it; nominee relationship; why withdraw it; how deleted. Medium 1: only 3 of 7 fields built although the owner accepted A for all seven (the held-back reasons are sound). Medium 2: version clash: this PR sets 0.3.0; open PR 55 is titled 0.3.2 and PR 59 0.4.0; whichever merges second renumbers. The builder force-pushed its own new branch once before the PR existed; no force-push after.
+
 ## The 14 UX decisions (owner A, 23 Dec 2026) and where each stands
 | Decision | Product | Repo and PR | State |
 |---|---|---|---|
 | OD-1 Quick start (traditional game) | Housie, Bingo, Lucky Draw | bingo and luckydraw: builders working; tambola: waits for web PR 83 to merge | building |
-| OD-2 Prefill the game radio | Console | corporate-console PR 38 | PR open, audit not started |
+| OD-2 Prefill the game radio | Console | corporate-console PR 38 (head ac87f4e3) | built; CI green (1,766 tests); AUDIT: PASS (0 Critical, 0 Major, 2 Medium, 6 Minor) |
 | OD-3 Prefill date and time | Housie, Bingo | bingo: builder working; tambola: waits for PR 83 | building |
 | OD-4 Budget planner in Bingo | Bingo | corporate-bingo (builder working) | building |
 | OD-5 Prize dropdown per winner | Lucky Draw | corporate-luckydraw (builder working) | building |
@@ -67,7 +71,7 @@ Head 63c8c667a9afa6a4049febfaac82050d38170ce2. AUDIT: PASS (0 Critical, 0 Major,
 | OD-7 Four product cards | Townhall | townhall-records PR 39 (not built) | NOT BUILT: Voter list and Attendance need their own event kinds and in-app prices (website: $19 each against $39 for a Meeting). Owner gives the prices (A) or they start as a Meeting (B) |
 | OD-8 Reason dropdowns | Townhall | townhall-records PR 39 | built; AUDIT: PASS (head 63c8c667); the usual-reason lists need owner approval before deploy |
 | OD-9 "Not yet registered" tick box | Townhall | townhall-records PR 39 | built; AUDIT: PASS (head 63c8c667) |
-| OD-10 DPDP dropdowns | DPDP | veridian-dpdp (builder working) | building |
+| OD-10 DPDP dropdowns | DPDP | veridian-dpdp PR 60 (head 1b2bb8d4) | 3 of 7 fields built; CI green; AUDIT: PASS (0 Critical, 0 Major, 2 Medium, 8 Minor); 5 fields held for owner decision |
 | OD-11 Projexa master-list dropdowns | Projexa | projexa (builder working) | building |
 | OD-12 Topic dropdown | Rajat Sir | rajatsir-site PR 28 | PR open, audit and partner-laptop test run in progress |
 | OD-13 Vastu Draw hidden at laptop width (A as recommended by the PM: hide, as Sumeet Vastu) | Vastu Draw | vastu-draw PR 61 | audit round 1 PASS (2 Medium); fix round under way |

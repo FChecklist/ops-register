@@ -267,6 +267,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round1.md | CANONICAL | Independent audit (PASS, 2 Medium) of vastu-draw PR 61 round 1, head c9145e9; a fix round follows |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-townhall-39.md | CANONICAL | Independent audit (PASS, 3 Medium) of townhall-records PR 39 (OD-8, OD-9) on head 63c8c66 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-townhall.csv | CANONICAL | Builder outcome for the Townhall UX decisions: OD-8 and OD-9 built, OD-7 owner decision |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-console-38.md | CANONICAL | Independent audit (PASS, 2 Medium) of corporate-console PR 38 (OD-2) on head ac87f4e |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-dpdp-60.md | CANONICAL | Independent audit (PASS, 2 Medium) of veridian-dpdp PR 60 (OD-10, 3 of 7 fields) on head 1b2bb8d |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-console.csv | CANONICAL | Builder outcome for console OD-2 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-dpdp.csv | CANONICAL | Builder outcome for DPDP OD-10: 3 built, 5 owner decisions with A/B |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |
 

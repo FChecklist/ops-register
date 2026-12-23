@@ -1,0 +1,48 @@
+AUDIT: PASS
+Head audited: ac87f4e30a14e0cc5ffca9f55da4caf54835c728 (independent session)
+
+Repo FChecklist/corporate-console, PR 38 (open), base `claude/master-console-complete-882589` at 78772fb8dc97cad622a4de2b0bf4cc4c26610642. Two commits (ab8d3d6, ac87f4e). 33 files, +221 / -48. This PR builds owner decision OD-2 (option A, 23 Dec 2026), not audit FAIL rows. Judged from the diff, the full text of `public/screens/create.js`, `public/core/boot.js`, `public/core/intent.js`, the tests and the CI logs of the exact head. Nothing was installed, built or run locally. Nothing in the repo or on GitHub was changed.
+
+## Findings by severity
+
+### Critical
+None.
+
+### Major
+None.
+
+### Medium
+1. The five new mutation files were NOT run by any tool, and nobody independent ran them. `tools/mutations/c050-od2-*.json` (five files). In CI the step "Mutation check" of the pay proof job was SKIPPED on this head (it only runs on a manual dispatch with ids: `.github/workflows/test.yml`, the `if:` on that step). `tools/falsify-run.mjs` was not run (the builder says it cannot start bun on Windows). The PR body says the builder applied each one by hand and counted the failures (4, 1, 2, 1, 1, and 2 for the old `c0412-preselected-radio`); there is no saved output for that, so it is the builder's word only. This auditor did not run them either (no builds allowed). What was checked by reading only: each `find` text occurs exactly once in its file at the head, and each swap would make at least one assertion in `tests/release-0-5-0.test.ts` fail (no-tick: tests 1 to 4; from-ignored: test 3; from-beats-link: tests 4 and 5; referrer-ignored: test 6; boot-no-from: test 7). A manual dispatch of the `tests` workflow with the six ids would close this.
+2. The "game site they came from" half of the decision is built but not proven to work in real use. `public/core/intent.js:23-30`. It depends on the game sites sending `?from=<game>` or a referrer. This repo holds no evidence that any game site sends `?from=<game>` (the code comment at `intent.js:19` and the CHANGELOG say they do; the only `from=` in the older tests is Home's `?from=home&visit=first`). The console's own pages send `Referrer-Policy: no-referrer` (`build.mjs:68`); if the game sites do the same, the referrer path never fires. The builder disclosed this as "Not verified". The link half (`#/create/<id>`, and `?demo=<game>`) works on its own. Not a fault in this PR's code; the owner should know the site half may be idle until the game sites' links are checked.
+
+### Minor
+1. `tests/release-0-5-0.test.ts:86-93`: the boot wiring test reads `boot.js` as text (four string checks). It does not start the console, so it proves the words are there, not that the came-from game reaches Create or is cleared at sign-out. The Create and `cameFromGame` tests (tests 1 to 6) do exercise the code.
+2. `public/core/boot.js:106-108`: the address bar is tidied only when the link asks for a screen (`if (wanted) history.replaceState`). An arriving `?from=bingo` with no `demo=` or `game=` stays in the address bar (this was already so before the PR for `?from=home`). After sign-out the memory value is cleared (`boot.js:87`), but a page reload reads the same address (and the browser's referrer) again and the tick comes back. It is a game id only, never personal data, and the console itself stores nothing; "forgotten at sign-out" is true for the page's memory only.
+3. `public/screens/create.js:44`: the line "Choose one game to go on." still shows under Step 1 when a game is already ticked. Harmless, slightly at odds with the new banner "<game> is chosen."
+4. `public/sw.js:8`: the offline cache name stays `console-shell-v8` although shipped screen code changed (the file's own comment says the name is bumped on such a release). The worker is network-first since 0.4.10 and 0.4.19 did the same, so the risk is low. `tests/release-0-4-16.test.ts` pins v8.
+5. `#/create/<unknown id>` with a known came-from site ticks nothing (`create.js:102`: any `opts.pick` switches the site off). The task brief asks for exactly this for a game that is not offered; for a mistyped id the console could have told from the site. Tested only for the not-offered case (`release-0-5-0.test.ts:70`).
+6. The builder brief names `version.json`; this repo has no such source file (the build writes it from `releases.json` and `package.json`, `build.mjs:156`). `package.json`, `releases.json`, `CHANGELOG.md` and `docs/KNOWLEDGE.md` are all at 0.5.0, dated 23 Dec 2026, `releasedAt: null`. No fault.
+
+## The seven points asked
+
+1. Tick logic: CONFIRMED. `create.js:96-104`: `came = opts.pick ? picked : cardOf(opts.from)`; `cardOf` finds only a `.gamecard`, and only live, not-hidden games get a card (`create.js:41, 83`). So: link names a live game: that one ticked; no game in the link: the came-from game if it has a card; hidden, unknown, `home`, null, or a link to a game not offered: nothing ticked, both buttons stay off. `intent.js:23-30`: `?from=` first (must be a known game id), else the referrer's ORIGIN compared exactly with each game's own address; a look-alike host, http instead of https, the console's own address and a broken referrer all give null (tested, `release-0-5-0.test.ts:75-84`). The selector input is stripped to `[a-z0-9_-]`.
+2. A tick only chooses: CONFIRMED by reading the handlers. The only call that makes anything is `api.startNew` inside `start()` (`create.js:64-79`), reached only from the form's submit (`:80`) and the free button's click (`:81`). The new lines (`:102-104`) set `checked = true` and call `sync()`, which only switches buttons, outline and the details block. Tests assert zero `startNew` calls after load (`release-0-5-0.test.ts:42`, `arriving-link.test.ts` `started` stays 0).
+3. Memory only, forgotten at sign-out: CONFIRMED with the note in Minor 2. `boot.js:44` a module variable; set once in `start()` (`:107`); cleared in `onSignedOut` (`:87`), which also runs when the sign-in expires (`:101`). No `localStorage`, `sessionStorage`, cookie or `fetch` in `intent.js`, and none added in `boot.js` or `create.js`. The console writes no URL parameter. The value is a game id; no personal data is read or kept.
+4. Old tests: CONFIRMED, no assertion weakened or deleted. `release-0-4-12.test.ts` C2: the "nothing ticked with no game named" assertion and the button assertions are unchanged; the one `{ pick: "bingo" }` assertion went from "none ticked" to the exact `[false, true, false]` plus both buttons on. `arriving-link.test.ts`: two "none ticked" assertions became exact single-game assertions; one new "hidden game ticks nothing" assertion and one "free button is on" assertion were added. The other 18 test files only shift the release list by one (0.5.0 on top), the same pattern as 0.4.19; each keeps its count of assertions or gains one. `c0412-preselected-radio`: its `find` text is still present exactly once in `create.js:86`, and C2's first assertion (`radios(o).some(checked)` is false with no game named) still fails if Housie is pre-ticked. Caught by reading; not run by a tool (see Medium 1).
+5. Wording: CONFIRMED. `create.js:105`: `<game> is chosen. Press "Free up to 10 people" to go on.` (fallback "That game is chosen."). No "I / my", no tick box, no Accept, no price, no "Rs". The public release sentence (`releases.json` `userNote`) uses "you", no "we / our / I / my". The control is a radio (a choice among games), not a consent tick box.
+6. Payment code: CONFIRMED untouched. `git diff --name-only 78772fb ac87f4e -- functions .github config build.mjs public/sw.js` is empty. `functions/_lib/pay-core.ts` and `cancel-credit.ts` are not in the diff. No price, seller identity, legal text, TEST_MODE, switch, secret or workflow changed. `tests/payfix12-release.test.ts` changed only in the release-list positions.
+7. CI on the exact head: CONFIRMED. Run 51311611524 (pull_request), head ac87f4e30a14e0cc5ffca9f55da4caf54835c728. Job "bun test --isolate": success, log reads `1766 pass`, `0 fail`, `15265 expect() calls`, `Ran 1766 tests across 112 files`; the seven OD-2 tests and the changed C2 show `(pass)`. Job "pay proof": success; steps tsc, targeted payment tests (`52 pass, 0 fail` across 6 files) and status dump ran; the step "Mutation check" was SKIPPED. Nobody ran the five new mutation files through the tool or in CI.
+
+## Table
+
+| point_id | builder outcome | verdict | one-line reason |
+|---|---|---|---|
+| OD-2 | BUILT | CONFIRMED | Tick logic matches the decision and the task's order (link, then `?from=`, then referrer origin; empty when it cannot tell); a tick starts nothing; memory only; tests exercise Create and `cameFromGame`; CI green on the exact head. Caveats: mutations not machine-run (Medium 1); the came-from-site path is unproven in real use (Medium 2); boot wiring test is text-only (Minor 1). |
+
+## Not verified
+- The five `c050-od2-*` mutations and `c0412-preselected-radio` were not run by this auditor, by CI, or by `tools/falsify-run.mjs`. The builder's hand run has no saved output.
+- Whether the Housie, Bingo and Lucky Draw sites send `?from=<game>` on their links to the console, and what referrer policy they send. Not checked in those repos.
+- Behaviour in a real browser (focus, the tick shown on a phone, reload after sign-out). No browser run; the tests use happy-dom.
+- The local hand run the builder describes, and any local test run. Only the CI run was read.
+- Whether the `tests` checks are marked "required" in the branch rules; both jobs that ran are green and no other check ran on this head.
+- The triple-sync records outside this repo (registry rows, database row): out of scope for this audit and the PR is not deployed.
