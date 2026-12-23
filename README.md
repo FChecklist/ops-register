@@ -215,6 +215,12 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | templates/SCREEN_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: screen register and per-screen checks (USB) |
 | templates/TRACEABILITY_MATRIX_TEMPLATE.md | CANONICAL (new, template) | Template: requirement to component to rule to test to result matrix (USB) |
 | templates/LOGIC_DOCS_TEMPLATE.md | CANONICAL (new, template) | Template: one logic file with 6 sections: processing, business logic, business rules links, conditional scenarios, workflows, calculations (USB) |
+| audit-reports/PHASE1-AUDIT-2026-12-23/README.md | CANONICAL (partial) | Index of the Phase 1 read-only audit (23 Dec 2026): what was read and what was not |
+| audit-reports/PHASE1-AUDIT-2026-12-23/repo-classification.csv | CANONICAL (partial) | 60 repos: KEEP, MERGE or DELETE; 3 private repos unverified (token invalid in audit run) |
+| audit-reports/PHASE1-AUDIT-2026-12-23/gap-analysis.md | CANONICAL (partial) | Code, logic and go-to-market gaps per product, with evidence paths |
+| audit-reports/PHASE1-AUDIT-2026-12-23/plan-vs-reality.md | CANONICAL (partial) | Plans vs repos: completed, partial, pending; discrepancies; owner decisions |
+| audit-reports/PHASE1-AUDIT-2026-12-23/payment-audit.md | CANONICAL (partial) | Payment code and logic audit; no live payment test, no legal sign-off |
+| audit-reports/PHASE1-AUDIT-2026-12-23/dma-audit.md | CANONICAL (partial) | Daily marketing automation audit and P08/P13 queue check |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
