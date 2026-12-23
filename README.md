@@ -215,6 +215,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | templates/SCREEN_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: screen register and per-screen checks (USB) |
 | templates/TRACEABILITY_MATRIX_TEMPLATE.md | CANONICAL (new, template) | Template: requirement to component to rule to test to result matrix (USB) |
 | templates/LOGIC_DOCS_TEMPLATE.md | CANONICAL (new, template) | Template: one logic file with 6 sections: processing, business logic, business rules links, conditional scenarios, workflows, calculations (USB) |
+| governance/UX-STANDARD-2026-12-23.md | CANONICAL | Owner UX rules for every product (mobile or laptop first, input types, publish rules) and the brief for the Fable review session |
 | audit-reports/UNPUSHED-REVIEW-2026-12-23/review.csv | CANONICAL | Review of 76 unpushed branches in the local copies: 46 published as backup refs, 19 skipped (already on default), 11 held. Counts only, no code or values |
 | audit-reports/PHASE1-AUDIT-2026-12-23/README.md | CANONICAL (partial) | Index of the Phase 1 read-only audit (23 Dec 2026): what was read and what was not |
 | audit-reports/PHASE1-AUDIT-2026-12-23/repo-classification.csv | CANONICAL (partial) | 60 repos: KEEP, MERGE or DELETE; 3 private repos unverified (token invalid in audit run) |
