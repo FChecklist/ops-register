@@ -226,7 +226,7 @@ Full detail in payment-audit.md. Summary of gaps:
 - Test file exists (`tests/site.test.mjs`); CI status not read. [Unverified]
 
 **Logic gaps**
-- The sender for DMA persona tina uses `tina@lucifertech.com` (KNOWLEDGE v0.4.0 defaults). Outbound mail from this domain has no unsubscribe line (dossier line 76). OWNER DECISION NEEDED (legal and deliverability).
+- The sender for DMA persona tina uses `[redacted e-mail]` (KNOWLEDGE v0.4.0 defaults). Outbound mail from this domain has no unsubscribe line (dossier line 76). OWNER DECISION NEEDED (legal and deliverability).
 
 **Go-to-market gaps**
 - Lead capture and pricing not visible in the landing HTML read. [Unverified]

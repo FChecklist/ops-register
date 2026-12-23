@@ -43,7 +43,7 @@ Evidence paths: `src/code/daily-marketing-activities/...` (downloaded raw files,
 - Dry-run unless `SEND_ENABLED === "1"` (exact string). [Verified]
 - Daily cap 1 to 50, default 10 (`DAILY_CAP`). [Verified in KNOWLEDGE]
 - Failed send keeps the reservation; never auto-retried. A manual release rule is needed (KNOWLEDGE v0.3.0). [Verified]
-- Sender `from` addresses: `tina@lucifertech.com` (google), `tia@corporatetambola.com` (cloudflare); `lisa` and `jia` are `null` (unknown). [Verified in KNOWLEDGE v0.4.0]
+- Sender `from` addresses: `[redacted e-mail]` (google), `tia@corporatetambola.com` (cloudflare); `lisa` and `jia` are `null` (unknown). [Verified in KNOWLEDGE v0.4.0]
 - Cloudflare Email send path unconfirmed. [Verified in KNOWLEDGE]
 
 ### 1.7 Known limits (repo's own list)

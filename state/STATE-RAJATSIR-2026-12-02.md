@@ -82,7 +82,7 @@ Release now about 85 percent (site live, audited, versioned; missing the price-c
 | Payment | Built but hidden: central order via IT Services, Razorpay window in IT Services frame; Rs 1 test button live in footer. Not through Moneypenny credits | owner decision G4: collect Rs 1972 on the page (via Moneypenny credits then IT Services then Razorpay) or by invoice after the call; then builder adds it, auditor checks, owner does Rs 1 test, owner says yes (G2) |
 | Allow-list | startup.rajatsir.com missing in IT Services pay-frame (F4) | builder edit `payframe/pay.js` + `_headers` in itservices-site, audit, deploy (needs owner yes: touches live money site) |
 | Invoice | none; IT Services is sole proprietorship, GST not charged | owner/CA decision G4 |
-| Refund and support | refund page on IT Services (200); support = e-mail rajatsiroffice@gmail.com and +91 96503 97480 | wording must match the final price (F1) |
+| Refund and support | refund page on IT Services (200); support = e-mail [redacted e-mail] and [redacted phone] | wording must match the final price (F1) |
 | Legal pages | terms, privacy, legal-position, refund exist and answer 200; they must be rewritten for Rs 1972 | builder, owner approves |
 | Switched off | hidden payment flow `LEGACY_HOME=false` (src/content/site.ts); central key `PAY_SERVICE_KEY` env on Pages; no flag for credits | owner yes needed to switch on |
 Commercial now about 35 percent (a visitor can book a free-slot call, but cannot pay, get a confirmation or an invoice).

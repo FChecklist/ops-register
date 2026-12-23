@@ -1,5 +1,5 @@
 step,phase,action,status,evidence
-1,Access,Confirm Outlook COM reaches rajatagarwal@infisuite.com,DONE,PowerShell COM check 10 Dec
+1,Access,Confirm Outlook COM reaches [redacted e-mail],DONE,PowerShell COM check 10 Dec
 2,Access,"Confirm Outlook inbox count 259, unread 159",DONE,COM check 10 Dec
 3,Access,Confirm Excel tracker path exists,DONE,OneDrive Daily Outreach KAM-Outreach.xlsx
 4,Access,"Confirm tracker sheets KAM, Message, Copilot prompts",DONE,openpyxl read-only
