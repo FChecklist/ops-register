@@ -284,6 +284,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/decision-pack-2026-12-23.csv | CANONICAL | One row per tracker row in the decision pack: point_id, kind, group, product, reason |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round1-FAIL.md | CANONICAL | Independent audit (FAIL: 1 Major, 1 Medium, 6 Minor) of corporate-luckydraw PR 34 on head d5d3d045; e-mail addresses redacted |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-34-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 10 Minor) of corporate-luckydraw PR 34 on head 6e7fd142; addresses redacted |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-35.md | CANONICAL | Independent audit (PASS, 0 Major, 3 Medium, 8 Minor) of corporate-luckydraw PR 35 (no tick-box confirmations, 1.7.1) on head 1e61b397 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-83-round2.md | CANONICAL | Independent audit (PASS, 0 Major, 4 Medium, 8 Minor) of corporate-tambola PR 83 on head a92d5746 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round2-FAIL.md | CANONICAL | Independent audit (FAIL, 1 Major: legal pages blank on laptop widths) of vastu-draw PR 61 on head 52dcd3af |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round3.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 4 Minor) of vastu-draw PR 61 on head e5a4abe8 |
