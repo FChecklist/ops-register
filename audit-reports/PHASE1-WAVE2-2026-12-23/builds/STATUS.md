@@ -86,7 +86,7 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 | OD-10 DPDP dropdowns | DPDP | veridian-dpdp PR 60 (head 1b2bb8d4) | 3 of 7 fields built; CI green; AUDIT: PASS (0 Critical, 0 Major, 2 Medium, 8 Minor); 5 fields held for owner decision |
 | OD-11 Projexa master-list dropdowns | Projexa | projexa PR 527 (head 3046e6bd) | built as option A; Test job 8,214 of 8,215 pass (1 timeout in a file this PR does not touch), rerun pending; owner decides per-company list table |
 | OD-12 Topic dropdown | Rajat Sir | rajatsir-site PR 28 (head e57e033c) | built; no CI on the repo; AUDIT round 2: PASS (0 Critical, 0 Major, 3 Medium, 7 Minor); suite run by the PM at that head: 223 pass, 0 fail |
-| OD-13 Vastu Draw hidden at laptop width (A as recommended by the PM: hide, as Sumeet Vastu) | Vastu Draw | vastu-draw PR 61 | audit round 1 PASS (2 Medium); fix round under way |
+| OD-13 Vastu Draw hidden at laptop width (A as recommended by the PM: hide, as Sumeet Vastu) | Vastu Draw | vastu-draw PR 61 (head e5a4abe8) | audit round 1 PASS (2 Medium); round 2 FAIL (1 Major: legal pages blank on laptop widths); fixed; round 3 PASS (0 Major, 0 Medium, 4 Minor); CI green (178 unit, 261 browser) |
 | OD-14 Sumeet Vastu confirm ticks stay empty | Sumeet Vastu | none | accepted by the owner (A): recorded as an allowed exception to R4 (they are the person's own check of the drawing); no build |
 
 ## Update 23 Dec 2026, 17:00 IST
@@ -108,3 +108,9 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - MERGED with owner A: ops-register PR 361 (removes the two deleted scrap repos from the registry; merge commit ca21ad7).
 - tambola PR 83: new head a92d5746 (CI green: typecheck and each-file). The three failing test files were wording and one guide title over 70 characters, not regressions; no assertion removed. Round-2 independent audit started.
 - vastu-draw PR 61: round 2 FAIL (1 Major: the hide rule blanks privacy, terms, 404 and sample pages at 1000 px and wider). Builder fixing; round 3 audit follows.
+
+## Update 23 Dec 2026, 17:25 IST
+- tambola PR 83 (head a92d5746): round-2 independent audit PASS (0 Critical, 0 Major, 4 Medium, 8 Minor); CI green (351 files, 5,152 pass). The Mediums: help-guide body still says "employee ID" (REG-S1316), some organizer-screen labels not renamed (REG-S0209), one AI-prompt page string, pause tick boxes can be under 44 px on wide screens (REG-S0482). About 90 console strings were reworded by the builder; the owner should see them before approving. File: audit-tambola-83-round2.md. 17 rows remain owner decisions.
+- vastu-draw PR 61: round 2 FAIL then round 3 PASS on head e5a4abe8 (files audit-vastu-draw-61-round2-FAIL.md, audit-vastu-draw-61-round3.md). For the owner: 761 to 999 px now gets the phone screen; laptop keyboard keys are gone; bottom-bar buttons touch.
+- bingo PR 38 (head d1dd7f97): CI green; independent audit started. projexa PR 527: required Test job failed on an unrelated 10-second timeout; rerun still running.
+- Scenario lane started: a builder is extending the harness to 100 fake players for the 134 decided-A rows (draft PR on rulecheck-harness, run on GitHub Actions).
