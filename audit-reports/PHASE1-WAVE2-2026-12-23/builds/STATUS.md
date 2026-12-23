@@ -11,7 +11,7 @@ Gate words: Built = PR open. Audited = independent PASS on the exact head with g
 | corporate-home | in progress | | | | |
 | corporate-bingo | in progress | | | | |
 | corporate-tambola (web side, 30 rows) | in progress | | | | |
-| corporate-tambola (server side, 31 rows) | in progress | | | | |
+| corporate-tambola (server side, 31 rows) | 82 | 5a3f6886b429d4531d203b48244c49ad76ca7930 | typecheck and each-file pass (350 files, 5,133 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 6 Minor) | 2 / 0 / 21 / 8 |
 | vastu-draw (mobile-only layout, owner A 23 Dec) | in progress | | | | |
 
 Files here: `audit-<repo>-<pr>.md` (audit verdict and findings) and `builder-<repo>.csv` (row by row outcome).
@@ -21,7 +21,9 @@ Files here: `audit-<repo>-<pr>.md` (audit verdict and findings) and `builder-<re
 - console 37, Minor 2: the sign-in "not offered" line is new wording written by the builder, not an owner-approved sentence. The owner may want to approve the words.
 - console 37: the older test that banned the word "agree" now bans tick boxes, "I agree" and Accept. The auditor judged this justified (the owner's own sheet of 2 Dec prescribes the sentence "By continuing, you agree to ..."), and the test is stronger overall.
 - console 37: the "Coming soon" tiles were removed. The auditor judged this justified by rule C7 (later than the 29 Oct ruling).
-- No payment code, price, seller identity, switch or secret changed in either PR.
+- tambola 82, Medium: the guided-start label change (`apps/edge/src/ai-go.ts:132`) has no test of its own; the new tests cover the AI map and the front door only. A later edit could put `/demo.html` back on the guided start unnoticed.
+- tambola 82: 21 rows are OWNER-DECISION with an A/B question each in `builder-tambola-TE.csv`; four ask the same "one link for everybody" question, so one answer settles all four. 8 rows are CANNOT (they belong to the web builder, other repos, or the changelog files).
+- No payment code, price, seller identity, switch or secret changed in luckydraw 33, console 37 or tambola 82.
 
 ## Not verified
 - Fail-before-fix was judged by reading, not by running the base.
