@@ -226,6 +226,10 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/SCRAP-DELETE-LIST-2026-12-23/delete-list.csv | CANONICAL (pending owner yes) | Exact list of scrap repos and files (Infisuite, SAP, Odoo, Zoho, Cityline, Billstack, BharatNet reverse-engineering) to delete after owner confirmation: 4 repos, 58 files |
 | audit-reports/EXTERNAL-AUDIT-2026-12-23/audit-packet.md | CANONICAL | Sanitized packet sent to external AI reviewers on 23 Dec 2026 (no personal data, no secrets) |
 | audit-reports/EXTERNAL-AUDIT-2026-12-23/chatgpt-reply.md | CANONICAL | ChatGPT review of the packet: CONDITIONAL PASS for the method, NOT READY for commercial release; three live payment risks; gates G1 to G3 |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-A.csv | CANONICAL | Lane A audit (corporate-tambola 1270c5f): 186 PASS confirmed, 11 FAIL, 2 unsure. Held: not in tracker |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-B.csv | CANONICAL | Lane B audit (corporate-tambola 1270c5f): 62 already-fixed confirmed, 15 need fix. Held: not in tracker |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-C.csv | CANONICAL | Lane C audit (bingo, luckydraw, home): 112 PASS confirmed set AUDITED in tracker (status only) |
+| audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-D.csv | CANONICAL | Lane D audit (console, moneypenny, itservices-site): 86 PASS confirmed, AUDITED in PR 336 |
 | governance/BILLING-SPLIT-PLAN-2026-12-23.md | CANONICAL (plan only) | Plan to split billing and admin code out of itservices-site, moneypenny and corporate-console without changing live flows; owner approvals at each step |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
