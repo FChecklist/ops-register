@@ -2,6 +2,7 @@
 Read-only. Checked 2 Dec 2026 (live pages fetched ~10:00 IST; repo C:\ct\hsfix2 = master e198c0d = live 1.16.0, deploy f6211af7, rollback e871ec9d).
 Method (all five places): memory notes; ops-register (BOSS-PROMPT, pending.csv, STATE-GAMES, STATE-PLATFORM); marketing-ledger (origin/main plans/ and boss/, because the local plans/ folder is stale and lacks SUITE-RULES v1.1/1.2/1.3, PRICING-THREE-CUPS, RULES-VERSION-HISTORY); repo (CHANGELOG, releases.json 66 entries, docs/KNOWLEDGE, tests, git log); live housie/home/console/bingo/luckydraw pages (saved to C:\ct\state-read\ts\*.txt, scanned with python).
 Rules version in force: marketing-ledger RULES-VERSION-HISTORY says 1.3 (23 Nov). This note = Tambola Standard "TS-1" (adds the three 2 Dec rulings).
+Updated in place 23 Dec 2026 (WO-01, owner answers A on the decision pack): new section 0c (fixed sentences, retention table, prices, word list, recorded rules); 0b marked settled; rules W3, W8, W13, W15, F3, F6, F7, F11, L4, L5, L6, MY5, MY6, MY8 reworded to match 0c. Older text stays in git history.
 
 ## 0. The three latest owner rulings (2 Dec 2026, verbatim in ops-register BOSS-PROMPT.md and pending.csv "game card copy")
 | # | Ruling | Short rule |
@@ -10,7 +11,7 @@ Rules version in force: marketing-ledger RULES-VERSION-HISTORY says 1.3 (23 Nov)
 | R2 | Game names: "Corporate Housie (Tambola)". | Every visible game title is "Corporate Housie (Tambola)". Replaces "Corporate Tambola" (BRANDING.md 5 Oct: "never Tambola alone"). |
 | R3 | Focus: close group, invite only, corporate teams, employees, family, customers, vendors; no "100,000 people" claim; simple global English. | All pages, cards and ads follow this audience; no size boast. |
 
-## 0b. Conflicts inside the owner's own earlier rules (BOSS must ask the owner once; do not guess)
+## 0b. Conflicts inside the owner's own earlier rules (settled 23 Dec 2026 by owner answer A on D-12; the settled words are in 0c; this table is kept as history)
 | # | Conflict | Older rule | Newer rule | Live today |
 |---|---|---|---|---|
 | X1 | "we" | 29 Oct style guide + 31 Oct: never "we/our/us", say "the system" | 20 Nov v1.1 approved "We keep billing data for audit and tax reasons."; 23 Nov v1.3 "We keep your name... 365 days"; 29 Oct footer "We work closely with HR teams" | Housie front page has 7 "we" (FAQ lines of 6 Oct, never reached by the 1 Nov pass) |
@@ -20,6 +21,68 @@ Rules version in force: marketing-ledger RULES-VERSION-HISTORY says 1.3 (23 Nov)
 | X5 | Name | BRANDING 5 Oct: "Corporate Tambola" | 26 Nov: Tambola = Housie, one product; 2 Dec R2 | Live title/capabilities say "Corporate Tambola" |
 | X6 | Free wording | Menu "Free demo game"; "Try a free game with 10 people" | R1 "Free up to 10 people" | All three game sites + home |
 | X7 | Participants word | 29 Oct: "participants", not "seats/places" | 23 Nov v1.2 uses "seat number" in the 365-day chain line | not checked on screen |
+
+Settled 23 Dec 2026 (owner answer A on D-12, decision pack 23 Dec): X1 third person, no "we / our / us" outside the three approved sentences; X2 never "erase", a timer says "auto-deleted"; X3 "invite" is allowed; X4 the rupee sign, never "Rs"; X5 "Corporate Housie (Tambola)" (R2); X6 only "Free up to 10 people"; X7 "participant" and "game link".
+
+## 0c. Fixed sentences and word list (THE phrasebook; owner answers A, 23 Dec 2026)
+Source: decision pack 23 Dec 2026 (D-01 to D-30 all answered A) and the owner's answers on the conflicts of the same day. Every site, console, chat, e-mail, invoice and work order copies these lines from here, word for word. A line that is not here has no fixed wording yet: do not invent it (mark it NEEDS-OWNER-WORDS and propose a DRAFT for the owner).
+
+### Fixed sentences (copy exactly)
+| # | Decision | Fixed text | Where |
+|---|---|---|---|
+| P1 | D-06 A | "A cancelled or unused amount stays with the game as credit for 365 days; a wrong or double charge is refunded in full." | every game page, console, chat answer and invoice that speaks about refunds |
+| P2 | D-06 A (owner, non-game products) | The same sentence with "with the game" replaced by "with your account": "A cancelled or unused amount stays with your account as credit for 365 days; a wrong or double charge is refunded in full." | only on pages of products that are not games (for example IT Services services) |
+| P3 | D-06 vs D-10, owner A | Rule, not display text: an accidental double charge is refunded in full; the spare pack applies only to a second payment the payer chose to keep for another game. | checkout rules MY8 and step 82 |
+| P4 | D-05 A | "Free up to 10 people" | the only free offer, everywhere; rehearsals only after payment; no "Demo" label, no "Try it first", no "up to 20", no "Rs 0 - no payment needed" step |
+| P5 | D-18 A | "GST is not applicable" | every invoice |
+| P6 | D-19 A | "New Delhi, India" as the court seat | the legal document only; the one allowed exception to the "India only as a place" rule (W13, L4, CL-RULES-WORDS-08); the betting clause is kept |
+| P7 | D-07 A | "See all sizes" (never "See more sizes"); the 250 cup is marked "Most chosen" | pricing, cards and checkout |
+
+### Retention table (D-15 A; the word is "auto-deleted", never "erased")
+| Data | Kept for |
+|---|---|
+| Participants | 24 hours, then auto-deleted |
+| Winners and the who-played record | 365 days |
+| Payer and invoices | as the law requires (never auto-deleted) |
+
+Under D-25 A a winner record holds the ID only (no name, mobile or e-mail). The customer sentence for this table is NOT fixed yet (NEEDS-OWNER-WORDS, draft in the WO-01 pull request).
+
+### Prices (D-07 A: the 3 December 2026 table; pending.csv OWNER-RULING-3DEC)
+| People | ₹ | US$ |
+|---|---|---|
+| 100 | 2,399 | 34 |
+| 250 | 3,499 | 51 |
+| 500 | 4,699 | 67 |
+| 750 | 5,899 | 84 |
+| 1,000 | 7,099 | 101 |
+| 2,500 | 11,799 | 169 |
+| 5,000 | 17,699 | 253 |
+| 10,000 | 29,499 | 421 |
+
+Pricing shows three cups 100 / 250 / 500 (250 "Most chosen") and "See all sizes" up to 10,000. The 23 Nov cups (2,872 / 4,872 / 7,882) are superseded and appear nowhere. No price is changed by this record; the code table (corporate-tambola common.js TB.PACKS, mirror of packages/shared/src/pricing.ts) already holds these numbers.
+
+### Word list (D-12 A)
+1. Third person; no "we / our / us" outside the three approved sentences (footer ownership line, billing line, winners line).
+2. "invite" is allowed.
+3. No blunt words (W5 list) and no blunt "We do not..." lines; kind words that favour the user.
+4. Short sentences, one idea each; short verb buttons.
+5. Tambola 1.9.0 English is the tone reference.
+6. No "I / my" in console text (say "you"); the rupee sign, never "Rs"; US$ for US prices; no tick boxes or Accept buttons; India only as a place (one exception: P6); "participant" and "game link"; the Devanagari mark १३९ on every page and e-mail template with its own test.
+7. Kept as they are for now (owner answer A): consent sentences recorded by the server but not shown on screen, and the Help Desk "By tapping Allow you agree" line. Tick boxes that CHOOSE something stay; confirmation tick boxes are already replaced (Housie PR 85 merged; Bingo PR 40; Lucky Draw PR 35).
+
+### Rules recorded (owner answers A, 23 Dec 2026; the code work orders still do the builds)
+| Decision | Recorded rule | Rows |
+|---|---|---|
+| D-09 A | The organizer gets the report LINK the code sends (no PDF attached, no personal data in the mail). The four-mode test steps and the bounce rule check the link. The promise text that says "PDF" is to be changed by the product work orders (exact text NEEDS-OWNER-WORDS). | S0066, S0100, S0134, S0168, S1350 |
+| D-10 A | Checkout rules kept as written: pay is the last step inside the console (F12); 100 credits = US$1 with the daily rate +5% and an order held 2 hours (MY4); the price block (MY5, with the rupee sign); one pay link per game (MY8, with P3); a payee may pay for one game (MY12); one payment = one game (step 83); the unpaid and paid banners and the 7-day pay link (step 138). | S0467, S0530, S0531, S0534, S0538, S1367, S1368, S1423 |
+| D-17 A | Off for Phase 1: the home language picker (S0934, S0954); the unused tambola. web address (S0959, S1153); e-mail tickets, society/RWA games and the paid pool (S1448); first-party visitor analytics (S1504). | S0934, S0954, S0959, S1153, S1448, S1504 |
+| D-20 A | Lucky Draw stays console-only (20 Nov rule); no own login or payment. The console hand-off switch is the owner's (needs the signing key). | S1174 |
+| D-21 A | Foreign payments through Razorpay international only; no PayPal. The RAZORPAY_INTERNATIONAL switch is the owner's. | S0997 |
+| D-22 A | Ties: "next" is the default, "share" is an organizer option. Bingo's one winner per prize line with the live settle (row 165) is kept for Phase 1; A applies to Housie code until the owner says otherwise. | S1450 |
+| D-25 A | Join by ID only; name, mobile and e-mail are never asked. Superseded: mem:id-invite (13: name, mobile and e-mail), mem:suite-rules-v1-2 (12: name, mobile and e-mail optional), corporate-bingo docs/BINGO_GAME (42); the "IDs recommended but optional" panel line (row 36) needs new words (NEEDS-OWNER-WORDS). | S0424, S1322 |
+| D-16 A | One contact address per product; the owner mobile only on contact pages; no personal contact value in this public registry (PROJECTS.json keeps no addresses). | AUD-XPD-01 |
+
+No live switch is changed by this record: PAY_VIA_CONSOLE, CLAIM_HOLD, TEST_MODE, DEMO_GAME, SEND_ENABLED and RAZORPAY_INTERNATIONAL stay as they are.
 
 ---
 ## 1. WORDS
@@ -38,22 +101,23 @@ Rules version in force: marketing-ledger RULES-VERSION-HISTORY says 1.3 (23 Nov)
 | 23 Nov | Gentle-words list; no agree buttons; pricing copy ("Over 200 games played", never "no data is taken") | rules v1.3; pricing three cups | all products | "we are not making an atom bomb" |
 | 1 Dec | Housie for companies in India (wording, rupee) | 1.15.0 (6356b60) | index, pricing, llms.txt | owner market focus |
 | 2 Dec | R1, R2, R3 above | pending.csv "game card copy" (OPEN) | all cards, home, bars | owner |
+| 23 Dec | Word list and fixed sentences settled (D-12, D-05, D-06, D-15, D-18 answered A) | ops-register WO-01 | section 0c | owner answers A |
 ### B) Rules in force (answer YES/NO; every answer must be YES)
 1. W1 Does every page, mail, PDF and error use kind words that favour the user, with no blunt "We do not..." / "We never..." line?
 2. W2 Is customer text free of "we / our / us" (third person or "the system"), except the three owner-approved sentences (footer ownership line, billing line, winners line)?
-3. W3 Is customer text free of erase / erased / erasing / erasure (timer says "auto-deleted", a person's action says "deleted")? (needs owner call X2)
+3. W3 Is customer text free of erase / erased / erasing / erasure (timer says "auto-deleted", a person's action says "deleted")? (X2 settled 23 Dec 2026, D-12 A and D-15 A; see 0c)
 4. W4 Do player screens avoid "engagement" and "private" (say "game", "close group")?
 5. W5 Are these words absent: violation, penalty, banned, blocked, forbidden, illegal, "you must", terminated, suspended, fraud, abuse, warning, denied, rejected, invalid, raw "error", "you are not allowed", ALL CAPS shouting?
 6. W6 Is money written with the rupee sign (India) or US$ (US), never "Rs"; are prizes called gifts, never cash?
 7. W7 Does every visible title read "Corporate Housie (Tambola)" (R2)?
-8. W8 Is the free offer written only as "Free up to 10 people" (R1), with no "up to 20", no "Try it first", no "Rs 0 demo" line?
+8. W8 Is the free offer written only as "Free up to 10 people" (R1), with no "up to 20", no "Try it first", no "Rs 0 demo" line, no "Demo" label, and rehearsals only after payment (D-05 A, 0c P4)?
 9. W9 Is the page free of "100,000 people" and any other size boast (R3)?
 10. W10 Is the identifier always "Employee, Associate, Vendor or Member ID" (never "ID" alone, except "Game ID")?
 11. W11 Is the fairness line exact and true: "No one knows the next number... digitally signed" (never "encrypted"; code = drand)?
 12. W12 Are "100% secure", "most secure gateway", "played by major companies", "certified" absent; is "Over 200 games played" kept only while true?
-13. W13 Does the only payee text read "IT Services by Rajat Agarwal (via Razorpay)", with no address, city, state, no "review pending" wording, only "India"?
+13. W13 Does the only payee text read "IT Services by Rajat Agarwal (via Razorpay)", with no address, city, state, no "review pending" wording, only "India" (the one exception is the court seat "New Delhi, India" in the legal document only, 0c P6)?
 14. W14 Does the prizes line read "You (the company) give the prizes directly to the winners"?
-15. W15 Does the data line say "Players' details are deleted within 24 hours" and never "no data is taken"?
+15. W15 Does the data line follow the 0c retention table with the word "auto-deleted" (participants 24 hours) and never say "no data is taken"? (The exact customer sentence is NEEDS-OWNER-WORDS, 23 Dec 2026; until the owner approves one, the present line "Players' details are deleted within 24 hours" stays.)
 16. W16 Are sentences short (one idea) and buttons short verbs ("Pay now", "Let in", "Copy link")?
 ### C) Where implemented
 Guards (tests): apps/web/test/wording-guard.test.ts (+wording-scan.ts), wp01-wording.test.ts, apps/edge/test/no-erase-words.test.ts, apps/web/test/console-voice.test.ts, v2-audit-copy.test.ts. Words: apps/web/public/index.html, pricing.html, trust page (apps/edge/src/trust-page.ts, llms.txt), guide.js (plain-words list for every server message), packages/beacon/src/story.ts/messages.ts/claim-text.ts. Rules: marketing-ledger plans/RULES-VERSION-HISTORY.md; handover 191.
@@ -66,7 +130,7 @@ Guards (tests): apps/web/test/wording-guard.test.ts (+wording-scan.ts), wp01-wor
 | MED | Front page has 7 "we", 1 "our" (FAQ, "We delete all personal data...", "We provide the software only..."); index.html lines 10 and 132-142 from 6 Oct (c4354ef) missed the 1 Nov pass. No test guards "we". | git -S; live scan |
 | MED | "Rs 0" and "invite" on live front page; home says "erased" (rule X2). | live scan |
 | MED | Footer "More from us" lists Tic Tac Toe, Snakes, Luck by Chance (hidden games); old games bar (STATE-GAMES F4). | live h_root |
-| LOW | Pricing page still the old 8-pack list (see Topic 8). | capabilities sizes |
+| LOW | Pricing page still the old 8-pack list (see Topic 8). (23 Dec 2026: the 3 Dec ruling made this table the only price list; the open part is the cups layout and "See all sizes", 0c prices.) | capabilities sizes |
 
 ---
 ## 2. FLOW
@@ -88,15 +152,15 @@ Guards (tests): apps/web/test/wording-guard.test.ts (+wording-scan.ts), wp01-wor
 ### B) Rules in force
 1. F1 Is console.corporatetambola.com the only sign-in (e-mail + 6-digit code, no password); does Housie have no sign-in or checkout of its own?
 2. F2 Does every "Create / Free try / Log in" button lead to the console (home -> console -> game)?
-3. F3 Is there ONE game link for everybody; listed ID enters at once; unlisted asks the organizer; no "anyone with the link" audience?
+3. F3 Is there ONE game link for everybody; listed ID enters at once; unlisted asks the organizer; no "anyone with the link" audience; is the ID the only detail asked (no name, mobile or e-mail, D-25 A)?
 4. F4 Is the ID ONE field, cleaned by dropping every non-letter/number and capitalising (A-1101 = A 1101 = A/1101)?
 5. F5 Is family invite default 4 (1 to 10) and guests of guests refused?
-6. F6 Is the free game up to 10 people, max 3 free games per organizer per 24 hours, same flow as a real game?
-7. F7 Does a paid game start only after payment; are there 3 free rehearsals; is cancelled money kept as credit 365 days?
+6. F6 Is the free game "Free up to 10 people" (0c P4), max 3 free games per organizer per 24 hours, same flow as a paid game, no "Demo" label, no rehearsal?
+7. F7 Does a paid game start only after payment; are the 3 rehearsals offered only after payment (none in the free game); does the refund text use the 0c P1 sentence exactly?
 8. F8 Is a person limited to 1, 2 or 3 tickets (3 is the maximum, never a strip of 6)?
 9. F9 Is the claim time default 1 number (choice 1 to 10) and is the claim wording true to the setting?
 10. F10 Are only Housie, Bingo, Lucky Draw offered (three others hidden, no "coming soon")?
-11. F11 Is retention exactly: participants 24h after game; winners 365 days; who-played chain 365 days; payer/invoices as law requires; report hold at most 96h?
+11. F11 Is retention exactly: participants 24h after game; winners 365 days; who-played chain 365 days; payer/invoices as law requires; report hold at most 96h; does the text say "auto-deleted" (0c retention table)?
 12. F12 Is pay the LAST step and does the organizer never leave the console for payment (overlay)?
 13. F13 Does a console tab read only its own key (no old key from the device)?
 ### C) Where implemented
@@ -202,9 +266,9 @@ apps/web/public/app.css, landing.css, nav.css, nav.js, gamesbar.js/.css, manifes
 1. L1 Does every product link to one common legal document (Terms+Payments+Privacy+Retention+Cookies+Helpers+Grievance+Disclaimer+Game rules)?
 2. L2 Is there NO checkbox, "I agree", Accept button or tick-pop-up anywhere (players, winners, organizers, hosts)?
 3. L3 Is Terms/Privacy shown only as a plain link (tiny line under buttons)?
-4. L4 Is the page free of address/city/state ("India" only), age/18+/gambling lines, and "review pending" wording?
-5. L5 Do all places say the same retention: 24h participants, 365d winners and chain, as-law invoices, 96h report?
-6. L6 Does the refund text say "stays with the game as credit for 365 days" and promise no money back?
+4. L4 Is the page free of address/city/state ("India" only; the one exception is the court seat "New Delhi, India" in the legal document, 0c P6), age/18+/gambling lines, and "review pending" wording?
+5. L5 Do all places say the same retention: 24h participants (auto-deleted), 365d winners and who-played record, payer and invoices as the law requires, 96h report (0c retention table)?
+6. L6 Does the refund text read exactly "A cancelled or unused amount stays with the game as credit for 365 days; a wrong or double charge is refunded in full." (0c P1; non-game products use 0c P2)?
 7. L7 Is the seller "IT Services by Rajat Agarwal", payee via Razorpay, invoice "GST is not applicable"?
 8. L8 Is the Grievance Officer Rajat Agarwal, with brand mailbox (grievance@) and subject "Grievance"?
 9. L9 Do Sub-processors and Data processing pages exist and list Cloudflare, Resend, Razorpay and the random beacon?
@@ -300,6 +364,8 @@ marketing-ledger/moneypenny-chat/{kb/kb.src.json, widget/, worker/, embed/mpc-em
 | 17-19 Nov | Moneypenny wallet built; organizer-credits design (8 packs, 100 credits = US$1) | moneypenny repo; ORGANIZER-CREDITS-DESIGN | platform | owner |
 | 20 Nov | Chain home > console > Moneypenny > IT Services > Razorpay; seamless, never leave console | rules v1.1 | all | owner |
 | 23 Nov | Three cups: Small 100 ₹2,872 / Medium 500 ₹4,872 "Most chosen" / Large 1,000 ₹7,882; no money-back; no GST shown | PRICING-THREE-CUPS | all prices | owner (BOSS redo 2,999/4,999/7,499 awaits pick) |
+| 3 Dec | SUPERSEDES 23 Nov: the price table 100 to 10,000 is the only price source; cups 100/250/500 (250 "Most chosen") at table prices + "See all sizes" | pending.csv OWNER-RULING-3DEC | all prices | owner ruling 3 Dec |
+| 23 Dec | D-07 A confirms the 3 Dec table; D-06 A refund sentence (0c P1, P3); D-10 A checkout rules kept; D-18 A "GST is not applicable" on invoices; D-21 A Razorpay international only | ops-register WO-01 | section 0c | owner answers A |
 | 26-27 Nov | One wallet for all products; payee and gateway swappable; FX 00:00 GMT, 24h, 5% margin, hold 2h; price block wording; 139 mark on invoice page 1 | MONEY-LOGIC; Moneypenny PR7 (2 PASS) | all | owner |
 | 27 Nov | Tambola pays only through console (flag PAY_VIA_CONSOLE) | 1.12.0 | game | rollback = unset |
 | 2 Dec | Moneypenny /health ok:false, rail.ok:false, fx none; all games free_only | live | | payment closed |
@@ -308,10 +374,10 @@ marketing-ledger/moneypenny-chat/{kb/kb.src.json, widget/, worker/, embed/mpc-em
 2. MY2 Is the chain product > console > Moneypenny Credits > payee (IT Services by Rajat Agarwal) > gateway (Razorpay), each swappable behind an adapter?
 3. MY3 Does a game see only credits and yes/no, never rupees; only Moneypenny holds balances?
 4. MY4 Is 100 Moneypenny Credits = US$1; quote from GET /v1/quote; rate 00:00 GMT valid 24 h, +5%, order held 2 h; rate failure shows "try again shortly"?
-5. MY5 Does every checkout show the exact price block: "Moneypenny Credits needed = N", "You need to pay = US$ a", "You need to pay = Rs/₹ b", "Payment Link (copy and share)", "Pay Now", rate date, "Rates by Exchange Rate API", "Price held for 2 hours."?
-6. MY6 Are packs the owner's three cups (Small/Medium/Large), Medium marked "Most chosen", more sizes behind "See more sizes", no GST shown, no money-back line?
+5. MY5 Does every checkout show the exact price block: "Moneypenny Credits needed = N", "You need to pay = US$ a", "You need to pay = ₹ b" (rupee sign, X4 settled), "Payment Link (copy and share)", "Pay Now", rate date, "Rates by Exchange Rate API", "Price held for 2 hours."?
+6. MY6 Are packs the 3 Dec table prices with cups 100/250/500 (0c prices), the 250 cup marked "Most chosen", all sizes behind "See all sizes", no GST shown on pricing, and the only refund line the 0c P1 sentence?
 7. MY7 Does each payment get an invoice by IT Services with "GST is not applicable" and the 139 mark on page 1?
-8. MY8 Is there one pay link per game (expires after payment), a second real payment kept as a spare pack, never refused?
+8. MY8 Is there one pay link per game (expires after payment); is an accidental double charge refunded in full, and a second payment the payer chose to keep for another game kept as a spare pack, never refused (0c P3)?
 9. MY9 Does every money call carry an Idempotency-Key, one transaction id through the three books, and a daily three-way tally?
 10. MY10 Is India charged in rupees and others in US$ (USD orders refused unless RAZORPAY_INTERNATIONAL=1)?
 11. MY11 Does the money switch stay off until the owner has run a test and said yes (flags PAY_VIA_CONSOLE in each game, PAY_VIA_MONEYPENNY in console)?
@@ -321,7 +387,7 @@ C:\ct\moneypenny (credits ledger, API.md, STATE.md); corporate-console functions
 ### D) Gaps
 | Sev | Fault | Evidence |
 |---|---|---|
-| HIGH | Live prices are the OLD 8-pack list (₹2,399 ... ₹29,499; US$34 ... US$421) in Housie capabilities and pricing; owner three cups not applied; Housie PR39 carries a third set. | live /api/console/capabilities; STATE-GAMES F2 |
+| HIGH | Live prices are the OLD 8-pack list (₹2,399 ... ₹29,499; US$34 ... US$421) in Housie capabilities and pricing; owner three cups not applied; Housie PR39 carries a third set. (23 Dec 2026: superseded by the 3 Dec ruling, D-07 A; this table IS the price list; see 0c prices.) | live /api/console/capabilities; STATE-GAMES F2 |
 | HIGH | Nobody can pay: Housie PAY_VIA_CONSOLE "0", health free_only:true ready:false; console /pay 503; Moneypenny rail.ok:false, no FX rate; payment screen (P7) not built. Game charges not Proven. | live health; NOW.md |
 | MED | Housie pages still say "Payment is online by Razorpay ... to IT Services" (true payee) but name no Moneypenny credits; no balance/price block anywhere. | live pricing |
 | MED | Spec price block uses "Rs" (rule X4). Old Tambola credit/ledger code still in repo behind the flag (rollback path). | spec; CHANGELOG 1.12.0 |

@@ -9,7 +9,7 @@ Status words: DONE / PARTIAL / PENDING. Nothing here is deployed, committed or s
 - MISSING: `.marketing/brand-manifest.json` in any brand repo (none created; needs owner yes to commit to brand repos).
 - Status: PARTIAL (repo and D1 binding exist; bi-directional sync and 06:00/18:00 drift check not built).
 
-## P2 Infisuite Outlook and Excel (rajatagarwal@infisuite.com)
+## P2 Infisuite Outlook and Excel ([redacted e-mail])
 - No Outlook or Excel connector is available to this session (only Gmail, Yahoo, Google Drive and Calendar connectors are listed). Outlook desktop is not reachable from here.
 - Status: PENDING, blocked on access. Needs the owner to connect Outlook or give the Excel file path.
 
@@ -29,17 +29,17 @@ Status words: DONE / PARTIAL / PENDING. Nothing here is deployed, committed or s
 - Status: PENDING (repo not cloned locally; per-site audit not done).
 
 ## Owner answers (10 Dec, recorded)
-- Emails: the registry spelling is correct: `rajatoagarwal@gmail.com` and `rajatkamalagarwal@gmail.com`. The directive's `rajatogarwal@gmail.com` is wrong. PROJECTS.json unchanged.
+- Emails: the registry spelling is correct: `[redacted e-mail]` and `[redacted e-mail]`. The directive's `[redacted e-mail]` is wrong. PROJECTS.json unchanged.
 - Partner Circle slug: `partner-circle` (from `C:/ct/partner-circle/wrangler.toml`, `name = "partner-circle"`), so `partner-circle.pages.dev`. Not verified live: no network from the audit laptop (curl returned 000).
 - Owner decision: the agent takes commit decisions for ops-register and brand repos, on branches with PRs (never master).
 - P2 found on this laptop:
-  - Outlook (desktop, read-only check): account and store `rajatagarwal@infisuite.com`; inbox 259 items, 159 unread. Latest items include BSNL IBS / ERP tender threads and a Kakatiya University tender update.
+  - Outlook (desktop, read-only check): account and store `[redacted e-mail]`; inbox 259 items, 159 unread. Latest items include BSNL IBS / ERP tender threads and a Kakatiya University tender update.
   - Excel tracker: `C:/Users/Dell/OneDrive - INFISUITE TECHNOLOGIES LLP/Daily Outreach/KAM-Outreach.xlsx`, sheets KAM, Message, Copilot prompts.
   - KAM sheet, 853 rows: 788 first mails marked sent, 92 bounced, 18 replies marked yes, 770 no, 0 second emails sent. 64 duplicates and 1 invalid address were pre-marked not sent.
   - Power Automate flows (per memory `outlook-copilot-daily-outreach-2026-11-22`): flow A sends up to 100 mails a day from 05:00 IST; flow B writes replies and bounces back to the sheet. Flow state is not verifiable from this laptop. Owner rule: KAM work is separate and is never counted in product reports.
 
 ## Discrepancies for owner
-1. Directive lists Google account `rajatogarwal@gmail.com`; PROJECTS.json lists `rajatoagarwal@gmail.com` and `rajatkamalagarwal@gmail.com`. Confirm the real address before any mapping.
+1. Directive lists Google account `[redacted e-mail]`; PROJECTS.json lists `[redacted e-mail]` and `[redacted e-mail]`. Confirm the real address before any mapping.
 2. `partnercirlce.pages.dev` spelling: confirm the real Pages slug.
 3. Several registry groups still `needs_confirmation`.
 4. Brand-repo `.marketing/brand-manifest.json` and CLAUDE.md edits need owner yes before commit.

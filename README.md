@@ -313,6 +313,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/work-orders-2026-12-23.md | CANONICAL | Builder work orders for the 30 decision-pack answers (owner A for all, 23 Dec 2026): 49 orders in 3 waves, owner-go list, wording the owner still has to supply, conflicts |
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/work-orders-2026-12-23.csv | CANONICAL | The 49 work orders as a table: repo, branch, decisions, point_ids, risk, effort, dependencies, tasks, do-not-touch |
 | audit-reports/PHASE1-WAVE2-2026-12-23/decision-pack/stale-prs-closed-2026-12-23.csv | CANONICAL | The 51 stale open pull requests (no activity since before 1 Dec 2026) in tambola, bingo, luckydraw, home and console closed on the owner answer A to D-27, with their last update date; branches kept, reopenable |
+| tools/registry-wording-check.py | CANONICAL (tool) | Read-only check: the fixed sentences sit once in state/TAMBOLA-STANDARD section 0c, the rule and checklist rows carry the settled words, and no personal contact value is in this public repo. Run: python tools/registry-wording-check.py [REV] |
+| audit-reports/PHASE1-WAVE2-2026-12-23/wo01/registry-wording-check-before.txt | EVIDENCE | WO-01 check run on origin/master fb487f0 before the change (fails) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/wo01/registry-wording-check-after.txt | EVIDENCE | WO-01 check run on the WO-01 branch after the change (passes) |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.

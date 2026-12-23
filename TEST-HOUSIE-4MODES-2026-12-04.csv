@@ -64,7 +64,7 @@ step,phase,check,how,status,evidence
 63,G1 auto start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"g1f E6hf4cm 5 Dec 06:00 IST (1.17.3, 10 players, 3 false claimers): 5xx 0 over 11,483 calls"
 64,G1 auto start - auto play,game_record written,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
 65,G1 auto start - auto play,winner + prize rows match phones' view,console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
-66,G1 auto start - auto play,organizer e-mail with PDF received,console/kit/D1,FINDING,"C4: report e-mail reached owner Gmail as a link, not PDF"
+66,G1 auto start - auto play,organizer e-mail with the report link received (the code sends a link; no PDF attached),console/kit/D1,FINDING,"C4: report e-mail reached owner Gmail as a link, not PDF | 23 Dec 2026: check reworded per owner answer A on D-09 (was ""organizer e-mail with PDF received""); status unchanged until the step is re-run"
 67,G1 auto start - auto play,"PDF content: winners, prizes, no extra PII",console/kit/D1,FINDING,"C4: report e-mail reached owner Gmail as a link, not PDF"
 68,G1 auto start - auto play,host/co-host view checked,console/kit/D1,NOT-RUN,host/co-host view not run
 69,G1 auto start - auto play,rules check vs agreed rules (owner decisions),console/kit/D1,NOT-CHECKED,G1 E7yeq4c auto/auto 4 Dec (NOW.md 19:50 IST): not recorded for this row
@@ -98,7 +98,7 @@ step,phase,check,how,status,evidence
 97,G2 auto start - manual play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"5xx 46 (OnePlus) + 55 (partner) over ~180k calls, 0 hard fails"
 98,G2 auto start - manual play,game_record written,console/kit/D1,PASS,game_record winnerPositions 21 joined 100
 99,G2 auto start - manual play,winner + prize rows match phones' view,console/kit/D1,PASS,D1 winner rows src=phones
-100,G2 auto start - manual play,organizer e-mail with PDF received,console/kit/D1,PENDING,check owner Gmail; C4 says link not PDF
+100,G2 auto start - manual play,organizer e-mail with the report link received (the code sends a link; no PDF attached),console/kit/D1,PENDING,"check owner Gmail; C4 says link not PDF | 23 Dec 2026: check reworded per owner answer A on D-09 (was ""organizer e-mail with PDF received""); status unchanged until the step is re-run"
 101,G2 auto start - manual play,"PDF content: winners, prizes, no extra PII",console/kit/D1,PENDING,
 102,G2 auto start - manual play,host/co-host view checked,console/kit/D1,PENDING,
 103,G2 auto start - manual play,rules check vs agreed rules (owner decisions),console/kit/D1,PENDING,
@@ -132,7 +132,7 @@ step,phase,check,how,status,evidence
 131,G3 manual start - manual play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
 132,G3 manual start - manual play,game_record written,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
 133,G3 manual start - manual play,winner + prize rows match phones' view,console/kit/D1,PASS,"G3 Ekadsdp: 14/14 lines, 15 winners, all prizes after 79"
-134,G3 manual start - manual play,organizer e-mail with PDF received,console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
+134,G3 manual start - manual play,organizer e-mail with the report link received (the code sends a link; no PDF attached),console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4) | 23 Dec 2026: check reworded per owner answer A on D-09 (was ""organizer e-mail with PDF received""); status unchanged until the step is re-run"
 135,G3 manual start - manual play,"PDF content: winners, prizes, no extra PII",console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
 136,G3 manual start - manual play,host/co-host view checked,console/kit/D1,NOT-RUN,
 137,G3 manual start - manual play,rules check vs agreed rules (owner decisions),console/kit/D1,PASS,see TEST-HOUSIE-RULES-2026-12-04.md
@@ -166,7 +166,7 @@ step,phase,check,how,status,evidence
 165,G4 manual start - auto play,5xx and network errors counted (target 0 hard fails),console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
 166,G4 manual start - auto play,game_record written,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
 167,G4 manual start - auto play,winner + prize rows match phones' view,console/kit/D1,PASS,"G4 Eb4j8w8: Start 14:15:13 UTC, 100/100, 14/14 lines, 16 winners, ended ~81, 5xx 13"
-168,G4 manual start - auto play,organizer e-mail with PDF received,console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
+168,G4 manual start - auto play,organizer e-mail with the report link received (the code sends a link; no PDF attached),console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4) | 23 Dec 2026: check reworded per owner answer A on D-09 (was ""organizer e-mail with PDF received""); status unchanged until the step is re-run"
 169,G4 manual start - auto play,"PDF content: winners, prizes, no extra PII",console/kit/D1,FINDING,"report e-mail is a link, not PDF (C4)"
 170,G4 manual start - auto play,host/co-host view checked,console/kit/D1,NOT-RUN,
 171,G4 manual start - auto play,rules check vs agreed rules (owner decisions),console/kit/D1,PASS,see TEST-HOUSIE-RULES-2026-12-04.md

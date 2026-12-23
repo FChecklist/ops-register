@@ -9,4 +9,4 @@ Row 9: 0.27.2 deploy bf7270de, rollback 6e651eaa (next older Production id). VER
 Row 34: the SQL template that writes a key_hash is scripts/make-site-key.ts line 13 (townhall-records, tree at 839bf1d). No key value copied here.
 Row 45: releases.csv line 71 carries the 0.3.3 release date (2026-12-01); the empty-date fix is recorded.
 Row 73: grep of site/ and apps/api/public for corporatetambola, tambola, bingo, housie: no link to a retired game page.
-Row 89: phone number found in public text: +919650397480 in site/attendance.html, site/contact.html, site/elections.html and apps/api/public/assets/core.js. Owner to confirm whether it is a business contact (not personal). Row stays NO.
+Row 89: phone number found in public text: [redacted phone] in site/attendance.html, site/contact.html, site/elections.html and apps/api/public/assets/core.js. Owner to confirm whether it is a business contact (not personal). Row stays NO.

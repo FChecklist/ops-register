@@ -22,7 +22,7 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 ## Owner decisions (10 Dec 2026) and what they change
 
 - Step 1 / 88: **site address = startupcoach.rajatsir.com.** Repo branch `release/1.4.0-startupcoach-2026-12-10` (commit 4171a9f) switches canonical, sitemap, llms.txt, version.json and tests to this origin. Still OWNER: DNS for startupcoach.rajatsir.com (BigRock/Cloudflare) and a Pages custom-domain attach; until then the address does not resolve.
-- Step 41 / 89: **booking mail goes to rajatsiroffice@gmail.com** (alert recipient and the booker's Reply-To). Changed in `functions/_lib/cf-mail.ts` and `tests/booking.test.ts`. Note: the Reply-To change extends the decision to the booker's mail; owner to confirm.
+- Step 41 / 89: **booking mail goes to [redacted e-mail]** (alert recipient and the booker's Reply-To). Changed in `functions/_lib/cf-mail.ts` and `tests/booking.test.ts`. Note: the Reply-To change extends the decision to the booker's mail; owner to confirm.
 - Step 94: **deploy 1.4.0 approved** by the owner, after two independent audits PASS (steps 72-73).
 
 ## New facts found during release work (10 Dec 2026)
@@ -54,7 +54,7 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 | 6 | 909cd27 | not yet re-audited | fixes applied: atomic sign-in attempt counter; daily cap of 10 sign-in mails per address | awaiting owner decision on the retention job before re-audit |
 | 7 | 251911e | running | running | deletion wording now says deletion is by the owner and not yet automated; retention job left off (the reversible choice; owner can switch it on later) |
 
-**Owner decisions taken 10 Dec 2026:** site address startupcoach.rajatsir.com; booking mail to rajatsiroffice@gmail.com; booking gated on a verified e-mail; Turnstile domains added; credit promise removed (nothing backs it); legacy checkout closed for good; deletion wording "deleted by the owner's retention job"; "simple consulting website" scope (minor audit items accepted as known risks).
+**Owner decisions taken 10 Dec 2026:** site address startupcoach.rajatsir.com; booking mail to [redacted e-mail]; booking gated on a verified e-mail; Turnstile domains added; credit promise removed (nothing backs it); legacy checkout closed for good; deletion wording "deleted by the owner's retention job"; "simple consulting website" scope (minor audit items accepted as known risks).
 
 **Retention decision (10 Dec 2026, taken to complete the release):** the notice says deletion is by the owner and not yet automated; the job stays off. Switching the job on (RETENTION_LIVE=1, after a dry run) is still open for the owner.
 
@@ -104,7 +104,7 @@ Owner priority 8 (memory `boss-priorities-and-ram-protocol-2026-10-29`). Repo `F
 | 38 | Mail | Residual Resend code: functions/api/_confirm.js, _lib/booking.ts, _lib/env.ts still mention Resend. Confirm unused or remove. | GAP | grep: resend in 3 files. Memory: Resend quota exceeded 21 Nov; default mail is Cloudflare |
 | 39 | Mail | BOOKING_MAIL_LIVE switch set to exactly 1 only at deploy. | OWNER | runbook 4b step 3; default off |
 | 40 | Mail | Mail failure never fails a booking; page says 'on its way' only when accepted. | CLAIMED | CHANGELOG v1.4.0; tests/booking.test.ts (6) |
-| 41 | Mail | Booker mail Reply-To and owner alert recipient correct. | OWNER | alert goes to raajat.agarwal@gmail.com; go-to-market note says enquiries go to rajatsiroffice@gmail.com. Decide which. |
+| 41 | Mail | Booker mail Reply-To and owner alert recipient correct. | OWNER | alert goes to [redacted e-mail]; go-to-market note says enquiries go to [redacted e-mail]. Decide which. |
 | 42 | Mail | One real test booking after deploy: booker gets mail, owner gets alert, reply reaches Gmail. | OWNER | runbook 4b step 4 |
 | 43 | Mail | Enquiry form (college) -> D1 -> owner mail works on the live site. | CLAIMED | evidence/playwright-e2e.txt (pre-1.4) |
 | 44 | Retention | Retention job for booking data (365 days) scheduled or run on a fixed owner schedule. | GAP | runbook 4b step 5: owner runs manually; nothing schedules it |
