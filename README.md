@@ -216,6 +216,16 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | templates/TRACEABILITY_MATRIX_TEMPLATE.md | CANONICAL (new, template) | Template: requirement to component to rule to test to result matrix (USB) |
 | templates/LOGIC_DOCS_TEMPLATE.md | CANONICAL (new, template) | Template: one logic file with 6 sections: processing, business logic, business rules links, conditional scenarios, workflows, calculations (USB) |
 | audit-reports/UNPUSHED-REVIEW-2026-12-23/review.csv | CANONICAL | Review of 76 unpushed branches in the local copies: 46 published as backup refs, 19 skipped (already on default), 11 held. Counts only, no code or values |
+| audit-reports/PHASE1-AUDIT-2026-12-23/README.md | CANONICAL (partial) | Index of the Phase 1 read-only audit (23 Dec 2026): what was read and what was not |
+| audit-reports/PHASE1-AUDIT-2026-12-23/repo-classification.csv | CANONICAL (partial) | 60 repos: KEEP, MERGE or DELETE; 3 private repos unverified (token invalid in audit run) |
+| audit-reports/PHASE1-AUDIT-2026-12-23/gap-analysis.md | CANONICAL (partial) | Code, logic and go-to-market gaps per product, with evidence paths |
+| audit-reports/PHASE1-AUDIT-2026-12-23/plan-vs-reality.md | CANONICAL (partial) | Plans vs repos: completed, partial, pending; discrepancies; owner decisions |
+| audit-reports/PHASE1-AUDIT-2026-12-23/payment-audit.md | CANONICAL (partial) | Payment code and logic audit; no live payment test, no legal sign-off |
+| audit-reports/PHASE1-AUDIT-2026-12-23/dma-audit.md | CANONICAL (partial) | Daily marketing automation audit and P08/P13 queue check |
+| audit-reports/SCRAP-DELETE-LIST-2026-12-23/delete-list.csv | CANONICAL (pending owner yes) | Exact list of scrap repos and files (Infisuite, SAP, Odoo, Zoho, Cityline, Billstack, BharatNet reverse-engineering) to delete after owner confirmation: 4 repos, 58 files |
+| audit-reports/EXTERNAL-AUDIT-2026-12-23/audit-packet.md | CANONICAL | Sanitized packet sent to external AI reviewers on 23 Dec 2026 (no personal data, no secrets) |
+| audit-reports/EXTERNAL-AUDIT-2026-12-23/chatgpt-reply.md | CANONICAL | ChatGPT review of the packet: CONDITIONAL PASS for the method, NOT READY for commercial release; three live payment risks; gates G1 to G3 |
+| governance/BILLING-SPLIT-PLAN-2026-12-23.md | CANONICAL (plan only) | Plan to split billing and admin code out of itservices-site, moneypenny and corporate-console without changing live flows; owner approvals at each step |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
