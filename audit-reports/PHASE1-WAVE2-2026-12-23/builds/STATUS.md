@@ -1,0 +1,28 @@
+# Wave 2 builds: fix pull requests for the 118 FAIL rows (23 Dec 2026)
+
+One pull request per repo, built by an Opus session and audited by a different session (Fable) on the exact head. Nothing here is merged or deployed. Merging needs the owner's A on each batch. The tracker is unchanged until a pull request is merged.
+
+Gate words: Built = PR open. Audited = independent PASS on the exact head with green CI. Live, Proven: none.
+
+| Repo | PR | Head | CI on that head | Independent audit | Rows: FIX / ALREADY-OK / OWNER-DECISION / CANNOT |
+|---|---|---|---|---|---|
+| corporate-luckydraw | 33 | 5293f305907e9eaf1f92596090c7ba6a6aeef74b | typecheck and each-file pass (2,424 tests, 0 fail) | AUDIT: PASS (0 Critical, 0 Major, 1 Medium, 7 Minor) | 2 / 1 / 3 / 0 |
+| corporate-console | 37 | 183e1837ec947f912460bf1404892c0da4f8ae98 | bun test 1,758 pass, 0 fail; pay proof pass | AUDIT: PASS (0 Critical, 0 Major, 0 Medium, 6 Minor) | 3 / 0 / 6 / 0 |
+| corporate-home | in progress | | | | |
+| corporate-bingo | in progress | | | | |
+| corporate-tambola (web side, 30 rows) | in progress | | | | |
+| corporate-tambola (server side, 31 rows) | in progress | | | | |
+| vastu-draw (mobile-only layout, owner A 23 Dec) | in progress | | | | |
+
+Files here: `audit-<repo>-<pr>.md` (audit verdict and findings) and `builder-<repo>.csv` (row by row outcome).
+
+## Notes from the audits
+- luckydraw 33, Medium: the REG-S1472 fix versions only the pictures named in page HTML. The manifest icons and the notification icon still have fixed addresses, so the row is not fully closed.
+- console 37, Minor 2: the sign-in "not offered" line is new wording written by the builder, not an owner-approved sentence. The owner may want to approve the words.
+- console 37: the older test that banned the word "agree" now bans tick boxes, "I agree" and Accept. The auditor judged this justified (the owner's own sheet of 2 Dec prescribes the sentence "By continuing, you agree to ..."), and the test is stronger overall.
+- console 37: the "Coming soon" tiles were removed. The auditor judged this justified by rule C7 (later than the 29 Oct ruling).
+- No payment code, price, seller identity, switch or secret changed in either PR.
+
+## Not verified
+- Fail-before-fix was judged by reading, not by running the base.
+- Nothing live or in a browser was checked.

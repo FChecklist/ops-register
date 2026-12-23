@@ -248,6 +248,11 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/code-audit-results.csv | CANONICAL | Row detail of the 407 code-audit results (claim, verdict, evidence, reason, citation check) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/registry-evidence-results.csv | CANONICAL | Row detail of the 92 registry-evidence checks (claim, verdict, evidence, reason) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/held-pass-no-file-cited.txt | CANONICAL | The 6 PASS rows held OPEN because their evidence names no file |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/STATUS.md | CANONICAL | Wave 2 builds: one fix PR per repo for the 118 FAIL rows, with CI and independent audit per head (living file) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-33.md | CANONICAL | Independent audit (PASS) of corporate-luckydraw PR 33 on head 5293f30 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-console-37.md | CANONICAL | Independent audit (PASS) of corporate-console PR 37 on head 183e183 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-luckydraw.csv | CANONICAL | Builder outcome per row for luckydraw PR 33 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-console.csv | CANONICAL | Builder outcome per row for console PR 37 |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
