@@ -1,0 +1,19 @@
+PASS self-test: flags case 1
+PASS self-test: allows case 2
+PASS self-test: allows case 3
+PASS self-test: allows case 4
+PASS self-test: flags case 5
+PASS self-test: allows case 6
+PASS self-test: flags case 7
+PASS self-test: flags case 8
+PASS self-test: flags case 9
+PASS self-test: flags case 10
+PASS self-test: flags case 11
+PASS self-test: flags case 12
+PASS self-test: flags case 13
+PASS self-test: allows case 14
+PASS self-test: allows case 15
+PASS self-test: allows case 16
+PASS self-test: allows case 17
+PASS self-test: allows case 18
+self-test PASS

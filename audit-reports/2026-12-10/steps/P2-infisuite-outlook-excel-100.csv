@@ -80,7 +80,7 @@ step,phase,action,status,evidence
 79,Reply,Confirm bounced addresses not retried,TODO,tracker check
 80,Reply,Confirm no unsubscribe promise in text,TODO,owner review
 81,Reply,Confirm no personal data in logs,TODO,ops-register rule
-82,Reply,Confirm sender is rajatagarwal only,DONE,tracker + memory
+82,Reply,Confirm sender is [contact removed] only,DONE,tracker + memory
 83,Reply,Confirm CC address unchanged,BLOCKED,flow not visible
 84,Reply,Owner approves each reply text,OWNER,per-send approval
 85,Reply,Send reply only after owner yes,OWNER,per-send approval
