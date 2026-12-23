@@ -289,6 +289,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-vastu-draw-61-round3.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 4 Minor) of vastu-draw PR 61 on head e5a4abe8 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-38.md | CANONICAL | Independent audit (PASS, 0 Major, 2 Medium, 10 Minor) of corporate-bingo PR 38 on head d1dd7f97 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-39.md | CANONICAL | Independent audit (PASS, 0 Major, 0 Medium, 3 Minor) of corporate-bingo PR 39 (docs and CI fixes AUD-BNG-01, 04, 06) on head 7bd76701 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-bingo-40.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 7 Minor) of corporate-bingo PR 40 (no tick-box confirmations, 1.9.1) on head 22a7cd30 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-gamecore-3.md | CANONICAL | Independent audit (PASS, 0 Major, 1 Medium, 11 Minor) of corporate-game-core PR 3 (version docs, CI, Lucky Draw test, workflow limited to kept games) on head 5a31baa6 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-A-missing-repo-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for a missing repo (1 PASS, 3 FAIL, 5 NOT_VERIFIABLE) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/rerun-nv/NV-C-git-history-rows.csv | CANONICAL | Re-check of 9 rows that were NOT_VERIFIABLE for missing git history or registry rows (3 PASS, 1 FAIL, 5 NOT_VERIFIABLE) |
