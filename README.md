@@ -228,6 +228,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/EXTERNAL-AUDIT-2026-12-23/chatgpt-reply.md | CANONICAL | ChatGPT review of the packet: CONDITIONAL PASS for the method, NOT READY for commercial release; three live payment risks; gates G1 to G3 |
 | audit-reports/RULECHECK-LANES-2026-12-22/lanes-ab-rescope.md | CANONICAL | Lanes A and B re-scoped against corporate-tambola master: 80 rows must be re-audited, 114 carry candidates, 96 no-file rows; no tracker change |
 | audit-reports/RULECHECK-LANES-2026-12-22/lanes-ab-rescope.csv | CANONICAL | Row-level re-scope for lanes A and B (290 rows): point_id, audit verdict, class, changed files cited |
+| audit-reports/RULECHECK-LANES-2026-12-22/reaudit-master-1c2d10e0.md | CANONICAL | Independent re-audit of the 80 changed-file rows on corporate-tambola master 1c2d10e0: 59 PASS, 15 FAIL, 6 NOT_VERIFIABLE; no tracker change |
+| audit-reports/RULECHECK-LANES-2026-12-22/reaudit-master-1c2d10e0.csv | CANONICAL | Row detail of the master 1c2d10e0 re-audit (80 rows: claim, verdict, evidence, reason) |
 | governance/BILLING-SPLIT-PLAN-2026-12-23.md | CANONICAL (plan only) | Plan to split billing and admin code out of itservices-site, moneypenny and corporate-console without changing live flows; owner approvals at each step |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
