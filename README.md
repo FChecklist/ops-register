@@ -232,6 +232,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/WAVE1-2026-12-24/pr-triage.csv | CANONICAL | Triage of 267 open PRs across 40 repos: class and check state (heuristic classes) |
 | audit-reports/WAVE1-2026-12-24/reconciliation.md | CANONICAL | Count check of tracker, queue and DPDP steps against the registry source |
 | audit-reports/WAVE1-2026-12-24/payment-tests.md | CANONICAL | Read-only inventory of payment tests and safeguards in itservices-site, moneypenny, corporate-console (no tests run) |
+| audit-reports/WAVE1-2026-12-24/copies-inventory.md | CANONICAL | Read-only inventory of the eight local copies: size, uncommitted files, unpushed commits (nothing changed) |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
