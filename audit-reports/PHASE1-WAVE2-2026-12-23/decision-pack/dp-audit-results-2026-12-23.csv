@@ -1,0 +1,184 @@
+point_id,batch,verdict,tracker_action,evidence,reason
+REG-S0018,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live GET of home health route on desktop and mobile UA
+REG-S0024,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live GET of console health route on desktop and mobile UA
+REG-S0027,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live GET of apex health route on desktop and mobile UA
+REG-S0201,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-tambola PR 82 and 83 (snapshot still has own sign-in/checkout behind flags)
+REG-S0204,DP-rules,PASS,OPEN to AUDITED,corporate-tambola/apps/edge/src/credit.ts:41 rupee default; corporate-bingo/pages/functions/_middleware.ts:3 USD outside India,
+REG-S0224,DP-rules,PASS,OPEN to AUDITED,corporate-tambola/apps/web/public/pack/zc-flow.js:550-558 holdTickets/resolveTickets; apps/web/test/tickets-load-safe.test.ts,
+REG-S0228,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-tambola PR 82 and 83 (snapshot pay.ts:83 still creates Razorpay orders itself)
+REG-S0230,DP-rules,PASS,"kept OPEN (PASS, citation not confirmed)",corporate-tambola/apps/edge/src/ledger.ts SELLER = IT Services by Rajat Agarwal; no other gateway found,
+REG-S0281,DP-rules,PASS,OPEN to AUDITED,corporate-tambola/apps/edge/src/v2-host.ts:4-5 step down; live hand-over needs organizer approval,
+REG-S0288,DP-rules,PASS,OPEN to AUDITED,corporate-tambola/apps/edge/src/pay.ts:175-222 retries then Cloudflare Email fallback,
+REG-S0289,DP-rules,PASS,OPEN to AUDITED,corporate-tambola/apps/edge/src/brand.ts:1-5 header/footer on every mail; mark139.ts:6 MARK139_MAIL,
+REG-S0303,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-tambola PR 82 and 83 (snapshot PDF writer is Latin-1 only)
+REG-S0304,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-tambola PR 82 and 83 (snapshot terms name an arbitration city)
+REG-S0326,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-bingo PR 37 (snapshot keeps own sign-in/pay pages behind flags)
+REG-S0327,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-bingo PR 37
+REG-S0352,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-bingo PR 37 (snapshot pay.ts still has own Razorpay path)
+REG-S0353,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-bingo PR 37 (snapshot ledger.ts hard-codes SELLER)
+REG-S0397,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-bingo PR 37 (snapshot pdf.ts:2 Latin-1 only)
+REG-S0452,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of corporate-console PR 37/38, corporate-tambola PR 82/83, corporate-bingo PR 37, corporate-luckydraw PR 33/34"
+REG-S0489,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs browser walk of every button on five live sites
+REG-S0528,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of corporate-console PR 37/38 and game repos (tambola PR 82/83, bingo PR 37, luckydraw PR 33/34)"
+REG-S0529,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of corporate-tambola PR 82/83, corporate-bingo PR 37, corporate-luckydraw PR 33/34 (snapshot games format rupees)"
+REG-S0540,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-tambola PR 82 and 83
+REG-S0543,DP-rules,PASS,OPEN to AUDITED,corporate-tambola/apps/edge/src/worker.ts:1033 tickets choices [1 2 3],
+REG-S0553,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live free-path walk; snapshot predates merge of corporate-bingo PR 37
+REG-S0554,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-bingo PR 37 (snapshot terms.html:34 names an arbitration city)
+REG-S0556,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live footer version check; snapshot predates merge of corporate-bingo PR 37
+REG-S0565,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live version; snapshot predates merge of corporate-luckydraw PR 33 and 34
+REG-S0576,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live version.json; snapshot predates merge of corporate-console PR 37 and 38
+REG-S0602,DP-rules,NOT_VERIFIABLE,kept OPEN,,"moneypenny live state needed; snapshot predates merge of tambola PR 82/83, bingo PR 37, luckydraw PR 33/34"
+REG-S0620,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of corporate-tambola PR 82/83, corporate-bingo PR 37, corporate-luckydraw PR 33/34 (games keep own Razorpay path)"
+REG-S0622,DP-rules,PASS,OPEN to AUDITED,corporate-tambola/apps/edge/src/worker.ts:1033 tickets choices [1 2 3],
+REG-S0623,DP-rules,FAIL,kept OPEN,snap-registry/GATES.md:49 one independent PASS replaces two-PASS rule (owner 22 Dec),
+REG-S0624,DP-rules,FAIL,kept OPEN,snap-registry/GATES.md:52 deploy needs one PASS not two; Vercel ban at :86 matches,
+REG-S0625,DP-rules,PASS,OPEN to AUDITED,snap-registry/checklists/CL-RULES-MONEY-PROCESS.csv:9; CL-MARKETING.csv:14 daily mailbox duty,
+REG-S0626,DP-rules,PASS,OPEN to AUDITED,snap-registry/checklists/CL-RULES-MONEY-PROCESS.csv:10 records rule,
+REG-S0627,DP-rules,PASS,OPEN to AUDITED,snap-registry/checklists/CL-RULES-MONEY-PROCESS.csv:11 records rule,
+REG-S0628,DP-rules,PASS,OPEN to AUDITED,snap-registry/checklists/CL-RULES-MONEY-PROCESS.csv:12 records rule,
+REG-S0629,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of corporate-tambola PR 82/83, corporate-console PR 37/38, itservices-site PR 15 (those snapshots lack version.json or KNOWLEDGE.md)"
+REG-S0630,DP-rules,PASS,OPEN to AUDITED,snap-registry/GATES.md:74-75 status words; Complete only for Proven,
+REG-S0631,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of corporate-tambola PR 82/83, corporate-bingo PR 37, corporate-luckydraw PR 33/34"
+REG-S0632,DP-rules,PASS,OPEN to AUDITED,snap-registry/checklists/CL-RULES-MONEY-PROCESS.csv:16 records market focus,
+REG-S0635,DP-rules,PASS,OPEN to AUDITED,corporate-home/index.html:95 invite wording kept; corporate-luckydraw/apps/edge/test/invite-only.test.ts,
+REG-S0640,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of tambola PR 82/83, bingo PR 37, luckydraw PR 33/34, itservices-site PR 15 (snapshots name an arbitration city)"
+REG-S0644,DP-rules,PASS,"kept OPEN (PASS, citation not confirmed)",console-voice.test.ts in corporate-bingo/corporate-luckydraw/corporate-tambola apps/web/test,
+REG-S0645,DP-rules,PASS,OPEN to AUDITED,corporate-luckydraw/apps/edge/test/draw-fairness.test.ts:1-4; corporate-bingo/packages/beacon/test/fairness.test.ts,
+REG-S0648,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live version.json; snapshot branch home-bar-qa is 2.6.4 while VERSIONS.csv:25 says 2.6.5 live
+REG-S0649,DP-rules,PASS,OPEN to AUDITED,corporate-home/terms.html:36 terms; no address/erase/Rs words found; pricing.html rupee entity,
+REG-S0652,DP-rules,FAIL,kept OPEN,corporate-home/index.html:46 mark lacks translate=no and notranslate class (all pages),
+REG-S0655,DP-rules,PASS,OPEN to AUDITED,snap-registry/checklists/CL-HOME.csv:9 records ruling,
+REG-S0675,DP-past1,PASS,OPEN to AUDITED,version-history.csv:141 Housie 1.9.1 deploy 8706cf94-f0ab-...; corporate-tambola/CHANGELOG.md names 8706cf94,
+REG-S0676,DP-past1,PASS,OPEN to AUDITED,version-history.csv:142 1.9.2 branch boss/mail-fallback-cloudflare-1.9.2 (master d5c9419); tambola log:181 d5c9419,
+REG-S0679,DP-past1,PASS,OPEN to AUDITED,version-history.csv:75 Home 2.0.0 80117044 (rb dcf207bf); releases.csv:6,
+REG-S0684,DP-past1,PASS,OPEN to AUDITED,tambola-log:182 9dba012 merge PR #32 boss/mail-fallback-cloudflare-1.9.2; REG-WORKLOG.csv:67,
+REG-S0685,DP-past1,PASS,OPEN to AUDITED,tambola-log:186 4bda4fe merge PR #30 boss/rca-no-invoice-mail; REG-WORKLOG.csv:68,
+REG-S0690,DP-past1,PASS,OPEN to AUDITED,version-history.csv:145 Housie 1.10.2 deploy edd21023; tambola CHANGELOG.md names edd21023,
+REG-S0691,DP-past1,PASS,OPEN to AUDITED,version-history.csv:146 Housie 1.11.0 1366bf89 (rb edd21023); tambola CHANGELOG.md,
+REG-S0696,DP-past1,NOT_VERIFIABLE,kept OPEN,,marketing-ledger repo and its git log are not in the snapshots; merge PR3 only in REG-WORKLOG.csv:99
+REG-S0702,DP-past1,PASS,OPEN to AUDITED,version-history.csv:177 Lucky Draw 1.5.3 deploy c505c281-... (rb 11928906-...); releases.csv:13,
+REG-S0705,DP-past1,PASS,"kept OPEN (PASS, citation not confirmed)","tambola-log:180 4a18c29 (PR 26 head, on default); log:190 6065032 ID-only invite commit",
+REG-S0710,DP-past1,FAIL,kept OPEN,"itservices-site/CHANGELOG.md:60 and releases.csv:110: 0.2.0 LIVE, deploy ab4db358","record (version-history.csv:156, side-branch 0.2.0) says deploy none; the same number 0.2.0 is recorded live"
+REG-S0711,DP-past1,PASS,"kept OPEN (PASS, citation not confirmed)",corporate-tambola.git 3d9f832 Merge pull request #42 (into p1/pricing-three-cups-2026-11-24),
+REG-S0716,DP-past1,PASS,OPEN to AUDITED,tambola-log:150 fc9d65c merge PR #43 seg3/tambola-pay-via-console; REG-WORKLOG.csv:241,
+REG-S0732,DP-past1,PASS,OPEN to AUDITED,version-history.csv:32 Bingo 1.5.4 5b6ecde4 (rb a9adf957); releases.csv:3,
+REG-S0733,DP-past1,PASS,OPEN to AUDITED,version-history.csv:149 Housie 1.12.0 8e618b39 (rb 8c70bf72); releases.csv:2,
+REG-S0740,DP-past1,PASS,OPEN to AUDITED,"moneypenny/CHANGELOG.md:221-225 0.2.0 real FX sources, 24h max age, refuse INR on stub",
+REG-S0750,DP-past1,PASS,OPEN to AUDITED,version-history.csv:33 Bingo 1.6.0 63be8735-367e-... (rb 5b6ecde4); releases.csv:15,
+REG-S0751,DP-past1,PASS,OPEN to AUDITED,version-history.csv:150 Housie 1.13.0 8f62d6e7-9f8b-... (rb 8e618b39); releases.csv:14,
+REG-S0800,DP-past1,PASS,OPEN to AUDITED,version-history.csv:34 Bingo 1.6.1 fafc0b86 (rb 63be8735); releases.csv:86,
+REG-S0801,DP-past1,PASS,OPEN to AUDITED,version-history.csv:151 Housie 1.14.0 92095ddd (rb 8f62d6e7); releases.csv:81,
+REG-S0802,DP-past1,PASS,OPEN to AUDITED,version-history.csv:152 Housie 1.15.0 e871ec9d (rb 92095ddd); releases.csv:87,
+REG-S0803,DP-past1,PASS,OPEN to AUDITED,version-history.csv:178 Lucky Draw 1.5.4 deploy f8272f42-0900-4fce-b3e3-...; releases.csv:91,
+REG-S0814,DP-past1,PASS,"kept OPEN (PASS, citation not confirmed)",tambola-log:133 e198c0d merge PR #47 feat/console-path; log:139 794a446 1.16.0 console,
+REG-S0843,DP-past1,PASS,OPEN to AUDITED,version-history.csv:35 Bingo 1.6.2 f917c841 (rb fafc0b86-718e-...); releases.csv:96,
+REG-S0844,DP-past1,PASS,OPEN to AUDITED,version-history.csv:36 Bingo 1.7.0 003dc1b8 (rb f917c841); releases.csv:98,
+REG-S0845,DP-past1,PASS,OPEN to AUDITED,version-history.csv:37 Bingo 1.7.1 5917239a (rb 003dc1b8); releases.csv:101,
+REG-S0847,DP-past1,PASS,OPEN to AUDITED,version-history.csv:56 corporate-games-bar v5 aba9eb1f (luckydraw 1.5.6),
+REG-S0849,DP-past1,PASS,OPEN to AUDITED,version-history.csv:302 Home 2.6.1 fea375b2 (rollback 1953cc6f-58e2-...); releases.csv:108,
+REG-S0850,DP-past1,PASS,OPEN to AUDITED,version-history.csv:153 Housie 1.16.0 f6211af7 (rb e871ec9d); releases.csv:97,
+REG-S0851,DP-past1,PASS,OPEN to AUDITED,version-history.csv:154 Housie 1.16.1 e0f0713b (rb f6211af7); releases.csv:100,
+REG-S0852,DP-past1,FAIL,kept OPEN,releases.csv:106 PR5 merge 78f6cf7 deployed 51fa2067 (rb b533b4c2); version-history.csv:300,record (version-history.csv:158) says PR #5 not deployed; registry records the PR5 allow-list as deployed
+REG-S0855,DP-past1,PASS,OPEN to AUDITED,version-history.csv:179 Lucky Draw 1.5.5 9e527f20 (rb f8272f42); releases.csv:95,
+REG-S0856,DP-past1,PASS,OPEN to AUDITED,version-history.csv:180 Lucky Draw 1.5.6 aba9eb1f (rb 9e527f20); releases.csv:102,
+REG-S0857,DP-past1,PASS,"kept OPEN (PASS, citation not confirmed)",checklists/CL-RULES-WORDS.csv and CL-RULES-MONEY-PROCESS.csv exist (15 rulings each),
+REG-S0858,DP-past1,PASS,OPEN to AUDITED,releases.csv:99 Home 2.5.0 rollback ba25a9eb-064f-43da-...; version-history.csv:74,
+REG-S0859,DP-past1,PASS,OPEN to AUDITED,releases.csv:106 IT Services allow-list rollback b533b4c2-8824-...,
+REG-S0861,DP-past1,PASS,OPEN to AUDITED,version-history.csv:36 Bingo 1.7.0 003dc1b8 (rb f917c841); REG-WORKLOG.csv:752,
+REG-S0862,DP-past1,PASS,OPEN to AUDITED,version-history.csv:74 Home 2.5.0 1953cc6f (rb ba25a9eb); REG-WORKLOG.csv:753,
+REG-S0863,DP-past1,PASS,OPEN to AUDITED,"version-history.csv:154,37,180 deploys e0f0713b/5917239a/aba9eb1f with stated rollbacks",
+REG-S0864,DP-past1,PASS,OPEN to AUDITED,releases.csv:105 Rajat Sir 1.4.0 73b301de rb c2464dde; releases.csv:106 51fa2067 rb b533b4c2,
+REG-S0867,DP-past1,PASS,OPEN to AUDITED,"CL-PLATFORM.csv:10 67 addresses, 227 pages, 11 broken Bingo legal; CL-PLATFORM.csv:7 198; pending.csv:288",
+REG-S0869,DP-past1,NOT_VERIFIABLE,kept OPEN,,checklist-50.csv and checklist-22.csv not in snapshot (only MAP-from-checklist-50.csv); builder runs were session state
+REG-S0882,DP-past1,PASS,OPEN to AUDITED,version-history.csv:76 Home 2.1.0 99eb639f (rb 80117044); home-log:44 d496fc3 PR #6,
+REG-S0884,DP-past1,PASS,OPEN to AUDITED,version-history.csv:77 note; home CHANGELOG.md:91 NOT merged vs :82 live 2.2.0 cffbceb; home-log:39,
+REG-S0886,DP-past1,PASS,OPEN to AUDITED,"version-history.csv:78; home-log:39-42 cffbceb, cd9c0ea (CI 30->60 min), b55d986, b17829b",
+REG-S0889,DP-past1,PASS,OPEN to AUDITED,"version-history.csv:80; home-log:78-80 8a294e5, 7822db3, 8b89eca (27 Oct)",
+REG-S0890,DP-past1,PASS,OPEN to AUDITED,"version-history.csv:81; home-log:64-66,71-72 7f7fc54, 9187f0d, cdf70c1, 79a507c, 441b7ff",
+REG-S0894,DP-past1,PASS,OPEN to AUDITED,version-history.csv:82; home-log:24 b052c79 merge PR #13 docs-release-notes,
+REG-S0898,DP-past1,PASS,OPEN to AUDITED,version-history.csv:85; corporate-home.git tags home-release/privacy/cache-2026-10-31 present,
+REG-S0899,DP-past1,PASS,OPEN to AUDITED,"version-history.csv:159 IT Services 1.0.0 b533b4c2 (live, unnumbered); audits.csv:10",
+REG-S0900,DP-past1,PASS,OPEN to AUDITED,"version-history.csv:86 2.6.0 planned, deploy none; home CHANGELOG.md:39 2.6.0 NOT deployed",
+REG-S0905,DP-past1,PASS,OPEN to AUDITED,"version-history.csv:54 Console 0.5.0 not shipped, PR #9 open; console CHANGELOG has no 0.5.0",
+REG-S0906,DP-past1,PASS,OPEN to AUDITED,version-history.csv:87 Home 2.3.0 PR #8 never merged; no PR #8 merge in home log,
+REG-S0922,DP-past1,NOT_VERIFIABLE,kept OPEN,,"device free space, usage meter and live version reads at a past moment; needs devices and live sites"
+REG-S0935,DP-past2,NOT_VERIFIABLE,kept OPEN,,"Tick note: machine free memory, job counts, usage meters and live version reads live only on devices and live sites"
+REG-S0955,DP-past2,PASS,OPEN to AUDITED,checklists/REG-PENDING-BY-PRODUCT.csv:60 row; audits.csv:133-134 PR45 audits FAIL then PASS 1 Dec,
+REG-S0970,DP-past2,NOT_VERIFIABLE,kept OPEN,,"Tick note: machine memory, phone storage, network outage and proxy state are device/live facts"
+REG-S0971,DP-past2,NOT_VERIFIABLE,kept OPEN,,"Tick note: machine memory, usage meters and live reads are device/live facts"
+REG-S0972,DP-past2,NOT_VERIFIABLE,kept OPEN,,"Tick note: machine memory, usage meters and live version reads are device/live-site facts"
+REG-S1043,DP-past2,PASS,OPEN to AUDITED,"tests.csv:32 G3 Ezc5re4 FINAL PASS 10/10 joined, 6 false claims to 0 winners",
+REG-S1046,DP-past2,PASS,OPEN to AUDITED,"tests.csv:29 owner Rs 1 live test TESTRS1 PASS after 2 fixes, 2026-12-05",
+REG-S1053,DP-past2,PASS,OPEN to AUDITED,version-history.csv:24 bingo 1.3.2 bd66d3c; bingo log:379 'Bingo 1.3.2' commit,
+REG-S1065,DP-past2,PASS,OPEN to AUDITED,version-history.csv:102 housie 1.1.4 01cd6bb; tambola log:676; releases.json:899,
+REG-S1079,DP-past2,PASS,OPEN to AUDITED,version-history.csv:116 housie 1.3.7 same text; corporate-tambola releases.json:739,
+REG-S1107,DP-past2,PASS,OPEN to AUDITED,version-history.csv:172 luckydraw 1.3.2; corporate-luckydraw releases.json:233 (inherited from bingo base),
+REG-S1112,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:220 startup.rajatsir.com 1.0.0 (not numbered in repo), same text",
+REG-S1116,DP-past2,PASS,OPEN to AUDITED,version-history.csv:305 housie 1.17.0 PR49 626dc61; tambola log:124-125 merge 67dd26c,
+REG-S1120,DP-past2,PASS,OPEN to AUDITED,version-history.csv:310 home 2.6.2 PR18 289a0ed; home log:14-15,
+REG-S1121,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:311 townhall-site 0.5.0, same text, PR21 merge 2c5de65",
+REG-S1122,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:312 townhall-site 0.5.1, same text, PR22 merge 88f0ca3",
+REG-S1127,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:326 moneypenny credits worker 0.4.1, same text",
+REG-S1128,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:327 console 0.4.6, same text, cdb136b deploy 76a37a57",
+REG-S1133,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:332 itservices 0.2.2 (same code) Rs 1 test, same text",
+REG-S1134,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:333 moneypenny 0.4.1 workers.dev on, Rs 1 settings restored",
+REG-S1166,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live Moneypenny ledger/credits API check
+REG-S1173,DP-rules,FAIL,kept OPEN,snap-registry/GATES.md:52 deploy needs one independent PASS (owner 22 Dec),
+REG-S1178,DP-rules,PASS,OPEN to AUDITED,snap-registry/GATES.md:21-30 Gate 0 items 1-9,
+REG-S1180,DP-rules,FAIL,kept OPEN,snap-registry/GATES.md:49 one PASS on same head to merge not two,
+REG-S1181,DP-rules,FAIL,kept OPEN,snap-registry/GATES.md:52 one PASS not 2x PASS; rest of Gate D matches :53-57,
+REG-S1182,DP-rules,PASS,OPEN to AUDITED,snap-registry/GATES.md:59-71 Gate R items 1-12,
+REG-S1183,DP-rules,PASS,OPEN to AUDITED,snap-registry/GATES.md:73-78 Gate F items 1-5,
+REG-S1184,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live version.json of console and home
+REG-S1190,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live version of IT Services host
+REG-S1191,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live version of Moneypenny credits worker
+REG-S1192,DP-rules,NOT_VERIFIABLE,kept OPEN,,"snapshot predates merge of tambola PR 82/83, bingo PR 37, luckydraw PR 33/34 (games still call Razorpay directly)"
+REG-S1208,DP-past2,NOT_VERIFIABLE,kept OPEN,,Live false-claim run result; no g2f row in tests.csv (STEPS-1000 row 1209 says NOT-RUN)
+REG-S1226,DP-past2,NOT_VERIFIABLE,kept OPEN,,Build-machine event (lost bundle); NOW.md and corporate-console git history not in snapshots
+REG-S1302,DP-past2,NOT_VERIFIABLE,kept OPEN,,Plain owner decision note; source h1101/decisions-72h-checklist.md not in snapshots
+REG-S1364,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of corporate-tambola PR 82/83 and itservices-site PR 15
+REG-S1365,DP-rules,NOT_VERIFIABLE,kept OPEN,,snapshot predates merge of itservices-site PR 15; claim also lists codes for games the owner stopped
+REG-S1376,DP-rules,NOT_VERIFIABLE,kept OPEN,,3-hour live-game rule and live_games_now.py not in registry snapshot; judged only on future deploys
+REG-S1378,DP-rules,NOT_VERIFIABLE,kept OPEN,,role split can only be judged by watching future work; source file not in snapshot
+REG-S1379,DP-rules,NOT_VERIFIABLE,kept OPEN,,test standard can only be judged on future releases; source file not in snapshot
+REG-S1381,DP-rules,FAIL,kept OPEN,corporate-home/docs has no GO_LIVE_CHECKLIST.md or PARITY_MAP.md,
+REG-S1382,DP-rules,NOT_VERIFIABLE,kept OPEN,,standing-go ruling source not in snapshot; judged only on future releases
+REG-S1383,DP-past2,NOT_VERIFIABLE,kept OPEN,,Plain owner deadline note; nothing checkable in files
+REG-S1387,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live checks of links and cron ticks through the game address
+REG-S1388,DP-past2,NOT_VERIFIABLE,kept OPEN,,owner stopped work on this game (23 Dec 2026) for TTT/Snakes/Luck parts; deploy state is dashboard-only
+REG-S1392,DP-rules,NOT_VERIFIABLE,kept OPEN,,scenario-run safety can only be judged by watching future test runs
+REG-S1397,DP-rules,FAIL,kept OPEN,snap-registry/VERSIONS.csv:7 Townhall 0.8.0 Dec work; audit-reports/2026-12-20/DPDP-REV-1 shows DPDP active,
+REG-S1400,DP-past2,PASS,OPEN to AUDITED,"version-history.csv:134-138 housie 1.7.0, 1.7.1, 1.8.0, 1.8.2, 1.8.3 all 2026-10-30",
+REG-S1401,DP-past2,PASS,"kept OPEN (PASS, citation not confirmed)",tambola log:328 e7302ef rc 1.8.5 31 Oct; rollback 751df6c = 1.8.3 tag commit,
+REG-S1402,DP-past2,PASS,OPEN to AUDITED,version-history.csv:140 tag frozen-1.9.0 646010d; tambola log:319 releases.json 1.9.0 entry,
+REG-S1403,DP-past2,FAIL,kept OPEN,"corporate-tambola apps/edge/src/approvals.ts:29,43 constants committed; log:405 c28b42c commits APPROVAL_RULES_FROM_MS",
+REG-S1406,DP-past2,PASS,"kept OPEN (PASS, citation not confirmed)","tambola log:310 58d6d34 head after double-payment commits f96d9de (log:314), 2601c5f",
+REG-S1408,DP-past2,PASS,"kept OPEN (PASS, citation not confirmed)",tambola log:308 e3d93e3 on master; 47e4fda (log:305) on feat/tambola-gentle-wording,
+REG-S1453,DP-past2,PASS,OPEN to AUDITED,"bingo log:326,325,322,320 commits in stated order; dossier/bingo.md:51 tags",
+REG-S1468,DP-past2,NOT_VERIFIABLE,kept OPEN,,Direct D1 database write and order/ledger state; lives only in the database
+REG-S1497,DP-rules,NOT_VERIFIABLE,kept OPEN,,claim text truncated; home index.html:92-99 has eight lines but wording differs from list
+REG-S1498,DP-past2,NOT_VERIFIABLE,kept OPEN,,Production deploy commit is a Pages dashboard fact; commits exist only on edit/home-cta branch
+REG-S1500,DP-rules,FAIL,kept OPEN,corporate-home/index.html:141 links to housie.corporatetambola.com/terms and /subprocessors,
+REG-S1618,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:74; version-history.csv:122-126 housie 1.4.4-1.6.0 dated 27-28 Oct,
+REG-S1619,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:75; version-history.csv:132 housie 1.6.6 dated 2026-10-29,
+REG-S1620,DP-past2,NOT_VERIFIABLE,kept OPEN,,State note index only; memory file not in snapshots and content is live state
+REG-S1621,DP-past2,PASS,OPEN to AUDITED,"checklists/REG-MDFILES.csv:88 central-payment-ledger-rules ruling indexed, same text",
+REG-S1624,DP-past2,NOT_VERIFIABLE,kept OPEN,,State note index only; memory file not in snapshots and content is live/test state
+REG-S1628,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:144; tambola log:192 be7e4da PR #20 merge 16 Nov 22:56,
+REG-S1632,DP-past2,PASS,OPEN to AUDITED,checklists/CL-RULES-MONEY-PROCESS.csv:6 max 3 tickets; REG-MDFILES.csv:155,
+REG-S1633,DP-past2,NOT_VERIFIABLE,kept OPEN,,Game record counts live only in the live D1 database
+REG-S1635,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:157 and :728 ID-only invite rules 20 Nov indexed,
+REG-S1636,DP-past2,PASS,OPEN to AUDITED,checklists/CL-RULES-MONEY-PROCESS.csv:4 cites money-three-layers ruling; REG-MDFILES.csv:189,
+REG-S1637,DP-past2,PASS,OPEN to AUDITED,"checklists/REG-MDFILES.csv:190 Moneypenny/Monopoly naming 17 Nov indexed, same text",
+REG-S1638,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:191 Moneypenny common chat and wallet rule indexed,
+REG-S1644,DP-past2,NOT_VERIFIABLE,kept OPEN,,"State note; webhook reactivation, mail quota and sessions are dashboard/live facts"
+REG-S1645,DP-past2,PASS,OPEN to AUDITED,"checklists/REG-MDFILES.csv:223 partner-circle payout policy ruling indexed, same text",
+REG-S1646,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:226 payment-flow Razorpay-first decisions 2 Nov indexed,
+REG-S1647,DP-past2,PASS,OPEN to AUDITED,checklists/CL-RULES-MONEY-PROCESS.csv:4 payments only via IT Services + Razorpay; REG-MDFILES.csv:229,
+REG-S1649,DP-past2,PASS,OPEN to AUDITED,"checklists/CL-RULES-MONEY-PROCESS.csv:5 participants 24h, winners/chain 365d; REG-MDFILES.csv:287",
+REG-S1652,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:293; version-history.csv:112 housie 1.3.3 dated 2026-10-27,
+REG-S1654,DP-past2,PASS,OPEN to AUDITED,checklists/REG-MDFILES.csv:303; tambola log:722 3b1e168 committed 22 Oct 22:04,
+REG-S1655,DP-past2,NOT_VERIFIABLE,kept OPEN,,"State note; live release state, cloud ports and campaign status not in files"
+REG-S1667,DP-past2,NOT_VERIFIABLE,kept OPEN,,No corporate-console git log in snap-history and snapshot has no .git; commit count uncheckable
+REG-S1731,DP-rules,NOT_VERIFIABLE,kept OPEN,,needs live GET of health routes on home console apex
