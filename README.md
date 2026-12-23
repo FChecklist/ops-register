@@ -274,6 +274,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-rajatsir-28-round1.md | CANONICAL | Independent audit (PASS, 3 Medium) of rajatsir-site PR 28 round 1, head f6d95af |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-rajatsir-28-round2.md | CANONICAL | Independent audit (PASS, 3 Medium) of rajatsir-site PR 28 round 2, head e57e033 |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-od-rajatsir.csv | CANONICAL | Builder outcome for Rajat Sir OD-12: 4 built, 2 owner decisions |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-84.md | CANONICAL | Independent audit (PASS, 1 Medium) of corporate-tambola PR 84, the UI test kit for the no-tick-box consent, on head 3e474e4 |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-tambola-kit.csv | CANONICAL | Per-scenario outcome of the UI run on master 1c2d10e0 with the updated kit: 14 ok, 4 FAIL, 3 ERROR |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |
 
