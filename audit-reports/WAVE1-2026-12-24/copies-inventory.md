@@ -8,15 +8,15 @@ Date: 2026-12-23. Method: local `du` for size; `git status` and `git log @{upstr
 | /c/projexa | 1.2 GB | r65-test-infra-recheck-gap-fixes | 0 | 1 |
 | /c/projexa-worktrees | 1.2 GB | 3 nested repos | 2, 0, 0 | 0, 86, 0 (see note 1) |
 | /c/projexa-sheets-integration | 1.2 GB | feat/google-sheets-integration | 0 | 0 |
-| /c/Users/Dell/Projects/compliance-tracker-wt-r15-migrate | 2.1 GB | HEAD (detached) | 0 | 2 |
-| /c/Users/Dell/Downloads/Claude Code/compliance-tracker | 3.3 GB | fix/e102-migration-integrity-ci | **15** | **24** |
-| /c/Users/Dell/Downloads/Claude Code/compliance-tracker-wave-a-final | 104 MB | wave-a-security-final-impl | **11** | 0 |
-| /c/Users/Dell/Downloads/Claude Code/compliance-tracker-wave-b-fixed-assets | 372 MB | claim-wave-b-fixed-assets-update | **10** | 0 |
+| Projects/compliance-tracker-wt-r15-migrate | 2.1 GB | HEAD (detached) | 0 | 2 |
+| Downloads/Claude Code/compliance-tracker | 3.3 GB | fix/e102-migration-integrity-ci | **15** | **24** |
+| Downloads/Claude Code/compliance-tracker-wave-a-final | 104 MB | wave-a-security-final-impl | **11** | 0 |
+| Downloads/Claude Code/compliance-tracker-wave-b-fixed-assets | 372 MB | claim-wave-b-fixed-assets-update | **10** | 0 |
 
 Total of the eight copies: about 11.7 GB on disk.
 
 ## Notes
-1. Every nested repo under `projexa-worktrees` reports "unpushed=86", and so does one under `projexa-worktrees`. This is most likely because those nested repos have no upstream set, so git counts every commit. Treat these 86 figures as unknown, not as real unpushed work.
+1. Every nested repo under `projexa-worktrees` reports "unpushed=86", and so does one nested repo under /c/projexa-worktrees. This is most likely because those nested repos have no upstream set, so git counts every commit. Treat these 86 figures as unknown, not as real unpushed work.
 2. The three compliance-tracker copies in Downloads hold uncommitted work that exists only on this laptop: 15 + 11 + 10 files. Git cannot back up uncommitted files. The 24 unpushed commits in the main compliance-tracker copy may or may not be in the backup branches published earlier (44 backup branches). Not checked here.
 3. Free space on C: was about 2.7 GB before this run, so the 11.7 GB of copies is a space risk too.
 
