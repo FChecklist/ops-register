@@ -94,7 +94,7 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - tambola PR 83 (head 5662a834): CI each-file FAIL on three test files that still expect the old wording (guide.test.ts, pages.test.ts, pay-via-console-zc-1-17-4.test.ts); builder is fixing and will push. The previous head 9eababcd was green. 17 owner decisions are listed in the builder CSV.
 - luckydraw PR 34 round 1 (head d5d3d045): independent audit FAIL: 1 Major (the console erase left the sealed organizer e-mail behind), 1 Medium (undeclared use of the kept address), 6 Minor. File: audit-luckydraw-34-round1-FAIL.md (addresses redacted).
 - Snapshots fetched for the rows that were NOT_VERIFIABLE for a missing repo: corporate-tic-tac-toe 4ee955cb, corporate-snakes-and-ladders 0f824e5d, corporate-luck-by-chance 4fb7af39, moneypenny 3d83c556, moneypenny-chat eadca041. Two independent auditors are re-checking 18 rows (9 missing-repo rows, 9 git-history rows).
-- Devices: partner laptop (192.168.50.2) reachable, running the Tic Tac Toe and Snakes test suites with bun. OnePlus reachable over ssh but cannot reach github.com, so no work on it yet.
+- Devices: partner laptop reachable, running the Tic Tac Toe and Snakes test suites with bun. OnePlus reachable over ssh but cannot reach github.com, so no work on it yet.
 
 ## Update 23 Dec 2026, 16:53 IST
 - luckydraw PR 34 round 2 on head 6e7fd142: independent audit PASS (file audit-luckydraw-34-round2.md). Ready for the owner's merge answer; pinned merge on that head only.

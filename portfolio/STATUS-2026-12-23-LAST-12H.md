@@ -4,7 +4,7 @@ Dated state note. Sources read for it: `audit-reports/PHASE1-WAVE2-2026-12-23/bu
 
 ## (a) Summary
 
-In these 12 hours, 57 pull requests were merged: 29 in product, test or game repositories and 28 in this registry. One more home pull request (31) was closed after its commits were merged inside PR 32. Every product merge was pinned to the head that an independent auditor had passed, and was merged on the owner's answer A. **Nothing was deployed, and no live database was changed.** 55 audits were recorded: 36 pull-request audits (31 saved in the registry and 5 still only in the PM's local folder) plus 19 row-level and read-only audits. The register rows added today: 29 in `releases.csv`, 19 in `version-history.csv`, 50 in `tests.csv` and 55 in `audits.csv`. The tracker moved from 86 AUDITED and 2 DONE to 617 AUDITED and 2 DONE. In-scope rows fell from 1,456 to 1,352, so 619 of 1,352 (45.8%) are now audited or done. **Proven stays 0.** 51 stale pull requests were closed (their branches were kept). Two scrap repositories were deleted, and scrap files were removed from two others.
+In these 12 hours, 57 pull requests were merged: 29 in product, test or game repositories and 28 in this registry. One more home pull request (31) was closed after its commits were merged inside PR 32. Every product merge was pinned to the head that an independent auditor had passed, and was merged on the owner's answer A. **Nothing was deployed, and no live database was changed.** 55 audits were recorded: 36 pull-request audits (all 36 saved in the registry) plus 19 row-level and read-only audits. The register rows added today: 29 in `releases.csv`, 19 in `version-history.csv`, 50 in `tests.csv` and 55 in `audits.csv`. The tracker moved from 86 AUDITED and 2 DONE to 617 AUDITED and 2 DONE. In-scope rows fell from 1,456 to 1,352, so 619 of 1,352 (45.8%) are now audited or done. **Proven stays 0.** 51 stale pull requests were closed (their branches were kept). Two scrap repositories were deleted, and scrap files were removed from two others.
 
 ## (b) Pull requests merged in the window, by repository
 
@@ -16,12 +16,12 @@ Every row below: merged on the owner's A, the merged head is the audited head, *
 | corporate-bingo | 38 | d1dd7f97 | 62e154db44 | 1.9.0 | yes, PASS |
 | corporate-bingo | 39 | 7bd76701 | c1f4584882 | 1.9.0 (docs and CI, no bump) | yes, PASS |
 | corporate-bingo | 40 | 22a7cd30 | d15de92bf9 | 1.9.1 | yes, PASS |
-| corporate-bingo | 41 | 4c83f558 | 94721324d3 | 1.9.2 | yes, PASS (report not yet in the registry) |
+| corporate-bingo | 41 | 4c83f558 | 94721324d3 | 1.9.2 | yes, PASS |
 | corporate-console | 37 | 183e1837 | 78772fb8dc | 0.4.19 | yes, PASS |
 | corporate-console | 38 | ac87f4e3 | e2af242b51 | 0.5.0 | yes, PASS |
-| corporate-console | 39 | dcb9b4ea | 4cd3b7989d | 0.5.1 | yes, PASS (report not yet in the registry) |
+| corporate-console | 39 | dcb9b4ea | 4cd3b7989d | 0.5.1 | yes, PASS |
 | corporate-home | 30 | 747666d7 | 747666d7 (fast-forward) | 2.6.6 (live line into the default branch) | yes, PASS |
-| corporate-home | 32 (contains PR 31) | f97f391f | 231c0519c4 | 2.6.8 (and 2.6.7 from PR 31) | yes: PR 31 PASS (head 426516e4), PR 32 PASS (report not yet in the registry) |
+| corporate-home | 32 (contains PR 31) | f97f391f | 231c0519c4 | 2.6.8 (and 2.6.7 from PR 31) | yes: PR 31 PASS (head 426516e4), PR 32 PASS |
 | corporate-game-core | 3 | 5a31baa6 | 5b6b956670 | 0.9.11 (unchanged) | yes, PASS |
 | corporate-luckydraw | 33 | 5293f305 | d6d23e7c1c | 1.6.11 | yes, PASS |
 | corporate-luckydraw | 34 | 6e7fd142 | ebf151a069 | 1.7.0 | yes, round 1 FAIL, round 2 PASS |
@@ -33,7 +33,7 @@ Every row below: merged on the owner's A, the merged head is the audited head, *
 | corporate-tambola | 86 | 22b31fc1 | 327dd28ef1 | 1.17.18 (test code only) | yes, PASS |
 | itservices-site | 15 | ce0944e8 | 71c5b74029 | 0.3.2 (tests only) | yes, PASS |
 | itservices-site | 18 | f7dd5edb | dea7fed0f8 | 0.3.3 | yes, PASS |
-| itservices-site | 19 | 62d62363 | 6e62d39ecb | 0.3.4 | yes, PASS (report not yet in the registry) |
+| itservices-site | 19 | 62d62363 | 6e62d39ecb | 0.3.4 | yes, PASS |
 | projexa | 527 | 3046e6bd | 91388aa6be | 0.4.0 | yes, PASS |
 | townhall-records | 39 | 63c8c667 | c96bd10102 | app 0.4.0 | yes, PASS |
 | vastu-draw | 61 | e5a4abe8 | b42edea042 | 1.2.1 | yes, round 1 PASS, round 2 FAIL, round 3 PASS |
@@ -44,9 +44,9 @@ Every row below: merged on the owner's A, the merged head is the audited head, *
 
 All 29 rows are in `releases.csv`.
 
-ops-register (this registry; tracker, audit and plan records only, no product code). 28 pull requests merged in the window: 337, 338, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 358, 359, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371 (WO-01 registry sentences, merge 8be71aef, audit PASS; tracker counts unchanged). PRs 342 and 343 merged before the window (03:12Z and 03:33Z). The biggest: 355 (163 rows AUDITED), 364 (99 rows AUDITED), 351 (112 rows AUDITED), 370 (owner A on D-01 to D-30: 73 rows EXCLUDED, 2 PARKED), 361 (the deleted scrap repositories), 362 (9 rows on the dropped games EXCLUDED).
+ops-register (this registry; tracker, audit and plan records only, no product code). 28 pull requests merged in the window: 337, 338, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 358, 359, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371 (WO-01 registry sentences, merge 8be71aef, audit PASS; tracker counts unchanged). PRs 342 and 343 merged before the window (03:31Z and 03:33Z). The biggest: 355 (163 rows AUDITED), 364 (99 rows AUDITED), 351 (112 rows AUDITED), 370 (owner A on D-01 to D-30: 73 rows EXCLUDED, 2 PARKED), 361 (the deleted scrap repositories), 362 (9 rows on the dropped games EXCLUDED).
 
-Correction to the list the assistant was given: compared with `registry-12h-merged-list.txt`, there are five more product merges. They are itservices-site 19 (16:31Z), console 39 (16:39Z), bingo 41 (16:40Z), home 32 (16:48Z) and home 30 (16:48Z). PR 31 was closed at 16:48Z because its commits are inside PR 32.
+Correction to the merged list the assistant was given (a local file, not in the registry): compared with it, there are five more product merges. They are itservices-site 19 (16:31Z), console 39 (16:39Z), bingo 41 (16:40Z), home 32 (16:48Z) and home 30 (16:48Z). PR 31 was closed at 16:48Z because its commits are inside PR 32.
 
 ## (c) Pull requests opened and still open (at about 22:20 IST)
 
@@ -56,7 +56,7 @@ Correction to the list the assistant was given: compared with `registry-12h-merg
 | rulecheck-harness | 20 | f8410ab1 | CI: non-fatal artifact upload, playwright-core for the UI runner |
 | rulecheck-harness | 21 | bb811f86 | Draft: 100-player API scenarios (run 51329128801) |
 | rulecheck-harness | 22 | afe9fc60 | Draft: owner-A wording for the 100-player run; audit PASS (harness-22-audit.md) |
-| ops-register | 357 | b5648b9a | The living audit pull request (this note's base branch) |
+| ops-register | 357 | b5648b9a at the time of this note (the head moves with each update) | The living audit pull request (this note's base branch) |
 | ops-register | 360 | 0640d566 | Plan to 05:30 IST 24 Dec |
 | itservices-site | 16 | 2c41ca2d | Draft: dispute safeguard tests |
 | itservices-site | 17 | e36c9fcf | Draft: settlement safeguard tests |
@@ -142,7 +142,7 @@ Nothing was deployed today, so every live version is unchanged. The live values 
 - **Proven is 0.** Nothing was checked live in a browser with sign-in.
 - Builders were still running at the time of this note: Housie 87 and the tests/ and tools/ CI pull request.
 - **The DPDP-100 cloud session is unreadable from here.** Its progress is unverified.
-- Five audit reports (bingo 41, console 39, itservices 19, home 32, ops-register 371) exist only in the PM's local folder. They are now saved in audit-reports/PHASE1-WAVE2-2026-12-23/builds/ (audit-bingo-41.md, audit-console-39.md, audit-itservices-19.md, audit-home-32.md, audit-ops-register-371.md).
+- Five audit reports (bingo 41, console 39, itservices 19, home 32, ops-register 371) were first only in the PM's local folder. They are now saved in audit-reports/PHASE1-WAVE2-2026-12-23/builds/ (audit-bingo-41.md, audit-console-39.md, audit-itservices-19.md, audit-home-32.md, audit-ops-register-371.md).
 - No audit file was found for rulecheck-harness 19, veridian-ai-os 24 or veridian-scripts 450.
 - The tambola Windows run had 11 failures. 5 of them were stale tests (fixed in PR 86). The other 6 (pages.test.ts 4, private-site.test.ts 2) are not judged.
 - The flaky `apps/edge/test/param-people.test.ts` needs its own small pull request.
