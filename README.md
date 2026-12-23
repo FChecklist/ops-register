@@ -235,6 +235,13 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-C.csv | CANONICAL | Lane C audit (bingo, luckydraw, home): 112 PASS confirmed set AUDITED in tracker (status only) |
 | audit-reports/RULECHECK-LANES-2026-12-22/audited-lane-D.csv | CANONICAL | Lane D audit (console, moneypenny, itservices-site): 86 PASS confirmed, AUDITED in PR 336 |
 | governance/BILLING-SPLIT-PLAN-2026-12-23.md | CANONICAL (plan only) | Plan to split billing and admin code out of itservices-site, moneypenny and corporate-console without changing live flows; owner approvals at each step |
+| audit-reports/WAVE1-2026-12-24/fable-review.md | CANONICAL | Fable UX and code review of 12 product repos against the owner UX standard: summary table, gaps with evidence, 14 owner decisions |
+| audit-reports/WAVE1-2026-12-24/baseline-repos.csv | CANONICAL | Baseline of 60 FChecklist repos: visibility, default branch head, open PRs, workflow files (23 Dec 2026 snapshot) |
+| audit-reports/WAVE1-2026-12-24/pr-triage.csv | CANONICAL | Triage of 267 open PRs across 40 repos: class and check state (heuristic classes) |
+| audit-reports/WAVE1-2026-12-24/reconciliation.md | CANONICAL | Count check of tracker, queue and DPDP steps against the registry source |
+| audit-reports/WAVE1-2026-12-24/payment-tests.md | CANONICAL | Read-only inventory of payment tests and safeguards in itservices-site, moneypenny, corporate-console (no tests run) |
+| audit-reports/WAVE1-2026-12-24/copies-inventory.md | CANONICAL | Read-only inventory of the eight local copies: size, uncommitted files, unpushed commits (nothing changed) |
+| audit-reports/WAVE1-2026-12-24/copies-secret-scan.md | CANONICAL | Secret-pattern scan of the three Downloads copies: counts and classes only, no values; stash 0 and the two untracked folders need owner review |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.

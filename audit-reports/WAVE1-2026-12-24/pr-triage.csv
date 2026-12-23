@@ -1,0 +1,268 @@
+repo,number,title,head_branch,base_branch,draft,created_date,changed_files,additions,deletions,check_state,class
+Corporate-Games,1,WIP: add ai-gateway/ (AI gateway for Corporate Games) with knowledge pack; do not merge or deploy,wip-live-c6897f2-fixes,main,no,2026-11-14,59,12602,1,none,PRODUCT_CODE
+api-hub,1,Add mandatory version files (version 0.1.0),claude/magical-tesla-eutoh4,master,yes,2026-11-21,5,62,0,none,OTHER
+api-hub,4,"docs(testing): testing history, 18 Oct to 17 Dec 2026",docs/testing-history-2026-12-17,boss16/ignore-wrangler-cache,no,2026-12-17,2,64,0,none,DOC_OR_PLAN
+attendance,21,attendance 0.20.2: the Devanagari १३९ mark on every page and e-mail,mark-139-att,main,no,2026-12-04,14,130,18,success,PRODUCT_CODE
+claude-control,91,Resolve PR89 merge conflict (Phase 2 policy unification),worker/task-20260726-162246-resolve-pr89-merge-conflict--phase-2-pol,master,no,2026-07-26,1,1,0,none,OTHER
+claude-control,114,rca-task-20260726-171926-remove-anthropic-api-key-dead-code-path,worker/task-20260726-181517-rca-task-20260726-171926-remove-anthropi,master,no,2026-07-27,2,181,0,none,PRODUCT_CODE
+claude-control,242,"RCA and resume: GTM certification worker died 2.3s after start, 52 of 70 recent failures share it",worker/task-20260815-215959-rca-and-resume--gtm-certification-worker,master,no,2026-08-15,11,1006,0,none,PRODUCT_CODE
+compliance-tracker,1610,chore(deps): bump @tanstack/react-table from 8.21.3 to 9.2.4,dependabot/npm_and_yarn/tanstack/react-table-9.2.4,main,no,2026-09-04,2,8,4,failure,OTHER
+compliance-tracker,1629,DOD-S1: CI instrument for POST /api/v1/projexa/project-budgets against a real production server,w-gap/dod-s1-project-budgets-ci-check,main,no,2026-09-10,2,198,0,failure,PRODUCT_CODE
+compliance-tracker,1681,R81_F20 part 1: graph_edge update-immutability guard (NOT applied live yet),w-prod/f20-graph-edge-update-guard,main,yes,2026-09-11,2,79,0,success,PRODUCT_CODE
+compliance-tracker,1694,chore(deps-dev): bump eslint from 9.39.5 to 10.10.0,dependabot/npm_and_yarn/eslint-10.10.0,main,no,2026-09-11,2,34,40,failure,OTHER
+compliance-tracker,1695,chore(deps-dev): bump js-yaml from 4.3.2 to 5.4.1,dependabot/npm_and_yarn/js-yaml-5.4.1,main,no,2026-09-11,15,2701,2701,failure,PRODUCT_CODE
+compliance-tracker,1808,"DO NOT MERGE until ""go live"": Vercel go-live pack (R87 gate restored, 10 KILL crons dropped, crr */30)",golive/cost001-vercel-json,main,yes,2026-09-22,2,144,65,failure,PRODUCT_CODE
+compliance-tracker,2039,docs(ai-os): claim PROJEXA local-first completion,docs/local-first-completion-claim,main,no,2026-10-02,1,17,0,failure,OTHER
+compliance-tracker,2048,build(deps): Bump cloudflare/wrangler-action from 3 to 4,dependabot/github_actions/cloudflare/wrangler-action-4,main,no,2026-10-02,1,1,1,success,OTHER
+compliance-tracker,2124,"P5: AI work link coverage of Sumeet's 11 areas, plus update_drawing",claude/gap-p5-function-map,main,yes,2026-10-08,19,1004,13,failure,PRODUCT_CODE
+compliance-tracker,2157,build(deps): Bump docling from 2.94.0 to 2.132.0 in /services/doc-processing,dependabot/pip/services/doc-processing/docling-2.132.0,main,no,2026-10-15,1,1,1,success,DOC_OR_PLAN
+compliance-tracker,2185,build(deps): Bump pillow from 12.3.0 to 13.0.0 in /services/doc-processing,dependabot/pip/services/doc-processing/pillow-13.0.0,main,no,2026-10-23,1,1,1,failure,DOC_OR_PLAN
+compliance-tracker,2187,DPDP: hide the school / institution option in the app (owner order),claude/jovial-faraday-61f171,main,yes,2026-10-27,14,121,98,failure,PRODUCT_CODE
+compliance-tracker,2188,Uptime alarm: watch home. and housie.corporatetambola.com,ops/uptime-add-housie-home,main,no,2026-10-28,1,2,0,success,OTHER
+compliance-tracker,2198,dpdp-app: two sign-up doors (professionals / organisations) + DPDP compliance headline,dpdp/two-door-signup-2026-11-05,main,no,2026-11-05,0,0,0,success,OTHER
+compliance-tracker,2202,dpdp-app e2e: mock-mode erasure request spec (MOCK only),dpdp/erasure-mock-spec-2026-11-07,main,no,2026-11-07,2,32,0,success,PRODUCT_CODE
+compliance-tracker,2204,"dpdp: auth hook follow-up (Cloudflare From on mail.veridian-aios.com, inlined templates)",dpdp/auth-hook-cloudflare-from-2026-11-08,main,no,2026-11-07,4,22,6,pending,PRODUCT_CODE
+compliance-tracker,2205,dpdp-inbound-mail: rina@ marketing pass-through,dpdp/marketing-passthrough-2026-11-08,main,no,2026-11-08,4,166,2,success,PRODUCT_CODE
+compliance-tracker,2206,"dpdp-app: weekly routine (Discover, Act, Confirm)",dpdp/weekly-routine-2026-11-09,main,no,2026-11-09,8,521,0,success,PRODUCT_CODE
+compliance-tracker,2214,"docs(dpdp): update state notes for 17 Nov (payment live v25, checks, open PRs)",docs/dpdp-state-2026-11-17,main,no,2026-11-17,3,29,6,success,DOC_OR_PLAN
+compliance-tracker,2215,ai-os: add REPORT_CATALOG.json generated mechanically from report-catalog-service (half of the report/business-rule catalog gap),claude/report-catalog-json,main,no,2026-11-19,2,17,0,success,PRODUCT_CODE
+compliance-tracker,2216,"docs: add version.json, v0.2.0 CHANGELOG baseline, BRAIN.md Version section",claude/tender-turing-cm5xvg,main,yes,2026-11-21,3,42,0,success,OTHER
+compliance-tracker,2218,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,main,no,2026-11-25,125,714,25,failure,PRODUCT_CODE
+compliance-tracker,2219,"DPDP home: message for firms, veridian-aios.com as main address, new shield logo",dpdp/home-message-2026-11-25,dpdp/auth-send-email-hook-2026-11-07,no,2026-11-25,48,390,88,success,PRODUCT_CODE
+compliance-tracker,2226,"DO NOT MERGE WITHOUT 2 AUDITS: Phase 2 fixes, version 0.3.0 candidate (CMPL)",phase2/integration,main,no,2026-12-09,45,1689,199,failure,PRODUCT_CODE
+compliance-tracker,2228,docs: trim CLAUDE.md and AGENTS.md; move dated narrative to history docs,docs/trim-instruction-files-2026-12-10,main,no,2026-12-10,5,142,88,success,OTHER
+compliance-tracker,2230,ci(R-40): projexa Env-1 sign-in uses PROJEXA's service-role key,fix/r40-projexa-service-key,main,no,2026-12-11,1,3,0,success,OTHER
+compliance-tracker,2231,"DPDP: consent and email spec (draft, docs only, nothing built)",docs/dpdp-consent-email-spec-2026-12-11,main,yes,2026-12-11,1,42,0,success,DOC_OR_PLAN
+compliance-tracker,2233,fix(dpdp): 139 mark at the top of sign-in mail; dpdp-app 0.2.4,fix/dpdp-auth-mail-139-2026-12-11,main,no,2026-12-11,29,107,38,success,PRODUCT_CODE
+compliance-tracker,2234,"fix(dpdp): 139 mark at the top of all outbound mail (S-B2, stacked on #2233)",fix/dpdp-mail-top-139-2026-12-11,fix/dpdp-auth-mail-139-2026-12-11,no,2026-12-11,2,27,28,none,PRODUCT_CODE
+compliance-tracker,2235,"DPDP outbound mail: 139 mark at top, all templates (combined #2233 + #2234)",fix/dpdp-mail-139-combined-2026-12-11,main,no,2026-12-11,31,283,62,success,PRODUCT_CODE
+compliance-tracker,2237,build(deps): Bump github/codeql-action from 4.38.2 to 4.39.7,dependabot/github_actions/github/codeql-action-4.39.7,main,no,2026-12-18,1,3,3,success,OTHER
+compliance-tracker,2238,"chore(scrap): delete Infisuite, SAP and reverse-engineering task files",cleanup/scrap-2026-12-23,main,no,2026-12-23,3,0,2677,success,CLEANUP
+corporate-bingo,1,"QA pass 29 Oct 2026: 34 defects fixed with failing-then-passing tests, QA model, report",qa/bingo-cloud-2026-10-29,boss/docs-2026-10-29,yes,2026-10-29,57,2085,107,none,PRODUCT_CODE
+corporate-bingo,2,docs: cloud run 3 results (release/bingo-1.4.0 @ 969630e),cloud/bingo-run3-results-2026-10-30,release/bingo-1.4.0,yes,2026-10-30,16,165,0,none,OTHER
+corporate-bingo,3,Cloud run 4 results: release/bingo-1.4.0 at 84eabfe,cloud/bingo-run4-results-2026-10-30,master,yes,2026-10-30,204,7262,1380,none,PRODUCT_CODE
+corporate-bingo,4,"Tests: fix Bingo run 5 failures (0030 migration, idKind, pack todo class)",tests/bingo-run5-fixes-2026-10-30,release/bingo-1.4.0,yes,2026-10-30,4,78,5,none,PRODUCT_CODE
+corporate-bingo,5,Tests for Bingo 1.4.1 audit fixes (with TESTER_REPORT),tests/bingo-1.4.1-2026-10-30,tests/bingo-run5-fixes-2026-10-30,yes,2026-10-30,28,1229,136,none,PRODUCT_CODE
+corporate-bingo,6,"Bingo 1.4.1 v3 tests: employee-ID rules, 1M matrix, defects D1/D2",tests/bingo-1.4.1-v3-2026-10-31,fix/bingo-1.4.1-audit-2026-10-30,yes,2026-10-30,12,1542,6,none,PRODUCT_CODE
+corporate-bingo,7,"RUNNER_KEY: test sign-in, owner-test price and join-guard skip only with X-Runner-Key",rc/bingo-runner-2026-11-05,master,no,2026-11-05,370,14335,2549,none,PRODUCT_CODE
+corporate-bingo,10,"docs: KNOWLEDGE.md, CHANGELOG.md, VERSIONING-TODO.md (20 Nov 2026)",docs/knowledge-changelog-2026-11-20,master,no,2026-11-20,3,59,0,none,DOC_OR_PLAN
+corporate-bingo,11,Bingo 1.6.0: notify me when this game begins (off until switched on),local/pt33.2-2026-11-25,p1/owner-rules-v1-1,no,2026-11-25,31,1254,18,none,PRODUCT_CODE
+corporate-bingo,12,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,43,118,42,none,PRODUCT_CODE
+corporate-bingo,34,ci: add pages build job,ci/pages-build-job,master,no,2026-12-13,1,11,0,success,OTHER
+corporate-console,3,"docs: KNOWLEDGE.md, CHANGELOG.md, VERSIONING-TODO.md (20 Nov 2026)",docs/knowledge-changelog-2026-11-20,claude/master-console-complete-882589,no,2026-11-20,3,60,0,none,DOC_OR_PLAN
+corporate-console,5,E2E Part 1: organizer journey (20 steps x permutations) + 3 console fixes,tests/e2e-part1-20nov,claude/master-console-complete-882589,yes,2026-11-20,24,2268,9,success,PRODUCT_CODE
+corporate-console,6,"Console 0.2.2: cookie banner, six-step banner, plain errors, SEO and AI-search files, /changes",claude/console-banners-seo-v0-2-2,claude/console-game-pay-step-91b60a,yes,2026-11-21,69,1274,70,none,PRODUCT_CODE
+corporate-console,7,"Console 0.3.1 (on 0.3.0): a cookie decline ends the offline worker and cache on every page; consent order, ""Step N of 6"" banner, plain field errors, one press one job, 404, search safety",claude/console-0-3-0,claude/console-banners-seo-v0-2-2,yes,2026-11-21,114,1980,91,none,PRODUCT_CODE
+corporate-console,8,Console 0.4.0: stay signed in (GET /api/me for Home and the games),claude/quirky-tesla-44pwvj,claude/console-0-3-0,yes,2026-11-22,52,848,56,success,PRODUCT_CODE
+corporate-console,9,"Console 0.5.0: notify-me block on the organizer's Home, shipped dark",local/pt32-2026-11-25,claude/quirky-tesla-44pwvj,no,2026-11-25,45,1223,44,none,PRODUCT_CODE
+corporate-console,10,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,claude/master-console-complete-882589,no,2026-11-25,12,67,2,none,PRODUCT_CODE
+corporate-console,30,"Console release holds: Terms and privacy redirects, 0.4.17 (frozen 70aec41)",fix/console-release-holds-2026-12-11,claude/master-console-complete-882589,no,2026-12-11,36,267,85,failure,PRODUCT_CODE
+corporate-console,33,"docs(testing): testing history, 18 Oct to 17 Dec 2026",docs/testing-history-2026-12-17,claude/master-console-complete-882589,no,2026-12-17,2,94,0,success,DOC_OR_PLAN
+corporate-games-site,2,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,18,44,14,none,PRODUCT_CODE
+corporate-home,2,"SEO, social and AI-search pass for home.corporatetambola.com",feat/seo-2026-10-30,feat/home-v2-2026-10-30,yes,2026-10-30,26,744,88,failure,PRODUCT_CODE
+corporate-home,5,"Smoke test of home steps 1 and 3 (first and repeat visit): 493-cell matrix, 6 fixes, CI runner",claude/inspiring-rubin-ab78bs,base/wa-home-2026-11-04,yes,2026-11-20,42,13627,33,success,PRODUCT_CODE
+corporate-home,8,"Home 2.3.0: notify me (corporate-push opt-in), shipped dark",local/pt31-2026-11-25,claude/youthful-mayer-cop4co,no,2026-11-25,16,708,17,failure,PRODUCT_CODE
+corporate-home,9,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,home-bar-qa,no,2026-11-25,23,84,26,failure,PRODUCT_CODE
+corporate-home,26,"docs(testing): testing history, 18 Oct to 17 Dec 2026",docs/testing-history-2026-12-17,home-bar-qa,no,2026-12-17,1,110,0,failure,DOC_OR_PLAN
+corporate-luck-by-chance,1,Port Corporate Tambola platform changes (2026-10-24),port/tambola-2026-10-24,local/base-2026-10-24,yes,2026-10-23,50,840,253,none,PRODUCT_CODE
+corporate-luck-by-chance,2,"QA of Corporate Luck by Chance (live 752ff60): model, 9 fixes, audit report",qa/luck-cloud-2026-10-29,master,yes,2026-10-29,48,1871,47,none,PRODUCT_CODE
+corporate-luck-by-chance,3,"Website on the Corporate Games brand kit: checked, repaired, with a whole-site verifier (draft, do not merge yet)",site/luck-cloud-2026-10-29,master,yes,2026-10-29,122,3664,1189,none,PRODUCT_CODE
+corporate-luck-by-chance,4,Cloud run 1 results (docs only),cloud/luck-run1-results-2026-10-30,luck/rel-after-tambola-2026-10-29,yes,2026-10-30,1,113,0,none,DOC_OR_PLAN
+corporate-luck-by-chance,5,Cloud run 3 test results (raw),cloud/luck-run3-results-2026-10-30,luck/rel-after-tambola-2026-10-29,yes,2026-10-30,16,458,0,none,OTHER
+corporate-luck-by-chance,6,Cloud run 4 raw test results,cloud/luck-run4-results-2026-10-30,luck/rel-after-tambola-2026-10-29,yes,2026-10-30,3,241,0,none,DOC_OR_PLAN
+corporate-luck-by-chance,7,"Luck 1.4.1 tests: match the fixed product, add rule tests and a 1.96M-input cleaning matrix",tests/luck-1.4.1-2026-10-30,fix/luck-1.4.1-2026-10-30,yes,2026-10-30,10,763,8,none,PRODUCT_CODE
+corporate-luck-by-chance,8,"Luck 1.4.1 tests v3: rule tests, 2.66M-input matrix, product defects D1-D3",tests/luck-1.4.1-v3-2026-10-31,fix/luck-1.4.1-2026-10-30,yes,2026-10-30,13,962,10,none,PRODUCT_CODE
+corporate-luck-by-chance,9,"RUNNER_KEY: test sign-in, owner-test price and join-guard skip only with X-Runner-Key",rc/luck-runner-2026-11-05,master,no,2026-11-05,393,15920,3623,none,PRODUCT_CODE
+corporate-luck-by-chance,11,"docs: KNOWLEDGE.md, CHANGELOG.md, VERSIONING-TODO.md (20 Nov 2026)",docs/knowledge-changelog-2026-11-20,master,no,2026-11-20,3,59,0,none,DOC_OR_PLAN
+corporate-luck-by-chance,13,docs: record the 1.5.1 deploy and rollback id,docs/record-deploy-1.5.1-2026-11-20,master,no,2026-11-20,2,4,4,none,OTHER
+corporate-luck-by-chance,14,"1.5.3: owner rules v1.1 parity (invite by ID, two start options, console voice, honest wording) plus the fixes for both failed audits of 1.5.2",claude/brave-darwin-gdk2ck,master,yes,2026-11-21,111,3748,2154,none,PRODUCT_CODE
+corporate-luck-by-chance,15,Luck by Chance: nickname check on name-only join (games gap 1),games/nickname-luck-2026-11-25,master,no,2026-11-25,7,71,3,none,PRODUCT_CODE
+corporate-luck-by-chance,16,"pt33.3: notify button on the game page (dark), push handlers, send and purge (dark)",local/pt33.3-2026-11-25,claude/brave-darwin-gdk2ck,no,2026-11-25,55,1236,45,none,PRODUCT_CODE
+corporate-luck-by-chance,17,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,53,167,52,none,PRODUCT_CODE
+corporate-luck-by-chance,19,"Luck by Chance 1.5.6: payment only through the console (PAY_VIA_CONSOLE, default off)",seg3/lbc-pay-via-console,claude/brave-darwin-gdk2ck,no,2026-11-27,38,223,45,none,PRODUCT_CODE
+corporate-luck-by-chance,20,"Luck by Chance 1.5.7: SITE_HIDDEN switch (coming soon page, off by default)",k3/lbc-site-hidden,seg3/lbc-pay-via-console,no,2026-11-27,34,155,31,none,PRODUCT_CODE
+corporate-luckydraw,1,"RUNNER_KEY: test sign-in, owner-test price and join-guard skip only with X-Runner-Key",rc/luckydraw-runner-2026-11-05,feat/luckydraw-on-engine-2026-10-31,no,2026-11-05,212,4842,1696,none,PRODUCT_CODE
+corporate-luckydraw,4,"docs: KNOWLEDGE.md, CHANGELOG.md, VERSIONING-TODO.md (20 Nov 2026)",docs/knowledge-changelog-2026-11-20,feat/luckydraw-on-engine-2026-10-31,no,2026-11-20,3,59,0,none,DOC_OR_PLAN
+corporate-luckydraw,5,"1.6.0: Notify me when this game begins (built, switched OFF)",local/pt33.4-2026-11-25,p1/owner-rules-v1-1,no,2026-11-25,51,1416,43,success,PRODUCT_CODE
+corporate-luckydraw,6,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,feat/luckydraw-on-engine-2026-10-31,no,2026-11-25,46,229,89,none,PRODUCT_CODE
+corporate-luckydraw,30,ci: add pages build job,ci/pages-build-job,feat/luckydraw-on-engine-2026-10-31,no,2026-12-13,1,11,0,success,OTHER
+corporate-luckydraw,31,"docs(testing): testing history, 18 Oct to 17 Dec 2026",docs/testing-history-2026-12-17,feat/luckydraw-on-engine-2026-10-31,no,2026-12-17,2,103,0,success,DOC_OR_PLAN
+corporate-push,1,"p1: push service 0.2.0 (Worker + D1 + shared client file), audit fixes",p1/push-service,main,no,2026-11-22,27,3634,1,success,PRODUCT_CODE
+corporate-snakes-and-ladders,1,Port the 2026-10-24 platform changes from Corporate Tambola,port/tambola-2026-10-24,local/base-2026-10-24,yes,2026-10-23,34,766,153,none,PRODUCT_CODE
+corporate-snakes-and-ladders,2,"Website in the Corporate Games look (draft, do not merge or deploy)",site/snakes-cloud-2026-10-29,boss/docs-2026-10-29,yes,2026-10-29,130,3561,1366,none,PRODUCT_CODE
+corporate-snakes-and-ladders,3,"QA of Snakes and Ladders 2026-10-29: model, free 10-person demo, engine and security fixes (review only, do not merge)",qa/snakes-cloud-2026-10-29,boss/docs-2026-10-29,yes,2026-10-29,59,2003,142,none,PRODUCT_CODE
+corporate-snakes-and-ladders,4,Cloud run 1 results (raw test logs),cloud/snakes-run1-results-2026-10-30,release/snakes-1.4.0,yes,2026-10-30,16,636,0,none,OTHER
+corporate-snakes-and-ladders,5,"Tests for Snakes 1.4.0: handoff, regression, 3.7M-scenario matrix, break checks (DRAFT, not for deploy)",tests/snakes-2026-10-30,release/snakes-1.4.0,yes,2026-10-30,88,4311,0,none,PRODUCT_CODE
+corporate-snakes-and-ladders,6,Cloud run 3 raw test results for release/snakes-1.4.0,cloud/snakes-run3-results-2026-10-30,release/snakes-1.4.0,yes,2026-10-30,25,765,0,none,OTHER
+corporate-snakes-and-ladders,7,Tests: Snakes run 3 test-side fixes,tests/snakes-run3-fixes-2026-10-30,release/snakes-1.4.0,yes,2026-10-30,8,88,8,none,PRODUCT_CODE
+corporate-snakes-and-ladders,8,Tests: Snakes 1.4.1 audit fixes + TESTER_REPORT,tests/snakes-1.4.1-2026-10-30,release/snakes-1.4.0,yes,2026-10-30,42,1430,148,none,PRODUCT_CODE
+corporate-snakes-and-ladders,9,"Snakes 1.4.1 tests v3: rule tests, 1.05M ID matrix, 6 product defects",tests/snakes-1.4.1-v3-2026-10-31,fix/snakes-1.4.1-audit-2026-10-30,yes,2026-10-30,23,1864,20,none,PRODUCT_CODE
+corporate-snakes-and-ladders,10,"RUNNER_KEY: test sign-in, owner-test price and join-guard skip only with X-Runner-Key",rc/snakes-runner-2026-11-05,master,no,2026-11-05,341,9714,1906,none,PRODUCT_CODE
+corporate-snakes-and-ladders,12,"Milestone tie-break: square at arrival, not the current square",fix/milestone-tiebreak-2026-11-19,master,no,2026-11-19,3,34,3,none,PRODUCT_CODE
+corporate-snakes-and-ladders,13,"docs: KNOWLEDGE.md, CHANGELOG.md, VERSIONING-TODO.md (20 Nov 2026)",docs/knowledge-changelog-2026-11-20,master,no,2026-11-20,3,59,0,none,DOC_OR_PLAN
+corporate-snakes-and-ladders,14,"Owner rules v1.1 (version 1.5.1): invite by ID only, everything by itself, paid only by the console's notice",p1/owner-rules-v1-1,rc/snakes-runner-2026-11-05,no,2026-11-22,102,2327,320,none,PRODUCT_CODE
+corporate-snakes-and-ladders,15,Snakes: nickname check on name-only join (Games gap 1),cloud/nickname-name-only-2026-11-25,master,no,2026-11-25,5,73,3,none,PRODUCT_CODE
+corporate-snakes-and-ladders,16,"Snakes gaps of 24 Nov: name only, Retro/Modern look, own colours, AI manual, messages, one wording set, rules in one line (1.6.0)",cloud/snakes-gaps-2026-11-25,cloud/nickname-name-only-2026-11-25,yes,2026-11-25,448,16966,3936,none,PRODUCT_CODE
+corporate-snakes-and-ladders,17,"pt23: Snakes 2 PASS, 1.5.5 (audit M1: replay for climb, comeback and team prizes)",local/pt23-2026-11-25,p1/owner-rules-v1-1,no,2026-11-25,29,364,60,none,PRODUCT_CODE
+corporate-snakes-and-ladders,18,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,57,147,51,none,PRODUCT_CODE
+corporate-snakes-and-ladders,20,"Snakes and Ladders 1.5.6: payment only through the console (PAY_VIA_CONSOLE, default off)",seg3/snl-pay-via-console,local/pt23-2026-11-25,no,2026-11-27,31,2132,13,none,PRODUCT_CODE
+corporate-snakes-and-ladders,21,"Snakes and Ladders 1.5.7: SITE_HIDDEN switch (coming soon page, off by default)",k3/snl-site-hidden,seg3/snl-pay-via-console,no,2026-11-27,15,140,10,none,PRODUCT_CODE
+corporate-tambola,1,Cloud load-test results 2026-10-26 (work in progress),cloud/load-results-2026-10-26,cloud/test-tools,yes,2026-10-26,85,32397,37,none,PRODUCT_CODE
+corporate-tambola,2,Join limit: let one address (an office or hall) seat a whole paid game,claude/sleepy-maxwell-0os4q6,cloud/test-tools,yes,2026-10-26,2,30,10,none,PRODUCT_CODE
+corporate-tambola,3,Tests for rc/tambola-1.8.5 (test author deliverable),tests/tambola-rc185-2026-10-30,rc/tambola-1.8.5,yes,2026-10-30,53,1240,0,none,PRODUCT_CODE
+corporate-tambola,4,"Tests for Tambola 1.9.0 prizes (report: 5 product bugs found, 57 breaks proven, 1M-scenario matrix)",tests/tambola-1.9.0-prizes-2026-10-30,feat/tambola-1.9.0-prizes,yes,2026-10-30,76,2842,16,none,PRODUCT_CODE
+corporate-tambola,5,"Tambola rc 1.8.5 final tests: typecheck 0, audit fixes A to H, cleaning matrix",tests/tambola-rc185-final-2026-10-30,tests/tambola-rc185-merged-2026-10-30,yes,2026-10-30,37,1090,95,none,PRODUCT_CODE
+corporate-tambola,6,Tests: Tambola 1.9.0 prizes retest after fix round 1,tests/tambola-1.9.0-prizes-v2-2026-10-30,feat/tambola-1.9.0-prizes,yes,2026-10-30,101,4161,50,none,PRODUCT_CODE
+corporate-tambola,7,"SEO, social and AI-search pass for the public pages",feat/seo-2026-10-30,master,yes,2026-10-30,39,1159,214,none,PRODUCT_CODE
+corporate-tambola,8,"Tests for rc 1.8.5 (8cac314): R-end fixes, 7 browser-check-2 checks, 98 breaks",tests/tambola-rc185-final7-2026-10-30,tests/tambola-rc185-final6-2026-10-30,yes,2026-10-30,14,671,152,none,PRODUCT_CODE
+corporate-tambola,12,errorlog pull: default to housie.corporatetambola.com,errorlog/tambola-default-housie-2026-11-14,t99/setup-path-2026-11-13,no,2026-11-14,1,4,3,none,PRODUCT_CODE
+corporate-tambola,13,Tambola V2: twelve owner-approved changes (not deployed; docs/KNOWLEDGE),tambola-v2,t99/setup-path-2026-11-13,no,2026-11-14,78,4194,40,none,PRODUCT_CODE
+corporate-tambola,19,V2: remove an always-false ga check in clone keys (type error found by CI),boss16/v2-typefix-2026-11-16,tambola-v2,no,2026-11-16,1,1,1,none,PRODUCT_CODE
+corporate-tambola,21,"docs: evidence and release state, 17 Nov 2026",boss16/notes-evidence-state-2026-11-17,master,no,2026-11-17,1,35,0,success,DOC_OR_PLAN
+corporate-tambola,22,"Prize names: one shared ordinal helper (21st, 22nd, 23rd; 11th to 13th stay th)",fix/ordinal-suffix-2026-11-19,master,no,2026-11-19,14,94,16,success,PRODUCT_CODE
+corporate-tambola,23,F28: scratch card in the finale is revealed before the game ends (auto-mark on); G5a doc matches the code,fix/f28-scratch-finale-2026-11-19,master,no,2026-11-19,3,120,8,success,PRODUCT_CODE
+corporate-tambola,25,The limited AI key (cta_) may make the pay link,feat/cta-paylink-2026-11-20,master,no,2026-11-19,12,142,14,success,PRODUCT_CODE
+corporate-tambola,27,P1: Corporate Tambola full-lifecycle tests for all four start formats (draft),p1/tambola-lifecycle-tests,feat/id-invite-2026-11-20,yes,2026-11-20,14,1104,4,success,PRODUCT_CODE
+corporate-tambola,28,"docs: KNOWLEDGE.md, CHANGELOG.md, VERSIONING-TODO.md (20 Nov 2026)",docs/knowledge-changelog-2026-11-20,master,no,2026-11-20,3,60,0,success,DOC_OR_PLAN
+corporate-tambola,29,"Smoke test 20 Nov: owner steps 15 to 20 in all four start formats (698 cells, 10 defects, 8 fixed here)",claude/brave-davinci-xb2i04,p1/tambola-lifecycle-tests,yes,2026-11-20,41,1634,56,success,PRODUCT_CODE
+corporate-tambola,31,docs: 1.9.1 deploy record and live refusal reason,boss/deploy-record-1.9.1-2026-11-20,master,no,2026-11-20,3,10,1,success,DOC_OR_PLAN
+corporate-tambola,33,"docs: RCA mail deliverability (accepted by Resend, not seen in inbox)",boss/rca-mail-deliverability-2026-11-20,master,no,2026-11-20,2,95,0,success,DOC_OR_PLAN
+corporate-tambola,34,"Mail: two lanes, warm-up, send counter + 80% alert, delivery state per mail, do-not-mail list (v1.9.3)",claude/intelligent-mendel-gacbp5,boss/mail-fallback-cloudflare-1.9.2,yes,2026-11-20,19,1105,20,success,PRODUCT_CODE
+corporate-tambola,35,"250x10: ten 250-player games; fix Host number-picking hole, ordinal names, 365-day leftovers",claude/youthful-pasteur-jpgax0,master,yes,2026-11-20,26,2236,13,success,PRODUCT_CODE
+corporate-tambola,36,"Release 1.10.2: PRs #22, #23, #25 stacked on 1.10.1",fix/small-prs-on-1-10-1-2026-11-21,feat/id-invite-2026-11-20,yes,2026-11-21,32,383,38,success,PRODUCT_CODE
+corporate-tambola,37,"1.11.0: mail lanes + Resend quota handling (PR 34), Host number fix + ten 250-player games (PR 35), on 1.10.2",claude/charming-hamilton-3vhk6r,fix/small-prs-on-1-10-1-2026-11-21,yes,2026-11-21,47,3786,28,success,PRODUCT_CODE
+corporate-tambola,39,"Release 1.12.0: new prices with three cups (Small 2,999 / Medium 4,999 / Large 7,499) and five more sizes behind ""See more sizes""",p1/pricing-three-cups-2026-11-24,master,yes,2026-11-24,125,1613,800,success,PRODUCT_CODE
+corporate-tambola,40,"1.13.0: game alerts (notify me when this game begins), built and DARK",local/pt33-2026-11-25,master,no,2026-11-25,38,1599,29,success,PRODUCT_CODE
+corporate-tambola,41,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,63,388,61,success,PRODUCT_CODE
+corporate-tambola,63,"Start time must be in the future (owner rule, 11 Dec 2026)",fix/start-in-future-2026-12-11,master,no,2026-12-11,2,37,0,failure,PRODUCT_CODE
+corporate-tambola,65,docs(housie): record free_only and go-live facts in 1.17.14 release note,docs/housie-1.17.14-release-note-s-b2,master,no,2026-12-11,1,1,0,success,DOC_OR_PLAN
+corporate-tambola,70,ci: add pages build job,ci/pages-build-job,master,no,2026-12-13,1,11,0,success,OTHER
+corporate-tambola,71,fix(housie): step 1 comes back after a reload (BUG-HOUSIE-01),fix/housie-step1-reload-restore,master,no,2026-12-13,3,489,8,success,PRODUCT_CODE
+corporate-tambola,74,"fix(housie): step 1 comes back after a reload (BUG-HOUSIE-01), rebased on master",fix/housie-step1-reload-restore-r2,master,no,2026-12-17,9,834,13,success,PRODUCT_CODE
+corporate-tambola,75,docs(deploys): Housie 1.17.15 and 1.17.16 deploy and rollback ids,docs/deploys-housie-1.17.15-16,master,no,2026-12-17,1,14,0,success,DOC_OR_PLAN
+corporate-tambola,76,design(housie): alert for counted routes answering 503 (design only),design/counted-route-503-alert,master,no,2026-12-17,0,0,0,success,OTHER
+corporate-tambola,78,"fix(housie): reply check for the remaining game calls, fail-closed paid and payments, claim holds, game log, write timeouts (1.17.18)",fix/housie-reply-check-all-calls-r2,master,no,2026-12-18,34,1741,120,none,PRODUCT_CODE
+corporate-tic-tac-toe,1,Port platform-level changes from Corporate Tambola (2026-10-24),port/tambola-2026-10-24,local/base-2026-10-24,yes,2026-10-23,52,852,236,none,PRODUCT_CODE
+corporate-tic-tac-toe,2,"Website of Corporate Tic Tac Toe in the Corporate Games look (draft, not for deploy)",site/tictactoe-cloud-2026-10-29,boss/docs-2026-10-29,yes,2026-10-29,113,3203,1354,none,PRODUCT_CODE
+corporate-tic-tac-toe,3,"Test author run 2026-10-30: tests, matrix, break checks, findings (tests only)",tests/ttt-2026-10-30,claude/site-tictactoe-f9dd93,yes,2026-10-30,108,3097,2,none,PRODUCT_CODE
+corporate-tic-tac-toe,4,"Tests for 1.4.1: owner rules, 1.3M-input ID matrix, stale tests updated",tests/ttt-1.4.1-2026-10-30,fix/ttt-1.4.1-2026-10-30,yes,2026-10-30,25,508,76,none,PRODUCT_CODE
+corporate-tic-tac-toe,5,"Tests for Tic Tac Toe 1.4.1 (v3): owner-rule tests, 1.3M ID matrix, tester report",tests/ttt-1.4.1-v3-2026-10-31,fix/ttt-1.4.1-2026-10-30,yes,2026-10-30,29,791,77,none,PRODUCT_CODE
+corporate-tic-tac-toe,8,"docs: KNOWLEDGE.md, CHANGELOG.md, VERSIONING-TODO.md (20 Nov 2026)",docs/knowledge-changelog-2026-11-20,master,no,2026-11-20,3,59,0,none,DOC_OR_PLAN
+corporate-tic-tac-toe,9,"Console pay-step contract: payInfo, repeatable markPaid, PAY_VIA_CONSOLE, CSP (v1.4.2, dark)",feat/ttt-console-pay-step-2026-11-20,master,no,2026-11-20,508,22066,2176,none,PRODUCT_CODE
+corporate-tic-tac-toe,10,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,44,106,43,none,PRODUCT_CODE
+corporate-tic-tac-toe,12,"Tic Tac Toe 1.6.5: payment only through the console (PAY_VIA_CONSOLE, default off)",seg3/ttt-pay-via-console,feat/ttt-console-pay-step-2026-11-20,no,2026-11-27,18,160,25,none,PRODUCT_CODE
+corporate-tic-tac-toe,13,"Tic Tac Toe 1.6.6: SITE_HIDDEN switch (coming soon page, off by default)",k3/ttt-site-hidden,seg3/ttt-pay-via-console,no,2026-11-27,14,138,9,none,PRODUCT_CODE
+daily-marketing-activities,5,v0.4.1: brand products in the registry,feat/v0.4.1-brand-products,main,no,2026-12-04,8,35,6,none,PRODUCT_CODE
+games-t99-cloud,1,"t99: machine-wide set-up gate (stagger set-ups, cool-down after busy)",t99/setup-gate-2026-11-13,main,no,2026-11-13,4,60,0,none,PRODUCT_CODE
+itservices-site,2,"Add version history, full version.json fields and bump rules (on top of 0.2.0)",claude/trusting-feynman-6roe4i,master,yes,2026-11-21,3,71,2,none,OTHER
+itservices-site,3,"IT Services mail: second route through Cloudflare Email, shipped dark (0.2.0)",local/pt27-2026-11-25,deploy/mnp-credit-orders-2026-11-20,no,2026-11-25,9,577,11,none,PRODUCT_CODE
+itservices-site,4,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,5,82,3,none,PRODUCT_CODE
+itservices-site,14,"fix(ITS): credit order claims, deploy order, dead-credit list (0.3.3, not deployed)",fix/its-order-race-dead-alert,master,no,2026-12-20,14,1011,26,success,PRODUCT_CODE
+jyotish-engine,1,Owner planet sign negatives + colour remedies table and engine (v0.1.0),claude/peaceful-dijkstra-j38si6,main,yes,2026-11-21,21,1268,1,success,PRODUCT_CODE
+jyotish-engine,2,"Verified reference charts (jagannathahora.com): schema, loader, test",jy/verified-charts-2026-11-22,main,no,2026-11-22,9,619,1,success,PRODUCT_CODE
+jyotish-engine,3,"Owner colour rules of 23 Nov 2026: use/avoid, D1 Final, D9 validation, blends (v0.3.0)",claude/wonderful-meitner-0vbhk7,claude/peaceful-dijkstra-j38si6,yes,2026-11-23,15,856,5,success,PRODUCT_CODE
+jyotish-engine,4,Owner colour + aspect calculator (rules of 23 Nov 2026),calc/owner-rules-calculator-2026-11-23,main,no,2026-11-23,9,3064,1,success,PRODUCT_CODE
+jyotish-engine,5,Aspect strength: final % = (P1+P2+P3+P4)/4 (P4 Lal Kitab pending),jy/aspects-2026-11-23,main,no,2026-11-23,10,383,2,success,PRODUCT_CODE
+jyotish-engine,11,"fix(P11): audit-2 defects: machine paths, loader, changelog (v0.1.2)",fix/p11-audit2-defects-2026-12-12,main,no,2026-12-12,6,113,77,success,PRODUCT_CODE
+marketing-ledger,1,"Moneypenny Chat: journey recording, consent, integration contract, console-voice Q&A (P1 28-30)",p1/moneypenny-chat-journey,main,yes,2026-11-20,40,1481,141,none,PRODUCT_CODE
+marketing-ledger,21,boss: audit queue 22 Nov 20:45 IST,boss/audit-queue-2026-11-22-2040,main,no,2026-11-22,2,23,1,none,DOC_OR_PLAN
+marketing-ledger,24,boss: tick queue note,boss/tick-2235ist,main,no,2026-11-22,2,7,1,none,DOC_OR_PLAN
+marketing-ledger,34,tick 23 Nov 07:10Z: 23/50,tick-0710z,main,no,2026-11-23,1,1,1,none,DOC_OR_PLAN
+marketing-ledger,57,tick 24 Nov 03:40,tick-0340,main,no,2026-11-24,1,3,0,none,DOC_OR_PLAN
+marketing-ledger,60,tick 05:10,tick-0510,main,no,2026-11-24,2,6,0,none,DOC_OR_PLAN
+marketing-ledger,75,tick 24 Nov 16:06 UTC: 23/50,tick-24nov-1606,main,no,2026-11-24,1,2,0,none,DOC_OR_PLAN
+marketing-ledger,79,tick 24 Nov 20:36 UTC: 23/50,tick-1795550738,main,no,2026-11-24,1,2,0,none,DOC_OR_PLAN
+marketing-ledger,80,Ledger: Home 2.2.1 and Console 0.4.1 live,ledger/hide3-home-console-2026-11-27,main,no,2026-11-27,2,13,0,none,DOC_OR_PLAN
+meeting,1,"M2: meetings gateway 0.1.0 (one gateway, HOA US and RWA IN)",feat/m2-meeting-gateway,main,no,2026-12-10,5,94,0,none,PRODUCT_CODE
+mom-app,2,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,main,no,2026-11-25,7,55,6,success,PRODUCT_CODE
+moneypenny,1,Add mandatory version files (live version 0.4.1),claude/sharp-johnson-b2a62v,master,yes,2026-11-21,4,64,3,success,OTHER
+moneypenny,2,"Moneypenny 0.6.0: go-live preparation (joined with 0.5.0), not deployed",claude/intelligent-thompson-tynizi,master,yes,2026-11-21,16,847,11,success,PRODUCT_CODE
+moneypenny,3,Payee registry and per-product routing (F1-F2),cloud/payee-f1-f2-2026-11-25,claude/intelligent-thompson-tynizi,no,2026-11-24,41,5879,25,success,PRODUCT_CODE
+moneypenny,6,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,4,42,1,success,PRODUCT_CODE
+moneypenny,17,"fix(P04): exchange-rate refresh wired to a cron (v0.5.6, not deployed)",fix/p04-fx-refresh-wiring-2026-12-12,master,no,2026-12-12,13,191,25,success,PRODUCT_CODE
+moneypenny-chat,1,"Moneypenny Chat C1-C3: foundation, decisions, secrets scan",cloud/chat-c1-c3-2026-11-25,main,no,2026-11-24,124,7957,0,none,PRODUCT_CODE
+monopoly,2,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,main,no,2026-11-25,7,55,6,success,PRODUCT_CODE
+ops-register,3,"records: Phase 2 fixes on branches (CMPL, PRJX 0.3.0 candidates), not merged",registry/phase2-2026-12-09,master,no,2026-12-09,4,576,558,none,DOC_OR_PLAN
+ops-register,5,AUD-P567-2026-12-10-001: P5/P6/P7 audit and 100-step plans,docs/aud-p567-2026-12-10,master,no,2026-12-10,52,1815,9,none,OTHER
+ops-register,7,audit: version reconciliation 10 Dec 2026 (read-only),registry/version-reconcile-2026-12-10,master,no,2026-12-10,1,22,0,none,DOC_OR_PLAN
+ops-register,9,registry: compliance-tracker instruction trim (PR #2228) and P8/P9 status,docs/ct-trim-and-p89-status-2026-12-10,main,no,2026-12-10,2,7,0,none,DOC_OR_PLAN
+ops-register,15,"registry: startup.rajatsir.com 1.4.0 (built, not deployed): version, date, change note",docs/registry-rajatsir-1.4.0-2026-12-10,main,no,2026-12-10,2,47,32,none,DOC_OR_PLAN
+ops-register,31,docs(ops): 24h plan for the four priority sessions (0.2.0),coord/sessions-24h-2026-12-11,master,no,2026-12-11,18,1270,0,none,OTHER
+ops-register,38,VDRW 46 closed: palette test (vastu-draw PR 8); CL-VDRW refreshed,reminder/2026-12-11-i,master,no,2026-12-11,3,3,3,none,DOC_OR_PLAN
+ops-register,39,LALKTB 68 partial: IST offset is fixed at 5.5 from the caller; CL-LALKTB refreshed,reminder/2026-12-11-j,master,no,2026-12-11,2,2,2,none,DOC_OR_PLAN
+ops-register,40,"REG-WORKLOG: S-D work of 11 Dec 2026 (merges, tests, device results, D1 check)",reminder/2026-12-11-k,master,no,2026-12-11,2,18,0,none,DOC_OR_PLAN
+ops-register,41,"registry: S-C 11 Dec 2026 update (projexa #509 live, PR 507 status, startup 1.4.0 live, R-40)",docs/s-c-registry-2026-12-11,main,no,2026-12-11,2,44,32,none,DOC_OR_PLAN
+ops-register,42,"audit(S-A): KAM mail stop 1 Dec, failed reservations explained (11 Dec)",docs/S-A-kam-sends-and-failed-reservations-2026-12-11,master,no,2026-12-11,1,32,0,none,DOC_OR_PLAN
+ops-register,44,registry(housie): 1.17.14 DEPLOY-PRE-RECORD and release rows,registry/housie-1.17.14-pre-record,master,no,2026-12-11,2,3,0,none,DOC_OR_PLAN
+ops-register,65,docs(P05): record DEC-P05-004 (Home Terms wording),docs/p05-dec-004,master,no,2026-12-12,1,1,0,none,DOC_OR_PLAN
+ops-register,159,docs(P08): DEC rows for owner relay and R-93 closure route,docs/p08-dec-owner-approval,master,no,2026-12-12,1,33,87,none,DOC_OR_PLAN
+ops-register,198,"docs(P08): CI evidence batch 2 (R-96, R-99, R-100, R-C16 verified; 93 of 111)",docs/p08-ci-evidence-batch2,master,no,2026-12-13,2,20,8,none,DOC_OR_PLAN
+ops-register,206,"docs(P06): app deploy plan (exact migrations 0001-0010, pre-check, rollback, live check)",docs/p06-app-deploy-plan-2026-12-13,master,no,2026-12-13,1,51,37,none,DOC_OR_PLAN
+ops-register,207,docs(P07): go-live plan for the owner (nothing applied),docs/p07-go-live-plan-2026-12-13,master,no,2026-12-13,1,135,0,none,DOC_OR_PLAN
+ops-register,208,"docs(P07): DEC-P07-011, migrations applied to verdian-ai, verification and rollback",docs/p07-migrations-applied-dec-2026-12-13,master,no,2026-12-13,2,6,0,none,DOC_OR_PLAN
+ops-register,212,docs(P05): RCA draft: organizer save and draft load (partial),docs/p05-rca-organizer-save,master,no,2026-12-13,1,72,0,none,DOC_OR_PLAN
+ops-register,235,"docs(P08): releases.csv row CHG-PRJX-20261213-492 (unverified-deploy, not released)",docs/p08-release-csv-492,master,no,2026-12-13,1,1,0,none,DOC_OR_PLAN
+ops-register,346,governance(ux): owner UX standard for all products and Fable review brief,ux/owner-standard-2026-12-23,master,no,2026-12-23,2,69,0,none,DOC_OR_PLAN
+partner-circle,1,"Partner Circle v1: sales, payouts, schemes, hardening (audit pass 5 fixes)",feat/partner-circle-v1,main,no,2026-11-21,76,10626,1439,success,PRODUCT_CODE
+partner-circle,3,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,main,no,2026-11-25,4,27,1,none,PRODUCT_CODE
+projexa,249,"R-60 Env-1 Playwright spec: BOQ amounts show AED, not rupee (proof-of-concept for 11 similarly-blocked requirements)",w-gap/r60-env1-boq-currency-spec,main,no,2026-09-10,1,53,0,success,PRODUCT_CODE
+projexa,251,"W-TEST: six route-level/Env-1 specs for R-21,22,23,24,33,C13 (D82/D83)",w-test/env1-specs-r21-22-23-24-33-c13,main,no,2026-09-10,4,408,0,success,PRODUCT_CODE
+projexa,324,feat(phone-node): run PROJEXA on Samsung M02s phones (Termux) as micro-servers,feat/phone-node,main,no,2026-09-26,15,565,0,failure,PRODUCT_CODE
+projexa,469,"Audit fixes: offline log noise, BOQ Approve role, one-shot rejection card",fix/audit-1021-logs-approve-toast,main,no,2026-10-20,13,330,30,failure,PRODUCT_CODE
+projexa,500,boss16: unit tests for Sumeet R-24/R-21 compare flags and R-50 cost-hidden (DO NOT MERGE),boss16/projexa-sumeet-tests,main,yes,2026-11-16,4,176,13,success,PRODUCT_CODE
+projexa,502,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,main,no,2026-11-25,13,95,9,success,PRODUCT_CODE
+projexa,506,"PROJEXA 0.2.3: token routes noindex + 4xx, softer wording, 139 mark - owner deploys",projexa-0.2.3,main,no,2026-12-03,34,590,60,failure,PRODUCT_CODE
+projexa,524,"docs(testing): testing history, 18 Oct to 17 Dec 2026",docs/testing-history-2026-12-17,main,no,2026-12-17,1,109,0,failure,DOC_OR_PLAN
+proof-forge,2,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,13,44,7,success,PRODUCT_CODE
+rajatsir-site,14,docs(rajatsir): support steps and short user guide (drafts for owner review),docs/p09-support-guide-2026-12-12,release/1.4.0-startupcoach-2026-12-10,no,2026-12-12,2,50,0,none,DOC_OR_PLAN
+rajatsir-site,24,"release 1.4.6: audit P09-A1 fixes F02, F03, F04, F05, F07 (P09)",p09/release-1.4.6,master,no,2026-12-18,73,2520,499,success,PRODUCT_CODE
+rajatsir-site,26,v1.5.0: college seminar series + founder consultation home; remove state and Bangladesh wording,p09/college-seminar-founder-consult-home,master,no,2026-12-20,20,225,188,none,PRODUCT_CODE
+rajatsir-site,27,"fix(rajatsir): remove draft legal pages and personal contact details (1.4.5.1, not deployed)",hotfix/p09-remove-draft-legal-pages,master,no,2026-12-20,31,370,200,success,PRODUCT_CODE
+startup-coach-site,2,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,master,no,2026-11-25,13,46,7,none,PRODUCT_CODE
+townhall-records,1,Add Voter List (self-contained /voter-list) with knowledge pack,feat/voter-list-v1,townhall-items-2026-11-02,no,2026-11-14,126,9921,0,none,PRODUCT_CODE
+townhall-records,5,"Townhall Records home page: offline and online, from the association's point of view (version 0.2.2)",site/townhall-home-2026-11-25,p1/mark-139-2026-11-25,no,2026-11-25,11,179,68,none,PRODUCT_CODE
+townhall-records,27,"Townhall: verifier bundle rebuild, test type fixes, API test run",fix/townhall-tests-2026-12-11,townhall-items-2026-11-02,no,2026-12-11,4,19,3,none,PRODUCT_CODE
+townhall-records,29,fix(townhall): app 0.3.8 mask officials on public JSON and public routes (DEC-P06-017),fix/townhall-app-038-mask-public,fix/townhall-owner-rulings-2026-12-11,no,2026-12-12,12,156,15,failure,PRODUCT_CODE
+townhall-records,32,"fix(TOWNHALL): Townhall fixes 0.3.10 (wording, generic erase text, official free-text masking, staff reset cap)",townhall-fixes-2026-12-14,townhall-089-retention-copy,no,2026-12-14,23,1050,100,success,PRODUCT_CODE
+townhall-records,36,"docs(testing): testing history, 18 Oct to 17 Dec 2026",docs/testing-history-2026-12-17,townhall-items-2026-11-02,no,2026-12-17,2,99,0,success,DOC_OR_PLAN
+vastu-draw,10,docs: short user guide (R1 row 96); no app change,docs/user-guide-2026-12-11,main,no,2026-12-11,1,27,0,success,DOC_OR_PLAN
+veda-advisors,2,build(deps): bump actions/upload-artifact from 4 to 7,dependabot/github_actions/actions/upload-artifact-7,main,no,2026-06-26,1,2,2,success,OTHER
+veda-advisors,3,build(deps): bump actions/checkout from 4 to 7,dependabot/github_actions/actions/checkout-7,main,no,2026-06-26,3,12,12,success,OTHER
+veda-advisors,4,build(deps): bump github/codeql-action from 3 to 4,dependabot/github_actions/github/codeql-action-4,main,no,2026-06-26,1,3,3,failure,OTHER
+veda-advisors,6,build(deps-dev): bump the development-dependencies group across 1 directory with 2 updates,dependabot/npm_and_yarn/development-dependencies-f78d11ff7d,main,no,2026-06-26,1,2,2,failure,OTHER
+veda-advisors,8,"VEDABOSS Workflow Batch 1: CI hygiene, API surface, app polish, docs, DB schema",chore/vedaboss-workflow-batch-1,main,no,2026-06-27,16,1277,31,failure,PRODUCT_CODE
+veda-advisors,12,build(deps): bump gitleaks/gitleaks-action from 2 to 3,dependabot/github_actions/gitleaks/gitleaks-action-3,main,no,2026-06-29,1,2,2,success,OTHER
+veda-advisors,15,docs: AI governance baseline (adapted from compliance-tracker),governance/foundation-port,main,no,2026-07-11,2,265,12,success,DOC_OR_PLAN
+veda-advisors,16,Add mechanically-generated FUNCTION_CATALOG.json,docs/function-catalog-2026-07-20,main,no,2026-07-20,2,193,0,success,PRODUCT_CODE
+veda-advisors,17,build(deps): bump the production-dependencies group across 1 directory with 12 updates,dependabot/npm_and_yarn/production-dependencies-cc672f0f6a,main,no,2026-08-10,1,12,12,failure,OTHER
+veda-advisors,18,docs(AGENTS): add Search-Reuse Discipline section,worker/task-20260814-043409-search-reuse-discipline,main,no,2026-08-14,3,234,0,success,PRODUCT_CODE
+veridian-ai-os,4,"docs: extend search guidance -- never find over root fs, never grep for a UMR id (UMR-20260806-103641-2a1f)",docs/hard-rule3-correction-find-root-and-umr-grep-guidance-umr20260806103641-2a1f,main,no,2026-08-06,15,14245,50,none,PRODUCT_CODE
+veridian-ai-os,5,"zai gtm audit: collapse P1-BLOCKER-001/P8-CB-01 known duplicate (tranche-1 step 1, UMR-20260806-144454-d00c)",zai-gtm-tranche1-collapse-blocker-umr-20260806-144454-d00c,main,no,2026-08-06,3,666,310,none,PRODUCT_CODE
+veridian-ai-os,6,PLATFORM INTEGRITY: worker units exit 0 but umr_tasks rows are never written back off running,worker/task-20260807-052027-platform-integrity--worker-units-exit-0,main,no,2026-08-07,2,857,0,none,OTHER
+veridian-ai-os,14,Add live-checkout drift guard to recurring self-check (task-20260814-033917),worker/task-20260814-033917-live-checkout-drift-guard,main,no,2026-08-14,1,38,0,none,PRODUCT_CODE
+veridian-ai-os,16,Enumerate and deduplicate all pendency since mid July into one master list,worker/task-20260817-130826-enumerate-and-deduplicate-all-pendency-s,main,no,2026-08-17,25,82227,14,none,PRODUCT_CODE
+veridian-ai-os,17,Close every item on the master pendency list through the single gate,worker/task-20260817-132903-close-every-item-on-the-master-pendency,main,no,2026-08-17,8,17120,14,none,PRODUCT_CODE
+veridian-ai-os,21,"Reclaim terminal-task workspace disk space (recurrence of UMR-20260807-075748-3f33, disk at 93%, 2303 task dirs now vs 1582 then)",worker/task-20260817-184059-reclaim-terminal-task-workspace-disk-spa,main,no,2026-08-17,8,735,1,none,PRODUCT_CODE
+veridian-bridge,1,"bridge: R34 refresh — point 155/182 fixes, E-122 logged, secret redacted",claude/fchecklist-auth-setup-g6o8qr,main,yes,2026-08-23,12,31207,2426,none,OTHER
+veridian-dpdp,3,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,main,no,2026-11-25,112,616,17,failure,PRODUCT_CODE
+veridian-dpdp,5,"DPDP: phase 1 spec for consent and email (draft, docs only)",docs/dpdp-consent-email-spec-2026-12-11,main,yes,2026-12-11,1,42,0,none,DOC_OR_PLAN
+veridian-dpdp,6,"DPDP app resync from the source, without internal docs (fixes main CI)",resync/dpdp-app-no-internal-2026-12-10,main,no,2026-12-11,318,7141,30368,failure,PRODUCT_CODE
+veridian-dpdp,11,pricing: trial pack and online payment labelled not yet available (flow gap D03),feat/p07-pricing-not-yet-2026-12-12,main,no,2026-12-12,1,2,2,success,PRODUCT_CODE
+veridian-dpdp,14,Release 0.2.8 (on PR 11): payment not switched on yet on every page; version 0.2.8,feat/p07-release-0-2-8,feat/p07-pricing-not-yet-2026-12-12,no,2026-12-12,36,426,60,success,PRODUCT_CODE
+veridian-dpdp,41,"fix(P07): step 82 item 4, RESTORE option (Next.js-host allow list and test restored)",fix/p07-step82-item4-restore-2026-12-13,main,no,2026-12-13,2,64,4,success,PRODUCT_CODE
+veridian-dpdp,42,"docs(P07): step 82 item 4, ACCEPT option (owner picks ACCEPT or RESTORE)",docs/p07-step82-item4-accept-2026-12-13,main,no,2026-12-13,1,4,1,none,DOC_OR_PLAN
+veridian-dpdp,45,docs(P07): owner decision D3 (registered-recipient list) on the owner list,docs/p07-d3-recipient-list-2026-12-13,main,no,2026-12-13,1,8,0,none,DOC_OR_PLAN
+veridian-dpdp,55,fix(P07): invite codes and client owners need approval (0.3.2),fix/dpdp-invite-pending-approval,main,no,2026-12-20,55,3326,71,success,PRODUCT_CODE
+veridian-dpdp,56,"feat(dpdp): BRD batch 1 - hash consent token, GO designation, 30-day default, 09:00 IST proposal",feat/dpdp-brd-batch1,main,no,2026-12-21,38,668,38,success,PRODUCT_CODE
+veridian-dpdp,59,feat(P07): BRD batch 1 rebased on PR 55 (version 0.4.0; supersedes PR 55 and PR 56 once merged),pr56-rebased-2026-12-21,main,no,2026-12-21,68,4278,76,success,PRODUCT_CODE
+veridian-scripts,8,feat: add entity/relation coordination graph to superboss-register.py,feat/coordination-graph-entity-relation,main,no,2026-08-01,4,484,0,none,PRODUCT_CODE
+veridian-scripts,72,"Close a real fabrication loophole, not_applicable_confirmed must come from a real re-runnable audit script, never an AI narrative",worker/task-20260805-161157-close-a-real-fabrication-loophole--not-a,main,no,2026-08-05,4,517,158,none,PRODUCT_CODE
+veridian-scripts,190,chore(scripts): preserve session_metadata_sync.py + sweep_awaiting_approval.py found during scripts-dir reconciliation,preserve/scripts-dir-reconciliation-umr20260806160208-2482,main,no,2026-08-06,2,350,0,none,PRODUCT_CODE
+veridian-scripts,204,"test: first real batch of load-bearing script tests (47/148 -> 57/150), UMR-20260806-175915-8f47",worker/umr8f47-test-batch-load-bearing,main,no,2026-08-06,9,1359,114,none,PRODUCT_CODE
+veridian-scripts,213,fix(orchestrator): mirror prompt-os-resolver.ts + orchestra-execution-logger.ts + direct find_code.sh call,worker/task-20260806-192043-precise-correction-based-on-real-direct,worker/task-20260806-181155-amendment--close-three-real-gaps--submis,no,2026-08-06,5,917,120,none,PRODUCT_CODE
+veridian-scripts,357,fix: rewire 24 hazard sites to delegate to resolve_superboss_db_path() (UMR-20260813-130245-6a26),fix/register-path-resolution-decoy-cleanup-umr20260813130245-6a26,main,no,2026-08-14,24,645,132,none,PRODUCT_CODE
+veridian-scripts,416,"fix(dispatch): land next_queued_task stale-skip gate (UMR-20260806-151638-48cc, RCA of UMR-20260806-083251-604c)",worker/task-20260815-134035-rca--umr-20260806-083251-604c-killed,main,no,2026-08-15,4,411,7,none,PRODUCT_CODE
+veridian-scripts,435,sweep-adopt-veridian-scripts-213-fix-orchestrator-mirror-prompt-os-resolv,worker/task-20260806-192043-precise-correction-based-on-real-direct,main,no,2026-08-16,5,1996,159,none,PRODUCT_CODE
+veridian-scripts,446,Establish ground truth for every non-terminal row in the work register,worker/task-20260817-045523-establish-ground-truth-for-every-non-ter,main,no,2026-08-17,10,626,1,none,PRODUCT_CODE
+veridian-ui-kit,28,test(screens): regression test for R55_PERMITS_ROW_KEYBOARD_UNREACHABLE_01,r62-b7-shared-ui-kit-regression-tests,master,no,2026-08-28,3,177,0,none,PRODUCT_CODE
+voter-list,8,Mark 139 at the top centre of every page (6px bold),p1/mark-139-2026-11-25,main,no,2026-11-25,9,53,6,success,PRODUCT_CODE
