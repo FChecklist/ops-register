@@ -215,6 +215,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | templates/SCREEN_REGISTER_TEMPLATE.md | CANONICAL (new, template) | Template: screen register and per-screen checks (USB) |
 | templates/TRACEABILITY_MATRIX_TEMPLATE.md | CANONICAL (new, template) | Template: requirement to component to rule to test to result matrix (USB) |
 | templates/LOGIC_DOCS_TEMPLATE.md | CANONICAL (new, template) | Template: one logic file with 6 sections: processing, business logic, business rules links, conditional scenarios, workflows, calculations (USB) |
+| audit-reports/SCRAP-DELETE-LIST-2026-12-23/delete-list.csv | CANONICAL (pending owner yes) | Exact list of scrap repos and files (Infisuite, SAP, Odoo, Zoho, Cityline, Billstack, BharatNet reverse-engineering) to delete after owner confirmation: 4 repos, 58 files |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
