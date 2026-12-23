@@ -261,6 +261,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-itservices-15.md | CANONICAL | Independent audit (PASS) of itservices-site PR 15 (payment safeguard tests) on head ce0944e |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/payment-safeguard-findings.md | CANONICAL | Six payment-path findings pinned by itservices-site PR 15 tests (evidence for ChatGPT risk 2); nothing fixed |
 | audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-83-round1-FAIL.md | CANONICAL | Independent audit (FAIL, 2 Major) of corporate-tambola PR 83 round 1, head 9eababc; a fix round follows |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-home-30.md | CANONICAL | Independent audit (PASS on merge mechanics) of corporate-home PR 30, merging the live 2.6.6 line into the default branch; refund-wording decision for the owner |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-home-31.md | CANONICAL | Independent audit (PASS) of corporate-home PR 31, the fixes stacked on PR 30 (2.6.7) |
+| audit-reports/PHASE1-WAVE2-2026-12-23/builds/builder-corporate-home-live.csv | CANONICAL | Builder outcome per row for home PR 31 (24 rows) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/SUMMARY.md | CANONICAL | Read-only live checks of 333 owner-only rows: 26 PASS, 7 FAIL, 300 NOT_VERIFIABLE; 27 rows to AUDITED, 6 held with real findings |
 | audit-reports/PHASE1-WAVE2-2026-12-23/live-checks/live-check-results.csv | CANONICAL | Row detail of the 333 live checks (claim, verdict, URL evidence with date, how the row was read) |
 
