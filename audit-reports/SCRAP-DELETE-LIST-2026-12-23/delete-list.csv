@@ -1,6 +1,6 @@
 scope,repo,path,reason,action,status
-repo,infisuite-reverse-engineering,(whole repository),reverse-engineering or SAP scrap repository (owner: not needed),delete repository (needs delete_repo scope),pending owner yes
-repo,zai-sap-reports-queue,(whole repository),reverse-engineering or SAP scrap repository (owner: not needed),delete repository (needs delete_repo scope),pending owner yes
+repo,infisuite-reverse-engineering,(whole repository),reverse-engineering or SAP scrap repository (owner: not needed),delete repository (needs delete_repo scope),DELETED 23 Dec 2026 on owner order
+repo,zai-sap-reports-queue,(whole repository),reverse-engineering or SAP scrap repository (owner: not needed),delete repository (needs delete_repo scope),DELETED 23 Dec 2026 on owner order
 repo,odoo-reverse-engineering,(whole repository),reverse-engineering or SAP scrap repository (owner: not needed),delete repository (needs delete_repo scope),pending owner yes
 repo,zoho-reverse-engineering,(whole repository),reverse-engineering or SAP scrap repository (owner: not needed),delete repository (needs delete_repo scope),pending owner yes
 file,compliance-tracker,ai-os/reference/odoo-crm-fields.md,scrap or reverse-engineering material (owner: not needed),delete file via PR (owner A to merge),pending owner yes
