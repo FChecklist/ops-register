@@ -250,3 +250,4 @@ vastu-draw.pages.dev,post-deploy live check,3,2026-12-25,5e8f3c23a9ff44d41e9795f
 "corporate-bingo PR 50, head dc25de8f",independent audit,unverified,unverified,dc25de8fc22e342b136e6ffd1303225900acb26c,PASS,unverified
 "itservices-site PR 21, head 7c1a9751 (feature flag off)",independent audit and local unit tests (bun test),263 of 263 pass (local bun test),unverified,7c1a97519a104e887aec2a98b20b1dc2db122f62,PASS,unverified
 "corporate-console PR 46, head 1490ef58 (open, not merged)",independent audit,unverified,unverified,1490ef580f33a1bd6dfac343929214f07ff6fe59,PASS,unverified
+"corporate-home PR 35 (2.6.10), head a468a1fd",independent audit,unverified,unverified,a468a1fd10aca723450b855b8cc84506a97e90bc,PASS,unverified
