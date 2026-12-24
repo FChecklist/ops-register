@@ -1,0 +1,119 @@
+AUDIT: FAIL 717f360bd8c68bbadc66624e409ea334fda2e008
+Head audited: 717f360bd8c68bbadc66624e409ea334fda2e008 (independent session)
+
+Repository FChecklist/corporate-bingo, pull request 44 (WO-14b, version 1.9.5), base master e5583f23ca9f36eb349cdd20b884737d3d62756a. Head and base confirmed with `gh pr view`. Two commits, no force-push event on the PR. Read-only audit: nothing pushed, merged, commented, deployed or edited in the repository. No personal value is printed in this file; fixture values are named by position only.
+
+Short answer: the privacy change itself is real and proven (no participant name or mobile number reaches the report data, the PDF, the mail or the report page, including a copy stored before 1.9.5). The verdict is FAIL because of one honesty fault the builder did not mention: the organizer's console still promises that the report holds "every name and mobile number". One line to fix.
+
+## Findings
+
+### Critical
+None.
+
+### Major
+MJ1. The organizer's console still promises names and mobile numbers in the report. `apps/web/public/zc.js` line 870 (not in the diff, not mentioned in the PR body, CHANGELOG or builder note): the block "The game has begun" tells the organizer "When the game ends, the complete report is e-mailed to you as a PDF: when it started, how many people at each stage, every prize and winner, who invited whom, all statistics, and every name and mobile number."
+- After this PR that sentence is false. The builder removed the same promise from the report mail (`lifecycle.ts` line 289) and from the AI note (`worker.ts` line 2168) but left it on the screen every organizer sees during the game.
+- Why it matters: before 1.9.5 the report was the organizer's own copy of the people list. An organizer who reads this line will expect the list in the report, and the list is auto-deleted within 24 hours. That cannot be undone.
+- The same line also says the report "is e-mailed to you as a PDF"; the mail carries a link only (older fault, same line).
+- No test pins this sentence, so the test run stays green with the false promise in place.
+- Fix: cut "and every name and mobile number" (and say a link is e-mailed), and add an assertion for it to `report-no-rows.test.ts`.
+
+### Medium
+MD1. Three sentences still tell the organizer that the PDF is "the only copy" of the people's data, which it no longer holds.
+- `apps/edge/src/lifecycle.ts` line 292 (report mail, a line this PR edited): "the participants' details are auto-deleted at ... Please open it and save the PDF before then: it is the only copy of this data once the copy held by Corporate Bingo is auto-deleted."
+- `apps/edge/src/report-layout.ts` line 209 (people part of a big game, edited in this PR): "All data about the people is auto-deleted from the system by ... Keep these PDFs safe: they are the only copy."
+- `apps/edge/src/report-layout.ts` line 58 (edited in this PR): "This PDF is the complete record of your game ... it is the only copy of this data that exists once the copy held by Corporate Bingo is auto-deleted." The PDF has no game log lines, and the winners record and the game log stay for 365 days, so "complete record" and "only copy" are both loose.
+- Read together with MJ1 these lines lead the organizer to believe the PDF preserves the participants' details. Reword or cut.
+
+MD2. The invite tree is still one line for every participant (by card seat). `apps/edge/src/report-layout.ts` line 183; the changed `privacy.test.ts` big-game test pins "every seat once" (1,620 lines for 1,620 people). Each line carries the seat, the role, who admitted the person and "(removed)".
+- No name or number is on the line (proven below). But Terms 3.4 says the report "has no row for any individual participant" and the commit title says "no row for any participant". A line per seat is a row per participant under a seat number.
+- A seat can be tied back to a person for a winner for 365 days (the prize record keeps the confirmed name and mobile number against the seat) and for everyone while the participant records exist (up to 24 hours).
+- The tracker row REG-S0396 lists "the invite tree" as report content, so this is for the owner to rule on, not a plain defect: keep the tree by seat, or reduce it to counts.
+
+### Minor
+MN1. Other texts still describe the report as holding names and numbers (not changed): `docs/AI_WORK_PROMPT_ORGANIZER.md` line 337 ("The report holds every name and number: share it carefully") and line 44, `docs/AI_LINK.md` line 69, `apps/web/public/zc.js` line 673 (the hidden-names note lists "the report"), and the trailing comment at `apps/edge/src/worker.ts` line 2168.
+MN2. Report mail line 289 says "every prize and who won it"; the report shows a card seat, not who.
+MN3. Test gaps found by mutation (all on a copy; see section h):
+- Data sent to the report page for the winners (`part=base`) is not scanned for a name or number. A mutation that put a name and a number on each winner in that data (not printed) passed every test. `privacy.test.ts` checks only the people part for `"name"` / `"phone"`.
+- The stored working copy (`kv rptc/...`) is never opened in a test. A mutation that stored a name in it again (stripped on the way out) passed every test. The only guard is a source-text check that `lifecycle.ts` does not contain the word `openPii`.
+- The closed-link message ("...have been auto-deleted...", `lifecycle.ts` line 319) is not pinned; changing it back to "deleted" passed every test.
+- The fifth test of the new file is a source-text check only (it reads `lifecycle.ts` and `report.js` as text). The mail text itself is checked for real in `privacy.test.ts`, so the mail part is covered there.
+- No test has a Host or Co-host label, so nothing shows what the label prints.
+MN4. The "only these are kept for 365 days" lists in the report (`report-layout.ts` lines 63 and 150) and the mail (`lifecycle.ts` line 295) do not name the game log, which is also kept 365 days. Older text, not changed here; it bears on REG-S1460.
+MN5. `apps/edge/src/releases.json` top entry has `"commit": "unverified"` (allowed by the rule "unverified, never a guess"; fill after merge).
+MN6. Cosmetic, older: in the winners table the headings and cells are cut ("At c..", "Agreed..", "particip..") and the "Prize given" date is cut after the month, so the year is not visible. There is room now that two columns are gone.
+
+Commit trailer: both commits end with `Co-Authored-By: Claude Sonnet 5.5`. Nothing to record.
+Mid-line `//` comment fault (g): none. Every added or changed `.ts` / `.js` line was scanned (strings and regular expressions masked). Three changed lines carry a `//` comment, each at the very end of the line with no code or assertion after it (`worker.ts` 2168, `apps/edge/test/bingo-1-8-3.test.ts` 93, `zsw.js` cache-name line); all three comments were there before. In `people.test.ts` the builder moved an end-of-line comment onto its own line.
+
+## Point table
+
+| point_id | builder outcome | verdict | reason |
+|---|---|---|---|
+| REG-S0396 | FIX | CONFIRMED for the report, its data, the PDF, the mail and the report page; WRONG on completeness (MJ1) | No name or number anywhere in the report (own run and mutations). The console at `zc.js` 870 still promises them. The row's own words "the time-stamped game log" are not true of the report (owner question 2). |
+| REG-S1460 | OWNER-DECISION | CONFIRMED (NEEDS OWNER) | The game log is still in the schema (`migrations/0029_game_log.sql`, `gamelog.ts`), kept 365 days, deleted with the game (`lifecycle.ts` 221). Its lines hold times and card numbers only ("... was won by card N on call M"); no name, number or address is read when it is written. Removing it needs a migration and a data deletion, so it is rightly not done here. |
+| NEEDS-OWNER-WORDS (two DRAFT sentences) | not applied | CONFIRMED | Neither draft sentence is in the code. |
+
+## What was checked, by letter
+
+(a) Own test, real code path. In a copy of the head (`audit-clones/bingo-44-mut/apps/edge/test/aud-own.test.ts`, built on the harness of `privacy.test.ts`, real Worker code and SQLite): six participants joined with names and mobile numbers, one marked organizer, three wins settled by phones, one winner confirmed a different name and number, one prize ticked given, a Host and a Co-host key with personal-name labels linked to two participants. Searched for 14 fixture names and 38 number forms (full, last ten, spaced five-five, first seven):
+- Report mail (subject and body, 2,675 characters): 0 hits. No attachment. Link present.
+- Data for the report page, base part: 0 hits. Keys: agg, breaks, callSeconds, cap, endMs, endReason, engagementId, firstNumberMs, fullDeleteAtMs, inviteOnly, lucky, numbersCalled, organizerEmail, people (empty), personalDeleteAtMs, prizes, rounds, scheduledMs, sentAtMs, ticketsPerPerson, timeline, wasHeld. A winner has only: seat, role, verified, callNo, atMs, confirmed, given.
+- Data for the report page, people part: 0 participant hits. Keys: seat, joinedMs, late, role, invitedBy, onRoster, joined, via, admittedBy, removed. The only names present were the Host and Co-host labels (3 hits, all label fixtures).
+- PDF text as drawn (every `Tj` string, 8,856 characters): 0 participant hits; the label fixtures appear twice ("admitted by Host <label>", "admitted by Co-host <label>"). Two more raw-file hits were the zero-filled fixture number matching the PDF's own offset table, not text.
+- Invite tree: "[Organizer]", then "+- seat N" lines with role, "(admitted by ...)". No name, no number.
+- Winners tables: Seat, At call, Time, Role, Agreed by, Prize given. Ranking: Rank, Prize, Seat, At call, How decided. No Name or Mobile column, no "details changed" line. "not yet" appears twice for three wins (one given).
+- Stored copies (`rpt/`, `rptc/` opened with the key, `rptopen/`): 0 hits.
+- A copy stored before 1.9.5 (two people with name and phone fields written into `rptc/.../0`): served with keys seat, joinedMs, late, role, invitedBy, onRoster, joined only; 0 hits in the data and in the PDF built from it.
+- Layout fed names directly: 0 hits (the layout reads no name or phone field).
+- Report page (`report.js`): passes the fetched data straight to the layout; holds no name or number handling.
+- Host and Co-host labels: judged YES, a label can hold a personal name, and normally does. `worker.ts` line 1323 stores the Co-host's name as the label ("name in the label, mobile sealed", line 1332); `worker.ts` line 1266 stores the Host's label; `cleanLabel` (line 836) only strips markup characters, so any free text, digits included, can be in it. `lifecycle.ts` lines 253 to 254 copy the label into `via` and `admittedBy`, and the PDF prints it as a group heading and after "admitted by". A Co-host's label is erased with the participants' data (`cancel.ts` line 147) but stays in the saved PDF. A Host or Co-host can also hold a card. This is the builder's owner question 3 and is left to the owner; it is not counted as a finding.
+
+(b) What the report holds, against the rule and the Terms.
+- Present: statistics (section 4), the head-count timeline at ten chosen numbers with times (section 2), prizes and winners by seat with call number and time (section 3), ranking, lucky draw by seat, the invite tree by seat (section 5), deletion dates (6), the commitment (7).
+- Not present: the time-stamped game log lines. Builder's statement CONFIRMED: the report has a timeline and winners' call times, not the log.
+- Terms 3.4 (`terms.html`, not changed) says: mailed to the Organizer and the Hosts within 3 hours and not stored; "has the statistics, the game log, how the game was played and the winners in full"; "no row for any individual participant"; bounce retries. Against the head: the game log is not in the report; winners are by seat, not "in full"; the tree has a line per seat (MD2); the mail is a link to the organizer about 3 minutes after the end (REG-S0426, already with the owner). Owner question 2 stands.
+- Terms 4.1 and 3.2 name "the game logs" among what is kept: true (365 days).
+- Report mail: no longer promises names and numbers. Remaining loose promises: MD1, MN2.
+- Console: MJ1.
+
+(c) Older tests changed on purpose.
+- `privacy.test.ts`: expectations that named participants now assert absence; "deleted" became the stricter "auto-deleted"; the literal organizer address became `m.to`, which the unchanged line above pins to the same value. The winners test now asserts absence of the confirmed and joined-with details and counts "not yet" exactly (wins minus one). One new test (old stored copy). Big-game test: no "Person N", "seat 1620", "1620 people", exactly one "+- seat 777". `expect(` count 12 removed, 17 added. Nothing switched off.
+- `people.test.ts`: the same three checks (admitted by, removed, a guest's guest indented under the guest) now find lines by seat; one absence check added. 3 removed, 4 added.
+- `report-logo.test.ts`: the test that foreign numbers print in full is reversed to "print nowhere" (the purpose changed with the rule). 2 and 2.
+- Both `bingo-1-8-3.test.ts`: only the pinned version, cache name and its file list moved.
+- No `.skip`, `.todo`, `.only` or commented-out assertion added.
+
+(d) `reportgen.js`. Rebuilt here with bun 1.3.14 from the committed head source (`bun build apps/edge/src/report-browser.ts --target browser --format iife --minify`): byte-identical to the committed file (19,171 bytes, same SHA-256). The master file differs from a rebuild of master's source (same size 21,014, different hash), which matches the builder's note about minifier names. No `fetch`, `XMLHttpRequest`, `WebSocket`, `sendBeacon`, `import(`, `eval`, `localStorage` or `document.` before or after; one URL before and after (the site's own address). E-mail addresses: 1 before, 1 after, same value.
+Strings removed: the "(no name)" filler and the number formatter; "6. Everyone, with name and mobile number" and its note; "5. Who invited whom, and 6. Everyone"; column heads Name, Mobile, Joined, Late, List; "details changed after the game"; "You have been given ALL the data held about the people in this game"; "including the names and mobile numbers of everyone who took part"; "You have all of it in this report"; "or upload your own list again afterwards from this report"; "and only your own game's report is ever built from them"; "Names and mobile numbers are those the winner confirmed ..."; every "permanently deleted" / "deleted" timer phrase; "7. When your data is deleted"; "8. The commitment to your data"; "Deleted by"; "come in the following e-mails".
+Strings added: the "auto-deleted" forms of the same sentences; "6. When your data is auto-deleted"; "7. The commitment to your data"; "Auto-deleted by"; "so the invite tree comes in the following PDFs".
+
+(e) No switch, price, payment code, schema migration or data deletion added. `CLAIM_HOLD`, `PAY_VIA_CONSOLE`, `ID_ONLY`, `TEST_MODE`, `SEND_ENABLED` appear only in the CHANGELOG "Not changed" line. No file under `migrations/`, no `DROP`, `ALTER`, `CREATE TABLE` or new `DELETE` in the diff. Two SQL reads were narrowed (no `pii` column read).
+Non-test, non-doc files changed (33): `apps/edge/src/lifecycle.ts`, `apps/edge/src/report-layout.ts`, `apps/edge/src/worker.ts` (one string), `apps/edge/src/releases.json`, `apps/edge/src/site-shell.gen.ts`, `apps/edge/package.json`, `package.json`, `version.json`, `apps/web/public/report.js`, `apps/web/public/reportgen.js`, `apps/web/public/zsw.js`, `apps/web/public/autoupdate.js`, and 22 pages (404, about, brochure, contact, dpa, guide, helpdesk, how-it-works, index, legal-position, legal, offline, organizer-guide, partner-terms, partner, pricing, privacy, refund-policy, signin, subprocessors, terms, trust). Docs: `CHANGELOG.md`, `KNOWLEDGE.md`. Tests: 6 files (1 new).
+
+(f) Release files. 1.9.5 in `version.json` (date 2026-12-24), `package.json`, `apps/edge/package.json`, `releases.json` top entry (2026-12-24, points REG-S0396 and REG-S1460 named, entry below is 1.9.4), `CHANGELOG.md` (heading "1.9.5 (24 Dec 2026)", "Not deployed", both point ids), `KNOWLEDGE.md` ("not deployed", both ids), `site-shell.gen.ts`, `cb-game-v47` in `zsw.js` and `autoupdate.js` (the saved-file list gains `report.js` and `reportgen.js` in the web pin test). Footer: on each of the 22 pages and in `site-shell.gen.ts` exactly one line changed, and that line differs from master by the single token "1.9.4" to "1.9.5" (checked by replacing the token on master's line and comparing whole lines). `terms.html`, `privacy.html`, `legal.html`, `dpa.html`, `refund-policy.html`, `partner-terms.html`, `legal-position.html`, `subprocessors.html`: nothing else changed. All 22 pages that carry a version line read 1.9.5; no page under `apps/web/public` still reads 1.9.4.
+
+(h) Tests run here (bun 1.3.14, one file at a time, started from outside the clone with absolute paths; dependency folders linked from an existing local folder at the lock-file versions and unlinked afterwards; no install; the partner laptop was not used). Because the runs start outside the clone the repository's test preload is not loaded here; CI loads it.
+- Head: `report-no-rows` 5 pass 0 fail; `privacy` 26/0; `people` 43/0; `report-logo` 4/0; edge `bingo-1-8-3` 15/0; web `bingo-1-8-3` 4/0.
+- Base e5583f2 with the new file copied in: 0 pass 5 fail. Builder's claim CONFIRMED.
+- Read from CI, not run here: run 51472275276 (pull_request, head 717f360) `typecheck` pass, `each-file` pass (files=200 pass=2702 fail=0), `zgame-source` pass. No other check exists on the PR.
+- Mutations on a copy (18), each run against the four report test files:
+  - Caught (13): tree prints the name (new 3 fail, privacy 2, people 1); prize table Name column back (new 2); lucky-draw number column back (new 2, report-logo 1); lucky-draw name column back (new 2); ranking name column back (new 2); people part lists names (new 1); "details changed" line back (new 2); "Everyone" heading back (new 1, privacy 1); old stored copy not stripped (privacy 1); mail promises names again (new 1, privacy 1); one timer says "permanently deleted" (new 1); report page says "deleted" (new 1).
+  - Not caught (3, see MN3): winner name and number in the base data sent to the page; name stored again in the working copy; closed-link message back to "deleted".
+  - Void (3): three first attempts put the value in the 5-character seat cell, where the layout cuts it off; redone as full columns above.
+
+(i) Added values, counts only. Non-test files: 0 e-mail addresses added, 0 phone numbers added (1 formatter sample removed from `report-layout.ts`; `reportgen.js` 1 address before and after). Test files: 1 e-mail address added (reserved `.test` domain) and 1 removed; 7 obviously made-up number strings added, 4 removed.
+
+## Owner questions (the builder's; not counted as defects)
+1. REG-S1460: keep the game log (it holds no personal data) or remove it with a migration. Analysis confirmed.
+2. Terms 3.4 names "the game log" and "the winners in full"; the report has neither. Add the log lines to the report or reword 3.4.
+3. Host and Co-host labels: confirmed they carry a personal name into the report data and the PDF (see a). Keep, or print "Host 1" / "Co-host 2".
+Also for the owner: MD2 (a tree line per seat), and whether the 365-day prize record with the winner's confirmed name and mobile number fits "the winner record holds the ID only" (unchanged here, disclosed by the builder).
+
+## Not verified
+- Nothing live: no deployed site, live database, real e-mail or real browser. The report page was not opened in a browser; the PDF was read as text only (its streams are not compressed, so the text search is complete for what is drawn).
+- The full suite was not run here; only the six files named in (h). The rest is from CI on the exact head.
+- A big game (more than 1,500 people) was not run in the own test; it is covered by the changed `privacy.test.ts` big-game test (run here, pass) and by the new file's people-part test.
+- A device holding the older saved `reportgen.js` after deployment: read only. The new data has no name or phone field, so the older layout would print "(no name)" rows, not names; the cache name moves to `cb-game-v47`.
+- Whether the label of a real Host or Co-host on the live system holds a full name or a number: not looked at (no live data read).
+- Registry rows and the database version row are not part of this PR and were not checked.
