@@ -228,3 +228,7 @@ ops-register WO-01B branch fix/registry-leftovers-2026-12-23,"registry wording, 
 "corporate-tambola PR 90 (1.17.22), head d14b3f49",CI each-file and typecheck (run 51482842581),typecheck pass; each-file pass,2026-12-24,d14b3f4979e0db0483f4768c2e06c152e1152382,PASS,audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-tambola-90.md
 "corporate-luckydraw PR 38 (1.7.4), head f829dc09",CI typecheck and each-file (run 51492993126); delta audit auditor cases,"unverified (2479 pass 0 fail reported, not confirmed); typecheck pass; each-file pass",2026-12-24,f829dc09299cfa8d67779fe9ce594b96d368b300,PASS,audit-reports/PHASE1-WAVE2-2026-12-23/builds/audit-luckydraw-38-round2.md
 "compliance-tracker PR 2239, head 6f8fd489",gh pr checks (CI on head),"21 pass, 1 skipping",2026-12-24,6f8fd4897605d6514146f56f50cd9632fe746a56,PASS,unverified
+"veridian-dpdp PR 73 (0.5.0), head 06aa3c88",CI app tests,1414 pass,2026-12-24,06aa3c88967e6905b3363c5ab3ca4c4ce80b762f,PASS,unverified
+"veridian-dpdp PR 73 (0.5.0), head 06aa3c88",CI e2e,"248 pass, 5 skipped",2026-12-24,06aa3c88967e6905b3363c5ab3ca4c4ce80b762f,PASS,unverified
+"veridian-dpdp PR 73 (0.5.0), head 06aa3c88",CI full database run,unverified,2026-12-24,06aa3c88967e6905b3363c5ab3ca4c4ce80b762f,PASS,unverified
+"veridian-dpdp PR 73 (0.5.0), head 06aa3c88",final audit,unverified,2026-12-24,06aa3c88967e6905b3363c5ab3ca4c4ce80b762f,PASS,unverified
