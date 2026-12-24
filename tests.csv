@@ -233,3 +233,5 @@ ops-register WO-01B branch fix/registry-leftovers-2026-12-23,"registry wording, 
 "veridian-dpdp PR 73 (0.5.0), head 06aa3c88",CI full database run,unverified,2026-12-24,06aa3c88967e6905b3363c5ab3ca4c4ce80b762f,PASS,unverified
 "veridian-dpdp PR 73 (0.5.0), head 06aa3c88",final audit,unverified,2026-12-24,06aa3c88967e6905b3363c5ab3ca4c4ce80b762f,PASS,unverified
 "veridian-dpdp PR 78 (carries PRs 74-77), head d536a6d0",final audit (4 of 4 checks incl. full database run),4 of 4 checks,2026-12-24,d536a6d0868e71bf3b91e58c8b3267d9d1eb063b,PASS,unverified
+sumeet-vastu 0.3.1 (commit 34c58a9),npm test,136/136,2026-12-24,34c58a90921b22a2451cf030de54c973650e93ee,PASS,unverified
+sumeet-vastu 0.3.1 preview (commit 34c58a9),"phone viewport test (preview only, not production)",unverified,2026-12-24,34c58a90921b22a2451cf030de54c973650e93ee,PASS (preview only; not run on production),unverified
