@@ -246,3 +246,7 @@ vastu-draw.pages.dev,post-deploy live check,3,2026-12-25,5e8f3c23a9ff44d41e9795f
 "corporate-console PR 47, head 63da3bf2",independent audit,unverified,unverified,63da3bf24732065bebb1800ebad7a56cb71eb29b,PASS,unverified
 "corporate-home PR 34, head c675b3d5",independent audit,unverified,unverified,c675b3d5e94efbdebe7bbc19a1c9cbd0fbca1ca2,PASS,unverified
 "corporate-luckydraw PR 39, head c9eb010",release audit (audited commit is the merge commit),unverified,unverified,325e458d8b43381db5545d94fcbb97664e278a56,PASS,unverified
+"corporate-tambola PR 95, head ed9a8cf7",independent audit,unverified,unverified,ed9a8cf7ad4e75afec7d0518ae2f7d62a339c5eb,PASS,unverified
+"corporate-bingo PR 50, head dc25de8f",independent audit,unverified,unverified,dc25de8fc22e342b136e6ffd1303225900acb26c,PASS,unverified
+"itservices-site PR 21, head 7c1a9751 (feature flag off)",independent audit and local unit tests (bun test),263 of 263 pass (local bun test),unverified,7c1a97519a104e887aec2a98b20b1dc2db122f62,PASS,unverified
+"corporate-console PR 46, head 1490ef58 (open, not merged)",independent audit,unverified,unverified,1490ef580f33a1bd6dfac343929214f07ff6fe59,PASS,unverified
