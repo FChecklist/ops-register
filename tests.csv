@@ -239,4 +239,4 @@ Sumeet Vastu (OnePlus),"phone check via local proxy (load and main screens only;
 Vastu Draw (OnePlus),"phone check via local proxy (load and main screens only; upload, PDF and export untested)",unverified,2026-12-24,unverified,"PASS (load and main screens only; upload, PDF, export not tested)",unverified
 veridian-dpdp 0.5.0 (main),CI app and e2e,unverified,unverified,ef000ba3489df759f00c600d182bb627fb757201,PASS,unverified
 veridian-dpdp 0.5.0 (main),migration rehearsal with rollback,unverified,unverified,ef000ba3489df759f00c600d182bb627fb757201,PASS,unverified
-startup.rajatsir.com 1.7.0 (rajatsir-site),unit tests,"241 pass, 1 fail",unverified,693ae85b6036dfe064a47fefe7248c8954cb70b7,FAIL (1 Windows-path test); 241 pass,unverified
+startup.rajatsir.com 1.7.0 (rajatsir-site),unit tests,"241 pass, 1 fail",2026-12-24,693ae85b6036dfe064a47fefe7248c8954cb70b7,FAIL (1 Windows-path test); 241 pass,unverified
