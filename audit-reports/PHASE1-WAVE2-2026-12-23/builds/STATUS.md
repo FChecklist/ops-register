@@ -290,3 +290,9 @@ Head 3e474e4c1885f4d0ae093f2f37eeaf565ef96216. AUDIT: PASS (0 Critical, 0 Major,
 - Tracker (this PR): 4 rows OPEN to AUDITED: AUD-LKD-02, AUD-LKD-05, REG-S1335, REG-S1336 (every work order carrying the row merged, audit CONFIRMED, no caveat).
 - Open at the target: Housie 88 (WO-11): audit FAIL round 1 (Major: a prize moved after the game never reaches the saved game log; Medium: the prize move is not one unit of work; ID-game outputs lose the winner's name); the builder pushed fixes (head e9f887b0) that are NOT audited; it must also rebase on PR 89. Housie 89 audit Mediums are deploy conditions (see NOW.md). Not started: WO-09, WO-15, WO-18, WO-19, WO-21 to WO-49 and the owner-approved follow-ups.
 - Usage: the work stopped twice at the five-hour usage limit (about 22:30 to 00:10 and about 02:25 to 05:10 IST): builders and auditors were cut off and resumed; their work is on branches and pull requests.
+
+## Update 24 Dec 2026, 06:15 IST
+- The 05:30 target passed without being met (see the 05:25 section). Work continues in a fresh usage window (reset 05:10).
+- Merged on owner A since 05:25: corporate-tambola PR 88 (merge 3512bf8398, Housie 1.17.21; audit round 1 FAIL, round 2 PASS 0/0/2/8) and registry PR 379 (merge f3d9f26238).
+- Tracker (this PR): 3 rows OPEN to AUDITED: AUD-HSE-01, AUD-HSE-06, REG-S0312 (the only work order carrying each is merged and its round 2 audit table says CONFIRMED). Held back: REG-S0291 (three promise lines and the 365-day ID record are owner words) and REG-S0315 (the mail promise line is left for the owner). After it: OPEN 668, AUDITED 682, PARKED 73, EXCLUDED 103, DONE 2; audited or done 684 of 1,352 (50.6 percent); Proven 0.
+- Built and under audit: console PR 43 (WO-09, 0.5.5) and Bingo PR 44 (WO-14b, 1.9.5). Building: Bingo WO-15 (US pages). Deploy conditions added: Housie 88's two Mediums (three ID-retention promise lines; an ID game still accepts a name and mobile from a non-standard client).
