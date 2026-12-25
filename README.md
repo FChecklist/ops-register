@@ -8,13 +8,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | project-1526/README.md | CANONICAL | 1526 points completion project (Phase 1): plan, rules, counts, parked points |
 | project-1526/PHASE1-1526-TRACKER.csv | CANONICAL | One row per point of the 1526 points project: status, wave, executor, evidence |
 | project-1526/RECON-2026-12-25/COMPLETION-PLAN.md | SNAPSHOT | Order of work to finish Phase 1 |
-| project-1526/RECON-2026-12-25/PLAN-REVIEW.md | SNAPSHOT | Independent review of the code check and plan |
 | project-1526/RECON-2026-12-25/P-projects.md | SNAPSHOT | Completion by project, 25 Dec |
 | project-1526/RECON-2026-12-25/WORK-7DAYS.csv | SNAPSHOT | Work completed 18-25 Dec, with evidence |
 | project-1526/RECON-2026-12-25/P01-MARKETING.md | SNAPSHOT | Daily marketing status, 18-25 Dec |
-| project-1526/RECON-2026-12-25/A-housie.md | SNAPSHOT | Code check summary: Housie |
-| project-1526/RECON-2026-12-25/B-games.md | SNAPSHOT | Code check summary: Bingo, Lucky Draw, rules |
-| project-1526/RECON-2026-12-25/C-money.md | SNAPSHOT | Code check summary: console and payments |
 | audit-reports/PHASE1-WAVE2-2026-12-23/row-batches/row-batches-A-B1-B2-C-verdicts-2026-12-23.csv | CANONICAL | Independent read-only audit of 271 tracker rows (cloud batch A 58, re-read batches B1 64 and B2 63, never-run batch C 86) against the merged default branches of 23 Dec: 27 PASS, 95 FAIL, 149 NOT_VERIFIABLE; 20 rows moved to AUDITED |
 | HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
 | plans/P10-VDRW-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 10 (Vastu Draw) audit and 100-step commercial release plan |
