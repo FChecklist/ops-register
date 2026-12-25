@@ -251,3 +251,9 @@ vastu-draw.pages.dev,post-deploy live check,3,2026-12-25,5e8f3c23a9ff44d41e9795f
 "itservices-site PR 21, head 7c1a9751 (feature flag off)",independent audit and local unit tests (bun test),263 of 263 pass (local bun test),unverified,7c1a97519a104e887aec2a98b20b1dc2db122f62,PASS,unverified
 "corporate-console PR 46, head 1490ef58 (open, not merged)",independent audit,unverified,unverified,1490ef580f33a1bd6dfac343929214f07ff6fe59,PASS,unverified
 "corporate-home PR 35 (2.6.10), head a468a1fd",independent audit,unverified,unverified,a468a1fd10aca723450b855b8cc84506a97e90bc,PASS,unverified
+corporate-console PR 48 (merged; not deployed),independent audit,unverified,2026-12-25,7e6cb8411e8095f4d9d3e2904c559dc50567cd4f,PASS,unverified
+corporate-console PR 49 (merged; not deployed),independent audit,unverified,2026-12-25,2cb3a8c4b9d8d8a9d29fec5cbe43d39c8230b7eb,PASS,unverified
+corporate-console PR 50 (merged; not deployed),independent audit,unverified,2026-12-25,4b49c02d8f631213a30cc919f7aa2df444440ff3,PASS,unverified
+veridian-dpdp PR 85 (merged),independent audit,unverified,2026-12-25,5d66a267830daaf2faad59be371bac04a7275a0d,PASS,unverified
+veridian-dpdp PR 86 (merged),independent audit,unverified,2026-12-25,920199cf274e12b52f26fda249d89d701e342a1e,PASS,unverified
+townhall-records PR 42 (merged),independent audit,unverified,2026-12-25,3fbd9dd82989cf6fc2f47785a223a2c5e11c9b1f,PASS,unverified
