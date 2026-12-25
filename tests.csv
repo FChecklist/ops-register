@@ -272,3 +272,10 @@ bingo.corporatetambola.com,live version.json read (1.9.11),1,2026-12-25,f84b09f,
 housie.corporatetambola.com,live version.json read (1.17.26),1,2026-12-25,c339728,PASS: version and commit match,unverified (console output; no report file)
 vastu-draw.pages.dev,live version.json read (1.3.2),1,2026-12-25,d8c5630,PASS: version matches (endpoint shows no commit),unverified (console output; no report file)
 sumeet-vastu.pages.dev,live version.json read (0.3.2),1,2026-12-25,f5f4269,"PASS: version, commit and production channel match",unverified (console output; no report file)
+"corporate-tambola PR 100 (1.17.27), head 3da61e02",CI typecheck and each-file (run 51776893617),unverified,2026-12-25,3da61e02b20b870987129095e239d7183bfb9293,PASS,unverified (console output; no report file)
+"corporate-tambola PR 100 (1.17.27), head 3da61e02",partner-laptop each-file run,"357 files, 4578 passed in the main run",2026-12-25,3da61e02b20b870987129095e239d7183bfb9293,"PASS: one intermittent failure, passed when run alone",unverified (console output; no report file)
+"corporate-tambola PR 100 (1.17.27), head 3da61e02",independent audit,unverified,2026-12-25,3da61e02b20b870987129095e239d7183bfb9293,PASS,unverified
+dpdp.veridian-aios.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,PASS (pages checked; sign-in not tested),unverified (no report file in this register)
+housie.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.17.26); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
+bingo.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.9.11); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
+luckydraw.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.7.7); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
