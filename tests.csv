@@ -257,3 +257,10 @@ corporate-console PR 50 (merged; not deployed),independent audit,unverified,2026
 veridian-dpdp PR 85 (merged),independent audit,unverified,2026-12-25,5d66a267830daaf2faad59be371bac04a7275a0d,PASS,unverified
 veridian-dpdp PR 86 (merged),independent audit,unverified,2026-12-25,920199cf274e12b52f26fda249d89d701e342a1e,PASS,unverified
 townhall-records PR 42 (merged),independent audit,unverified,2026-12-25,3fbd9dd82989cf6fc2f47785a223a2c5e11c9b1f,PASS,unverified
+corporate-tambola PR 96,independent audit,unverified,2026-12-25,7f90d7f,PASS,unverified
+corporate-tambola PR 97,independent audit,unverified,2026-12-25,ec9f690,PASS,unverified
+corporate-tambola PR 98,independent audit,unverified,2026-12-25,481fd93,PASS,unverified
+corporate-tambola PR 99,independent audit,unverified,2026-12-25,83f2187,PASS,unverified
+sumeet-vastu PR 11 (merge commit 3b43d83),independent audit,unverified,2026-12-25,3b43d83,PASS,unverified
+sumeet-vastu PR 12 (merge commit b28d0f6),independent audit,unverified,2026-12-25,b28d0f6,PASS,unverified
+sumeet-vastu PR 13 (merge commit f5f4269),independent audit,unverified,2026-12-25,f5f4269,PASS,unverified
