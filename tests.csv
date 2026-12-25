@@ -280,6 +280,7 @@ housie.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026
 bingo.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.9.11); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
 luckydraw.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.7.7); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
 itservices-site 0.3.1.1 live,post-deploy check of pay.js and CSP header (no payment made),2 addresses present in both,2026-12-25,57599a3a3769678a0fb381e7abe7f2a1a41bd4b8,PASS,releases.csv
+"veridian-dpdp 0.6.0 (dpdp.veridian-aios.com, app.veridian-aios.com)","CI, PR audits and post-deploy checks",unverified,2026-12-25,f06cb22 (short SHA as recorded; full SHA unverified),PASS: CI passed; audits PASS for PRs 94-97; version.json and pricing page checked. No real payment made; payment not proven end to end.,GitHub run 51824890054 (log file unverified)
 "vastu-draw 1.3.3, commit 75c11e3",node --test,194,2026-12-25,75c11e3fcc5f7edc4896d31e095105c2efeab518,PASS,unverified (console output; no report file)
 "sumeet-vastu 0.3.3, commit fd877b8",npm test,150,2026-12-25,fd877b877e5729a07dd81a09b4b2bbb1b1682ef8,PASS,unverified (console output; no report file)
 "corporate-tambola PR 102 (1.17.28), head 07e2e851",CI typecheck and each-file (run 51807045142),unverified,2026-12-25,07e2e851,PASS,unverified (CI run; no report file)
