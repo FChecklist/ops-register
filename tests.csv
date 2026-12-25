@@ -279,3 +279,4 @@ dpdp.veridian-aios.com,phone check on a OnePlus (live site),unverified,2026-12-2
 housie.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.17.26); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
 bingo.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.9.11); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
 luckydraw.corporatetambola.com,phone check on a OnePlus (live site),unverified,2026-12-25,unverified,"Home page PASS (shows 1.7.7); one page-rule check FAIL, follow-up open",unverified (no report file in this register)
+itservices-site 0.3.1.1 live,post-deploy check of pay.js and CSP header (no payment made),2 addresses present in both,2026-12-25,57599a3a3769678a0fb381e7abe7f2a1a41bd4b8,PASS,releases.csv
