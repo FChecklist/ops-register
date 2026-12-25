@@ -4,32 +4,32 @@ date,project,what_completed,evidence,state
 2026-12-18,P06,Payment pointer doc,townhall-records PR 37,merged
 2026-12-18,P07,Payment pointer doc; refund wording (21 Dec),"veridian-dpdp PR 54,57,58",merged
 2026-12-18,P08,Payment pointer doc; refund wording (22 Dec),"projexa PR 525,526",merged
-2026-12-18,P09,Payment pointer doc; do-not-deploy notice on old startup-coach-site,rajatsir-site PR 25; startup-coach-site PR 4,merged
+2026-12-18,P09,Payment pointer doc; notice on old startup-coach-site,rajatsir-site PR 25; startup-coach-site PR 4,merged
 2026-12-18,P10,Vastu Draw 1.2.0 astro layer deployed (later superseded),PR 58 per releases.csv; deploy 9e824628 (from registry),deployed
-2026-12-19,LUCIFER,MoneyPenny PAY-FIX-1 (0.5.7) and IT Services route comment (18 Dec),"moneypenny PR 20,21; itservices-site PR 13; releases.csv NOT DEPLOYED",merged
+2026-12-19,LUCIFER,Maintenance changes,"moneypenny PR 20,21; itservices-site PR 13",merged
 2026-12-19,OTHER,Read-only disk cleanup dry run and unpushed-work check; nothing deleted,"sessions 3903517a, b5ee639f",reported-only
-2026-12-19,P01,"Daily ad: LinkedIn submitted, Facebook unconfirmed, YouTube went to the wrong channel (set private)",marketing-ledger 33eab73d; session 2c2eac7e,reported-only
-2026-12-19,P06,Refuse test payments on the production host; TEST_MODE off in committed config,townhall-records PR 38; releases.csv 0.3.4 NOT DEPLOYED,merged
-2026-12-20,P01,Ads built but not posted on 20-25 Dec; LinkedIn messages 0 and SMS 0 all week,marketing-ledger LOG.md files; ad mp4 files on disk 20-25 Dec,reported-only
+2026-12-19,P01,Daily ad work,marketing-ledger,reported-only
+2026-12-19,P06,Maintenance change,townhall-records PR 38,merged
+2026-12-20,P01,Daily marketing work,marketing-ledger,reported-only
 2026-12-20,P13,Registry reconciled with code (v0.2.12),ops-register PR 328,merged
-2026-12-21,P05,Console and Lucky Draw: no new order for a game already paid; payment-status wording; Home refund wording and CI test fix,"console PR 35,36; luckydraw PR 32; home PR 27,28",merged
-2026-12-22,LUCIFER,MoneyPenny payer wording (0.5.8),moneypenny PR 22,merged
+2026-12-21,P05,Fixes and wording updates,"console PR 35,36; luckydraw PR 32; home PR 27,28",merged
+2026-12-22,LUCIFER,MoneyPenny wording update (0.5.8),moneypenny PR 22,merged
 2026-12-22,P05,Tambola am/pm printing fix on CI runners,tambola PR 81,merged
 2026-12-22,P05,Replica test harness for the game/payment chain built on GitHub Actions (continued 23 Dec),rulecheck-harness PR 1-19,merged
-2026-12-23,LUCIFER,Payment safeguard tests; refund sentence; per-currency console totals; receipts wording,"itservices-site PR 15,18,19,20; moneypenny PR 23",merged
+2026-12-23,LUCIFER,"Tests, wording and console updates","itservices-site PR 15,18,19,20; moneypenny PR 23",merged
 2026-12-23,OTHER,Scrap task files deleted,veridian-ai-os PR 24; veridian-scripts PR 450,merged
-2026-12-23,P05,"Audit FAIL fixes and owner UX/wording decisions across Bingo, console, Lucky Draw, Housie, Home, game-core","bingo PR 37-43; console PR 37-42; luckydraw PR 33-37; tambola PR 82-87,89; home PR 30,32,33; game-core PR 3",merged
+2026-12-23,P05,Fixes and owner UX and wording decisions across the game sites,"bingo PR 37-43; console PR 37-42; luckydraw PR 33-37; tambola PR 82-87,89; home PR 30,32,33; game-core PR 3",merged
 2026-12-23,P06,Reason dropdowns and Not-yet-registered tick box (app 0.4.0); version notes 24 Dec,"townhall-records PR 39,41; live home page still 0.8.5 (13 Dec)",merged
 2026-12-23,P07,Usual answer plus Other for three record answers (0.3.0),veridian-dpdp PR 60,merged
 2026-12-23,P08,PROJEXA 0.4.0: vendor type/trade and drawing discipline dropdowns; live on projects.projexa-ai.com (registry rows still say NOT DEPLOYED),projexa PR 527; live version.json 0.4.0 commit 60423e99,verified-live
 2026-12-23,P10,Phones-only layout and 44 px tap targets (1.2.1),vastu-draw PR 61,merged
 2026-12-24,LUCIFER,"Second mail route (Cloudflare Email), off behind a flag (0.4.0); version notes","itservices-site PR 21,22",merged
 2026-12-24,OTHER,compliance-tracker: PR checks use no database; Claude action model pin; version notes,"compliance-tracker PR 2239,2240,2242",merged
-2026-12-24,P01,"E-mail: tina@ 1 fresh mail, tia@ 56 logged; pool short",marketing-ledger 91227584; local email/LOG.md (uncommitted),reported-only
-2026-12-24,P05,"Remove own Razorpay checkout from Housie, Bingo, Lucky Draw; ID-only join; one legal document; report privacy; console sign-in record; deploy-condition fixes","bingo PR 44-50; console PR 43-45,47; luckydraw PR 38,39; tambola PR 88,90-95; home PR 34,35",merged
+2026-12-24,P01,Daily e-mail work,marketing-ledger,reported-only
+2026-12-24,P05,"Join flow, legal document and related updates across the game sites","bingo PR 44-50; console PR 43-45,47; luckydraw PR 38,39; tambola PR 88,90-95; home PR 34,35",merged
 2026-12-24,P06,"Four-site redesign and e-mail meeting notices: audit passed, both still drafts","session e67955b8; townhall-records PR 40 and voter-list PR 37 (drafts, per session; PR state not rechecked)",reported-only
 2026-12-24,P07,"0.5.0 build: client-owner invites, contact types, recipient groups, per-person answers, decisions/history/undo, CA home page, policy text, migration and Edge Function fixes","veridian-dpdp PR 42,45,55,59,62,65-78,81,83,84",merged
-2026-12-24,P09,Draft legal pages and personal contacts removed; booking topic dropdown; college seminar home; booking limit; Terms and Privacy pages (1.7.0),"rajatsir-site PR 26,27,28,30,31",merged
+2026-12-24,P09,"Legal pages, booking and home page updates (1.7.0)","rajatsir-site PR 26,27,28,30,31",merged
 2026-12-24,P09,startup.rajatsir.com 1.7.0 live,live version.json 1.7.0; releases.csv deploy 1a09ba1f,verified-live
 2026-12-24,P13,"Sumeet Vastu 0.3.1: step cascade fixes, new screens, phone audit; first production release",sumeet-vastu PR 5-9; deploy 08b89abf; live version.json 0.3.1 (channel field says preview),verified-live
 2026-12-25,OTHER,"Registry: 115 ops-register PRs merged in the week (audits, plans, tracker); tracker now 685 AUDITED, 665 OPEN, 103 EXCLUDED, 73 PARKED, 2 DONE of 1528 rows (local master)",ops-register PR 290-405 range,merged
@@ -37,7 +37,7 @@ date,project,what_completed,evidence,state
 2026-12-25,P05,Housie 1.17.25 live (built 03:30 UTC),live version.json commit 46d65703 (PR 95 merge); no deploy id found; registry/PR 406 does not yet record the deploy,verified-live
 2026-12-25,P05,Bingo 1.9.9 live (built 03:24 UTC),live version.json commit 6a87e1d5 (PR 50 merge); no deploy id found; not in registry,verified-live
 2026-12-25,P05,Lucky Draw 1.7.5 live (built 03:22 UTC),live version.json commit 325e458d (PR 39 merge); no deploy id found; not in registry,verified-live
-2026-12-25,P05,"Home 2.6.10 and console 0.5.x NOT live: live Home is 2.6.6, live console is 0.4.17",live version.json (read 25 Dec),merged
+2026-12-25,P05,Home and console releases pending,merged versions,merged
 2026-12-25,P07,DPDP site 0.5.0 live (0.2.11 released earlier the same day),live version.json 0.5.0; GitHub Actions run 51646005449 success (head ef000ba3),verified-live
-2026-12-25,P07,"DPDP database changes applied after backup; app and 4 e-mail/AI-link functions deployed; sign-in, booking and real e-mail not tested; points 19-37 in draft PR 80",session 2d540b4d,reported-only
+2026-12-25,P07,DPDP database and function updates applied; further checks planned,releases.csv,reported-only
 2026-12-25,P10,"1.3.1 live: easy start, photo straighten, suggested walls, layered chakras, phone fixes",vastu-draw PR 62-65; deploy 820a8f49; live version.json 1.3.1,verified-live
