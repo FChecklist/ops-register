@@ -24,4 +24,3 @@ REG-S0426,bingo,FAIL,Does not meet the step as written at the head checked; deta
 REG-S0430,bingo,FAIL,Does not meet the step as written at the head checked; details held outside this public repo,2026-12-26,single check (one of the two audits done_when asks for); tracker status not changed
 REG-S0574,luckydraw,FAIL,Does not meet the step as written at the head checked; details held outside this public repo,2026-12-26,single check (one of the two audits done_when asks for); tracker status not changed
 AUD-LKD-08,luckydraw,FAIL,Does not meet the step as written at the head checked; details held outside this public repo,2026-12-26,single check (one of the two audits done_when asks for); tracker status not changed
-AUD-LKD-03,luckydraw,CANNOT CHECK,The private 21 Dec audit text that defines this finding was not read,2026-12-26,single check (one of the two audits done_when asks for); tracker status not changed
