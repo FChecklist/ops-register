@@ -17,6 +17,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 11 (Jyotish / Lal Kitab) audit and 100-step commercial release plan |
 | plans/P8-startup-coach-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 8 (startup coach) 100-step commercial release plan (audited; moved from old PR 10 which targeted main) |
 | plans/P9-demerger-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 9 (demerger) 100-step commercial release plan (audited; moved from old PR 10 which targeted main) |
+| plans/AI-ASSISTANT-CONNECTORS-PLAN-2026-12-26.md | CANONICAL PLAN | "Add to ChatGPT/Claude/Gemini/Copilot/Grok" for DPDP, Games, Townhall: platform rules, shared MCP design, tool map, rollout, owner decisions (plan only, nothing built) |
 | portfolio/CHATGPT-AUDIT-24H-REPLY-2026-12-16.md | CANONICAL | ChatGPT independent audit of the coordinator last 24 hours (16 Dec 2026), unchanged |
 | portfolio/CHATGPT-AUDIT-24H-TRIAGE-2026-12-17.md | STATE NOTE (17 Dec 2026) | Line-by-line triage of that audit: what is relevant now, what is already fixed, who acts |
 | portfolio/STATUS-2026-12-17.md | STATE NOTE (17 Dec 2026) | Versions live vs built for P05-P10 and P13, owner decisions of the day, machine check |
