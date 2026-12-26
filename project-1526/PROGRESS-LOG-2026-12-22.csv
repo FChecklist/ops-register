@@ -279,3 +279,6 @@
 2026-12-26,19:04,check,REG-S0024,Still open,console.corporatetambola.com: version.json 200 desktop and mobile UA; /health and /api/health 404,Add a health route or restate the point,,
 2026-12-26,19:04,check,REG-S0027,Still open,corporatetambola.com: /health is the not-found page; version.json reachable after redirect (2.6.11),Add a health route or restate the point,,
 2026-12-26,19:04,check,REG-S1025,Still open,moneypenny /health 200 ok and rail ok; /mpc/widget.js still 401,Decide whether the widget is public,,
+2026-12-26,19:26,check,AUD-SCS-03,Still open,Correction of the earlier row after independent audit: the point is NOT met; startup-coach-site README line 10 still names a mailbox while line 31 says none is published,Fix README line 10 then re-audit,,
+2026-12-26,19:26,check,AUD-VDR-01,Limited by independent audit,Note on the earlier row: line 107 still mentions app 1.2.0,Fix that line or restate the point,,
+2026-12-26,19:26,check,AUD-RJS-06,Limited by independent audit,Note on the earlier row: PR body unchecked,Check the PR body,,
