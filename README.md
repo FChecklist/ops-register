@@ -7,6 +7,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | README.md | CANONICAL | this index |
 | project-1526/README.md | CANONICAL | 1526 points completion project (Phase 1): plan, rules, counts, parked points |
 | project-1526/PHASE1-1526-TRACKER.csv | CANONICAL | One row per point of the 1526 points project: status, wave, executor, evidence |
+| project-1526/PHASE1-OPEN-CLASSIFIED-2026-12-26.csv | SNAPSHOT | Open Phase 1 points on 26 Dec, classed: agent / owner / outside party / looks done, with counts per product |
 | project-1526/RECON-2026-12-25/COMPLETION-PLAN.md | SNAPSHOT | Order of work to finish Phase 1 |
 | project-1526/RECON-2026-12-25/P-projects.md | SNAPSHOT | Completion by project, 25 Dec |
 | project-1526/RECON-2026-12-25/WORK-7DAYS.csv | SNAPSHOT | Work completed 18-25 Dec, with evidence |

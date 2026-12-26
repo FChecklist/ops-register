@@ -1,0 +1,841 @@
+row_type,product,point_id,class,basis,count
+COUNT,all,,a,,2
+COUNT,all,,b,,1
+COUNT,all,,c,,1
+COUNT,all,,d,,0
+COUNT,all hosts,,a,,1
+COUNT,all hosts,,b,,0
+COUNT,all hosts,,c,,0
+COUNT,all hosts,,d,,0
+COUNT,all products,,a,,1
+COUNT,all products,,b,,1
+COUNT,all products,,c,,0
+COUNT,all products,,d,,0
+COUNT,api hub / moneypenny,,a,,0
+COUNT,api hub / moneypenny,,b,,1
+COUNT,api hub / moneypenny,,c,,0
+COUNT,api hub / moneypenny,,d,,0
+COUNT,audit,,a,,3
+COUNT,audit,,b,,0
+COUNT,audit,,c,,0
+COUNT,audit,,d,,3
+COUNT,audit coverage,,a,,1
+COUNT,audit coverage,,b,,0
+COUNT,audit coverage,,c,,0
+COUNT,audit coverage,,d,,0
+COUNT,bingo,,a,,19
+COUNT,bingo,,b,,16
+COUNT,bingo,,c,,0
+COUNT,bingo,,d,,1
+COUNT,breaks,,a,,4
+COUNT,breaks,,b,,1
+COUNT,breaks,,c,,0
+COUNT,breaks,,d,,0
+COUNT,card,,a,,2
+COUNT,card,,b,,3
+COUNT,card,,c,,0
+COUNT,card,,d,,0
+COUNT,claims,,a,,15
+COUNT,claims,,b,,9
+COUNT,claims,,c,,0
+COUNT,claims,,d,,0
+COUNT,cloudflare,,a,,0
+COUNT,cloudflare,,b,,1
+COUNT,cloudflare,,c,,0
+COUNT,cloudflare,,d,,0
+COUNT,compliance-tracker,,a,,2
+COUNT,compliance-tracker,,b,,0
+COUNT,compliance-tracker,,c,,0
+COUNT,compliance-tracker,,d,,0
+COUNT,console,,a,,23
+COUNT,console,,b,,14
+COUNT,console,,c,,0
+COUNT,console,,d,,0
+COUNT,console-walkthrough,,a,,9
+COUNT,console-walkthrough,,b,,9
+COUNT,console-walkthrough,,c,,0
+COUNT,console-walkthrough,,d,,0
+COUNT,cross,,a,,0
+COUNT,cross,,b,,1
+COUNT,cross,,c,,0
+COUNT,cross,,d,,0
+COUNT,disk,,a,,0
+COUNT,disk,,b,,1
+COUNT,disk,,c,,0
+COUNT,disk,,d,,0
+COUNT,dpdp,,a,,0
+COUNT,dpdp,,b,,1
+COUNT,dpdp,,c,,0
+COUNT,dpdp,,d,,0
+COUNT,game-core,,a,,2
+COUNT,game-core,,b,,0
+COUNT,game-core,,c,,0
+COUNT,game-core,,d,,0
+COUNT,home,,a,,23
+COUNT,home,,b,,20
+COUNT,home,,c,,0
+COUNT,home,,d,,0
+COUNT,home / bingo,,a,,0
+COUNT,home / bingo,,b,,0
+COUNT,home / bingo,,c,,0
+COUNT,home / bingo,,d,,1
+COUNT,housie,,a,,63
+COUNT,housie,,b,,45
+COUNT,housie,,c,,0
+COUNT,housie,,d,,14
+COUNT,housie / bingo / lucky draw,,a,,1
+COUNT,housie / bingo / lucky draw,,b,,0
+COUNT,housie / bingo / lucky draw,,c,,0
+COUNT,housie / bingo / lucky draw,,d,,0
+COUNT,it services,,a,,1
+COUNT,it services,,b,,0
+COUNT,it services,,c,,0
+COUNT,it services,,d,,0
+COUNT,itservices,,a,,7
+COUNT,itservices,,b,,2
+COUNT,itservices,,c,,0
+COUNT,itservices,,d,,2
+COUNT,itservices+moneypenny,,a,,0
+COUNT,itservices+moneypenny,,b,,1
+COUNT,itservices+moneypenny,,c,,0
+COUNT,itservices+moneypenny,,d,,0
+COUNT,legal,,a,,0
+COUNT,legal,,b,,1
+COUNT,legal,,c,,0
+COUNT,legal,,d,,0
+COUNT,luckydraw,,a,,17
+COUNT,luckydraw,,b,,9
+COUNT,luckydraw,,c,,0
+COUNT,luckydraw,,d,,1
+COUNT,marketing,,a,,0
+COUNT,marketing,,b,,1
+COUNT,marketing,,c,,0
+COUNT,marketing,,d,,0
+COUNT,modes,,a,,17
+COUNT,modes,,b,,9
+COUNT,modes,,c,,0
+COUNT,modes,,d,,0
+COUNT,moneypenny,,a,,30
+COUNT,moneypenny,,b,,9
+COUNT,moneypenny,,c,,0
+COUNT,moneypenny,,d,,0
+COUNT,payments,,a,,1
+COUNT,payments,,b,,3
+COUNT,payments,,c,,0
+COUNT,payments,,d,,0
+COUNT,projexa,,a,,3
+COUNT,projexa,,b,,1
+COUNT,projexa,,c,,0
+COUNT,projexa,,d,,1
+COUNT,rajat sir,,a,,0
+COUNT,rajat sir,,b,,3
+COUNT,rajat sir,,c,,0
+COUNT,rajat sir,,d,,0
+COUNT,rajatsir-site,,a,,7
+COUNT,rajatsir-site,,b,,1
+COUNT,rajatsir-site,,c,,0
+COUNT,rajatsir-site,,d,,0
+COUNT,razorpay,,a,,14
+COUNT,razorpay,,b,,8
+COUNT,razorpay,,c,,0
+COUNT,razorpay,,d,,0
+COUNT,records,,a,,1
+COUNT,records,,b,,0
+COUNT,records,,c,,0
+COUNT,records,,d,,0
+COUNT,refund wording,,a,,1
+COUNT,refund wording,,b,,0
+COUNT,refund wording,,c,,0
+COUNT,refund wording,,d,,0
+COUNT,registry,,a,,2
+COUNT,registry,,b,,1
+COUNT,registry,,c,,0
+COUNT,registry,,d,,0
+COUNT,repos,,a,,1
+COUNT,repos,,b,,0
+COUNT,repos,,c,,0
+COUNT,repos,,d,,0
+COUNT,rules,,a,,64
+COUNT,rules,,b,,19
+COUNT,rules,,c,,0
+COUNT,rules,,d,,0
+COUNT,startup-coach-site,,a,,3
+COUNT,startup-coach-site,,b,,0
+COUNT,startup-coach-site,,c,,0
+COUNT,startup-coach-site,,d,,0
+COUNT,sumeet vastu,,a,,1
+COUNT,sumeet vastu,,b,,0
+COUNT,sumeet vastu,,c,,0
+COUNT,sumeet vastu,,d,,0
+COUNT,sumeet-vastu,,a,,0
+COUNT,sumeet-vastu,,b,,0
+COUNT,sumeet-vastu,,c,,0
+COUNT,sumeet-vastu,,d,,1
+COUNT,testing,,a,,4
+COUNT,testing,,b,,0
+COUNT,testing,,c,,0
+COUNT,testing,,d,,0
+COUNT,ticket,,a,,17
+COUNT,ticket,,b,,10
+COUNT,ticket,,c,,0
+COUNT,ticket,,d,,0
+COUNT,townhall-records,,a,,10
+COUNT,townhall-records,,b,,1
+COUNT,townhall-records,,c,,0
+COUNT,townhall-records,,d,,1
+COUNT,uat,,a,,2
+COUNT,uat,,b,,1
+COUNT,uat,,c,,1
+COUNT,uat,,d,,0
+COUNT,unique-link,,a,,11
+COUNT,unique-link,,b,,5
+COUNT,unique-link,,c,,0
+COUNT,unique-link,,d,,0
+COUNT,vastu-draw,,a,,0
+COUNT,vastu-draw,,b,,0
+COUNT,vastu-draw,,c,,0
+COUNT,vastu-draw,,d,,2
+COUNT,veridian-dpdp,,a,,5
+COUNT,veridian-dpdp,,b,,0
+COUNT,veridian-dpdp,,c,,0
+COUNT,veridian-dpdp,,d,,1
+COUNT,voter-list,,a,,2
+COUNT,voter-list,,b,,1
+COUNT,voter-list,,c,,0
+COUNT,voter-list,,d,,0
+COUNT,ALL,,a,a=agent can do now; b=needs owner; c=needs outside party or data; d=looks already done,392
+COUNT,ALL,,b,a=agent can do now; b=needs owner; c=needs outside party or data; d=looks already done,210
+COUNT,ALL,,c,a=agent can do now; b=needs owner; c=needs outside party or data; d=looks already done,2
+COUNT,ALL,,d,a=agent can do now; b=needs owner; c=needs outside party or data; d=looks already done,28
+POINT,all,P1-G5,a,code work (code check: NOT_BUILT),
+POINT,all,P1-MINOR-ALL,a,code work (code check: NOT_BUILT),
+POINT,all,P1-G14,b,"tracker: needs owner (decision, account or action)",
+POINT,all,P1-G15,c,needs outside people or companies to take part,
+POINT,all hosts,P1-139-MARK,a,code work (code check: PARTLY),
+POINT,all products,P1-REFUND-ONE,a,code work (code check: PARTLY),
+POINT,all products,P1-CONTACT,b,"tracker: needs owner (decision, account or action)",
+POINT,api hub / moneypenny,P1-MNP-APIHUB,b,"tracker: needs owner (decision, account or action)",
+POINT,audit,REG-S0674,a,independent audit (code check: PARTLY),
+POINT,audit,REG-S1184,a,code work (code check: PARTLY),
+POINT,audit,REG-S1733,a,live test (code check: NOT_BUILT),
+POINT,audit,REG-S1033,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,audit,REG-S1034,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,audit,REG-S1035,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,audit coverage,P1-AUD-GAP,a,independent audit (code check: PARTLY),
+POINT,bingo,AUD-BNG-03,a,live test (code check: BUILT),
+POINT,bingo,AUD-BNG-05,a,independent audit (code check: CANNOT_CHECK),
+POINT,bingo,P1-BINGO-CLAIM,a,live test (code check: BUILT),
+POINT,bingo,REG-S0426,a,live test (code check: PARTLY),
+POINT,bingo,REG-S0430,a,code work (code check: PARTLY),
+POINT,bingo,REG-S0554,a,code work (code check: PARTLY),
+POINT,bingo,REG-S0910,a,live test (code check: PARTLY),
+POINT,bingo,REG-S0946,a,independent audit (code check: BUILT),
+POINT,bingo,REG-S1027,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,bingo,REG-S1150,a,live test (code check: BUILT),
+POINT,bingo,REG-S1230,a,live test (code check: BUILT),
+POINT,bingo,REG-S1293,a,independent audit (code check: PARTLY),
+POINT,bingo,REG-S1449,a,live test (code check: CANNOT_CHECK),
+POINT,bingo,REG-S1450,a,independent audit (code check: BUILT),
+POINT,bingo,REG-S1455,a,live test (code check: PARTLY),
+POINT,bingo,REG-S1664,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,bingo,REG-S1698,a,live test (code check: CANNOT_CHECK),
+POINT,bingo,REG-S1699,a,live test (code check: CANNOT_CHECK),
+POINT,bingo,REG-S1700,a,live test (code check: CANNOT_CHECK),
+POINT,bingo,REG-S0326,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0327,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0388,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0394,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0398,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0423,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0429,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0431,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0432,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0433,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0435,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0553,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S0563,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S1452,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S1457,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S1460,b,"tracker: needs owner (decision, account or action)",
+POINT,bingo,REG-S1388,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,breaks,REG-S1379,a,independent audit (code check: PARTLY),
+POINT,breaks,REG-S1420,a,code work (code check: PARTLY),
+POINT,breaks,REG-S1692,a,live test (code check: CANNOT_CHECK),
+POINT,breaks,REG-S1693,a,live test (code check: CANNOT_CHECK),
+POINT,breaks,REG-S0434,b,"tracker: needs owner (decision, account or action)",
+POINT,card,REG-S1000,a,code work (code check: PARTLY),
+POINT,card,REG-S1702,a,live test (code check: CANNOT_CHECK),
+POINT,card,REG-S1365,b,"tracker: needs owner (decision, account or action)",
+POINT,card,REG-S1415,b,"tracker: needs owner (decision, account or action)",
+POINT,card,REG-S1459,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S0322,a,live test (code check: BUILT),
+POINT,claims,REG-S0324,a,live test (code check: CANNOT_CHECK),
+POINT,claims,REG-S0438,a,live test (code check: CANNOT_CHECK),
+POINT,claims,REG-S0958,a,independent audit (code check: CANNOT_CHECK),
+POINT,claims,REG-S1205,a,live test (code check: BUILT),
+POINT,claims,REG-S1208,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,claims,REG-S1289,a,independent audit (code check: CANNOT_CHECK),
+POINT,claims,REG-S1299,a,independent audit (code check: CANNOT_CHECK),
+POINT,claims,REG-S1440,a,live test (code check: BUILT),
+POINT,claims,REG-S1487,a,independent audit (code check: CANNOT_CHECK),
+POINT,claims,REG-S1620,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,claims,REG-S1640,a,live test (code check: CANNOT_CHECK),
+POINT,claims,REG-S1690,a,live test (code check: BUILT),
+POINT,claims,REG-S1691,a,live test (code check: CANNOT_CHECK),
+POINT,claims,REG-S1697,a,live test (code check: CANNOT_CHECK),
+POINT,claims,REG-S0310,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S0425,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S1288,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S1298,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S1342,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S1423,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S1434,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S1436,b,"tracker: needs owner (decision, account or action)",
+POINT,claims,REG-S1689,b,"tracker: needs owner (decision, account or action)",
+POINT,cloudflare,P1-CF-STRAY,b,"tracker: needs owner (decision, account or action)",
+POINT,compliance-tracker,AUD-CTK-01,a,code work (code check: NOT_BUILT),
+POINT,compliance-tracker,AUD-CTK-02,a,code work (code check: NOT_BUILT),
+POINT,console,AUD-CON-05,a,code work (code check: PARTLY),
+POINT,console,AUD-CON-09,a,code work (code check: PARTLY),
+POINT,console,REG-S0176,a,live test (code check: BUILT),
+POINT,console,REG-S0576,a,code work (code check: PARTLY),
+POINT,console,REG-S0581,a,live test (code check: CANNOT_CHECK),
+POINT,console,REG-S0586,a,code work (code check: PARTLY),
+POINT,console,REG-S0916,a,live test (code check: BUILT),
+POINT,console,REG-S1161,a,code work (code check: PARTLY),
+POINT,console,REG-S1162,a,live test (code check: BUILT),
+POINT,console,REG-S1165,a,live test (code check: CANNOT_CHECK),
+POINT,console,REG-S1202,a,live test (code check: CANNOT_CHECK),
+POINT,console,REG-S1209,a,code work (code check: NOT_BUILT),
+POINT,console,REG-S1210,a,live test (code check: CANNOT_CHECK),
+POINT,console,REG-S1211,a,live test (code check: CANNOT_CHECK),
+POINT,console,REG-S1212,a,code work (code check: NOT_BUILT),
+POINT,console,REG-S1226,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,console,REG-S1327,a,code work (code check: PARTLY),
+POINT,console,REG-S1476,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,console,REG-S1479,a,live test (code check: CANNOT_CHECK),
+POINT,console,REG-S1484,a,independent audit (code check: CANNOT_CHECK),
+POINT,console,REG-S1489,a,independent audit (code check: CANNOT_CHECK),
+POINT,console,REG-S1667,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,console,REG-S1718,a,live test (code check: CANNOT_CHECK),
+POINT,console,AUD-CON-03,b,"tracker: needs owner (decision, account or action)",
+POINT,console,AUD-CON-06,b,"tracker: needs owner (decision, account or action)",
+POINT,console,AUD-CON-07,b,"tracker: needs owner (decision, account or action)",
+POINT,console,P1-PAYFIX1,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S0177,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S0584,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S0585,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S1163,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S1170,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S1174,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S1175,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S1236,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S1478,b,"tracker: needs owner (decision, account or action)",
+POINT,console,REG-S1490,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1238,a,live test (code check: PARTLY),
+POINT,console-walkthrough,REG-S1244,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,console-walkthrough,REG-S1251,a,live test (code check: PARTLY),
+POINT,console-walkthrough,REG-S1252,a,live test (code check: BUILT),
+POINT,console-walkthrough,REG-S1255,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,console-walkthrough,REG-S1257,a,live test (code check: CANNOT_CHECK),
+POINT,console-walkthrough,REG-S1269,a,live test (code check: BUILT),
+POINT,console-walkthrough,REG-S1270,a,live test (code check: BUILT),
+POINT,console-walkthrough,REG-S1272,a,live test (code check: BUILT),
+POINT,console-walkthrough,REG-S1248,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1250,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1253,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1256,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1275,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1276,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1277,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1278,b,"tracker: needs owner (decision, account or action)",
+POINT,console-walkthrough,REG-S1279,b,"tracker: needs owner (decision, account or action)",
+POINT,cross,AUD-XPD-01,b,"tracker: needs owner (decision, account or action)",
+POINT,disk,P1-DELETE-8GB,b,"tracker: needs owner (decision, account or action)",
+POINT,dpdp,P1-DPDP-P7,b,"tracker: needs owner (decision, account or action)",
+POINT,game-core,AUD-GCR-02,a,independent audit (code check: CANNOT_CHECK),
+POINT,game-core,AUD-GCR-03,a,code work (code check: NOT_BUILT),
+POINT,home,AUD-HOM-02,a,independent audit (code check: CANNOT_CHECK),
+POINT,home,AUD-HOM-03,a,code work (code check: PARTLY),
+POINT,home,REG-S0587,a,code work (code check: PARTLY),
+POINT,home,REG-S0591,a,independent audit (code check: PARTLY),
+POINT,home,REG-S0592,a,live test (code check: NOT_BUILT),
+POINT,home,REG-S0593,a,code work (code check: PARTLY),
+POINT,home,REG-S0656,a,code work (code check: NOT_BUILT),
+POINT,home,REG-S0657,a,code work (code check: PARTLY),
+POINT,home,REG-S0659,a,live test (code check: NOT_BUILT),
+POINT,home,REG-S1328,a,independent audit (code check: PARTLY),
+POINT,home,REG-S1331,a,independent audit (code check: NOT_BUILT),
+POINT,home,REG-S1337,a,code work (code check: NOT_BUILT),
+POINT,home,REG-S1338,a,code work (code check: NOT_BUILT),
+POINT,home,REG-S1346,a,code work (code check: PARTLY),
+POINT,home,REG-S1351,a,code work (code check: PARTLY),
+POINT,home,REG-S1355,a,independent audit (code check: PARTLY),
+POINT,home,REG-S1356,a,live test (code check: BUILT),
+POINT,home,REG-S1491,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,home,REG-S1500,a,code work (code check: NOT_BUILT),
+POINT,home,REG-S1502,a,code work (code check: PARTLY),
+POINT,home,REG-S1503,a,live test (code check: PARTLY),
+POINT,home,REG-S1505,a,code work (code check: PARTLY),
+POINT,home,REG-S1731,a,code work (code check: NOT_BUILT),
+POINT,home,AUD-HOM-01,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S0595,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S0596,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S0651,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S0652,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S0933,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S0934,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1324,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1329,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1334,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1340,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1353,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1493,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1494,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1497,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1498,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1499,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1504,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1508,b,"tracker: needs owner (decision, account or action)",
+POINT,home,REG-S1509,b,"tracker: needs owner (decision, account or action)",
+POINT,home / bingo,P1-G12,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,AUD-HSE-03,a,code work (code check: NOT_BUILT),
+POINT,housie,AUD-HSE-04,a,code work (code check: NOT_BUILT),
+POINT,housie,AUD-HSE-05,a,live test (code check: BUILT),
+POINT,housie,AUD-HSE-07,a,independent audit (code check: CANNOT_CHECK),
+POINT,housie,P1-HOU-UX,a,live test (code check: PARTLY),
+POINT,housie,REG-S0181,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S0183,a,live test (code check: BUILT),
+POINT,housie,REG-S0184,a,live test (code check: BUILT),
+POINT,housie,REG-S0185,a,live test (code check: NOT_BUILT),
+POINT,housie,REG-S0209,a,code work (code check: PARTLY),
+POINT,housie,REG-S0227,a,live test (code check: BUILT),
+POINT,housie,REG-S0231,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S0293,a,code work (code check: PARTLY),
+POINT,housie,REG-S0303,a,code work (code check: PARTLY),
+POINT,housie,REG-S0318,a,live test (code check: BUILT),
+POINT,housie,REG-S0323,a,code work (code check: PARTLY),
+POINT,housie,REG-S0325,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S0540,a,code work (code check: PARTLY),
+POINT,housie,REG-S0551,a,independent audit (code check: BUILT),
+POINT,housie,REG-S0695,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,housie,REG-S0696,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,housie,REG-S0944,a,live test (code check: BUILT),
+POINT,housie,REG-S0951,a,live test (code check: PARTLY),
+POINT,housie,REG-S0961,a,code work (code check: NOT_BUILT),
+POINT,housie,REG-S0962,a,code work (code check: PARTLY),
+POINT,housie,REG-S1129,a,live test (code check: BUILT),
+POINT,housie,REG-S1132,a,independent audit (code check: CANNOT_CHECK),
+POINT,housie,REG-S1151,a,code work (code check: PARTLY),
+POINT,housie,REG-S1227,a,live test (code check: PARTLY),
+POINT,housie,REG-S1228,a,live test (code check: BUILT),
+POINT,housie,REG-S1304,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1308,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1316,a,code work (code check: PARTLY),
+POINT,housie,REG-S1349,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1357,a,code work (code check: PARTLY),
+POINT,housie,REG-S1359,a,code work (code check: PARTLY),
+POINT,housie,REG-S1360,a,code work (code check: PARTLY),
+POINT,housie,REG-S1363,a,code work (code check: PARTLY),
+POINT,housie,REG-S1369,a,live test (code check: BUILT),
+POINT,housie,REG-S1373,a,code work (code check: PARTLY),
+POINT,housie,REG-S1376,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,housie,REG-S1381,a,code work (code check: PARTLY),
+POINT,housie,REG-S1389,a,code work (code check: PARTLY),
+POINT,housie,REG-S1391,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1392,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,housie,REG-S1393,a,independent audit (code check: CANNOT_CHECK),
+POINT,housie,REG-S1401,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,housie,REG-S1407,a,independent audit (code check: CANNOT_CHECK),
+POINT,housie,REG-S1408,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,housie,REG-S1412,a,live test (code check: PARTLY),
+POINT,housie,REG-S1446,a,independent audit (code check: CANNOT_CHECK),
+POINT,housie,REG-S1447,a,independent audit (code check: CANNOT_CHECK),
+POINT,housie,REG-S1660,a,independent audit (code check: CANNOT_CHECK),
+POINT,housie,REG-S1661,a,code work (code check: NOT_BUILT),
+POINT,housie,REG-S1662,a,code work (code check: NOT_BUILT),
+POINT,housie,REG-S1663,a,code work (code check: NOT_BUILT),
+POINT,housie,REG-S1710,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1711,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1712,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1713,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1714,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1715,a,live test (code check: CANNOT_CHECK),
+POINT,housie,REG-S1716,a,live test (code check: CANNOT_CHECK),
+POINT,housie,AUD-HSE-02,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,P1-RZP-LEGACY,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0178,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0182,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0201,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0217,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0229,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0234,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0239,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0299,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0311,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0313,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0319,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0550,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0940,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0947,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0953,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0959,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1153,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1302,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1318,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1319,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1321,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1341,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1348,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1358,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1361,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1362,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1375,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1378,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1380,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1382,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1383,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1384,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1385,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1394,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1395,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1396,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1397,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1399,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1403,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1418,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1427,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1444,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S1445,b,"tracker: needs owner (decision, account or action)",
+POINT,housie,REG-S0233,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0304,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0308,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0309,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0316,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0320,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0546,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0705,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0711,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0814,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S0954,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S1312,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S1390,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie,REG-S1406,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,housie / bingo / lucky draw,P1-PAYEE,a,code work (code check: NOT_BUILT),
+POINT,it services,P1-CF-403,a,live test (code check: PARTLY),
+POINT,itservices,AUD-ITS-01,a,code work (code check: NOT_BUILT),
+POINT,itservices,AUD-ITS-18,a,code work (code check: NOT_BUILT),
+POINT,itservices,REG-S0617,a,live test (code check: CANNOT_CHECK),
+POINT,itservices,REG-S0857,a,independent audit (code check: CANNOT_CHECK),
+POINT,itservices,REG-S1190,a,code work (code check: PARTLY),
+POINT,itservices,REG-S1224,a,live test (code check: PARTLY),
+POINT,itservices,REG-S1668,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,itservices,REG-S0173,b,"tracker: needs owner (decision, account or action)",
+POINT,itservices,REG-S0614,b,"tracker: needs owner (decision, account or action)",
+POINT,itservices,REG-S0710,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,itservices,REG-S0852,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,itservices+moneypenny,AUD-XCH-01,b,"tracker: needs owner (decision, account or action)",
+POINT,legal,P1-G9,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,AUD-LKD-08,a,code work (code check: PARTLY),
+POINT,luckydraw,REG-S0922,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,luckydraw,REG-S0935,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,luckydraw,REG-S0941,a,live test (code check: BUILT),
+POINT,luckydraw,REG-S0942,a,code work (code check: PARTLY),
+POINT,luckydraw,REG-S0967,a,live test (code check: BUILT),
+POINT,luckydraw,REG-S0968,a,live test (code check: BUILT),
+POINT,luckydraw,REG-S0972,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,luckydraw,REG-S0986,a,independent audit (code check: PARTLY),
+POINT,luckydraw,REG-S0990,a,code work (code check: PARTLY),
+POINT,luckydraw,REG-S1142,a,live test (code check: BUILT),
+POINT,luckydraw,REG-S1143,a,code work (code check: PARTLY),
+POINT,luckydraw,REG-S1229,a,live test (code check: BUILT),
+POINT,luckydraw,REG-S1291,a,independent audit (code check: BUILT),
+POINT,luckydraw,REG-S1471,a,independent audit (code check: CANNOT_CHECK),
+POINT,luckydraw,REG-S1665,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,luckydraw,REG-S1703,a,live test (code check: CANNOT_CHECK),
+POINT,luckydraw,AUD-LKD-03,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S0572,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S0574,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S0948,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S0988,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S1154,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S1461,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S1464,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S1704,b,"tracker: needs owner (decision, account or action)",
+POINT,luckydraw,REG-S0949,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,marketing,P1-MKTG,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S0068,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S0069,a,independent audit (code check: CANNOT_CHECK),
+POINT,modes,REG-S0102,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S0103,a,independent audit (code check: CANNOT_CHECK),
+POINT,modes,REG-S0136,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S0170,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S0598,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S1201,a,code work (code check: NOT_BUILT),
+POINT,modes,REG-S1290,a,code work (code check: PARTLY),
+POINT,modes,REG-S1413,a,code work (code check: PARTLY),
+POINT,modes,REG-S1468,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,modes,REG-S1682,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S1683,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S1684,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S1685,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S1686,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S1687,a,live test (code check: CANNOT_CHECK),
+POINT,modes,REG-S0424,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S0427,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S1292,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S1303,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S1367,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S1670,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S1671,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S1672,b,"tracker: needs owner (decision, account or action)",
+POINT,modes,REG-S1673,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,AUD-MNP-03,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,AUD-MNP-04,a,code work (code check: NOT_BUILT),
+POINT,moneypenny,P1-MNP-FX,a,live test (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S0600,a,code work (code check: NOT_BUILT),
+POINT,moneypenny,REG-S0605,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S0607,a,live test (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S0869,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S0996,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S0999,a,live test (code check: PARTLY),
+POINT,moneypenny,REG-S1001,a,code work (code check: NOT_BUILT),
+POINT,moneypenny,REG-S1003,a,code work (code check: NOT_BUILT),
+POINT,moneypenny,REG-S1004,a,code work (code check: NOT_BUILT),
+POINT,moneypenny,REG-S1006,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1010,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1011,a,live test (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1017,a,code work (code check: PARTLY),
+POINT,moneypenny,REG-S1018,a,live test (code check: BUILT),
+POINT,moneypenny,REG-S1019,a,live test (code check: BUILT),
+POINT,moneypenny,REG-S1020,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1021,a,code work (code check: NOT_BUILT),
+POINT,moneypenny,REG-S1022,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1025,a,code work (code check: NOT_BUILT),
+POINT,moneypenny,REG-S1166,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1168,a,independent audit (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1169,a,live test (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1191,a,live test (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1216,a,code work (code check: PARTLY),
+POINT,moneypenny,REG-S1221,a,live test (code check: CANNOT_CHECK),
+POINT,moneypenny,REG-S1723,a,live test (code check: BUILT),
+POINT,moneypenny,REG-S1726,a,live test (code check: BUILT),
+POINT,moneypenny,AUD-MNP-01,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,P1-INV-USD,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,P1-MNP-CHAT,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,REG-S0599,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,REG-S0998,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,REG-S1007,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,REG-S1012,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,REG-S1215,b,"tracker: needs owner (decision, account or action)",
+POINT,moneypenny,REG-S1720,b,"tracker: needs owner (decision, account or action)",
+POINT,payments,P1-G10,a,live test (code check: CANNOT_CHECK),
+POINT,payments,P1-G1,b,"tracker: needs owner (decision, account or action)",
+POINT,payments,P1-G2,b,"tracker: needs owner (decision, account or action)",
+POINT,payments,P1-RZP-WH,b,"tracker: needs owner (decision, account or action)",
+POINT,projexa,AUD-PRJ-01,a,independent audit (code check: CANNOT_CHECK),
+POINT,projexa,AUD-PRJ-02,a,code work (code check: PARTLY),
+POINT,projexa,AUD-PRJ-03,a,code work (code check: PARTLY),
+POINT,projexa,AUD-PRJ-04,b,"tracker: needs owner (decision, account or action)",
+POINT,projexa,P1-PRJ-526,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,rajat sir,P1-P09-LEGAL,b,"tracker: needs owner (decision, account or action)",
+POINT,rajat sir,P1-RJS-24,b,"tracker: needs owner (decision, account or action)",
+POINT,rajat sir,P1-RJS-P9,b,"tracker: needs owner (decision, account or action)",
+POINT,rajatsir-site,AUD-RJS-01,a,independent audit (code check: CANNOT_CHECK),
+POINT,rajatsir-site,AUD-RJS-03,a,independent audit (code check: CANNOT_CHECK),
+POINT,rajatsir-site,AUD-RJS-04,a,code work (code check: NOT_BUILT),
+POINT,rajatsir-site,AUD-RJS-05,a,code work (code check: NOT_BUILT),
+POINT,rajatsir-site,AUD-RJS-06,a,independent audit (code check: CANNOT_CHECK),
+POINT,rajatsir-site,AUD-RJS-07,a,independent audit (code check: CANNOT_CHECK),
+POINT,rajatsir-site,AUD-RJS-08,a,independent audit (code check: CANNOT_CHECK),
+POINT,rajatsir-site,AUD-RJS-23,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S0228,a,live test (code check: BUILT),
+POINT,razorpay,REG-S0230,a,live test (code check: BUILT),
+POINT,razorpay,REG-S0352,a,live test (code check: BUILT),
+POINT,razorpay,REG-S0353,a,code work (code check: PARTLY),
+POINT,razorpay,REG-S0522,a,independent audit (code check: CANNOT_CHECK),
+POINT,razorpay,REG-S0528,a,code work (code check: PARTLY),
+POINT,razorpay,REG-S0536,a,independent audit (code check: PARTLY),
+POINT,razorpay,REG-S0602,a,code work (code check: PARTLY),
+POINT,razorpay,REG-S1002,a,code work (code check: PARTLY),
+POINT,razorpay,REG-S1005,a,code work (code check: PARTLY),
+POINT,razorpay,REG-S1167,a,live test (code check: BUILT),
+POINT,razorpay,REG-S1192,a,live test (code check: BUILT),
+POINT,razorpay,REG-S1364,a,live test (code check: BUILT),
+POINT,razorpay,REG-S1644,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,razorpay,REG-S0179,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S0180,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S0452,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S0500,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S0997,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S1177,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S1371,b,"tracker: needs owner (decision, account or action)",
+POINT,razorpay,REG-S1701,b,"tracker: needs owner (decision, account or action)",
+POINT,records,P1-G13,a,code work (code check: PARTLY),
+POINT,refund wording,P1-REFUND-8,a,code work (code check: PARTLY),
+POINT,registry,AUD-REG-01,a,code work (code check: PARTLY),
+POINT,registry,P1-OPS-STALE,a,code work (code check: PARTLY),
+POINT,registry,P1-CHECKLIST-50,b,"tracker: needs owner (decision, account or action)",
+POINT,repos,P1-UNPUSHED,a,independent audit (code check: CANNOT_CHECK),
+POINT,rules,REG-S0441,a,independent audit (code check: BUILT),
+POINT,rules,REG-S0445,a,code work (code check: PARTLY),
+POINT,rules,REG-S0449,a,code work (code check: PARTLY),
+POINT,rules,REG-S0450,a,code work (code check: PARTLY),
+POINT,rules,REG-S0465,a,live test (code check: BUILT),
+POINT,rules,REG-S0466,a,code work (code check: PARTLY),
+POINT,rules,REG-S0479,a,live test (code check: PARTLY),
+POINT,rules,REG-S0481,a,live test (code check: PARTLY),
+POINT,rules,REG-S0482,a,code work (code check: PARTLY),
+POINT,rules,REG-S0484,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S0486,a,code work (code check: PARTLY),
+POINT,rules,REG-S0487,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S0488,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S0489,a,live test (code check: PARTLY),
+POINT,rules,REG-S0491,a,code work (code check: PARTLY),
+POINT,rules,REG-S0494,a,code work (code check: PARTLY),
+POINT,rules,REG-S0499,a,code work (code check: PARTLY),
+POINT,rules,REG-S0503,a,live test (code check: BUILT),
+POINT,rules,REG-S0506,a,code work (code check: PARTLY),
+POINT,rules,REG-S0511,a,code work (code check: NOT_BUILT),
+POINT,rules,REG-S0514,a,code work (code check: PARTLY),
+POINT,rules,REG-S0517,a,code work (code check: NOT_BUILT),
+POINT,rules,REG-S0518,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S0519,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S0520,a,code work (code check: NOT_BUILT),
+POINT,rules,REG-S0521,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S0523,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S0526,a,code work (code check: NOT_BUILT),
+POINT,rules,REG-S0530,a,live test (code check: PARTLY),
+POINT,rules,REG-S0531,a,code work (code check: PARTLY),
+POINT,rules,REG-S0533,a,live test (code check: BUILT),
+POINT,rules,REG-S0629,a,code work (code check: PARTLY),
+POINT,rules,REG-S0631,a,live test (code check: PARTLY),
+POINT,rules,REG-S0633,a,independent audit (code check: BUILT),
+POINT,rules,REG-S0636,a,code work (code check: PARTLY),
+POINT,rules,REG-S0637,a,code work (code check: PARTLY),
+POINT,rules,REG-S0639,a,code work (code check: PARTLY),
+POINT,rules,REG-S0641,a,code work (code check: PARTLY),
+POINT,rules,REG-S0642,a,code work (code check: PARTLY),
+POINT,rules,REG-S0644,a,independent audit (code check: BUILT),
+POINT,rules,REG-S0647,a,independent audit (code check: PARTLY),
+POINT,rules,REG-S1231,a,live test (code check: CANNOT_CHECK),
+POINT,rules,REG-S1232,a,live test (code check: PARTLY),
+POINT,rules,REG-S1233,a,live test (code check: PARTLY),
+POINT,rules,REG-S1617,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1622,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1623,a,independent audit (code check: BUILT),
+POINT,rules,REG-S1624,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1625,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1627,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1629,a,live test (code check: PARTLY),
+POINT,rules,REG-S1631,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1633,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1639,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1641,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1642,a,code work (code check: PARTLY),
+POINT,rules,REG-S1643,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1650,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1651,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1653,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1655,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1658,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1659,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,rules,REG-S1740,a,code work (code check: PARTLY),
+POINT,rules,REG-S0444,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0455,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0460,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0492,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0493,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0497,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0508,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0510,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0512,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0515,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0516,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0529,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0534,b,live test needs owner payment or sign-in,
+POINT,rules,REG-S0619,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0620,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0640,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S0643,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S1630,b,"tracker: needs owner (decision, account or action)",
+POINT,rules,REG-S1656,b,"tracker: needs owner (decision, account or action)",
+POINT,startup-coach-site,AUD-SCS-01,a,code work (code check: NOT_BUILT),
+POINT,startup-coach-site,AUD-SCS-03,a,code work (code check: NOT_BUILT),
+POINT,startup-coach-site,AUD-SCS-05,a,code work (code check: NOT_BUILT),
+POINT,sumeet vastu,P1-SUMEET-P13,a,live test (code check: BUILT),
+POINT,sumeet-vastu,AUD-SUM-01,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,testing,REG-S0018,a,code work (code check: NOT_BUILT),
+POINT,testing,REG-S0024,a,code work (code check: NOT_BUILT),
+POINT,testing,REG-S0027,a,code work (code check: NOT_BUILT),
+POINT,testing,REG-S0030,a,live test (code check: CANNOT_CHECK),
+POINT,ticket,REG-S0524,a,code work (code check: PARTLY),
+POINT,ticket,REG-S0549,a,live test (code check: CANNOT_CHECK),
+POINT,ticket,REG-S0956,a,code work (code check: NOT_BUILT),
+POINT,ticket,REG-S0957,a,independent audit (code check: PARTLY),
+POINT,ticket,REG-S0960,a,code work (code check: NOT_BUILT),
+POINT,ticket,REG-S0963,a,code work (code check: NOT_BUILT),
+POINT,ticket,REG-S0970,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,ticket,REG-S0971,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,ticket,REG-S1301,a,independent audit (code check: CANNOT_CHECK),
+POINT,ticket,REG-S1416,a,code work (code check: PARTLY),
+POINT,ticket,REG-S1430,a,code work (code check: PARTLY),
+POINT,ticket,REG-S1466,a,live test (code check: CANNOT_CHECK),
+POINT,ticket,REG-S1634,a,verify and record evidence (code check: CANNOT_CHECK),
+POINT,ticket,REG-S1674,a,live test (code check: CANNOT_CHECK),
+POINT,ticket,REG-S1676,a,live test (code check: CANNOT_CHECK),
+POINT,ticket,REG-S1678,a,live test (code check: CANNOT_CHECK),
+POINT,ticket,REG-S1680,a,live test (code check: CANNOT_CHECK),
+POINT,ticket,REG-S0291,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1171,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1320,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1343,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1437,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1448,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1675,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1677,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1679,b,"tracker: needs owner (decision, account or action)",
+POINT,ticket,REG-S1681,b,"tracker: needs owner (decision, account or action)",
+POINT,townhall-records,AUD-TWN-02,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-03,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-04,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-05,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-06,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-07,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-08,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-09,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-11,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-22,a,code work (code check: NOT_BUILT),
+POINT,townhall-records,AUD-TWN-10,b,"tracker: needs owner (decision, account or action)",
+POINT,townhall-records,P1-TOWN-AGREE,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,uat,P1-G4,a,live test (code check: NOT_BUILT),
+POINT,uat,P1-G7,a,live test (code check: NOT_BUILT),
+POINT,uat,P1-SSH-ONEPLUS,b,"tracker: needs owner (decision, account or action)",
+POINT,uat,P1-G6,c,needs outside people or companies to take part,
+POINT,unique-link,REG-S0513,a,code work (code check: PARTLY),
+POINT,unique-link,REG-S0920,a,live test (code check: BUILT),
+POINT,unique-link,REG-S0964,a,independent audit (code check: PARTLY),
+POINT,unique-link,REG-S0987,a,live test (code check: BUILT),
+POINT,unique-link,REG-S1158,a,live test (code check: BUILT),
+POINT,unique-link,REG-S1322,a,code work (code check: PARTLY),
+POINT,unique-link,REG-S1387,a,live test (code check: BUILT),
+POINT,unique-link,REG-S1421,a,code work (code check: PARTLY),
+POINT,unique-link,REG-S1706,a,live test (code check: CANNOT_CHECK),
+POINT,unique-link,REG-S1707,a,live test (code check: CANNOT_CHECK),
+POINT,unique-link,REG-S1708,a,live test (code check: CANNOT_CHECK),
+POINT,unique-link,REG-S0213,b,"tracker: needs owner (decision, account or action)",
+POINT,unique-link,REG-S0338,b,"tracker: needs owner (decision, account or action)",
+POINT,unique-link,REG-S0458,b,"tracker: needs owner (decision, account or action)",
+POINT,unique-link,REG-S1315,b,"tracker: needs owner (decision, account or action)",
+POINT,unique-link,REG-S1648,b,"tracker: needs owner (decision, account or action)",
+POINT,vastu-draw,AUD-VDR-01,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,vastu-draw,P1-VASTU-P10,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,veridian-dpdp,AUD-DPD-01,a,code work (code check: NOT_BUILT),
+POINT,veridian-dpdp,AUD-DPD-02,a,code work (code check: NOT_BUILT),
+POINT,veridian-dpdp,AUD-DPD-03,a,code work (code check: NOT_BUILT),
+POINT,veridian-dpdp,AUD-DPD-05,a,code work (code check: NOT_BUILT),
+POINT,veridian-dpdp,AUD-DPD-06,a,independent audit (code check: CANNOT_CHECK),
+POINT,veridian-dpdp,AUD-DPD-04,d,"tracker 25 Dec code check: BUILT, needs NONE; not independently audited",
+POINT,voter-list,AUD-VTR-01,a,code work (code check: NOT_BUILT),
+POINT,voter-list,AUD-VTR-03,a,code work (code check: NOT_BUILT),
+POINT,voter-list,AUD-VTR-02,b,"tracker: needs owner (decision, account or action)",
