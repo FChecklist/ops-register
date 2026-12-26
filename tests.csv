@@ -286,3 +286,16 @@ itservices-site 0.3.1.1 live,post-deploy check of pay.js and CSP header (no paym
 "corporate-tambola PR 102 (1.17.28), head 07e2e851",CI typecheck and each-file (run 51807045142),unverified,2026-12-25,07e2e851,PASS,unverified (CI run; no report file)
 veridian-dpdp (app.veridian-aios.com),"unit (local) + CI (typecheck, lint, test, build, e2e)",25 local,2026-12-26,d0c73c97ed7660ad31c800044ef277f1c4a26c34,PASS (PR 99; not deployed),https://github.com/FChecklist/veridian-dpdp/pull/99
 veridian-dpdp (app.veridian-aios.com),unit (local) + CI + local wrangler smoke,24 local,2026-12-26,c469db58a3487ed6294ca002c761473e405fefdb,PASS (PR 100; not deployed; no live Claude connection yet),https://github.com/FChecklist/veridian-dpdp/pull/100
+home.corporatetambola.com,"plain Node checks",unverified,2026-12-26,5b5d55695f47d8bbb0b389f7031eb4df1cea5fa6,PASS,unverified (console output; no report file)
+home.corporatetambola.com,"live HTTP smoke (pages and redirects)",unverified,2026-12-26,5b5d55695f47d8bbb0b389f7031eb4df1cea5fa6,PASS (pages return 200; redirects OK),unverified
+home.corporatetambola.com,"browser suite (laptop)",unverified,2026-12-26,5b5d55695f47d8bbb0b389f7031eb4df1cea5fa6,unverified (one screen-width case not verified locally; others pass on rerun),unverified (console output; no report file)
+home.corporatetambola.com,"GitHub checks on commit",unverified,2026-12-26,5b5d55695f47d8bbb0b389f7031eb4df1cea5fa6,PASS (required checks; information-only check not counted),unverified (CI run; no report file)
+veridian-dpdp (dpdp.veridian-aios.com),"independent audit",unverified,2026-12-26,f06cb22,PASS,unverified (no report file)
+veridian-dpdp (dpdp.veridian-aios.com),"edge function tests",872,2026-12-26,f06cb22,PASS (872 of 872),unverified (console output; no report file)
+veridian-dpdp (dpdp.veridian-aios.com),"app tests",1581,2026-12-26,f06cb22,PASS on rerun (1576 of 1581 on first run; 5 timeouts cleared with a longer limit),unverified (console output; no report file)
+veridian-dpdp (dpdp.veridian-aios.com),"deployed source match",unverified,2026-12-26,f06cb22,PASS,unverified (no report file)
+veridian-dpdp (dpdp.veridian-aios.com),"HTTP probe (GET and unauthenticated POST)",unverified,2026-12-26,f06cb22,PASS (GET 405; unauthenticated POST 401),unverified (console output; no report file)
+console.corporatetambola.com,"independent audit",unverified,2026-12-26,3763f55,PASS,unverified (no report file)
+console.corporatetambola.com,"type check",unverified,2026-12-26,3763f55,PASS (clean),unverified (console output; no report file)
+console.corporatetambola.com,"local unit suite",1841,2026-12-26,3763f55,"PASS on rerun (1841 passed; 9 failed on a memory-starved laptop; the 5 affected files then passed 44 of 44)",unverified (console output; no report file)
+console.corporatetambola.com,"CI on identical file tree",unverified,2026-12-26,4b49c02,PASS,unverified (CI run; no report file)
