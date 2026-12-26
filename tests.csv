@@ -293,3 +293,7 @@ veridian-dpdp (dpdp.veridian-aios.com),"edge function tests",872,2026-12-26,f06c
 veridian-dpdp (dpdp.veridian-aios.com),"app tests",1581,2026-12-26,f06cb22,PASS on rerun (1576 of 1581 on first run; 5 timeouts cleared with a longer limit),unverified (console output; no report file)
 veridian-dpdp (dpdp.veridian-aios.com),"deployed source match",unverified,2026-12-26,f06cb22,PASS,unverified (no report file)
 veridian-dpdp (dpdp.veridian-aios.com),"HTTP probe (GET and unauthenticated POST)",unverified,2026-12-26,f06cb22,PASS (GET 405; unauthenticated POST 401),unverified (console output; no report file)
+console.corporatetambola.com,"independent audit",unverified,2026-12-26,3763f55,PASS,unverified (no report file)
+console.corporatetambola.com,"type check",unverified,2026-12-26,3763f55,PASS (clean),unverified (console output; no report file)
+console.corporatetambola.com,"local unit suite",1841,2026-12-26,3763f55,"PASS on rerun (1841 passed; 9 failed on a memory-starved laptop; the 5 affected files then passed 44 of 44)",unverified (console output; no report file)
+console.corporatetambola.com,"CI on identical file tree",unverified,2026-12-26,4b49c02,PASS,unverified (CI run; no report file)
