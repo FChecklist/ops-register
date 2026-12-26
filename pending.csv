@@ -432,3 +432,11 @@ Phase 1 payment chain work W1 to W13,See portfolio/PHASE1-PAYMENT-CHAIN-ROADMAP-
 Kohli hero for rajatsir.com: quote not confirmed from any public source; candidate Commons photo CC BY-SA 4.0 needs credit line; personality rights not covered by licence,KOHLI-HERO-RESEARCH.md,PM session,waiting owner,owner to supply original interview source or choose confirmed words or own-voice line; legal advice on using his face,2026-12-20
 P09 startup coaching: 4 topics and 32-college list drafted (report in a session folder); PPT decks in Drive unreadable (188-571 MB),Owner request: 4 topics for Startup Coaching,p09-coaching-topics session,report ready,owner to export the decks as PDF or paste slide titles; mailbox collegeseminar@ via Cloudflare Email Routing needs owner dashboard step,2026-12-20
 MoneyPenny PR 22 deploy gate: every already-issued invoice will display as a Receipt on deploy; receipt link host still shows moneypenny.corporatetambola.com,MNP-B3 Major,PM session,owner decision,owner to approve before deploy; host rename is a separate decision,2026-12-20
+DPDP Claude connector: owner secret,"Connector released but OFF: owner sets secret MCP_TOKEN_KEY, then redeploy, then a real ""Add to Claude"" connection test",register week update,OWNER,owner secret step,2026-12-26
+DPDP app_versions row for the connector release,Database version record not updated,register week update,OPEN,database write not done,2026-12-26
+DPDP real payment test,One small real payment test,register week update,OWNER,owner payment,2026-12-26
+Vastu drawing-reading accuracy,Accuracy is far below the 95 percent target,register week update,OPEN,build work and real drawings,2026-12-26
+Phone test of the two new upload screens,OnePlus phone check of Sumeet Vastu 0.4.0 and Vastu Draw 1.4.0 not done,register week update,OPEN,phone test not run,2026-12-26
+Townhall app server,App server is not live,register week update,OPEN,not deployed,2026-12-26
+Laptop old code folders cleanup,Waits for owner approval of an exact list before anything is removed,register week update,OWNER,owner approval,2026-12-26
+Phase 1 open points (1526 tracker),See project-1526/PHASE1-OPEN-CLASSIFIED-2026-12-26.csv for counts and classes,register week update,OPEN,"mixed: agent, owner, outside party",2026-12-26

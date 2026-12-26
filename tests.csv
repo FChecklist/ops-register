@@ -299,3 +299,5 @@ console.corporatetambola.com,"independent audit",unverified,2026-12-26,3763f55,P
 console.corporatetambola.com,"type check",unverified,2026-12-26,3763f55,PASS (clean),unverified (console output; no report file)
 console.corporatetambola.com,"local unit suite",1841,2026-12-26,3763f55,"PASS on rerun (1841 passed; 9 failed on a memory-starved laptop; the 5 affected files then passed 44 of 44)",unverified (console output; no report file)
 console.corporatetambola.com,"CI on identical file tree",unverified,2026-12-26,4b49c02,PASS,unverified (CI run; no report file)
+sumeet-vastu.pages.dev 0.4.0,project tests,160,2026-12-26,e18ddb94a93867428a4fcf0bfd43611c61580d36,PASS (160 of 160; phone check not done),unverified (no report file)
+vastu-draw.pages.dev 1.4.0,project tests,205,2026-12-26,92154c3c7b4bc2f0f061400102c714da9db6d463,PASS (205 of 205; phone check not done),unverified (no report file)
