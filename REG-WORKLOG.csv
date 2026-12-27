@@ -40,3 +40,14 @@ date,session,product,item,action,evidence,pr_or_commit,status
 2026-12-27,Phase 1 answered points,Phase 1,REG-S1497 REG-S0998 AUD-TWN-10 REG-S0460,Owner to decide: older wording and later notes differ,Asked case by case per owner instruction of 27 Dec 2026,,Waiting for owner
 2026-12-27,Phase 1 answered points,Phase 1,P1-RZP-LEGACY P1-CF-STRAY P1-MNP-APIHUB REG-S1675 S1677 S1679 S1681 REG-S0398 P1-CONTACT,Not buildable here,"Needs payment, account, sign-in, live game or a mailbox",,Blocked
 2026-12-27,Phase 1 answered points,Phase 1,P1-MNP-CHAT REG-S0599,Not built: larger than a small fix,Chat widget address answers 404 on the console host,,Open
+2026-12-27,Phase 1 register update,IT Services,0.4.2,"Merged, not deployed; migration 0016 is needed before any deploy",Merged on GitHub,itservices-site PR 25,"Merged, not deployed"
+2026-12-27,Phase 1 register update,MoneyPenny,moneypenny,"Merged, not deployed; deploy blocked on migration 0008, wording approvals and tenant currency names",Merged on GitHub,"moneypenny PRs 25, 26",Blocked
+2026-12-27,Phase 1 register update,Townhall,townhall-records app,"Merged, app never deployed; before any app deploy merge the fix/townhall-085 app changes; one payment message change is due before payments are on",Merged on GitHub,"townhall-records PRs 44, 45, 46","Merged, not deployed"
+2026-12-27,Phase 1 register update,Veridian,compliance-tracker,"Merged, not deployed",Merged on GitHub,compliance-tracker PR 2243,"Merged, not deployed"
+2026-12-27,Phase 1 register update,Games,corporate-game-core,"Merged, not deployed; Lucky Draw re-vendor pending; two differing wording lines need owner decision",Merged on GitHub,corporate-game-core PR 5,Waiting for owner
+2026-12-27,Phase 1 register update,Startup Coach,startup-coach-site,"Merged; site retired, never deployed",Merged on GitHub,"startup-coach-site PRs 6, 9","Merged, not deployed"
+2026-12-27,Phase 1 register update,Repos,Superseded pull requests,Closed as superseded; branches kept,Closed on GitHub,"moneypenny PRs 17, 1; townhall-records PR 29; veridian-dpdp PR 79; startup-coach-site PRs 7, 8",Closed
+2026-12-27,Phase 1 register update,Townhall,AUD-TWN-10,Owner answer 27 Dec: No hidden box,"Fixed in code, not deployed",townhall-records PR 46,"Merged, not deployed"
+2026-12-27,Phase 1 register update,Phase 1,REG-S0304,Owner answer 27 Dec: India only for the seller address,Owner answer,,Answered
+2026-12-27,Phase 1 register update,All sites,Courts and arbitration clauses,Owner answer 27 Dec: clauses name New Delhi on every site,Live on rajatsir and DPDP; startup-coach repo only; IT Services already did,rajatsir-site PR 34; veridian-dpdp PR 102,Live
+2026-12-27,Phase 1 register update,IT Services,P1-RZP-WH,"Owner Rs 1 paytest 27 Dec 22:48 IST, receipt ITS-pt_1fe12b45df3d: recorded paid (UPI, is_test) and receipt mail accepted; no webhook logged for it",P1-RZP-WH and the other payment points stay open,,Open
