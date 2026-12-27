@@ -181,3 +181,6 @@ Deployed from PR18 merge fd0025d plus stamp 0328e97 (branch claude/master-consol
 ## 7 Dec 2026 evening, reconcile 3 (append; docs-only repo PRs, no code change, no deploy)
 - CORRECTS the table in section 2 above (it still shows live 0.4.3, deploy e32143c3): LIVE is console 0.4.15, commit 9e6bc18b6566, deploy f3bf93c3-3112-49e8-b018-5ab90b4f83dd, rollback c74efaba-ab1d-4f3a-9b0b-1bfd8235e269 (0.4.14). Live chain: 0.4.3 6888f90a, 0.4.5 e32143c3 (0.4.4 inside it), 0.4.6 76a37a57, 0.4.7 3547a635, 0.4.8 5b57b907, 0.4.9 303b22ce, 0.4.10 0b7e2328, 0.4.11+0.4.12 8a5b4cf6, 0.4.13+0.4.14 c74efaba, 0.4.15 f3bf93c3. The version table in section 3 stops at 0.4.4; see releases.csv and version-history.csv for 0.4.5 to 0.4.15.
 - Repo docs fixed by corporate-console PR #28 (docs only; bun test --isolate 1654 pass, 0 fail): MERGED (5696564d8) into the default branch. CHANGELOG headings 0.4.3 to 0.4.15 carry live status (the words not deployed when written are kept because tests/release-0-4-*.test.ts pin them); docs/KNOWLEDGE.md live line says 0.4.15. Source: this pass; per-product ids in VERSIONS.csv canonical rows and version-history.csv RECONCILE 3 rows.
+
+## 28 Dec 2026 records note: X-01
+- corporate-console PR 36 (head 607e3d5d, merge 2f3ddcf9, 21 Dec): audit and release rows are in audits.csv and releases.csv; report files are not in this repository (unverified).

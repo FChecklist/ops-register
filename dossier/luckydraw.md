@@ -181,3 +181,7 @@ Repo (FChecklist/corporate-luckydraw): CHANGELOG.md, docs/KNOWLEDGE.md (read fir
 ## 7 Dec 2026 evening, reconcile 3 (append; docs-only repo PRs, no code change, no deploy)
 - Live: Lucky Draw 1.6.6, commit 7a37b0395374, deploy 5200e4d7-5865-4c66-8afc-df946e80d326, rollback fb244556-156c-491f-9046-ebb4306de83c (1.6.5). Unchanged; drift check MATCH. The live 1.6.6 is the UAT bug-fix release, NOT the held 1.6.6 plan (gate G8 and UAT U07 stay open).
 - Repo docs fixed by corporate-luckydraw PR #23 (docs only): CHANGELOG live-status lines for 1.6.6 and 1.6.5, docs/KNOWLEDGE.md live line. PR state: OPEN; repo CI 'each-file' is already red on the default branch (a302c17) before this PR, so not merged. releases.csv gained a BACKFILL row for 1.6.5 (deploy fb244556, rollback 20b078e1). Source: this pass; per-product ids in VERSIONS.csv canonical rows and version-history.csv RECONCILE 3 rows.
+
+## 28 Dec 2026 records note: X-01 and live stamp
+- X-01: corporate-luckydraw PR 32 (merge 449cebfe), audit and release rows are in audits.csv and releases.csv.
+- Live 1.7.8 version.json stamp 7b3d44e2 is newer than the recorded deploy commit cb0c86a; its deploy and rollback ids are unverified.
