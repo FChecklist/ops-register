@@ -71,7 +71,11 @@ function liveTargets(row) {
   if (/^https?:\/\//i.test(addr)) base = addr.replace(/\/+$/, '');
   else if (/^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(addr)) base = `https://${addr}`;
   if (!base) return null;
-  const vs = row.version_source || '';
+  // version_source often carries a note after the path, e.g. "/version.json (read 2026-12-27)".
+  // Only the first word is the address; fetching the whole cell gave false HTTP 404s.
+  let vs = ((row.version_source || '').trim().split(/\s+/)[0] || '').replace(/[;,)]+$/, '');
+  // "static/version.json" is the file path in the repo; the site serves it at /version.json.
+  if (/^(static\/)?version\.json$/i.test(vs)) vs = `/version.json`;
   let versionUrl = null;
   if (/^https?:\/\//i.test(vs)) versionUrl = vs;
   else if (vs.startsWith('/')) versionUrl = base + vs;
@@ -90,7 +94,7 @@ async function fetchLive(versionUrl) {
     const text = await res.text();
     let j;
     try { j = JSON.parse(text); } catch { return { err: 'not JSON' }; }
-    const version = j.version ?? j.appVersion ?? j.app_version ?? null;
+    const version = j.version ?? j.appVersion ?? j.app_version ?? j.app ?? null;
     if (version == null) return { err: 'no version field' };
     const hash =
       j.commit ?? j.commitSha ?? j.commit_sha ?? j.commitHash ?? j.commit_hash ??
@@ -109,6 +113,9 @@ function recordedHash(notes, version) {
   while ((m = re.exec(notes))) {
     if (/\d/.test(m[0]) && !/^\d+$/.test(m[0])) tokens.push({ tok: m[0].toLowerCase(), pos: m.index });
   }
+  // 0) an explicit "commit <hash>" is the best evidence; deploy and rollback ids are also hex
+  const explicit = tokens.find((t) => /commit[ :=]*$/.test(notes.slice(Math.max(0, t.pos - 9), t.pos).toLowerCase()));
+  if (explicit) return explicit.tok;
   const after = (notes.indexOf(version) >= 0) ? notes.indexOf(version) : -1;
   // 1) first token within 40 chars after the recorded version string
   if (after >= 0) {
@@ -132,6 +139,9 @@ function hashesAgree(a, b) {
 
 const rows = parseCsv(readFileSync(csvPath, 'utf8'));
 
+// A cell such as "unverified" is not a date and must not sort as newer than a real date.
+const day = (r) => (/^\d{4}-\d{2}-\d{2}/.test(r.live_date || '') ? r.live_date.slice(0, 10) : '');
+
 // Group by product (address_or_item); latest row = greatest live_date, then file order.
 const byProduct = new Map();
 for (const r of rows) {
@@ -145,12 +155,12 @@ const results = [];
 let skippedNoTarget = 0;
 for (const [product, list] of byProduct) {
   const latest = [...list].sort((a, b) =>
-    (b.live_date || '').localeCompare(a.live_date || '') || b._index - a._index)[0];
+    day(b).localeCompare(day(a)) || b._index - a._index)[0];
   // use the most recent row among those that carry a live URL and version path
   const qualifying = list
     .map((r) => ({ r, t: liveTargets(r) }))
     .filter((x) => x.t)
-    .sort((a, b) => (b.r.live_date || '').localeCompare(a.r.live_date || '') || b.r._index - a.r._index);
+    .sort((a, b) => day(b.r).localeCompare(day(a.r)) || b.r._index - a.r._index);
   if (!qualifying.length) { skippedNoTarget++; continue; }
   results.push({ product, latest, target: qualifying[0].t });
 }
