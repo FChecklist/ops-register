@@ -56,6 +56,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | ai-prompts/GEMINI-GAMES-BRD-TRD-REVIEW-PROMPT.md | AI PROMPT: Gemini review of the games BRD and TRD (home, console, bingo, housie, lucky draw, MoneyPenny credits, IT Services); public repos only, no secrets | 21 Dec 2026 |
 | ai-prompts/RUN/prompts/P1CHAIN-001..006 (six prompts), P1CHAIN-COMMON.md, P1CHAIN-BUNDLE-FOR-GEMINI.md | AI PROMPTS (20 Dec 2026) | Six free-chat AI prompts for Phase 1 payment chain audit and the next 24 hours; common brief; one-file bundle for Gemini |
 | projects/P13/12-ZONE-DEFINITION-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | 12-zone chakra table read from the owner's image; one edge question open (image file: projects/P13/12-zone-chakra-owner-image-2026-12-18.png) |
+| project-1526/SMOKE-MATRIX-S1168.csv | CANONICAL | Smoke matrix cases (product x journey x device x market x state x role, live); PASS_RECORDED only from earlier records |
+| tools/smoke-matrix.py | TOOL | Rebuilds project-1526/SMOKE-MATRIX-S1168.csv |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
