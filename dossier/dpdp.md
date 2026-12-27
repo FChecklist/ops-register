@@ -131,3 +131,6 @@ In flight: builders B1 (home + console), B2 (3 game sites), B3 (Rajat Sir RS-1..
 
 ## 12. Follow-ups after 0.2.2 (live-checked 2 Dec)
 Checked by GET after deploy: version.json 0.2.2; /api/status/health 200 {"ok":true,"version":"0.2.2"}; no Ghaziabad, address words or @gmail on /, /terms/, /privacy/, /disclaimer/, /pricing/, /contact/, /about/, llms files and the app-host /terms /privacy /disclaimer; no erase words or Rs; 139 mark first block in body. Not Proven: no browser journey. Open (pending VP-12): Rs in three Edge Function mails (dpdp-invoice-email, dpdp-partner-email, dpdp-pay); Erase in signed-in screens; personal Gmail on ProductSalesSection.tsx buttons (/forge /office /the-firm /veri-fm-cs); contact page Address label; claims-register CLM-005; terms.ts tick-box names need a migration; phone number printed; Next-app disclaimer sentence about address (src/app/disclaimer/page.tsx:153,156).
+
+## 28 Dec 2026 records note: refund wording (PR 57, PR 58)
+- veridian-dpdp PR 57 (merge b28a90b6) and PR 58 (merge 4b4411ee), both 21 Dec, are recorded in releases.csv. A single-auditor post-merge audit (28 Dec) is in audits.csv: PR 57 FAIL, PR 58 PASS (delta only; the PR 57 verdict stands). Two-audit evidence: none.

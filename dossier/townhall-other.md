@@ -139,3 +139,6 @@ Attendance: "bun run test" (own test command). Nothing to deploy; no wrangler.to
 3. Before any site change: record the current Pages deployment id; work on a branch; bump version.json and CHANGELOG together.
 4. For anything about Meetings or Elections, work in voter-list, not in the empty stubs.
 5. For a deploy: preview first, two AUDIT: PASS on the exact head, owner go for new claims or prices, then write the release row and update this file.
+
+## 28 Dec 2026 records note: PR 38 (app 0.3.4)
+- townhall-records PR 38 (merge d3d3444, apps/api): release row in releases.csv and audit rounds in audits.csv. The row records it as not deployed.

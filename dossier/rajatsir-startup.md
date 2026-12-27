@@ -121,3 +121,6 @@ In flight: **builder B3 (Rajat Sir RS-1..10)** produced PR #10 (rajatsir-site) a
 
 ## 12. State after 1.4.0 (2 Dec)
 Checked live by GET: version 1.4.0; GET /api/checkout 404, POST 410 (payment gate closed, PAYMENT_LIVE unset); no Ghaziabad/Shipra/Sector 14/Gurugram/HDFC words on /, /legal-position, /terms, /privacy, /thank-you, llms.txt; no Rs-number, erase words or checkboxes; 139 mark first block in body; www redirects 301 to startup. Not Proven: no real booking made. Booking e-mail is OFF (BOOKING_MAIL_LIVE unset) until the owner onboards rajatsir.com for Cloudflare Email Sending. Open: retention job for the 365-day promise (owner calls POST /api/owner/retention?apply=1 with RETENTION_LIVE=1, not scheduled), ip_hash line in privacy table, drop legacy payment endpoints and island, owner confirms reply-to address ([contact removed] vs [contact removed]) and the IT Services footer links. Pay frame: IT Services allow-list now includes this origin (itservices PR5, deploy 51fa2067, rollback b533b4c2).
+
+## 28 Dec 2026 records note: PR 27 (1.4.5.1)
+- rajatsir-site PR 27 (head 6e8c54e7, merge 8cedd79e, 24 Dec) is recorded in releases.csv; audits.csv now holds the 21 Dec independent area audit (FAIL, not PR-scoped) and the A9/B9 FAIL recorded in the PR text. No PASS pair report was found.
