@@ -313,3 +313,4 @@ sumeet-vastu.pages.dev 0.5.0,"Playwright e2e (mobile viewports, audited head)",2
 sumeet-vastu.pages.dev 0.5.0,live flow check 390x844 and 360x640,2,2026-12-27,206027edffe0d06ae089d1eca9aab81daf587ec4,"PASS (no outside requests, no page errors; real phone not checked)",unverified (console output; no report file)
 housie.corporatetambola.com 1.17.28,live HTTP smoke after deploy (PR 106),8,2026-12-27,f70ca65a166e1ccaa5fcb31509a1685ecf4b1270,PASS: version.json commit f70ca65a166e; 5 pages and service worker 200; mode and payments status 200,unverified (no report file)
 voterlist.townhall-records.com 0.27.4,CI test workflow (PR 39),1,2026-12-27,8cf40c2398c909da473a027367a5781f754127d7,PASS,unverified (no report file)
+home.corporatetambola.com,live check after deploy,1,2026-12-27,b1672622591c1aeceddcc3223392536269b85c8c,PASS,"version.json 2.6.12, /health 200 on home and apex, changed wording read on live pages"
