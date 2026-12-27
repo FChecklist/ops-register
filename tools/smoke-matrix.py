@@ -9,13 +9,15 @@ keeps the combinations that already have a recorded pass, and writes them as cas
 browser session can run one at a time.
 
 A case is PASS_RECORDED only when an existing record shows it (the proven cells of
-project-1526/PHASE1-TRIAGE-2026-12-27.md, section 5). Nothing is walked by this script.
+project-1526/PHASE1-TRIAGE-2026-12-27.md, section 5). Nothing is walked by this script. Results written into the
+CSV by a later walk (PASS, FAIL or NOT_RUN with a reason) are kept on rebuild.
 
 Usage: python tools/smoke-matrix.py   (rewrites project-1526/SMOKE-MATRIX-S1168.csv)
 """
 import csv
 import itertools
 import os
+from collections import Counter
 
 JOURNEY = ['visit', 'sign-in', 'create', 'pay', 'use', 'result', 'invoice', 'support']
 DEVICE = ['phone', 'desktop']
@@ -115,7 +117,15 @@ def pick(seed):
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     out = os.path.join(here, '..', 'project-1526', 'SMOKE-MATRIX-S1168.csv')
-    n = passed = 0
+    # Keep results already written into the matrix, so a rebuild never erases a walk.
+    done = {}
+    if os.path.exists(out):
+        with open(out, encoding='utf-8', newline='') as old:
+            for r in csv.DictReader(old):
+                if r['status'] != 'PASS_RECORDED' and r['evidence']:
+                    key = (r['product'], r['journey'], r['device'], r['market'], r['state'], r['role'])
+                    done[key] = (r['status'], r['evidence'])
+    n = 0
     with open(out, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f, lineterminator='\n')
         w.writerow(['case_id', 'product', 'environment', 'url', 'journey', 'device', 'market', 'state',
@@ -131,12 +141,15 @@ def main():
                 j, d, m, s, r = c
                 tag = records.get(c, '')
                 n += 1
-                passed += bool(tag)
                 steps = f"{ACTION[j]} as {r or 'the person in the record'} on a {d}, market {m}, state {s}: {url}"
+                status, evidence = done.get((product, j, d, m, s, r or 'not recorded'), (
+                    'PASS_RECORDED' if tag else 'NOT_RUN',
+                    f'PHASE1-TRIAGE-2026-12-27.md section 5, tag {tag} (that build only)' if tag else ''))
                 w.writerow([f"SM-{product.upper().replace(' ', '')}-{i:03d}", product, 'live', url, j, d, m, s,
-                            r or 'not recorded', steps, EXPECT[s], 'PASS_RECORDED' if tag else 'NOT_RUN',
-                            f'PHASE1-TRIAGE-2026-12-27.md section 5, tag {tag} (that build only)' if tag else ''])
-    print(f'{n} cases, {passed} with a recorded pass, {n - passed} not run')
+                            r or 'not recorded', steps, EXPECT[s], status, evidence])
+    with open(out, encoding='utf-8', newline='') as f:
+        counts = Counter(r['status'] for r in csv.DictReader(f))
+    print(f'{n} cases: {dict(counts)}')
 
 
 if __name__ == '__main__':
