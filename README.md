@@ -71,6 +71,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | checklists/CL-*.csv | CANONICAL (data) | one small checklist per area (CL-HOME, CONSOLE, HOUSIE, BINGO, LUCKYDRAW, GAMES-COMMON, DPDP, RAJATSIR, ITSERVICES, TOWNHALL, PROJEXA, MONEYPENNY-PAYMENTS, MARKETING, APIHUB-OTHER, PLATFORM, RULES-WORDS, RULES-MONEY-PROCESS): update the point, never add a new file |
 | checklists/REG-REPOS, REG-WEBPAGES, REG-MDFILES, REG-WORKLOG, REG-PENDING-BY-PRODUCT, REG-VERSION-HISTORY-ALL (.csv) | CANONICAL (data) | registers of every repo, live page, .md file, piece of work, pending item and version; REG-WORKLOG gets a row after every merge/deploy/audit/decision |
 | checklists/DISCREPANCIES.md | CANONICAL | where records disagree and what to check (short table) |
+| project-1526/PHASE1-TRIAGE-2026-12-27.md | SNAPSHOT 27 Dec | Moneypenny PR and branch decisions, chat v1 audit order, master plan against older plans, PROJEXA main CI, and the proven / not proven journey matrix |
 | MASTER-PLAN-100-2026-12-02.md | CANONICAL | the plan to 100% (reconcile with state/COMPARE-* fix lists) |
 | NO-FORGETTING-RULES.md | CANONICAL | why and how not to forget |
 | state/TAMBOLA-STANDARD-2026-12-02.md | CANONICAL | 99 YES/NO rules for words, flow, console, UI/UX, terms, English, chat, credits |
