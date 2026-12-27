@@ -311,3 +311,4 @@ luckydraw.corporatetambola.com 1.7.7,live HTTP smoke after deploy,7,2026-12-27,c
 sumeet-vastu.pages.dev 0.5.0,unit tests (npm test),165,2026-12-27,206027edffe0d06ae089d1eca9aab81daf587ec4,PASS (165 of 165),unverified (console output; no report file)
 sumeet-vastu.pages.dev 0.5.0,"Playwright e2e (mobile viewports, audited head)",215,2026-12-27,4433ea9aad24264a8d1616d7583f1c5878a8f1b3,PASS (215 of 215),unverified (console output; no report file)
 sumeet-vastu.pages.dev 0.5.0,live flow check 390x844 and 360x640,2,2026-12-27,206027edffe0d06ae089d1eca9aab81daf587ec4,"PASS (no outside requests, no page errors; real phone not checked)",unverified (console output; no report file)
+housie.corporatetambola.com 1.17.28,live HTTP smoke after deploy (PR 106),8,2026-12-27,f70ca65a166e1ccaa5fcb31509a1685ecf4b1270,PASS: version.json commit f70ca65a166e; 5 pages and service worker 200; mode and payments status 200,unverified (no report file)
