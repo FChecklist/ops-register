@@ -1,0 +1,101 @@
+step_id,class,evidence_or_next_action,checked_on
+DPDP-001,NEEDS_OWNER,"Give the text of points 19-37, or accept the proposed sentences",2026-12-27
+DPDP-002,DONE,veridian-dpdp docs/dpdp-100-evidence,2026-12-27
+DPDP-003,DONE,Owner decision recorded (releases.csv DPDP-086; registry PR 335),2026-12-27
+DPDP-004,DONE,Owner decision recorded (releases.csv DPDP-086; registry PR 335),2026-12-27
+DPDP-005,NEEDS_OWNER,Record the e-mail rule for test sends,2026-12-27
+DPDP-006,DONE,veridian-dpdp docs/dpdp-100-evidence,2026-12-27
+DPDP-007,DONE,Owner decision recorded (releases.csv DPDP-086; registry PR 335),2026-12-27
+DPDP-008,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-009,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-010,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-011,DONE,veridian-dpdp docs/dpdp-100-evidence,2026-12-27
+DPDP-012,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-013,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-014,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-015,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-016,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-017,DONE,veridian-dpdp docs/dpdp-100-evidence,2026-12-27
+DPDP-018,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-019,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-020,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-021,DONE,"compliance-tracker draft PR 2241; no longer needed, migrations applied from veridian-dpdp",2026-12-27
+DPDP-022,DONE,"compliance-tracker draft PR 2241; no longer needed, migrations applied from veridian-dpdp",2026-12-27
+DPDP-023,DONE,"compliance-tracker draft PR 2241; no longer needed, migrations applied from veridian-dpdp",2026-12-27
+DPDP-024,DONE,"compliance-tracker draft PR 2241; no longer needed, migrations applied from veridian-dpdp",2026-12-27
+DPDP-025,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-026,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-027,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-028,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-029,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-030,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-031,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-032,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-033,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-034,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-035,NEEDS_OWNER,Approve the starter policy wording,2026-12-27
+DPDP-036,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-037,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-038,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-039,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-040,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-041,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-042,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-043,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-044,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-045,NEEDS_OWNER,Approve the public page wording (per-client approval already decided),2026-12-27
+DPDP-046,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-047,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-048,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-049,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-050,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-051,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-052,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-053,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-054,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-055,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-056,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-057,PARTLY,Unit and CI tests exist; no run on a test environment (none exists),2026-12-27
+DPDP-058,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-059,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-060,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-061,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-062,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-063,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-064,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-065,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-066,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-067,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-068,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-069,NEEDS_OWNER,Approve the wording of the four e-mails,2026-12-27
+DPDP-070,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-071,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-072,DONE,"Merged in veridian-dpdp (0.5.0), released 25 Dec 2026 per releases.csv; live walk-through is step 095",2026-12-27
+DPDP-073,DONE,veridian-dpdp PRs 87-89,2026-12-27
+DPDP-074,DONE,veridian-dpdp PRs 87-89,2026-12-27
+DPDP-075,DONE,veridian-dpdp PRs 87-89,2026-12-27
+DPDP-076,DONE,veridian-dpdp PRs 87-89,2026-12-27
+DPDP-077,DONE,veridian-dpdp PRs 87-89,2026-12-27
+DPDP-078,NEEDS_OWNER,"Answer the open points 19-37 questions: requirement sentences, sender name, firm copy at client exit",2026-12-27
+DPDP-079,DONE,"veridian-dpdp PRs 90, 91, 93; released in 0.6.0",2026-12-27
+DPDP-080,DONE,"veridian-dpdp PRs 90, 91, 93; released in 0.6.0",2026-12-27
+DPDP-081,DONE,"veridian-dpdp PRs 90, 91, 93; released in 0.6.0",2026-12-27
+DPDP-082,DONE,"veridian-dpdp main: db/tests, CI; PR 59 merged",2026-12-27
+DPDP-083,PARTLY,Browser tests pass in CI; no run on a test environment (none exists),2026-12-27
+DPDP-084,DONE,"veridian-dpdp CI, CHANGELOG and audit rows in tests.csv",2026-12-27
+DPDP-085,DONE,"veridian-dpdp CI, CHANGELOG and audit rows in tests.csv",2026-12-27
+DPDP-086,DONE,ops-register PR 395 merged,2026-12-27
+DPDP-087,NEEDS_OWNER,Close or keep the draft compliance-tracker PR 2241,2026-12-27
+DPDP-088,DONE,releases.csv 0.5.0: migrations 0764-0797 and functions/app deployed (recorded; database not re-read),2026-12-27
+DPDP-089,DONE,releases.csv 0.5.0: migrations 0764-0797 and functions/app deployed (recorded; database not re-read),2026-12-27
+DPDP-090,DONE,releases.csv 0.5.0: migrations 0764-0797 and functions/app deployed (recorded; database not re-read),2026-12-27
+DPDP-091,DONE,releases.csv 0.5.0: migrations 0764-0797 and functions/app deployed (recorded; database not re-read),2026-12-27
+DPDP-092,DONE,releases.csv 0.5.0: migrations 0764-0797 and functions/app deployed (recorded; database not re-read),2026-12-27
+DPDP-093,DONE,releases.csv 0.5.0: migrations 0764-0797 and functions/app deployed (recorded; database not re-read),2026-12-27
+DPDP-094,DONE,releases.csv 0.5.0: migrations 0764-0797 and functions/app deployed (recorded; database not re-read),2026-12-27
+DPDP-095,NEEDS_OWNER,Do the live walk-through with one test client,2026-12-27
+DPDP-096,NEEDS_OWNER,"Approve running the starter-list back-fill (scripts merged, not run)",2026-12-27
+DPDP-097,NEEDS_OWNER,Watch the first Monday run (28 Dec 2026),2026-12-27
+DPDP-098,NEEDS_OWNER,Approve the app_versions database record,2026-12-27
+DPDP-099,DONE,veridian-dpdp and ops-register records PRs merged,2026-12-27
+DPDP-100,DONE,Deploys run from veridian-dpdp; old workflow disabled (checked 27 Dec),2026-12-27
