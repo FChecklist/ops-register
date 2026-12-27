@@ -1,0 +1,8 @@
+point_id,product,result,evidence,checked_on,method
+REG-S0576,console,PASS,"console /version.json 0.5.7, commit 6358838a4b5b, matches VERSIONS.csv, version-history.csv and releases.csv",2026-12-27,independent audit by a session that did not write the code
+REG-S0954,home,PASS,LANG_DEFAULT=false in code; live home has no language row and /i18n.js answers 404 (live e6bb1471),2026-12-27,independent audit by a session that did not write the code
+REG-S1212,console,PASS,"fix is in the code on the default branch, its test passes and the live file contains it (live commit 6358838)",2026-12-27,independent audit by a session that did not write the code
+REG-S1479,console,PASS,console.corporatetambola.com serves the current console over valid HTTPS through Cloudflare,2026-12-27,independent audit by a session that did not write the code
+AUD-CON-05,console,PASS,code fix present at 6358838 (deployed); tests/wo07-pay-audit.test.ts 22/22; live payment behaviour not exercised (needs real money),2026-12-27,independent audit by a session that did not write the code
+AUD-HOM-02,home,PASS,CI on home-bar-qa e6bb1471: every required job green; only the information-only outside-links job is red,2026-12-27,independent audit by a session that did not write the code
+AUD-VDR-01,vastu-draw,PASS,head beb4579; unit 206/206; GitHub Actions e2e run 52007450644 passed; live 1.4.0 js/css match the head; the fix is a repository document,2026-12-27,independent audit by a session that did not write the code
