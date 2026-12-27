@@ -572,3 +572,4 @@ dailymarketingactivities.pages.dev,0.4.0,2026-12-10,"Record reconciliation: live
 ops-register,0.1.11,2026-12-28,Records reconciled; drift check false 404s fixed; smoke matrix cases; master plan reconciliation,Phase 1 record points,CHG-OPSREG-20261228-001,not deployed (registry),releases.csv
 dpdp.veridian-aios.com,0.6.1,2026-12-27,Temporary owner-only rupee and US$ 1 payment test page (version.json),unverified,commit dee0aa9,deploy 67797f7b; rollback 7c1ce55c,VERSIONS.csv
 app.veridian-aios.com,0.6.1,2026-12-27,Temporary owner-only rupee and US$ 1 payment test page (version.json),unverified,commit dee0aa9,deploy 67797f7b; rollback 7c1ce55c,VERSIONS.csv
+console.corporatetambola.com,0.5.10,2026-12-28,Console 0.5.10: payment screen released switched OFF; payee page reopen button hidden after a payment window; games bar v6,Phase 1 points,"PR 57, 46, 58, 60; commit 62a1a1c",5a35f23f (rollback 7b7fead0),releases.csv

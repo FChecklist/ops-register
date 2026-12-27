@@ -28,3 +28,6 @@ REG-S1493,home,PASS,'in India' and 'we make the game run smoothly' are gone (liv
 AUD-CON-06,console,PASS,the payee page no longer says paid before the game has been told (live 0.5.9),2026-12-27,independent audit by a session that did not write the code
 AUD-CON-07,console,PASS,balance is returned in credits only (that screen is in no live game yet),2026-12-27,independent audit by a session that did not write the code
 AUD-HOM-01,home,PASS,live 2.6.12 is a clean build of a default-branch commit; only documentation added since,2026-12-27,independent audit by a session that did not write the code
+REG-S0584,console,PASS,console payment screen merged and released switched OFF (payScreen: false on live 0.5.10); stays off until the owner says yes,2026-12-27,independent audit by a session that did not write the code
+REG-S1489,console,PASS,"gamesbar test pins the canonical v6 bytes, live bar matches home; Windows run showed no path failures (the row does not name its four path bugs)",2026-12-27,independent audit by a session that did not write the code
+AUD-CON-03,console,PASS,payee page hides the reopen button after a finished payment window (live 0.5.10); game pack source carries the same change (no live game pack has the pay step),2026-12-27,independent audit by a session that did not write the code
