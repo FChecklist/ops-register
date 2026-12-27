@@ -19,3 +19,12 @@ REG-S0961,housie,PASS,same evidence as REG-S0956 (corporate-console PR 54),2026-
 REG-S1731,home,PASS,health route live on home and console (200) and the apex (308 to home /health),2026-12-27,independent audit by a session that did not write the code
 AUD-CON-09,console,PASS,release notes and tests corrected (PR 54); live /changes matches releases.json; PR 30 closed,2026-12-27,independent audit by a session that did not write the code
 REG-S0586,console,PASS,"default branch is the release branch; docs/KNOWLEDGE.md present and gives live 0.5.9 (PR 56); open PRs triaged (30, 33, 5 closed, 46 kept with a note); zc-flow.js 3-ticket change and later fixes at the console source (PR 54; the two files are not identical)",2026-12-27,independent audit by a session that did not write the code
+REG-S0651,home,PASS,free wording is 'Free up to 10 people'; the 'paying is not open yet' clause is superseded by paying being open (owner D-05),2026-12-27,independent audit by a session that did not write the code
+REG-S0933,home,PASS,home footer says India only; no age line in home privacy or the live game guides,2026-12-27,independent audit by a session that did not write the code
+REG-S1170,console,PASS,Lucky Draw is live through the console with no 'Coming soon' (owner D-20),2026-12-27,independent audit by a session that did not write the code
+REG-S1329,home,PASS,"protective clauses are on the home, Housie and Lucky Draw terms (live read)",2026-12-27,independent audit by a session that did not write the code
+REG-S1353,home,PASS,"no customer-visible 'erase' wording on the game sites, home or console; other product families not scanned",2026-12-27,independent audit by a session that did not write the code
+REG-S1493,home,PASS,'in India' and 'we make the game run smoothly' are gone (live 2.6.12),2026-12-27,independent audit by a session that did not write the code
+AUD-CON-06,console,PASS,the payee page no longer says paid before the game has been told (live 0.5.9),2026-12-27,independent audit by a session that did not write the code
+AUD-CON-07,console,PASS,balance is returned in credits only (that screen is in no live game yet),2026-12-27,independent audit by a session that did not write the code
+AUD-HOM-01,home,PASS,live 2.6.12 is a clean build of a default-branch commit; only documentation added since,2026-12-27,independent audit by a session that did not write the code
