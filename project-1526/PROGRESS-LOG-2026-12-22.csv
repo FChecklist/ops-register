@@ -341,3 +341,10 @@
 2026-12-26,23:32,check,AUD-DPD-05,Partly met,veridian-dpdp main: migration 0765 covers part of the point; live database not read; see the private audit,Independent audit,,
 2026-12-26,23:32,check,AUD-DPD-06,Meets the point on current code; not independently audited,veridian-dpdp main: docs/invite-approval-deploy-order.md and migration 0768 text corrected,Independent audit,,
 2026-12-26,23:32,check,AUD-DPD-04,Meets the point on current code; not independently audited,veridian-dpdp main: both changes merged; latest dpdp-app run success,Independent audit,,
+"2026-12-27","21:35","check","AUD-TWN-03","Fix in open PR, not merged","https://github.com/FChecklist/townhall-records/pull/44 CI suite pass","Audit then merge","",""
+"2026-12-27","21:35","check","AUD-TWN-04","Fix in open PR, not merged (part)","https://github.com/FChecklist/townhall-records/pull/44 CI suite pass; see the private 21 Dec audit for scope","Audit; check remaining scope","",""
+"2026-12-27","21:35","check","AUD-TWN-06","Fix in open PR, not merged (part)","https://github.com/FChecklist/townhall-records/pull/44 CI suite pass; see the private 21 Dec audit for scope","Audit; check remaining scope","",""
+"2026-12-27","21:35","check","REG-S0018","Fix in open PR, not merged","https://github.com/FChecklist/corporate-home/pull/38 build and tests pass; outside-links information job fails","Audit then merge and deploy","",""
+"2026-12-27","21:35","check","REG-S0027","Fix in open PR, not merged","https://github.com/FChecklist/corporate-home/pull/38 covers the apex through its redirect","Audit then merge and deploy","",""
+"2026-12-27","21:35","check","REG-S0024","Fix in open PR, not merged","https://github.com/FChecklist/corporate-console/pull/53 CI pass","Audit then merge and deploy","",""
+"2026-12-27","21:35","check","AUD-SCS-03","Fix in open PR, not merged","https://github.com/FChecklist/startup-coach-site/pull/7 documentation only; no checks configured on the branch","Audit then merge","",""
