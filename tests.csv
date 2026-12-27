@@ -315,3 +315,4 @@ housie.corporatetambola.com 1.17.28,live HTTP smoke after deploy (PR 106),8,2026
 voterlist.townhall-records.com 0.27.4,CI test workflow (PR 39),1,2026-12-27,8cf40c2398c909da473a027367a5781f754127d7,PASS,unverified (no report file)
 home.corporatetambola.com,live check after deploy,1,2026-12-27,b1672622591c1aeceddcc3223392536269b85c8c,PASS,"version.json 2.6.12, /health 200 on home and apex, changed wording read on live pages"
 console.corporatetambola.com,live check after deploy,1,2026-12-27,a03308f43feb,PASS,"version.json 0.5.9, /health 200 desktop and mobile, button wording, /changes, pages 200"
+dpdp.veridian-aios.com + app.veridian-aios.com (veridian-dpdp),HTTP live check (pages and function off-state),unverified,2026-12-28,dee0aa9,PASS: pages 200; function POSTs 503 switched off,unverified (no saved report)
