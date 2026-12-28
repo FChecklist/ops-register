@@ -40,3 +40,4 @@ REG-S0587,home,PASS,home and console bar files match games-bar-source/ byte for 
 REG-S0656,home,PASS,notify-me is built and switched off on live home 2.6.13: its files answer 404 and no block appears,2026-12-27,independent audit by a session that did not write the code
 REG-S1500,home,PASS,no link to a game site on home; legal links use /terms (the shared games bar holds the addresses as data but opens the console),2026-12-27,independent audit by a session that did not write the code
 REG-S1502,home,PASS,tests no longer pin the old legal links; only 'close group' wording remains,2026-12-27,independent audit by a session that did not write the code
+REG-S1143,console,PASS,"live console 0.5.12: llms.txt gives console addresses for all three games, /games/ has no game-site link or button, the games bar has no coming-soon flag and sends all three to the console",2026-12-27,independent audit by a session that did not write the code
