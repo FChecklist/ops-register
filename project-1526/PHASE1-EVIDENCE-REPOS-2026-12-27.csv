@@ -36,3 +36,7 @@ REG-S0479,rules,PASS,"games page, games bar and llms.txt show only the three gam
 REG-S0946,bingo,PASS,"home and the three game fronts and terms have no 'we/our/us', 'erased' or 'engagement' (deeper game pages not scanned)",2026-12-27,independent audit by a session that did not write the code
 REG-S1000,card,PASS,"none of the old free-try or '100,000' wording is on home, console or the game fronts",2026-12-27,independent audit by a session that did not write the code
 REG-S1740,rules,PASS,the one refund sentence is on home and console,2026-12-27,independent audit by a session that did not write the code
+REG-S0587,home,PASS,home and console bar files match games-bar-source/ byte for byte; the three game sites serve a minified build of the same source; source folder is in corporate-home,2026-12-27,independent audit by a session that did not write the code
+REG-S0656,home,PASS,notify-me is built and switched off on live home 2.6.13: its files answer 404 and no block appears,2026-12-27,independent audit by a session that did not write the code
+REG-S1500,home,PASS,no link to a game site on home; legal links use /terms (the shared games bar holds the addresses as data but opens the console),2026-12-27,independent audit by a session that did not write the code
+REG-S1502,home,PASS,tests no longer pin the old legal links; only 'close group' wording remains,2026-12-27,independent audit by a session that did not write the code
