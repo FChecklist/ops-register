@@ -3,6 +3,7 @@ Read-only. Checked 2 Dec 2026 (live pages fetched ~10:00 IST; repo C:\ct\hsfix2 
 Method (all five places): memory notes; ops-register (BOSS-PROMPT, pending.csv, STATE-GAMES, STATE-PLATFORM); marketing-ledger (origin/main plans/ and boss/, because the local plans/ folder is stale and lacks SUITE-RULES v1.1/1.2/1.3, PRICING-THREE-CUPS, RULES-VERSION-HISTORY); repo (CHANGELOG, releases.json 66 entries, docs/KNOWLEDGE, tests, git log); live housie/home/console/bingo/luckydraw pages (saved to C:\ct\state-read\ts\*.txt, scanned with python).
 Rules version in force: marketing-ledger RULES-VERSION-HISTORY says 1.3 (23 Nov). This note = Tambola Standard "TS-1" (adds the three 2 Dec rulings).
 Updated in place 23 Dec 2026 (WO-01, owner answers A on the decision pack): new section 0c (fixed sentences, retention table, prices, word list, recorded rules); 0b marked settled; rules W3, W8, W13, W15, F3, F6, F7, F11, L4, L5, L6, MY5, MY6, MY8 reworded to match 0c. Older text stays in git history.
+Updated in place 28 Dec 2026 (owner answer "All say credits"): 0c gets row P8; in the chat it replaces the P1 sentence (moneypenny 0.5.12, live 28 Dec 2026). Older text stays in git history.
 
 ## 0. The three latest owner rulings (2 Dec 2026, verbatim in ops-register BOSS-PROMPT.md and pending.csv "game card copy")
 | # | Ruling | Short rule |
@@ -37,6 +38,7 @@ Source: decision pack 23 Dec 2026 (D-01 to D-30 all answered A) and the owner's 
 | P5 | D-18 A | "GST is not applicable" | every invoice |
 | P6 | D-19 A | "New Delhi, India" as the court seat | the legal document only; the one allowed exception to the "India only as a place" rule (W13, L4, CL-RULES-WORDS-08); the betting clause is kept |
 | P7 | D-07 A | "See all sizes" (never "See more sizes"); the 250 cup is marked "Most chosen" | pricing, cards and checkout |
+| P8 | Owner, 28 Dec 2026, "All say credits" | "If you cancel a paid game before it starts, your payment comes back as Moneypenny Credits, valid for 365 days. Unused credits end at the end of the 365th day." | chat answers about refunds and cancelling, every game; replaces P1 there (other places that carry P1 were not checked or changed by this record) |
 
 ### Retention table (D-15 A; the word is "auto-deleted", never "erased")
 | Data | Kept for |
