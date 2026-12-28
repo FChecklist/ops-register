@@ -337,3 +337,4 @@ home.corporatetambola.com,live check after deploy,1,2026-12-28,66cdc33,PASS,"ver
 console.corporatetambola.com,live check after deploy,1,2026-12-28,f8c776985a46,PASS,"version 0.5.12, health, payment test off, payment screen off, refund wording on billing"
 api-hub,"unit and card suite (GitHub Actions, windows)",500,2026-12-28,9f35fabf,"FAIL: 499 of 500 (one timing fault in a Monopoly card test, fixed in 1ccbb889; see PR 9 for the run on that head)",FChecklist/api-hub#9
 all live addresses (VERSIONS.csv),version drift check (read only),21,2026-12-28,6e2ba2a8,PASS for version numbers on 20 (1 needs a login); 3 commit stamps were behind and are recorded in this change,tools/version-drift-check.mjs
+api-hub,"unit and card suite, validate and build (GitHub Actions, windows)",500,2026-12-28,1ccbb889,PASS (run 52280750341 concluded success),FChecklist/api-hub#9
