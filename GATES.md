@@ -96,3 +96,5 @@ Applies to every release that touches a signed-in organizer, console, admin or w
 
 ## OWNER DECISION (25 Dec 2026): payments stay switched on
 Owner decided on 25 Dec 2026 to keep payments switched on in Housie, Bingo and Lucky Draw, with a small real test to follow. This PR only records the decision; it changes no flag or setting.
+
+- Game test sign-in (REG-S1392, default A, 28 Dec 2026): kept. Standing limits for any run that uses it: test payments only, header x-test-run, at most 5 requests a second, never while a real game is running, no invitations to real people.
