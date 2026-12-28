@@ -340,3 +340,8 @@ all live addresses (VERSIONS.csv),version drift check (read only),21,2026-12-28,
 api-hub,"unit and card suite, validate and build (GitHub Actions, windows)",500,2026-12-28,1ccbb889,PASS (run 52280750341 concluded success),FChecklist/api-hub#9
 sumeet-vastu.pages.dev,phone check (Chrome incognito on Android),1,2026-12-28,cb703f4,PASS,"Back and Next inside the screen on step 1, empty and with the sample drawing"
 home.corporatetambola.com,phone check (Chrome incognito on Android),1,2026-12-28,08421bb,PASS,"Help button visible and panel opens; one console error from a Cloudflare-injected inline script, present before"
+itservices-rajat-agarwal.pages.dev,"CI suite, PR 32 (test packs; not deployed)",1,2026-12-28,fa611a54,PASS,https://github.com/FChecklist/itservices-site/pull/32
+console.townhall-records.com,"CI suite, PR 45 (payment test page; not deployed)",1,2026-12-28,b0553af,PASS,https://github.com/FChecklist/voter-list/pull/45
+startup.rajatsir.com,"CI suite, PR 50 (owner console page; not deployed)",1,2026-12-28,32711d4,PASS,https://github.com/FChecklist/rajatsir-site/pull/50
+app.veridian-aios.com,"CI suite, PR 108 (panel link; not deployed)",1,2026-12-28,c449ce4,PASS,https://github.com/FChecklist/veridian-dpdp/pull/108
+moneypenny.corporatetambola.com,"CI suite, PR 37 (owner setup script; not run live)",1,2026-12-28,dba0ed1,PASS,https://github.com/FChecklist/moneypenny/pull/37
