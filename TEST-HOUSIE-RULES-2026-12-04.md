@@ -1,6 +1,6 @@
 # Corporate Housie (Tambola): every agreed rule as a testable step (4 Dec 2026)
 
-Read-only research, nothing changed in any repo. Sources: FChecklist/corporate-tambola master at `C:\ct\houdoc` (head 90b927b, 4 Dec 17:09 IST; live `/version.json` = 1.17.0, commit 626dc61), the owner memory notes in `C:\Users\Dell\.claude\projects\C--ct-ct\memory\` (cited as `mem:<file>:line`), and ops-register (`dossier/housie.md`, `checklists/CL-*.csv`, `TEST-HOUSIE-4MODES-2026-12-04.csv`).
+Read-only research, nothing changed in any repo. Sources: FChecklist/corporate-tambola master at `C:\ct\houdoc` (head 90b927b, 4 Dec 17:09 IST; live `/version.json` = 1.17.0, commit 626dc61), the owner memory notes in `C:\Users\Dell\.claude\projects\C--ct-ct\memory\` (cited as `<file>:line`), and ops-register (`dossier/housie.md`, `checklists/CL-*.csv`, `TEST-HOUSIE-4MODES-2026-12-04.csv`).
 Live reads done for this file (read-only): `GET /version.json`, `GET /api/status/health` (`free_only:true, pay_via_console:false`), and two SELECTs on D1 `corporate-tambola` for game Emggrz9 (results in section M).
 
 Paths are short: `cfg` = `packages/beacon/src/config.ts`, `game` = `packages/beacon/src/game.ts`, `ctl` = `packages/beacon/src/control.ts`, `edge/` = `apps/edge/src/`, `web/` = `apps/web/public/`, tests `et/` = `apps/edge/test/`, `wt/` = `apps/web/test/`, `bt/` = `packages/beacon/test/`.
@@ -12,11 +12,11 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 
 | # | Rule (source) | How to test | Automated test |
 |---|---|---|---|
-| R1 | Every game is reached ONLY through console.corporatetambola.com; home and the housie site send organizers there; no own sign-in or checkout (mem:games-console-only-gate-2026-12-01.md:11-15; CL-RULES-MONEY-PROCESS-14) | Browser: open home and housie on desktop and phone; every "start / free" button lands on the console. API: `curl` the pages and grep links | `wt/console-free-path.test.ts`, `wt/games-standard-1-17-0.test.ts` (free line opens console). Smoke steps 1-16 of TEST-HOUSIE-4MODES PASS 4 Dec |
+| R1 | Every game is reached ONLY through console.corporatetambola.com; home and the housie site send organizers there; no own sign-in or checkout (CL-RULES-MONEY-PROCESS-14) | Browser: open home and housie on desktop and phone; every "start / free" button lands on the console. API: `curl` the pages and grep links | `wt/console-free-path.test.ts`, `wt/games-standard-1-17-0.test.ts` (free line opens console). Smoke steps 1-16 of TEST-HOUSIE-4MODES PASS 4 Dec |
 | R2 | Only free offer text is "Free up to 10 people", and it opens the console (docs/KNOWLEDGE/17-RELEASE-1.17.0.md:3) | Browser + grep of live pages for "up to 20", "Try it first", "Rs 0" (must be absent) | `wt/games-standard-1-17-0.test.ts` |
 | R3 | Name "Corporate Housie (Tambola)" on every page, title, mail, llms.txt (17-RELEASE:3; CL-RULES-WORDS-05) | API: grep live HTML, llms.txt, a real mail | `wt/games-standard-1-17-0.test.ts` |
-| R4 | Housie is for India (rupee prices), Bingo for the USA (dossier/housie.md:142; mem:market-focus-per-product-2026-12-01.md) | Browser: pricing shows the rupee sign; `/pricing` shows cups 100/250/500 at table prices | `wt/housie-india.test.ts` |
-| R5 | Price table unchanged (100=2,399 ... 10,000=29,499; USD column 34...421); cups 100/250/500, 250 "Most chosen", "See all sizes"; sizes to 10,000 (mem:owner-rulings-3dec-delhi-seat-10k-three-cups.md:12-14) | Browser pricing page; Code: price list file vs table | `et/payfirst-price.test.ts`, `wt/games-standard-1-17-0.test.ts` (cups) - by name |
+| R4 | Housie is for India (rupee prices), Bingo for the USA (dossier/housie.md:142) | Browser: pricing shows the rupee sign; `/pricing` shows cups 100/250/500 at table prices | `wt/housie-india.test.ts` |
+| R5 | Price table unchanged (100=2,399 ... 10,000=29,499; USD column 34...421); cups 100/250/500, 250 "Most chosen", "See all sizes"; sizes to 10,000 | Browser pricing page; Code: price list file vs table | `et/payfirst-price.test.ts`, `wt/games-standard-1-17-0.test.ts` (cups) - by name |
 | R6 | Site is private: noindex, robots Disallow, no sitemap (dossier/housie.md:10,107) | API: `curl /robots.txt`, `/sitemap.xml` (404), `X-Robots-Tag` | `wt/private-site.test.ts`, `wt/seo.test.ts` |
 
 ## B. Login, hand-off, create
@@ -25,7 +25,7 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 |---|---|---|---|
 | R7 | Organizer signs in at the console (e-mail + 6-digit code), then a one-time hand-off opens Housie's own screens (dossier/housie.md:109; CHANGELOG 1.16.0) | Browser: sign in at console (UAT codes only, never live codes), press Housie, land in `zc.html` for that game | `wt/console-handoff.test.ts`, `et/console-bridge.test.ts` |
 | R8 | Hand-off link works once and for about one minute; a second open gives nothing (wt/console-handoff.test.ts:40) | Browser: open the same link twice | `wt/console-handoff.test.ts` |
-| R9 | Console text speaks to the organizer as "you", never "I / my" (mem:console-voice-rule-2026-11-20.md:7-9) | Code grep + Browser read of every step | `wt/console-voice.test.ts` (old `zc.js` count may only go down: 89 first-person strings still listed in dossier:152) |
+| R9 | Console text speaks to the organizer as "you", never "I / my" | Code grep + Browser read of every step | `wt/console-voice.test.ts` (old `zc.js` count may only go down: 89 first-person strings still listed in dossier:152) |
 | R10 | A free game (DEMO GAME) is for at most 10 people; every screen says DEMO GAME (cfg:170-171) | API: create demo, join an 11th player, expect refusal | `et/demo.test.ts`, `et/free-launch.test.ts` (by name) |
 | R11 | At most 3 demo games a day per organizer (et/demo-limit.test.ts:14; dossier:153 owner question 2) | API: create 4 demos in a day | `et/demo-limit.test.ts` |
 | R12 | New games run at one speed, 12 s per number (wrangler.toml:21 `ONLY_12S=1`) | API: create with another speed, expect refusal; D1 `call_seconds=12` (Emggrz9: 12) | `et/only12.test.ts` |
@@ -34,11 +34,11 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 
 | # | Rule (source) | How to test | Automated test |
 |---|---|---|---|
-| R13 | ONE game link for everybody (mem:suite-rules-v1-2-invite-retention-2026-11-23.md:12) | Browser: publish, one link shown, players use it | `et/join-by-id-chain.test.ts` (by name) |
-| R14 | Invite by ONE alphanumeric ID field; employee/vendor/customer ID are wording, not options (mem:id-invite-and-architecture-rules-2026-11-20.md:9) | Browser: create step shows one ID field | `wt/id-invite-pages.test.ts`, `wt/zc-flow-id-default.test.ts` |
+| R13 | ONE game link for everybody | Browser: publish, one link shown, players use it | `et/join-by-id-chain.test.ts` (by name) |
+| R14 | Invite by ONE alphanumeric ID field; employee/vendor/customer ID are wording, not options | Browser: create step shows one ID field | `wt/id-invite-pages.test.ts`, `wt/zc-flow-id-default.test.ts` |
 | R15 | IDs are normalised: strip non-alphanumerics, uppercase; A-1101 = A 1101 = A/1101 (same:9; edge/empid.ts:14; web/idlist.js:13) | API: upload A-1101, join typing "a 1101" | `et/id-invite.test.ts:37-45`, `et/empid.test.ts` |
-| R16 | Listed ID = in, no approval (mem:id-invite...:13) | API: join with listed ID, 200 + seat | `et/id-invite.test.ts`, `et/v2-join-id.test.ts` |
-| R17 | Not listed / no ID: player gives name (mandatory), mobile and e-mail optional; request goes to organizer/host who allows or declines (mem:suite-rules-v1-2:12; mem:id-invite:13) | API + Browser: join with unknown ID, see waiting screen, approve in console | `et/id-invite.test.ts:53`, `wt/id-waiting-words.test.ts` |
+| R16 | Listed ID = in, no approval | API: join with listed ID, 200 + seat | `et/id-invite.test.ts`, `et/v2-join-id.test.ts` |
+| R17 | Not listed / no ID: player gives name (mandatory), mobile and e-mail optional; request goes to organizer/host who allows or declines | API + Browser: join with unknown ID, see waiting screen, approve in console | `et/id-invite.test.ts:53`, `wt/id-waiting-words.test.ts` |
 | R18 | Pasting a long ID list works (releases 1.10.1) | Browser: paste 1,000 IDs | `et/join-csv.test.ts`, `wt/idlist.test.ts` (by name) |
 | R19 | Family/guest invites: default 4 per person, organizer may set 1 to 10; organizer, hosts, co-hosts any number (cfg:85,140-141) | API: settings `invites.per=11` refused | `et/people.test.ts` (by name) |
 | R20 | One phone, one ticket entry: a second join from the same device is refused (edge/worker.ts:1995) | API: join twice with same device id, 409 `device-used` | `et/join-matrix.test.ts` (by name) |
@@ -48,7 +48,7 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 
 | # | Rule (source) | How to test | Automated test |
 |---|---|---|---|
-| R22 | 1, 2 or 3 tickets per player; never 4, never a strip of 6 or more (cfg:174; mem:housie-max-two-tickets-2026-12-01.md:11-14) | API: create with 4 tickets, expect plain refusal | `et/tickets-three.test.ts:25`, `bt/tickets-three.test.ts` |
+| R22 | 1, 2 or 3 tickets per player; never 4, never a strip of 6 or more (cfg:174) | API: create with 4 tickets, expect plain refusal | `et/tickets-three.test.ts:25`, `bt/tickets-three.test.ts` |
 | R23 | Ticket count can change freely before anyone joins; after a join, a change to or from 3 is refused (409 tickets-locked) (et/tickets-three.test.ts:34-44) | API | `et/tickets-three.test.ts` |
 | R24 | A saved 3-ticket game is never reset to 1 by a late page load (releases 1.15.0; CL-RULES-MONEY-PROCESS-05) | Browser: slow network reload, save step 3 | `wt/tickets-load-safe.test.ts`. OPEN edge case listed in REG-PENDING (Step 3/4 save can still reset when count fails to load) |
 | R25 | Per-ticket prizes and the Super Bumper House exist only for 2-ticket games (cfg:174 tickets comment) | API: 3-ticket game with `full2` reward refused or dropped | `et/tickets-three.test.ts:34` |
@@ -59,15 +59,15 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 
 | # | Rule (source) | How to test | Automated test |
 |---|---|---|---|
-| R28 | Chain: home, console, Moneypenny credits, IT Services by Rajat Agarwal, Razorpay; games call only Moneypenny (mem:suite-rules-version-1-1-2026-11-20.md:12; mem:money-three-layers-permanent-2026-11-27.md:7,10) | Browser walk on UAT with paid switch on (owner's yes needed); Code: Housie holds no wallet (edge/console-adapter.ts:162,186) | `et/pay-via-console.test.ts:45-62` (payable/paid once, no money in Housie's books) |
-| R29 | Organizer, host and payer never leave console.corporatetambola.com; the payframe is an overlay (mem:suite-rules-version-1-1:12) | Browser on console (not this repo) | NONE in Housie repo; console/IT Services repos |
-| R30 | Payee shown is only "IT Services by Rajat Agarwal", via Razorpay; no other payee or gateway (mem:payments-only-itservices-razorpay-2026-10-29.md:11-13; KNOWLEDGE/01:6) | Browser: pay screen, receipt, invoice PDF | `et/v2-receipts.test.ts`, `et/ledgerc.test.ts` (by name) |
-| R31 | The payer sees only "Pay" and IT Services (brief; no single source line found - closest is mem:suite-rules-version-1-1:12) | Browser on console pay screen | NONE |
+| R28 | Chain: home, console, Moneypenny credits, IT Services by Rajat Agarwal, Razorpay; games call only Moneypenny (10) | Browser walk on UAT with paid switch on (owner's yes needed); Code: Housie holds no wallet (edge/console-adapter.ts:162,186) | `et/pay-via-console.test.ts:45-62` (payable/paid once, no money in Housie's books) |
+| R29 | Organizer, host and payer never leave console.corporatetambola.com; the payframe is an overlay | Browser on console (not this repo) | NONE in Housie repo; console/IT Services repos |
+| R30 | Payee shown is only "IT Services by Rajat Agarwal", via Razorpay; no other payee or gateway (KNOWLEDGE/01:6) | Browser: pay screen, receipt, invoice PDF | `et/v2-receipts.test.ts`, `et/ledgerc.test.ts` (by name) |
+| R31 | The payer sees only "Pay" and IT Services (brief; no single source line found -) | Browser on console pay screen | NONE |
 | R32 | With `PAY_VIA_CONSOLE="1"` Housie's own pay, credit and proforma routes answer 410 (edge/console-adapter.ts:243-247) | API on UAT: `POST /api/checkout` gives 410 | `et/pay-via-console.test.ts` |
 | R33 | With the switch not "1" the console takes no payment for Housie: nothing payable, no paid notice accepted (edge/console-adapter.ts:207-208) | API: payable route on live returns not payable | `et/pay-via-console.test.ts` |
-| R34 | Money switches stay OFF until the owner tests and says yes (mem:games-console-only-gate:15; CL-RULES-MONEY-PROCESS-03) | API: health `pay_via_console:false` (TRUE today) | NONE (manual check) |
+| R34 | Money switches stay OFF until the owner tests and says yes (CL-RULES-MONEY-PROCESS-03) | API: health `pay_via_console:false` (TRUE today) | NONE (manual check) |
 | R35 | No money-back; unused amount stays as credit 365 days (dossier:145; CL-RULES-MONEY-PROCESS-04) | Browser: terms/refund page wording | `et/terms.test.ts`, `et/credit.test.ts` (by name) |
-| R36 | Invoice: "GST is not applicable"; invoices kept as law requires, never auto-deleted (mem:money-three-layers:7; mem:suite-rules-v1-2:13) | Code/PDF read of `edge/pay.ts:859` invoice | `et/wp06-for-it.test.ts` (by name) |
+| R36 | Invoice: "GST is not applicable"; invoices kept as law requires, never auto-deleted | Code/PDF read of `edge/pay.ts:859` invoice | `et/wp06-for-it.test.ts` (by name) |
 
 ## F. The four modes and the speed rules
 
@@ -133,7 +133,7 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 
 | # | Rule (source) | How to test | Automated test |
 |---|---|---|---|
-| R77 | Roles: Organizer, Host (at most 5 per account; game-only Host keys do not use them up; at most 5 per game), Co-host (OWNER-NOTE:48; mem:tambola-roles-console-release-2026-10-07) | API: add a 6th Host | `et/roles.test.ts`, `et/v2-host.test.ts` |
+| R77 | Roles: Organizer, Host (at most 5 per account; game-only Host keys do not use them up; at most 5 per game), Co-host (OWNER-NOTE:48) | API: add a 6th Host | `et/roles.test.ts`, `et/v2-host.test.ts` |
 | R78 | Co-hosts: limit per game default 100, 10 to 1,000 (edge/people.ts:35) | API | `et/people.test.ts` (by name) |
 | R79 | Host can: watch, announce (160 chars, one per 5 s), hand over prizes, override, call numbers in host mode, press Start/Pause (OWNER-NOTE:21,44; edge/ai-functions.ts:46) | API with `cth_` key | `et/hostcalls.test.ts`, `et/v2-host.test.ts` |
 | R80 | Co-host cannot read the team list, cannot edit settings (et/roles.test.ts:54; FOUR_MODES_REPORT:11) | API with `ctc_` key | `et/roles.test.ts` |
@@ -150,19 +150,19 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 | R86 | Report link works for a limited time; a reminder mail goes if it was not opened (lifecycle.ts:333,442) | Live/time sim | `et/report-email.test.ts` (by name) |
 | R87 | Report PDF content: winners, prizes, every claim, rule line from the real tie setting (cfg:156-167; et/report-email.test.ts:40) | Browser: open PDF | `et/report-email.test.ts`, `et/gamelog.test.ts` |
 | R88 | Invoice/payment mails tried again, with a Cloudflare Email fallback (releases 1.9.1, 1.9.2) | API | `et/mail-retry.test.ts`, `et/mail-fallback.test.ts` |
-| R89 | Every e-mail carries the brand header/footer and the 139 mark (edge/brand.ts:2; mem:owner-rulings-139-devanagari:17) | Read a real mail | `et/mark139.test.ts` (by name), `et/report-email.test.ts` |
+| R89 | Every e-mail carries the brand header/footer and the 139 mark (edge/brand.ts:2) | Read a real mail | `et/mark139.test.ts` (by name), `et/report-email.test.ts` |
 
 ## L. Data kept and deleted
 
 | # | Rule (source) | How to test | Automated test |
 |---|---|---|---|
-| R90 | Participant details deleted within 24 h of game end everywhere (job at about 20 h) (mem:suite-rules-v1-2:13; docs/RETENTION.md:7,17; edge/ai-facts.ts:12) | D1: for Emggrz9 (ended 4 Dec ~17:20 IST) `SELECT count(*) FROM participant WHERE eid='Emggrz9'` must be 0 by 5 Dec ~17:20 IST (250 today) | `et/param-life.test.ts`, `et/erase-real-end.test.ts`, `et/shred.test.ts` |
+| R90 | Participant details deleted within 24 h of game end everywhere (job at about 20 h) (docs/RETENTION.md:7,17; edge/ai-facts.ts:12) | D1: for Emggrz9 (ended 4 Dec ~17:20 IST) `SELECT count(*) FROM participant WHERE eid='Emggrz9'` must be 0 by 5 Dec ~17:20 IST (250 today) | `et/param-life.test.ts`, `et/erase-real-end.test.ts`, `et/shred.test.ts` |
 | R91 | Winners kept 365 days (name, mobile, e-mail if any, game id, ticket) (OWNER-NOTE:37 K4; RETENTION.md:19-20) | D1: `winner`/`prize` rows still there after 24 h | `et/retention.test.ts`, `et/gamerecord-life.test.ts` (by name) |
 | R92 | Organizer, Host, Co-host details and AI log kept 365 days (lifecycle.ts:336) | D1 after 24 h | `et/unplayed.test.ts:90` |
-| R93 | Who-played chain kept 365 days, limited to ID, seat, time, how admitted, approver (mem:suite-rules-v1-2:13) | D1 after 24 h | NONE found by name |
-| R94 | Payer, invoices, billing kept as law requires, never auto-deleted (mem:suite-rules-v1-2:13) | D1 orders/invoices after 365 d logic | `et/unplayed.test.ts:90` |
+| R93 | Who-played chain kept 365 days, limited to ID, seat, time, how admitted, approver | D1 after 24 h | NONE found by name |
+| R94 | Payer, invoices, billing kept as law requires, never auto-deleted | D1 orders/invoices after 365 d logic | `et/unplayed.test.ts:90` |
 | R95 | Everything else about the game deleted at 00:00 IST at the end of day 365 (lifecycle.ts:337; RETENTION.md:21) | Code/time sim | `et/gamerecord-life.test.ts` (by name) |
-| R96 | Console report hold at most 96 hours (mem:suite-rules-v1-2:13) | Console repo | NONE in Housie repo |
+| R96 | Console report hold at most 96 hours | Console repo | NONE in Housie repo |
 | R97 | A game that never started: guest data deleted at scheduled end + 20 h (et/unplayed.test.ts:79-80) | Sim | `et/unplayed.test.ts` |
 | R98 | Organizer can delete sooner (console Delete, AI request, reply mail) (lifecycle.ts:340) | API | `et/cancel.test.ts`, `et/delete-margin.test.ts` (by name) |
 
@@ -170,16 +170,16 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 
 | # | Rule (source) | How to test | Automated test |
 |---|---|---|---|
-| R99 | No tick boxes or agree buttons anywhere; only a Terms link (mem:gentle-words-no-agree-rule-2026-11-23.md:10-11) | Browser + grep of every page for `type="checkbox"` used as consent | `wt/consent-pages.test.ts:36,54` (join and publish). **Old console still has acknowledgement tick boxes (web/console.js:632-633) and a tick in board.js:198 - see C6** |
+| R99 | No tick boxes or agree buttons anywhere; only a Terms link | Browser + grep of every page for `type="checkbox"` used as consent | `wt/consent-pages.test.ts:36,54` (join and publish). **Old console still has acknowledgement tick boxes (web/console.js:632-633) and a tick in board.js:198 - see C6** |
 | R100 | Gentle, polite, nothing frightening; "auto-deleted" not "erased" (same:11; CL-RULES-WORDS) | Grep customer text | `et/no-erase-words.test.ts`, `wt/wording-guard.test.ts`, `wt/wp01-wording.test.ts` |
 | R101 | No we/our/us except 3 approved sentences (CL-RULES-WORDS-01) | Grep | `wt/games-standard-1-17-0.test.ts` (by name) |
-| R102 | Rupee sign, never "Rs" (CL-RULES-WORDS-04; mem:fairness-wording:10) | Grep pages and mails | `wt/games-standard-1-17-0.test.ts` |
-| R103 | Devanagari १३९ mark, top centre, every page, mail and PDF first page; never Latin, never translated (mem:owner-rulings-139-devanagari:15-17; mem:money-three-layers:16-18; 17-RELEASE:4) | Browser at widths 360-430; grep mails | `et/mark139.test.ts` |
-| R104 | India only as place: no street, city, state, pin in any page, legal text, footer, llms.txt, mail, invoice (mem:feedback-no-address-india-only-legal.md:9-13; 17-RELEASE:5) | Grep for Ghaziabad, Indirapuram, 201014, Uttar Pradesh... | `et/no-address.test.ts`, `wt/games-standard-1-17-0.test.ts` (X8 block) |
-| R105 | Only exception: Terms dispute seat "New Delhi, India" (mem:owner-rulings-3dec:15) | Read /terms | `et/terms.test.ts` (by name) |
-| R106 | Fairness line: "No one knows the next number. Not the organizer, Host, Co-host, AI assistant..."; "digitally signed", true in code (mem:fairness-wording-all-products-2026-10-29.md:7) | Read fair/trust/brochure/guide pages (web/fair.html:21, trust.html:21, brochure.html:59, organizer-guide.html:82) | `et/ai-enablement.test.ts` (trust page equals facts); code truth: `bt/beacon.test.ts` |
-| R107 | Prizes line: "You (the company) give the prizes directly to the winners"; never "100% secure", "played by major companies" (mem:suite-rules-version-1-1:15) | Grep | NONE found by name |
-| R108 | Never write "no data is taken" (mem:pricing-three-cups:14) | Grep | NONE found by name |
+| R102 | Rupee sign, never "Rs" (CL-RULES-WORDS-04) | Grep pages and mails | `wt/games-standard-1-17-0.test.ts` |
+| R103 | Devanagari १३९ mark, top centre, every page, mail and PDF first page; never Latin, never translated (17-RELEASE:4) | Browser at widths 360-430; grep mails | `et/mark139.test.ts` |
+| R104 | India only as place: no street, city, state, pin in any page, legal text, footer, llms.txt, mail, invoice (17-RELEASE:5) | Grep for Ghaziabad, Indirapuram, 201014, Uttar Pradesh... | `et/no-address.test.ts`, `wt/games-standard-1-17-0.test.ts` (X8 block) |
+| R105 | Only exception: Terms dispute seat "New Delhi, India" | Read /terms | `et/terms.test.ts` (by name) |
+| R106 | Fairness line: "No one knows the next number. Not the organizer, Host, Co-host, AI assistant..."; "digitally signed", true in code | Read fair/trust/brochure/guide pages (web/fair.html:21, trust.html:21, brochure.html:59, organizer-guide.html:82) | `et/ai-enablement.test.ts` (trust page equals facts); code truth: `bt/beacon.test.ts` |
+| R107 | Prizes line: "You (the company) give the prizes directly to the winners"; never "100% secure", "played by major companies" | Grep | NONE found by name |
+| R108 | Never write "no data is taken" | Grep | NONE found by name |
 
 ---
 
@@ -190,12 +190,12 @@ Columns: **Rule** (source) | **How to test** (method: API/D1, Browser, Code) | *
 - **C3 Super Bumper 2nd prize (Emggrz9).** See M2. It follows the code rule but the organizer cannot get it, and nothing warns them.
 - **C4 "Organizer e-mail with PDF".** The mail has no PDF attached. It carries a link and the PDF is built on the organizer's own device (lifecycle.ts:310,331). TEST-HOUSIE-4MODES steps 66/100/134/168 expect "e-mail with PDF received". The owner should confirm which is wanted.
 - **C5 "You cannot choose or change a winner".** The report mail says this (lifecycle.ts:339). The organizer "Change winner" final say (releases.json:612) and the Host `override` (OWNER-NOTE:56) both contradict it.
-- **C6 No tick boxes.** The rule is in mem:gentle-words. The old console `web/console.js:632-633` has acknowledgement tick boxes ("I understand that after the first 60 seconds..."). `web/board.js:198` and the "Tick the boxes" help line (dossier:152, z.js:220) are also still listed. The "Prize given" tick is a record, not consent.
-- **C7 Join by ID vs mobile.** Owner rule: ID only, mobile optional (mem:id-invite). The engine default is still `verify: "mobile"` (cfg:172-174), and the report mail promises to delete "name, mobile number" (lifecycle.ts:329,335). The pending owner decision "join method (mobile vs ID)" is in dossier:157. Check the console's default for new games.
-- **C8 Co-host limit.** Memory says Co-hosts are unlimited (mem:tambola-roles-console-release-2026-10-07). The code limits them to 10-1,000, default 100 (people.ts:35).
+- **C6 No tick boxes.** The rule is in The old console `web/console.js:632-633` has acknowledgement tick boxes ("I understand that after the first 60 seconds..."). `web/board.js:198` and the "Tick the boxes" help line (dossier:152, z.js:220) are also still listed. The "Prize given" tick is a record, not consent.
+- **C7 Join by ID vs mobile.** Owner rule: ID only, mobile optional. The engine default is still `verify: "mobile"` (cfg:172-174), and the report mail promises to delete "name, mobile number" (lifecycle.ts:329,335). The pending owner decision "join method (mobile vs ID)" is in dossier:157. Check the console's default for new games.
+- **C8 Co-host limit.** Memory says Co-hosts are unlimited. The code limits them to 10-1,000, default 100 (people.ts:35).
 - **C9 Payment.** Rule: no own checkout. Housie still ships its own Razorpay checkout code and `/pay` page (pay.ts; dossier:27,152). They are blocked only when `PAY_VIA_CONSOLE="1"`, but live is "0", which means free only. So the paid chain (R28-R31) cannot be proven live today.
 - **C10 Retention wording.** Some V2 lines say a winner's name is deleted within 24 h, against K4's 365 days (OWNER-NOTE:37). This is still open in 05-OPEN-ITEMS.
-- **C11 Winner "own yes".** v1.2 said winners are kept "with own yes" (mem:suite-rules-v1-2:13). v1.3 removed any agreement (mem:gentle-words:9). Check that no winner consent step remains.
+- **C11 Winner "own yes".** v1.2 said winners are kept "with own yes". v1.3 removed any agreement. Check that no winner consent step remains.
 - **C12 Pricing memory.** pricing-three-cups (2,872/4,872/7,882) is superseded by the 3 Dec ruling (table prices, cups 100/250/500). Use the 3 Dec ruling only.
 
 ## M. Live data checked against the rules (D1 read, 4 Dec ~18:30 IST)
