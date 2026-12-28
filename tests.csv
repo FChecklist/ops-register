@@ -339,3 +339,4 @@ api-hub,"unit and card suite (GitHub Actions, windows)",500,2026-12-28,9f35fabf,
 all live addresses (VERSIONS.csv),version drift check (read only),21,2026-12-28,6e2ba2a8,PASS for version numbers on 20 (1 needs a login); 3 commit stamps were behind and are recorded in this change,tools/version-drift-check.mjs
 api-hub,"unit and card suite, validate and build (GitHub Actions, windows)",500,2026-12-28,1ccbb889,PASS (run 52280750341 concluded success),FChecklist/api-hub#9
 sumeet-vastu.pages.dev,phone check (Chrome incognito on Android),1,2026-12-28,cb703f4,PASS,"Back and Next inside the screen on step 1, empty and with the sample drawing"
+home.corporatetambola.com,phone check (Chrome incognito on Android),1,2026-12-28,08421bb,PASS,"Help button visible and panel opens; one console error from a Cloudflare-injected inline script, present before"
