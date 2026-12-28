@@ -331,3 +331,5 @@ projexa-ai.com,"CI on PR 536 (lint, types, unit, build, offline e2e)",run 522191
 ops-register,"version drift check (tools/version-drift-check.mjs, read-only GETs)",21,2026-12-28,41fab713349bfd6418e463bd4b614e59067ee0fd,"FAIL: 21 checked; MATCH 9, NO-HASH 6, MISMATCH 5 (stale stamps in version files), UNREACHABLE 1 (needs login)",audit-reports/2026-12-28/version-drift-run-2.csv
 home.corporatetambola.com,live check after deploy,1,2026-12-28,3f5686a,PASS,"version 2.6.13, robots allow-all, /health 200, notify-me files 404"
 console.corporatetambola.com,live check after deploy,1,2026-12-28,33e519e9b1bf,PASS,"version 0.5.11, health, payment test off, no game-site address in llms.txt or /games/"
+vastu-draw.pages.dev,live check after deploy,1,2026-12-28,033dfba,PASS,"version.json, sw.js no-cache, manifest linked"
+sumeet-vastu.pages.dev,live check after deploy,1,2026-12-28,4e8daa0,PASS,"version.json, sw.js no-cache, manifest linked"
