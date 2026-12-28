@@ -334,3 +334,4 @@ console.corporatetambola.com,live check after deploy,1,2026-12-28,33e519e9b1bf,P
 vastu-draw.pages.dev,live check after deploy,1,2026-12-28,033dfba,PASS,"version.json, sw.js no-cache, manifest linked"
 sumeet-vastu.pages.dev,live check after deploy,1,2026-12-28,4e8daa0,PASS,"version.json, sw.js no-cache, manifest linked"
 home.corporatetambola.com,live check after deploy,1,2026-12-28,66cdc33,PASS,"version 2.6.14, /terms wording, /health"
+console.corporatetambola.com,live check after deploy,1,2026-12-28,f8c776985a46,PASS,"version 0.5.12, health, payment test off, payment screen off, refund wording on billing"
