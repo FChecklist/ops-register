@@ -590,3 +590,4 @@ projects.projexa-ai.com (projexa),unverified,2026-12-28,Change merged to main,Co
 projects.projexa-ai.com (projexa),unverified,2026-12-28,Change merged to main,Google Sheet connection scope,PR535; projexa 18304053,dpl_7D7FduxcqDoA4tXUEN4Cffrg4w8F,releases.csv
 veridian-api-hub.pages.dev,unverified,2026-12-28,Merged; not uploaded,Register entries in the hub,PR6; api-hub 129d3bfb,not uploaded,releases.csv
 "veridian-compliance-ai.vercel.app (compliance-tracker, CMPL)",unverified,2026-12-28,Merged; Edge Function projexa-api NOT deployed,Company role on PROJEXA company reads,PR2248; compliance-tracker 9d3c6fd7,not deployed,releases.csv
+bingo.corporatetambola.com,1.10.0,2026-12-28,Phase 1 batch 3: in new Bingo games a prize is won only by pressing Claim; claim countdown; late claim refused (from 28 Dec 11:00 IST),owner answers of 27 Dec 2026 and verified Phase 1 gaps,FChecklist/corporate-bingo#60 (4941fbda8812),38a3acaa,releases.csv
