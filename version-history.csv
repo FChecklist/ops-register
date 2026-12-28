@@ -638,3 +638,4 @@ bingo.corporatetambola.com,1.11.1,2026-12-28,Invoices say GST is not applicable;
 luckydraw.corporatetambola.com,1.7.13,2026-12-28,Invoices say GST is not applicable; waiting list wording and confirm buttons; report link wording; US English voice for new Bingo games; footer release time in IST,owner answers of 28 Dec 2026 and Phase 1 points,FChecklist/corporate-luckydraw#50 (831a4451a56c),d5ab4c30,releases.csv
 home.corporatetambola.com,2.6.19,2026-12-28,Terms 9.2 Housie tie rule,Owner answer,PR 54; commit e499188,c64c332d (rollback 4df9bb15),releases.csv
 console.corporatetambola.com,0.5.15,2026-12-28,"Payment test page: game choice (Housie, Bingo, Lucky Draw)",Owner asked for test packs,PR 73; commit 309f934,b847d2a3 (rollback 7fa20c4e),releases.csv
+home.corporatetambola.com,2.6.20,2026-12-29,Participant e-mail sentence corrected (default A applied),Owner standing order: A is the default,PR 55; commit ceea686,ebcff17d (rollback c64c332d),releases.csv
