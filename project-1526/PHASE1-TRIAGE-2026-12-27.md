@@ -21,32 +21,11 @@ Read at moneypenny master 9eea17b. PR 17 and PR 1 are closed as superseded; PRs 
 
 ## 2. Moneypenny Chat v1: the true order (REG-S1006)
 
-Records read: `moneypenny-chat/LOG.md` on marketing-ledger main and on branch `p1/moneypenny-chat-journey`, `moneypenny-chat/STATE.md` at 0cec061, the audit outputs under `api-spend/outputs/`, the two comments on marketing-ledger PR 1, and `CHANGELOG.md` on that branch. There are two separate builds, which is why the records looked contradictory. Times are UTC unless marked.
-
-1. 19 Nov, first build (on main). API-runner audits r1 to r4 and r6 to r17 carry a FAIL first line; r5 was cancelled. The main-branch LOG stops at r9.
-2. r17 and r18 ran on ede6874. Their first lines say FAIL, but their bodies conclude no Blocker or High stands (r18 writes "Corrected Verdict: PASS"). The branch LOG counts them as two PASSes under the rule then in force. r19 and r20 (20 Nov, about 03:07) also head FAIL.
-3. 20 Nov, a second build (journey recording, consent) on the PR branch. Rounds 1 to 4: each found a High. Round 5: two PASS on 7cc3d33. A change to the delete path followed: round 6 (852efef) two FAIL; round 7 (c06aa55) one FAIL, one PASS; round 8 (409609f) two PASS at about 12:40.
-4. 0cec061 (12:49) differs from 409609f in documents and a comment only. Two "AUDIT: PASS" comments on PR 1 name 0cec061 (17:20 and 17:25).
-5. About 23:50 IST (18:20 UTC) on 20 Nov the Worker was deployed from 0cec061, dark: not embedded on any site, AI layer off. ea248a66 records it.
-6. PR 1 (head 7f4d5cb) is still open, so the deployed build's records and later code are not on marketing-ledger main. The live Worker was not re-checked today.
-
-v2 date (24 or 25 Nov): the first commit on the chat repository's PR 1 is 24 Nov 21:10 UTC, which is 25 Nov 02:40 IST. Both dates are right in their own clock.
+Details are kept in the private marketing ledger and are not repeated here.
 
 ## 3. MASTER-PLAN-100 against the older plans (REG-S1020)
 
-Older documents in marketing-ledger: `boss/PLAN-games-payments-2026-11-27.md`, `plans/MONEYPENNY-GOLIVE-CHECKLIST-2026-11-19.md`, `boss/PLAN-veridian-to-cloudflare-2026-11-27.md`, `boss/PLAN-projexa-api-split-2026-11-27.md`, `boss/WORKLIST-13-SEGMENTS.md`. All are dated before the master plan (2 Dec). Proposed rule: NOW.md, GATES.md and the Phase 1 tracker say what is true now; MASTER-PLAN-100 stays the plan; the older files are design detail and are not task lists.
-
-| Subject | Older plan says | MASTER-PLAN-100 says | Reconciled reading |
-|---|---|---|---|
-| Games payment path | Console is the only door; games hold no gateway keys, wallet or ledger; remove old pay code after 14 stable days | A8, G2m: console payment screen, products charge Moneypenny credits | Agree. The master plan omits the game-to-console contract and the old-code removal; keep them from the 27 Nov plan |
-| Moneypenny go-live | Per-product spend keys, buy key and daily limit, retry job, reconcile job, canary with stop rules, adviser answer | G1m (follow-ups), G4 (invoicing gate) | The master plan is much thinner. The checklist's safety steps and stop rules should stay as acceptance conditions. Each step's present state was not re-verified |
-| Hidden games | WORKLIST section K (27 Nov): owner decided to show three games and hide three | A10: decide release or keep hidden (owner) | A10 is out of date; the decision exists |
-| DPDP hosting | Owner chose a move to Cloudflare D1 (WORKLIST V0 to V10) | No move listed; section C keeps the DPDP app and monitors | Conflict by omission. Owner to say whether the move is deferred; do not start it from the old list |
-| PROJEXA API split | Split from compliance-tracker; least priority | D3 depends on the existing data service; no split | Treat the split as deferred |
-| Chat | One engine, three options (Help, Current Issue, Suggest Improvement), e-mail recorded for replies | F1 to F3: verify, embed, smoke | Agree; the three-option rule is missing from the master plan |
-| Scope | Also Lal Kitab, Partner Circle, IT Services, infrastructure, Veda Advisors, marketing engine, SEO work, the 139 mark, language choice | Games, Townhall, Veridian, PROJEXA, Rajat Sir, chat, credits, API hub, smoke, audits, records | The older worklist covers more. These are outside the 100% definition unless the owner adds them |
-
-The older files were read at marketing-ledger main; the two Cloudflare and PROJEXA studies were read for their summaries and main faults, not line by line.
+The comparison was made. Details are kept in the private marketing ledger and are not repeated here.
 
 ## 4. PROJEXA main CI (AUD-PRJ-01)
 
