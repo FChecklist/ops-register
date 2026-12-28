@@ -31,3 +31,8 @@ AUD-HOM-01,home,PASS,live 2.6.12 is a clean build of a default-branch commit; on
 REG-S0584,console,PASS,console payment screen merged and released switched OFF (payScreen: false on live 0.5.10); stays off until the owner says yes,2026-12-27,independent audit by a session that did not write the code
 REG-S1489,console,PASS,"gamesbar test pins the canonical v6 bytes, live bar matches home; Windows run showed no path failures (the row does not name its four path bugs)",2026-12-27,independent audit by a session that did not write the code
 AUD-CON-03,console,PASS,payee page hides the reopen button after a finished payment window (live 0.5.10); game pack source carries the same change (no live game pack has the pay step),2026-12-27,independent audit by a session that did not write the code
+REG-S0450,rules,PASS,"fairness line says 'digitally signed' on home and on the live Bingo front and /fair; console has no fairness line (home 2.6.12, console 0.5.10)",2026-12-27,independent audit by a session that did not write the code
+REG-S0479,rules,PASS,"games page, games bar and llms.txt show only the three games with 'Free up to 10 people'; signed-in lists checked in code",2026-12-27,independent audit by a session that did not write the code
+REG-S0946,bingo,PASS,"home and the three game fronts and terms have no 'we/our/us', 'erased' or 'engagement' (deeper game pages not scanned)",2026-12-27,independent audit by a session that did not write the code
+REG-S1000,card,PASS,"none of the old free-try or '100,000' wording is on home, console or the game fronts",2026-12-27,independent audit by a session that did not write the code
+REG-S1740,rules,PASS,the one refund sentence is on home and console,2026-12-27,independent audit by a session that did not write the code
