@@ -624,3 +624,4 @@ console.corporatetambola.com,0.5.12,2026-12-28,Console 0.5.12: cancelled payment
 sumeet-vastu.pages.dev,0.6.1,2026-12-28,A very large picture no longer makes a work file that cannot be opened,Owner order,PR 22; commit 3f87c47,f7e8ef36 (rollback d6e600fc),releases.csv
 home.corporatetambola.com,2.6.15,2026-12-28,"Home 2.6.15: default-A wording (terms repeats and 3.2, pricing says who pays, stake words removed, privacy opening, gentler lines)",Default A,PR 51; commit 60176ae,adc3269d (rollback 840ea66c),releases.csv
 sumeet-vastu.pages.dev,0.6.2,2026-12-28,Back and Next bar outside the scrolling panel on every step,User feedback,PR 23; commit cb703f4,c7e0876b (rollback f7e8ef36),releases.csv
+console.corporatetambola.com,0.5.13,2026-12-28,Console 0.5.13: full member-ID wording; price lines on the switched-off payment screen; per-game occasion list in the pack,Default A,PR 71; commit 9bb4411,c7b0757a (rollback 60ab5678),releases.csv
