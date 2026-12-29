@@ -345,3 +345,8 @@ console.townhall-records.com,"CI suite, PR 45 (payment test page; not deployed)"
 startup.rajatsir.com,"CI suite, PR 50 (owner console page; not deployed)",1,2026-12-28,32711d4,PASS,https://github.com/FChecklist/rajatsir-site/pull/50
 app.veridian-aios.com,"CI suite, PR 108 (panel link; not deployed)",1,2026-12-28,c449ce4,PASS,https://github.com/FChecklist/veridian-dpdp/pull/108
 moneypenny.corporatetambola.com,"CI suite, PR 37 (owner setup script; not run live)",1,2026-12-28,dba0ed1,PASS,https://github.com/FChecklist/moneypenny/pull/37
+dpdp.veridian-aios.com (and veridian-aios.com),independent audit: full suite on head and base (PR 110),1532,2026-12-29,e89b0d1,PASS (no new failure against base; CI green),https://github.com/FChecklist/veridian-dpdp/pull/110
+startup.rajatsir.com,independent audit: full suite on head and base (PR 53),293,2026-12-29,af48a6b,PASS (292 pass; 1 fail also on base; CI green),https://github.com/FChecklist/rajatsir-site/pull/53
+"home.townhall-records.com (and hoa., rwa., strata.)",independent audit: full suite on head and base (PR 59),1432,2026-12-29,4fcea12,PASS (no new failure against base; CI green),https://github.com/FChecklist/townhall-records/pull/59
+console.townhall-records.com,"independent audit: full suite on head and base (PR 60; merged, app not released)",1486,2026-12-29,5d05444,PASS (no new failure against base; CI green),https://github.com/FChecklist/townhall-records/pull/60
+voterlist.townhall-records.com,independent audit: each test file on head and base (PR 46; not merged),1484,2026-12-29,a699014,Tests show no new failure; audit verdict FAIL (Terms version label not updated),https://github.com/FChecklist/voter-list/pull/46
