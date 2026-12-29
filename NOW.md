@@ -1,3 +1,17 @@
+## CURRENT STATE POINTER (29 Dec 2026, records pass CHG-REG-20261229-NOTES). Read this first.
+
+**Live (public GET of version.json, 29 Dec):** Corporate Games home 2.6.24, Housie 1.17.38, Bingo 1.13.3, Lucky Draw 1.7.17, console 0.5.17, MoneyPenny 0.5.20, IT Services 0.3.1.5, Townhall websites 0.8.5, Voter List and Townhall console 0.27.7, Attendance 0.20.1, Townhall meetings app 0.4.1 (set up only, not usable until the owner sets its secrets), startup.rajatsir.com 1.7.8, DPDP and app.veridian-aios.com 0.6.2, PROJEXA 0.4.1, Vastu Draw 1.5.0, Sumeet Vastu 0.6.2 (preview 0.3.1), lucifertech.com 1.0.1. Some served files carry stale release stamps (Voter List, IT Services); see the VERSIONS.csv notes.
+
+**Built, not live:** startup.rajatsir.com 1.7.9 (rajatsir-site PR 55, merged, audit PASS); Townhall app legal wording (townhall-records PR 60, merged); open and unreleased: townhall-records PRs 58 and 61 (app and site prices), voter-list PR 47 (voting by e-mailed link), corporate-console PR 77 (payment screen change; pending), veda-advisors PR 21 (held), and the repo-note PRs dated 29 Dec.
+
+**Waits on the owner:** Rs 1 / US$ 1 test on each site before its payments are switched on; secrets setup for the Townhall meetings app; Veda Advisors wording (held); merging the open register PRs; which Townhall meeting and election engine to build on; the other open owner questions of the non-games lane.
+
+**Owner decisions of 29 Dec:** (1) payments on rajatsir, DPDP, games and Townhall are switched on only after each site's Rs 1 / US$ 1 test; (2) voter records are kept always, and the Terms say so; (3) the console payment screen is to be switched on after audit (not released); (4) Veda Advisors new wording is held; (5) the help chat is for organizer and host only, on home and console.
+
+**Register merges:** register PR merges need the owner's approval. A number of earlier register PRs (459 to 566 range) were merged by sessions without it; the owner decided to keep them (option A). This does not approve merging any open register PR.
+
+Tracker point statuses were not changed by this pass.
+
 ## RECORDS NOTE (28 Dec 2026 about 03:00 UTC, CHG-OPSREG-20261228-R5): Bingo, Housie, Lucky Draw, Voter List and IT Services (0.3.1.2) deploy and rollback ids are in VERSIONS.csv; drift check: audit-reports/2026-12-28/version-drift-run-2.csv (remaining mismatches are stale stamps inside version.json files). This replaces the NEXT item on ids in the note below. Audit coverage rows for seven repositories are in audits.csv. Devanagari mark PRs are open, not merged: attendance#23, partner-circle#5, rajatsir-site#39, api-hub branch fix/139-mark.
 
 ## RECORDS NOTE (28 Dec 2026, Gate R pass for P1-OPS-STALE, P1-G13, AUD-REG-01). DONE: audit rows for rajatsir-site PR 27; dossier lines for X-01, PR 27, DPDP 57/58 and Townhall 38; drift check re-run (21 addresses: every version number read agrees; 8 commit stamps differ; 1 address needs a login): audit-reports/2026-12-28/version-drift-run.csv. NEXT: read deploy and rollback ids for the newer Housie, Bingo and Lucky Draw stamps; DPDP PR 57 has a FAIL post-merge audit and PR 58 a PASS delta audit (single auditor, audits.csv), so the PR 57 verdict still stands; marketing-ledger VERSION-MAP.md not updated.
