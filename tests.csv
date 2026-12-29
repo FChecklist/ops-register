@@ -345,3 +345,5 @@ console.townhall-records.com,"CI suite, PR 45 (payment test page; not deployed)"
 startup.rajatsir.com,"CI suite, PR 50 (owner console page; not deployed)",1,2026-12-28,32711d4,PASS,https://github.com/FChecklist/rajatsir-site/pull/50
 app.veridian-aios.com,"CI suite, PR 108 (panel link; not deployed)",1,2026-12-28,c449ce4,PASS,https://github.com/FChecklist/veridian-dpdp/pull/108
 moneypenny.corporatetambola.com,"CI suite, PR 37 (owner setup script; not run live)",1,2026-12-28,dba0ed1,PASS,https://github.com/FChecklist/moneypenny/pull/37
+startup.rajatsir.com (rajatsir-site PR 52),unit and integration (CI),"293 pass, 0 fail",2026-12-29,dd87a72d83fb7befd2639acb755451739809aa7c,PASS,C:\ct\audit-reports\2026-12-29\RAJATSIR-PR52-AUDIT.md
+startup.rajatsir.com (rajatsir-site PR 52),local server and Chrome checks,"Confirm sign-in, booking save, failed-link message, Try again",2026-12-29,dd87a72d83fb7befd2639acb755451739809aa7c,PASS for the changes; FAIL (already on live 1.7.6) for the E-mail me the code button in the booking section,C:\ct\audit-reports\2026-12-29\RAJATSIR-PR52-AUDIT.md
