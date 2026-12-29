@@ -598,3 +598,41 @@ Wave 1 secret-pattern scan of the three Downloads copies,n/a,read-only session,N
 "P1-AUD-GAP coverage: startup-coach-site (area P09, 21 Dec heads)",unverified,PHASE1-INDEP-SONNET-2026-12-21 (independent read-only); coverage mapped 28 Dec,FAIL (area verdict of P09 on the 21 Dec heads; later fixes are not re-judged by this row),2026-12-28,"private report, not published: PHASE1-INDEP-SONNET-2026-12-21.md and PASS2-OTHER-2026-12-21.md; follow-up read of 2026-12-27"
 "P1-AUD-GAP coverage: corporate-game-core (area P05, 21 Dec heads)",unverified,PHASE1-INDEP-SONNET-2026-12-21 (independent read-only); coverage mapped 28 Dec,FAIL (area verdict of P05 on the 21 Dec heads; later fixes are not re-judged by this row),2026-12-28,"private report, not published: PHASE1-INDEP-SONNET-2026-12-21.md and PASS2-OTHER-2026-12-21.md; follow-up read of 2026-12-28 (UNREAD-SWEEP), parts only"
 "ops-register records for P1-OPS-STALE (X-01, rajatsir PR 27, DPDP 57/58, Townhall 38)",unverified,"lane-others agent, 28 Dec 2026 (not the author of the rows)",PASS (rows present; verdicts inside them unchanged),2026-12-28,project-1526/PHASE1-1526-TRACKER.csv row P1-OPS-STALE
+home.corporatetambola.com,2.6.20,"independent audit, as recorded in releases.csv",PASS on head 24610e15,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-EMAILLINE
+housie.corporatetambola.com,1.17.34,"independent audit, as recorded in releases.csv",PASS on head e50d0d7b,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-011
+bingo.corporatetambola.com,1.11.2,"independent audit, as recorded in releases.csv",PASS on head 1c8fd925,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-012
+luckydraw.corporatetambola.com,1.7.14,"independent audit, as recorded in releases.csv",PASS on head 1f52face,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-013
+housie.corporatetambola.com,1.17.35,"independent audit, as recorded in releases.csv",PASS on head dfedc2f7,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-021
+bingo.corporatetambola.com,1.12.0,"independent audit, as recorded in releases.csv",PASS on head ecbb7a5f,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-031
+bingo.corporatetambola.com,1.13.0,"independent audit, as recorded in releases.csv",PASS on head 88997f6c,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-041
+bingo.corporatetambola.com,1.13.1,"independent audit, as recorded in releases.csv",PASS on head ab7eb4d7,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-051
+luckydraw.corporatetambola.com,1.7.15,"independent audit, as recorded in releases.csv",PASS on head 5f228c01,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-052
+housie.corporatetambola.com,1.17.36,"independent audit, as recorded in releases.csv",PASS on head c3ef42ba,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-053
+home.corporatetambola.com,2.6.21,"independent audit, as recorded in releases.csv",PASS on head 86b57c72,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-TERMSA
+home.corporatetambola.com,2.6.22,"independent audit, as recorded in releases.csv",PASS on head dfc6984c,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-TERMSG
+console.corporatetambola.com,0.5.16,"independent audit, as recorded in releases.csv",PASS on head d67b4502,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-CHATON
+housie.corporatetambola.com,1.17.37,"independent audit, as recorded in releases.csv",PASS on head cda0ab52,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-061
+bingo.corporatetambola.com,1.13.2,"independent audit, as recorded in releases.csv",PASS on head 481b4742,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-062
+luckydraw.corporatetambola.com,1.7.16,"independent audit, as recorded in releases.csv",PASS on head b3f641be,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-063
+home.corporatetambola.com,2.6.23,"independent audit, as recorded in releases.csv",PASS on head 66ba171c,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-TERMS3351
+console.corporatetambola.com,0.5.17,"independent audit, as recorded in releases.csv",PASS on head 075c6e1f,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-301
+housie.corporatetambola.com,1.17.38,"independent audit, as recorded in releases.csv",PASS on head d32c5db2,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-071
+bingo.corporatetambola.com,1.13.3,"independent audit, as recorded in releases.csv",PASS on head a6e79b84,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-072
+luckydraw.corporatetambola.com,1.7.17,"independent audit, as recorded in releases.csv",PASS on head fb81403f,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-073
+home.corporatetambola.com,2.6.24,"independent audit, as recorded in releases.csv",PASS on head 2735c332,2026-12-29,releases.csv row CHG-CORP_TAMBOLA-20261229-TERMSHOLD
+itservices-site PR 33,0.3.1.5,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head 4d58f6c,2026-12-29,private report (not published): DOUBLE-CHARGE-AUDIT.md
+moneypenny PR 39,0.5.19,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head 5eab641,2026-12-29,private report (not published): DOUBLE-CHARGE-AUDIT.md
+moneypenny PR 40,0.5.20,"independent audit session, 29 Dec 2026 (not the author of the code)",FAIL on head d85156f (not merged at that head),2026-12-29,private report (not published): MONEYPENNY-PR40-AUDIT.md
+moneypenny PR 40,0.5.20,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head b361603 (re-audit),2026-12-29,private report (not published): MONEYPENNY-PR40-AUDIT.md
+veridian-dpdp PR 110 (legal wording),0.6.2,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head e89b0d1,2026-12-29,private report (not published): LEGAL-WORDING-AUDIT.md
+rajatsir-site PR 53 (legal wording),1.7.7,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head af48a6b,2026-12-29,private report (not published): LEGAL-WORDING-AUDIT.md
+"townhall-records PR 59 (legal wording, website)",0.8.5,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head 4fcea12,2026-12-29,private report (not published): LEGAL-WORDING-AUDIT.md
+"townhall-records PR 60 (legal wording, app; merged, not released)",unverified,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head 5d05444,2026-12-29,private report (not published): LEGAL-WORDING-AUDIT.md
+voter-list PR 46 (legal wording),0.27.7,"independent audit session, 29 Dec 2026 (not the author of the code)",FAIL on head a699014 (superseded by the next row),2026-12-29,private report (not published): LEGAL-WORDING-AUDIT.md
+voter-list PR 46 (legal wording),0.27.7,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head a11e934 (re-audit),2026-12-29,private report (not published): LEGAL-WORDING-AUDIT.md
+"corporate-console PR 35 (retrospective, merged 21 Dec)",0.4.18,"independent audit session, 29 Dec 2026 (not the author of the code)","FAIL; details private, follow-up change pending",2026-12-29,private report (not published): P1-PAYFIX1-RETRO.md
+rajatsir-site PR 52,1.7.7,"independent audit session, 29 Dec 2026 (not the author of the code)","PASS on head dd87a72 (one older live defect noted, fixed later by PR 54)",2026-12-29,private report (not published): RAJATSIR-PR52-AUDIT.md
+rajatsir-site PR 54,1.7.8,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head 09e3bff,2026-12-29,private report (not published): RAJATSIR-PR54-AUDIT.md
+"rajatsir-site PR 55 (merged, not live)",1.7.9,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head da828f1,2026-12-29,private report (not published): RAJATSIR-PR55-AUDIT.md
+REG-S1331 live legal text checked against code,unverified,"read-only review session, 29 Dec 2026",REVIEW done (no pass/fail); findings kept private,2026-12-29,private report (not published): REG-S1331-REVIEW.md
+Townhall owner process specification against code,unverified,"read-only check session, 29 Dec 2026",CHECK done: not all rules are built,2026-12-29,private report (not published): TOWNHALL-SPEC-GAP.md
