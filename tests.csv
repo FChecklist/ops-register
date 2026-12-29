@@ -364,3 +364,4 @@ startup.rajatsir.com,"live check after deploy: headless Chrome on #book, send an
 startup.rajatsir.com,"independent audit, PR 55 (1.7.9; merged, not yet deployed)",1,2026-12-29,da828f1,PASS,C:\ct\audit-reports\2026-12-29\RAJATSIR-PR55-AUDIT.md
 startup.rajatsir.com,"live check after 1.7.9 deploy: version, pages, live scripts compared with the verified build; no e-mail, no booking",1,2026-12-29,2e1d2bbbec70890c4350633103cec2d3430b5c5d,PASS (1.7.9; no live browser press for this release),https://startup.rajatsir.com/version.json
 startup.rajatsir.com,CI suite on master after PR 55 merge,1,2026-12-29,2e1d2bb,PASS (CI run 52466594715),https://github.com/FChecklist/rajatsir-site/actions/runs/52466594715
+home.townhall-records.com,CI suite on the audited head and live page checks,1,2026-12-29,3cdc741,PASS (CI success; site tests 537 pass in the audit; live checks on five addresses),https://github.com/FChecklist/townhall-records/pull/62
