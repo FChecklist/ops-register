@@ -345,3 +345,4 @@ console.townhall-records.com,"CI suite, PR 45 (payment test page; not deployed)"
 startup.rajatsir.com,"CI suite, PR 50 (owner console page; not deployed)",1,2026-12-28,32711d4,PASS,https://github.com/FChecklist/rajatsir-site/pull/50
 app.veridian-aios.com,"CI suite, PR 108 (panel link; not deployed)",1,2026-12-28,c449ce4,PASS,https://github.com/FChecklist/veridian-dpdp/pull/108
 moneypenny.corporatetambola.com,"CI suite, PR 37 (owner setup script; not run live)",1,2026-12-28,dba0ed1,PASS,https://github.com/FChecklist/moneypenny/pull/37
+townhall-records app (apps/api),"local targeted tests: officials, agree box, test-mode guard, payer sentence, erase and repay (not deployed)",104,2026-12-29,c9d4c7a,PASS,CI check suite success on c9d4c7a; local run noted in REG-WORKLOG 29 Dec
