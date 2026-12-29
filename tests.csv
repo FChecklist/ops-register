@@ -348,3 +348,4 @@ moneypenny.corporatetambola.com,"CI suite, PR 37 (owner setup script; not run li
 itservices-rajat-agarwal.pages.dev,independent audit re-run (PR 33),201,2026-12-29,4d58f6c1c4c051fc377ca3fa1923bfd3e5991e9f,"PASS (201 pass, 0 fail)",https://github.com/FChecklist/itservices-site/pull/33
 moneypenny (worker),independent audit re-run (PR 39),530,2026-12-29,5eab6412c9d82ebaf9eef7b875544198edaaae1d,"PASS (529 pass, 1 skipped, 0 fail)",https://github.com/FChecklist/moneypenny/pull/39
 startup.rajatsir.com,"CI suite, PR 55 (bun test and browser test; not deployed)",300,2026-12-29,da828f1ea0cf636b6de7f35433b4ba8876e620d3,PASS (298 unit and 2 browser; CI run 52465398182),https://github.com/FChecklist/rajatsir-site/pull/55
+townhall-records app (apps/api),"local targeted tests: officials, agree box, test-mode guard, payer sentence, erase and repay (not deployed)",104,2026-12-29,c9d4c7a,PASS,CI check suite success on c9d4c7a; local run noted in REG-WORKLOG 29 Dec
