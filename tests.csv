@@ -361,3 +361,4 @@ voterlist.townhall-records.com,"independent audit: typecheck, targeted tests (PR
 startup.rajatsir.com,"CI suite, PR 54 (bun test and browser test) on the audited head",295,2026-12-29,09e3bff,PASS (293 unit and 2 browser; CI run 52461333117),https://github.com/FChecklist/rajatsir-site/pull/54
 startup.rajatsir.com,"independent audit, PR 54",1,2026-12-29,09e3bff,PASS,C:\ct\audit-reports\2026-12-29\RAJATSIR-PR54-AUDIT.md
 startup.rajatsir.com,"live check after deploy: headless Chrome on #book, send and verify addresses blocked, no e-mail sent",1,2026-12-29,39911b9b52ff0b1e339d8771d99f921c81b9aade,PASS (version 1.7.8; no form inside another; empty press answered by the page; nothing sent; real e-mail delivery not tested),https://startup.rajatsir.com/version.json
+startup.rajatsir.com,"independent audit, PR 55 (1.7.9; merged, not yet deployed)",1,2026-12-29,da828f1,PASS,C:\ct\audit-reports\2026-12-29\RAJATSIR-PR55-AUDIT.md
