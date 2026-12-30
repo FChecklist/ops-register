@@ -1,0 +1,13 @@
+# Home site only. The game sites keep their own stricter robots.txt.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://home.corporatetambola.com/sitemap.xml

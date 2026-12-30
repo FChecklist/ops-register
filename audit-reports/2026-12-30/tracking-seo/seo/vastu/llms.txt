@@ -1,0 +1,19 @@
+# Vastu Draw
+
+> A free browser tool for drawing floor plans and checking compass directions.
+
+## Who it is for
+
+People who want to draw a plan of a home or other property and see its directions.
+
+## Workflow and defaults
+
+- Open the site, draw the floor plan, set the North direction, check the directions.
+- No price: the app is free. It is provided as it is.
+- Drawings, room photos and object lists stay on your own device. Sync between devices is off in this version.
+
+## Pages
+
+- [App](https://vastu-draw.pages.dev/)
+- [Privacy notice](https://vastu-draw.pages.dev/privacy)
+- [Terms](https://vastu-draw.pages.dev/terms)

@@ -1,0 +1,10 @@
+Changes to make in the canonical collector (core.ts), then re-copy with its sync tool. Draft, not applied.
+1. SITES hosts to add:
+   townhall: home.townhall-records.com, rwa.townhall-records.com, hoa.townhall-records.com, strata.townhall-records.com
+             (the apex redirects to home., so without this every beacon from the live site is refused)
+   vastu (new): vastu-draw.pages.dev   paths: ["/", "/privacy", "/terms"]   (page and section names only, never drawing content)
+2. STEPS: APPEND only, so existing bit values keep their meaning: "pdf" (128), "deleted" (256), "referral" (512).
+3. ACT_STEP: setup_start -> signin, checkout_start -> paypage, payment_success -> paid, pdf_download -> pdf,
+   data_delete_confirm -> deleted, referral_share -> referral. payment_success/fail must be reported by the SERVER, never by the page.
+4. Founder/team exclusion: a Pages variable TEAM_IP_HASHES (the keyed hashes, not addresses); matching visits get is_bot = 1.
+5. Extend the visitor_sessions view (sql/001) when new step bits are added.
