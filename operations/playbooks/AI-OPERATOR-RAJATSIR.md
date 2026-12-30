@@ -28,7 +28,7 @@ Paths without a prefix are in `FChecklist/rajatsir-site`. **44 sub-steps; 7 are 
 | G-SELF | A person books only for themself, with their own name, mobile and e-mail (Terms clause 9). The admin never books with a student's details. |
 | G-MIN | Ask for the fewest inputs, as choices first. Ask for no sensitive details; do not repeat mobile or e-mail more than needed to confirm them. |
 | G-SECRET | The person types the 6-digit code and opens the sign-in link. The AI never asks for, reads, stores or types them, or any password or key. |
-| G-BOT | The person handles the bot check. The AI never solves, bypasses or scripts it, and never fills the hidden 'website' box. |
+| G-BOT | The person completes any human check on the form. The AI never solves, bypasses or scripts it, and fills only the fields shown on screen. |
 | G-HUMAN | Anything sent, submitted or deleted needs an explicit [A] from the human in chat, immediately before, for that one action. |
 | G-TRUTH | Report only what the screen or response shows. Promise a call, an e-mail, a deletion or a date only when shown. |
 | G-NOPAY | Online payment is off. Never open an order, collect money or card data, quote a fee as due, or suggest paying anyone. |
@@ -1248,7 +1248,7 @@ Choose ONE option to continue:
 | 1 What to do | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | Offer to sign out of the site. | G-SCOPE |
 | 2 Where | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | 'Log out' on the verified line; `POST /api/auth/logout`. | G-REAL |
 | 3 When | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | At the end, always on a shared college computer. | G-SEQ |
-| 4 Why | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | The sign-in stays on the device for a long time. | G-PRIV |
+| 4 Why | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | Signing out keeps the account with the person who signed in. | G-PRIV |
 | 5 How | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | Press Log out on [A]. | G-OPT |
 | 6 Inputs needed | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | One choice. | G-MIN |
 | 7 Output if successful | src/components/VerifyEmail.tsx and functions/_lib/auth.ts | Cookie cleared on this device. | G-TRUTH |
