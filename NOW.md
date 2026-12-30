@@ -1,3 +1,17 @@
+## CURRENT STATE POINTER (31 Dec 2026, about 01:00 IST, work of 30 Dec). Read this first.
+
+**Released on 30 Dec:** the five logo releases, then DPDP 0.6.3 (six urgent fixes, PR 117, and version stamp PR 121; no database change; invitation e-mail off). Ids are in VERSIONS.csv, version-history.csv and releases.csv. Signed-in DPDP screens were not tried live; the DPDP app_versions table was not updated.
+
+**Approved, not yet released:** DPDP PRs 118 and 120 (with database changes 0811 and 0812). PR 119 is held: it needs database change 0810 and an e-mail function update.
+
+**Built, not released:** NOT-RELEASED-2026-12-30.md lists the pull requests, their audit verdicts and checks as of that snapshot; PR 601 has all verdicts, including later ones.
+
+**Payment tests:** Rs 1 and US$ 1 on Housie passed on 30 Dec (evidence in tests.csv on PR 598); both test switches are off again. Open: the IT Services pay order stays at status created, one game.paid event is pending, and a foreign-issued card is untested.
+
+**Plans and Phase 1:** "New work" plan and the list of points waiting on the owner: new-work/ (PR 598, open). Phase 1 read-only evidence: PR 599 (open). Phase 1 live checks: PR 600 (open; 6 rows failed).
+
+**Owner decisions of 30 Dec:** TownHall registration number is optional; the faint mark stays as is in dark mode; consent, payment, delete, send and confirm choices start unticked; this register stays public; one mobile-number field in every product (country-code list chosen from the visitor's country, changeable, plus the number).
+
 ## CURRENT STATE POINTER (29 Dec 2026, records pass CHG-REG-20261229-NOTES). Read this first.
 
 **Live (public GET of version.json, 29 Dec):** Corporate Games home 2.6.24, Housie 1.17.38, Bingo 1.13.3, Lucky Draw 1.7.17, console 0.5.17, MoneyPenny 0.5.20, IT Services 0.3.1.5, Townhall websites 0.8.5, Voter List and Townhall console 0.27.7, Attendance 0.20.1, Townhall meetings app 0.4.1 (set up only, not usable until the owner sets its secrets), startup.rajatsir.com 1.7.8, DPDP and app.veridian-aios.com 0.6.2, PROJEXA 0.4.1, Vastu Draw 1.5.0, Sumeet Vastu 0.6.2 (preview 0.3.1), lucifertech.com 1.0.1. Some served files carry stale release stamps (Voter List, IT Services); see the VERSIONS.csv notes.

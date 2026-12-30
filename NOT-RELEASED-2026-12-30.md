@@ -31,6 +31,8 @@ The only live releases of the day are the five logo releases, recorded in VERSIO
 | ops-register 600 | Phase 1 live page and phone checks: 0 proven, 6 failed; no second audit | ac4e83c | no checks; not audited | not merged, not deployed |
 | ops-register 601 | Independent audit report of the P0/P1 pull requests | a3ef4ec | no checks; it is the audit itself | not merged, not deployed |
 
+**Update, 31 Dec:** veridian-dpdp 117 has since been released as DPDP 0.6.3; its row above is the earlier snapshot.
+
 ## Owner decisions of 30 December 2026
 
 As reported by the owner's session; not checked against another source.
