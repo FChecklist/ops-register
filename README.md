@@ -363,6 +363,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01b/registry-wording-check-before.txt | EVIDENCE | WO-01B widened check run on master 8be71ae before the change (fails: contact leftovers and 17 mirror rows) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01b/registry-wording-check-after.txt | EVIDENCE | WO-01B widened check run on the WO-01B branch after the change (passes) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01b/registry-wording-check-self-test.txt | EVIDENCE | WO-01B self-test of the contact detectors on made-up values (passes) |
+| audit-reports/2026-12-30/USABILITY-GAMES.md | AUDIT REPORT (30 Dec 2026) | Read-only human usability and adoption audit of Games (home, console, Housie, Bingo, Lucky Draw), including data deletion and proof; verdict Not Ready; private findings exist outside this repository |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
