@@ -76,3 +76,21 @@ Each release needs the usual tests, an independent audit and the owner's approva
 ## Not verified
 
 Signed-in screens as they look, e-mail delivery, checkout and receipts, and the running database. A test account, a test mailbox and a permitted test payment are needed.
+
+## Audit 4: closed-ended screens (added 30 December 2026)
+
+Rule checked: 2 or at most 3 choices per step, Back and Next on every screen, nothing typed twice, easy editing, one main decision per screen, desktop and phone. The finger-drawing checks apply to Vastu Draw only.
+
+**How checked:** code at `049bd96` and public pages. **Not seen without signing in:** every signed-in screen (first-visit steps, firm dashboard, owner and staff job pages, classify and prove forms, billing), real phone behaviour including the Back key, keyboard and tab switching, and whether entries survive on a real account. Each item below needs that test.
+
+New rule applied: losing data on Back/Next is P0; forced typing and 4 or more competing choices are P1. So the pick-list part of DP-19 moves to P1.
+
+| ID | Priority | Problem (Audit 4) | Fix | Test | Needs owner? | Files likely touched |
+|---|---|---|---|---|---|---|
+| DP-33 | P0 | The set-up steps are not tied to the phone or browser Back key, so pressing Back is likely to leave the app and lose what was typed. Do this with DP-09. | Make Back move one step inside the app and keep the entries. | Test account on a phone: Back, Next, refresh and tab switch several times; nothing is lost. | No | `app/src/App.tsx`, `FirstVisitWizard.tsx`, `CaPartnerFirstVisit.tsx`, `CaClients.tsx` |
+| DP-34 | P1 | No summary with one-tap editing: sign-up and set-up go straight to saving, and "Looks right, confirm" has no way to change an answer. | One summary step with "Edit" beside each answer, and Back and Next in the same place on every step. | Each answer can be changed from the summary without retyping the rest. | No | `FirstVisitWizard.tsx`, `OwnerReview.tsx`, `Screens.tsx` |
+| DP-35 | P1 | E-mail addresses are typed again for each area and job (forced typing). | Offer "Me", "Someone already named" (list) or "New person". | Name one person once, pick them for other areas. | No | `FirstVisitWizard.tsx`, `onepage/JobActions.tsx` |
+| DP-36 | P1 | "What kind of firm is it?" offers six choices. | Three: CA firm, CS firm, Other professional practice; "Other" opens the short list. | Every current kind can still be recorded. | No | `Screens.tsx` |
+| DP-37 | P1 | A job card can show "Yes" plus four more actions, and the page header several more buttons. | Keep "Yes" and "More" on the card; group header items under one menu. | At most 3 competing choices on each card at 390 px. | No | `onepage/MyJobs.tsx`, `onepage/JobActions.tsx`, `App.tsx` |
+| DP-38 | P1 | The classify form asks about six things at once, several with long lists. | One question at a time with up to 3 common answers and "Something else"; Next stays off until chosen. | Classify one line on a phone; Back keeps earlier answers. | No | `IcpWeek.tsx` |
+| DP-39 | P1 | Set-up cannot be finished from client details plus names and e-mails of the firm contacts and the client contacts: there are no name fields and no place to add a firm colleague to a client. | Add names and a firm contact to "Add a client", then publish with the standard job list. | From those inputs only, a client is ready and both contacts can sign in. | Yes (database change). "May we add contact names and a firm contact?" **A (recommended):** yes, prepare and test it, and ask again before applying. **B:** e-mail addresses only, as now. | `CaClients.tsx`, `lib/api.ts`, new migration |
