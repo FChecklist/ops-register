@@ -3,10 +3,9 @@
 Product: townhall-records.com and the Voter List. Buyer: a housing society committee. Plan only: no product code, setting or data was changed.
 Checked against: public pages and read-only addresses (30 Dec), `voter-list` commit `53520ea`, `townhall-records` commit `54bfc91`.
 Inputs: pull requests 584 (usability), 590 (AI operator playbook), 588 (SEO and tracking), the 29 Dec specification check, and the owner's Audit 4 addition. Security, privacy and legal-wording items are kept in a private file.
-Owner decisions kept: voting, meetings and elections stay off until approved; voter records are kept always; secret ballot; co-organizers count as host.
+Owner decisions kept: voting, meetings and elections stay off until approved; secret ballot; co-organizers count as host.
 
-Waiting for owner wording approval (both already passed audit): `voter-list` pull requests 49 (members-only publishing) and 50 (member types, proxy order, attendance team). Neither closes the usability items below. What they close is listed in the private file.
-A separate helper is adding a bot check; see it for that item.
+Waiting for owner wording approval (both already passed audit): `voter-list` pull requests 49 (publishing by personal link) and 50 (member types, proxy order, attendance team). Neither closes the usability items below. What they close is listed in the private file.
 
 P0 = stops a real customer, loses data, exposes data or takes money wrongly. P1 = confuses, breaks mobile or costs sign-ups. P2 = after release.
 
@@ -17,7 +16,7 @@ P0 = stops a real customer, loses data, exposes data or takes money wrongly. P1 
 | TH-01 | A committee cannot start on its own and is not told how to ask | "Ask us to set up my society" (WhatsApp and e-mail) on the sign-in and code screens | New visitor reaches the request in one tap | No | voter-list: `public/assets/organizer.js` |
 | TH-02 | Set-up speaks to US associations; registration number is compulsory | Country first; Indian society kinds, examples and date order; registration number optional | Create an Indian society with no number | No | voter-list: `organizer.js`, `src/lists.ts` |
 | TH-03 | A list cannot be built from society details plus number of flats; uploaded people do not count until each signs in | Ask number of flats and create units; accept the sheet; bulk approval by the Organizer | 100-flat sample reaches a draft list the same day | Yes. **A (recommended):** Organizer may "Approve all uploaded", recorded as such. **B:** each person must confirm first | voter-list: `src/importer.ts`, `src/review.ts`, `organizer.js` |
-| TH-04 | New members may not get a sign-in code once the day's e-mail allowance is used | Size the allowance for a whole society; tell the person what to do when no code comes | Test at the limit on a preview | Yes. **A (recommended):** paid mail plan and higher limits before the first society. **B:** stay free and open only to small societies | voter-list: settings, `src/auth.ts` |
+| TH-04 | Item held in the private file | See the private file | See the private file | Yes | private |
 | TH-05 (Audit 4) | Typed but unsent details are lost on refresh or "Change" | Keep drafts until sent | Fill, refresh, switch tabs | No | voter-list: `organizer.js`, `voter.js` |
 
 ## P1
