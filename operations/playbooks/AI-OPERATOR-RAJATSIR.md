@@ -802,7 +802,7 @@ Choose ONE option to continue:
 | 6 Inputs needed | src/components/VerifyEmail.tsx and functions/_lib/auth.ts and migrations/0005_email_login.sql | Admin's own e-mail. | G-MIN |
 | 7 Output if successful | src/components/VerifyEmail.tsx and functions/_lib/auth.ts and migrations/0005_email_login.sql | One e-mail with a 6-digit code and a link; both last 15 minutes and work once. | G-TRUTH |
 | 8 Success parameter | src/components/VerifyEmail.tsx and functions/_lib/auth.ts and migrations/0005_email_login.sql | Page says an e-mail was sent. | G-TRUTH |
-| 9 Failure parameter and fallback | src/components/VerifyEmail.tsx and functions/_lib/auth.ts and migrations/0005_email_login.sql | bad_email: correct it. bot_check_failed: admin retries. rate_limited: wait an hour. mail_failed: retry once, then e-mail with@rajatsir.com. | G-RETRY |
+| 9 Failure parameter and fallback | src/components/VerifyEmail.tsx and functions/_lib/auth.ts and migrations/0005_email_login.sql | bad_email: correct it. bot_check_failed: admin retries. rate_limited: try later. mail_failed: retry once, then e-mail with@rajatsir.com. | G-RETRY |
 | 10 Previous steps done | src/components/VerifyEmail.tsx and functions/_lib/auth.ts and migrations/0005_email_login.sql | S4.1 or S4.2. | G-SEQ |
 | 11 Next steps | src/components/VerifyEmail.tsx and functions/_lib/auth.ts and migrations/0005_email_login.sql | [A] -> S4.4; [B] -> S4.2; [C] -> END. Back is only the option that names an earlier sub-step. | G-OPT |
 
@@ -1044,11 +1044,11 @@ Choose ONE option to continue:
 | 2 Where | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | Button 'Book my 1st discussion'; `POST /api/booking`; table `call_bookings`. | G-REAL |
 | 3 When | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | Immediately after approval. | G-SEQ |
 | 4 Why | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | It holds that day for the admin and removes it for everyone else. | G-PRIV |
-| 5 How | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | On [A] press the button once. Leave the hidden box empty. | G-OPT, G-HUMAN, G-SELF, G-LOG, G-NOPAY |
+| 5 How | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | On [A] press the button once. Fill only the fields shown on screen. | G-OPT, G-HUMAN, G-SELF, G-LOG, G-NOPAY |
 | 6 Inputs needed | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | Explicit [A]. | G-MIN |
 | 7 Output if successful | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | Booking number (8 characters) on screen; one row stored. | G-TRUTH |
 | 8 Success parameter | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | Response ok=true with `ref`. | G-TRUTH |
-| 9 Failure parameter and fallback | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | slot_taken: S4.1. email-not-verified: S4.3. rate_limited (3 an hour per connection, 5 a day per e-mail): try later. validation: S4.5. Lost answer: submit the same details once more; the server returns the saved number. | G-RETRY |
+| 9 Failure parameter and fallback | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | slot_taken: S4.1. email-not-verified: S4.3. rate_limited: try later. validation: S4.5. Lost answer: submit the same details once more; the server returns the saved number. | G-RETRY |
 | 10 Previous steps done | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | S4.8. | G-SEQ |
 | 11 Next steps | src/components/CallBooking.tsx and functions/api/booking.ts and functions/_lib/booking.ts and migrations/0006_call_bookings.sql | [A] -> S5.1; [B] -> S4.8; [C] -> END. Back is only the option that names an earlier sub-step. | G-OPT |
 
@@ -1765,8 +1765,8 @@ Choose ONE option to continue:
 | 1 What to do | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Explain handling and track the reply. | G-SCOPE |
 | 2 Where | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Handled by the site owner; the AI has no access. | G-REAL |
 | 3 When | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | After sending. Grievances: acknowledged within 48 hours, resolved within 30 days (Terms clause 11). | G-SEQ |
-| 4 Why | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | The published notice says no automatic deletion runs; deletion is by hand, and records required by law are kept. | G-PRIV |
-| 5 How | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Do not say anything is deleted until the owner's reply says so. The retention job is owner-only and not scheduled. | G-OPT, G-TRUTH, G-PRIV |
+| 4 Why | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Records required by law are kept. | G-PRIV |
+| 5 How | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Deletion requests are handled by the owner. | G-OPT, G-TRUTH, G-PRIV |
 | 6 Inputs needed | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Owner's reply when it comes. | G-MIN |
 | 7 Output if successful | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Status: requested, or confirmed by the owner's reply. | G-TRUTH |
 | 8 Success parameter | docs/DEPLOY-RUNBOOK.md and functions/api/_retention.js and functions/api/owner/retention.js and src/content/legal.ts | Reply received and recorded. | G-TRUTH |
