@@ -213,6 +213,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | operations/DECISION_REGISTER.md | CANONICAL (new, register) | Owner decisions and recommended-option choices, with sources |
 | operations/INCIDENT_REGISTER.md | CANONICAL (new, register) | Incidents: secrets, personal data, live breaks, mistakes |
 | operations/RISK_REGISTER.md | CANONICAL (new, register) | Risks, owners and mitigations |
+| operations/plans/ACTION-PLAN-RAJATSIR-2026-12-30.md | PLAN (30 Dec 2026) | P0/P1/P2 action plan for Rajat Sir; security and privacy items are kept outside this register |
+| operations/plans/ACTION-PLAN-VASTUDRAW-2026-12-30.md | PLAN (30 Dec 2026) | P0/P1/P2 action plan for Vastu Draw; security and privacy items are kept outside this register |
+| operations/plans/ACTION-PLAN-TOWNHALL-2026-12-30.md | PLAN (30 Dec 2026) | P0/P1/P2 action plan for Townhall and Voter List; security and privacy items are kept outside this register |
 | templates/PROJECT_CONSTITUTION_TEMPLATE.md | CANONICAL (new, template) | Template: project constitution, sections A to P |
 | templates/PRODUCT_RULES_TEMPLATE.md | CANONICAL (new, template) | Template: one product rule (PROD, AUTH, PAY, USER, E2E, SEC, DATA, NOTIF ids) |
 | templates/AUTHENTICATION_RULES_TEMPLATE.md | CANONICAL (new, template) | Template: 20 login lifecycle items (draft list) |
