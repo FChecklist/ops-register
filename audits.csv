@@ -638,3 +638,5 @@ rajatsir-site PR 54,1.7.8,"independent audit session, 29 Dec 2026 (not the autho
 REG-S1331 live legal text checked against code,unverified,"read-only review session, 29 Dec 2026",REVIEW done (no pass/fail); findings kept private,2026-12-29,private report (not published): REG-S1331-REVIEW.md
 Townhall owner process specification against code,unverified,"read-only check session, 29 Dec 2026",CHECK done: not all rules are built,2026-12-29,private report (not published): TOWNHALL-SPEC-GAP.md
 startup.rajatsir.com usability and adoption audit,1.7.9,"independent audit session, 30 Dec 2026 (read-only, not the author of the code)",Not Ready for an incubation-cell buyer (P0 items in report),2026-12-30,audit-reports/2026-12-30/USABILITY-RAJATSIR.md
+Vastu Draw human usability audit,1.5.0,"read-only audit session, 30 Dec 2026","Not Ready (usability, not a code audit)",2026-12-30,audit-reports/2026-12-30/USABILITY-VASTUDRAW.md
+games (home, console, housie, bingo, luckydraw),usability audit: home 2.6.26 console 0.5.19 housie 1.17.41 bingo 1.13.6 luckydraw 1.7.20,independent read-only session (Sonnet),NOT READY,2026-12-30,audit-reports/2026-12-30/USABILITY-GAMES.md

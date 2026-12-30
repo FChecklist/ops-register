@@ -52,6 +52,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-20/DPDP-REV-2-mail-replies-timers.md | AUDIT REPORT (20 Dec 2026) | Read-only DPDP review: Monday email (06:00 IST, not deployed), replies, all scheduled processes |
 | audit-reports/2026-12-21/PHASE1-INDEP-SONNET-2026-12-21-REDACTED.md | AUDIT REPORT (21 Dec 2026, public redacted copy) | Phase 1 independent audit, first pass (Sonnet, read-only, public repositories): verdicts and counts; security, payment and personal-data detail withheld |
 | audit-reports/2026-12-30/USABILITY-DPDP.md | AUDIT REPORT (30 Dec 2026) | DPDP first-time-user usability and adoption audit for a CA / CS firm buyer: verdict, scores, action plan; public version |
+| audit-reports/2026-12-30/USABILITY-TOWNHALL.md | AUDIT REPORT (30 Dec 2026) | Townhall human usability and adoption audit (read-only): verdict Not Ready, five scores, P0 to P2 plan; private findings kept outside this repository |
 | portfolio/P1CHAIN-REPLIES-ANALYSIS-2026-12-20.md | STATE NOTE (20 Dec 2026) | PM analysis of the first four AI replies on the Phase 1 payment chain: what was checked, where they agree, new items N1 to N7 |
 | ai-prompts/DPDP/ (GEMINI-DPDP-REVIEW-PROMPT.md, DPDP-BRD.md, DPDP-BRD-GAP.md) | AI PROMPT: Gemini review of DPDP product against the BRD; BRD text; PM gap report (21 Dec 2026) |
 | ai-prompts/GEMINI-GAMES-BRD-TRD-REVIEW-PROMPT.md | AI PROMPT: Gemini review of the games BRD and TRD (home, console, bingo, housie, lucky draw, MoneyPenny credits, IT Services); public repos only, no secrets | 21 Dec 2026 |
@@ -365,6 +366,8 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01b/registry-wording-check-after.txt | EVIDENCE | WO-01B widened check run on the WO-01B branch after the change (passes) |
 | audit-reports/PHASE1-WAVE2-2026-12-23/wo01b/registry-wording-check-self-test.txt | EVIDENCE | WO-01B self-test of the contact detectors on made-up values (passes) |
 | audit-reports/2026-12-30/USABILITY-RAJATSIR.md | AUDIT REPORT (30 Dec 2026) | Rajat Sir (incubation-cell buyer) usability and adoption audit of startup.rajatsir.com 1.7.9: verdict Not Ready, five scores, P0 to P2 plan; private findings kept out |
+| audit-reports/2026-12-30/USABILITY-VASTUDRAW.md | AUDIT REPORT (30 Dec 2026) | Human usability and adoption audit of Vastu Draw 1.5.0 (read-only, made-up test plan): verdict Not Ready, five scores, taps to publish, P0 to P2 fixes; private findings exist and are not published |
+| audit-reports/2026-12-30/USABILITY-GAMES.md | AUDIT REPORT (30 Dec 2026) | Read-only human usability and adoption audit of Games (home, console, Housie, Bingo, Lucky Draw), including data deletion and proof; verdict Not Ready; private findings exist outside this repository |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
