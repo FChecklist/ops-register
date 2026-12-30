@@ -1,0 +1,67 @@
+# Corporate Games
+
+> Online games for company events. Corporate Games is a product of IT Services by Rajat Agarwal. This site, https://home.corporatetambola.com/, is the home page of the games: it shows the games, how a game day works, the prices and the privacy facts. It takes no payment and has no sign-in; signing in and paying happen in the console.
+
+## Who it is for
+
+- HR teams and managers who plan online events and games for corporate teams: employees, their families, customers and vendors.
+- Good for annual days, town halls, festive days, welcome days for new joiners, team events and recognition evenings.
+- The organizer decides which game to play, the day, the time, how many people, who joins and which prizes are given.
+
+## The games shown
+
+- Corporate Housie (Tambola): the classic number game. Every participant gets a ticket on their phone, and the software checks every claim. Numbers 1 to 90 come from a public random source, so nobody can choose them. Free up to 10 people. Reached through the console: https://console.corporatetambola.com/
+- Corporate Bingo: numbers are called out loud. Every participant gets a card on their phone, and the software checks every claim. Classic 75-number bingo on a 5 by 5 card. The organizer chooses the winning patterns: Line, Four Corners, X, Frame or Blackout. Free up to 10 people. Reached through the console: https://console.corporatetambola.com/
+- Corporate Lucky Draw: a live draw that picks the winners in front of everyone. Reached through the console: https://console.corporatetambola.com/
+
+All games are reached only through the console at https://console.corporatetambola.com/ . A game of up to 10 people needs no payment: Free up to 10 people. Bigger games are paid in the console with Moneypenny Credits. Payment is received by IT Services by Rajat Agarwal through Razorpay (UPI, card, net banking).
+
+## How it works
+
+- Choose a game. Pick the day, the time and the size. Free up to 10 people.
+- Invite people. One link is shared by WhatsApp, e-mail or an intranet. Each person opens the link and enters what the join page asks for.
+- Play together. Participants open the link on their own phone. No app to install. Each ticket is unique. The software checks every claim; in Lucky Draw it draws the winners.
+- After the game, the organizer gets a report by e-mail within 3 hours after the game ends.
+- The game starts only when it is paid for. Payment is made inside the console, once for each game. Each game is paid for on its own, and it runs in the browser.
+- Participants never pay. The company gives the prizes directly to the winners. The software only runs the game.
+
+## Pricing
+
+Eight sizes, priced in rupees and US dollars (a visitor from India reads the rupees). No GST is added. Free up to 10 people. The only payee is IT Services by Rajat Agarwal, and the only way to pay is Razorpay. Details: https://home.corporatetambola.com/pricing
+
+- Up to 100 participants: ₹2,399 / US$34
+- Up to 250 participants (most chosen): ₹3,499 / US$51
+- Up to 500 participants: ₹4,699 / US$67
+- Up to 750 participants: ₹5,899 / US$84
+- Up to 1,000 participants: ₹7,099 / US$101
+- Up to 2,500 participants: ₹11,799 / US$169
+- Up to 5,000 participants: ₹17,699 / US$253
+- Up to 10,000 participants: ₹29,499 / US$421
+
+For more than 10,000 participants, please get in touch through https://home.corporatetambola.com/contact
+
+## Fairness
+
+Corporate Housie (Tambola) and Bingo. No one knows the next number: not the organizer, a host, a co-host, the AI assistant or even the software. Each number comes from a public random value that is digitally signed, unique to that game and created for that moment only.
+
+## Privacy
+
+- Participant data, including each invited Employee, Associate, Vendor or Member ID, is auto-deleted within 24 hours after the game ends, except a winner's details, which are kept longer. Billing records are kept as the law requires.
+- The join page shows what a participant is asked for.
+- Data is encrypted in transit and at rest.
+- No advertising trackers. Personal data is never sold. The only automatic e-mail to a participant is a Lucky Draw result sent to a winner.
+- A participant can leave, ask what is held, or ask for it to be deleted. Answers come within 7 days. A named Grievance Officer answers privacy complaints.
+- Designed to follow US privacy laws, EU GDPR and India's DPDP.
+- This website uses no advertising cookies, no trackers and no visit counting. Nothing is stored on a device until a button is pressed or the cookie question is answered, and No, thanks is always fine.
+
+## Main pages
+
+- [Home](https://home.corporatetambola.com/): what Corporate Games offers
+- [The games](https://home.corporatetambola.com/games): Corporate Housie (Tambola), Bingo and Lucky Draw
+- [How it works](https://home.corporatetambola.com/how-it-works): three steps, from choosing a game to the report
+- [For HR teams](https://home.corporatetambola.com/for-hr): what the organizer decides, and what is easy for the people invited
+- [Pricing](https://home.corporatetambola.com/pricing): eight sizes, priced in rupees and US dollars
+- [Data and privacy](https://home.corporatetambola.com/privacy): what is kept, and for how long
+- [Contact](https://home.corporatetambola.com/contact): e-mail hello@corporatetambola.com
+- [Terms](https://home.corporatetambola.com/terms): the terms, privacy, payments and game rules
+- [What's new](https://home.corporatetambola.com/changes): the latest changes to this website
