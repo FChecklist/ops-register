@@ -1874,9 +1874,9 @@ Choose ONE option to continue:
 
 ### S10.1 - Show what is held about one person [TO BE CREATED]
 
-Role: Organizer / Host. Games: Housie and Bingo have the buttons. Lucky Draw: routes exist, no buttons.
+Role: Organizer / Host. The human uses the organizer screen.
 
-Missing piece: Organizer's list of data requests (all games) and the Lucky Draw buttons: [TO BE CREATED] in apps/web/public/zc.js; lookup by ID only for ID games: [TO BE CREATED] in apps/edge/src/worker.ts.
+Open items: [TO BE CREATED] operator support for this step in apps/web/public/zc.js and apps/edge/src/worker.ts.
 
 | # | Field | Filepath | Instructions | Guardrails |
 |---|---|---|---|---|
@@ -1884,7 +1884,7 @@ Missing piece: Organizer's list of data requests (all games) and the Lucky Draw 
 | 2 | Where | corporate-tambola/apps/web/public/zc.js ; corporate-tambola/apps/edge/src/worker.ts ; corporate-tambola/apps/edge/migrations/0023_data_request.sql | Screen: console Show what is held. Route/API: POST /api/z/{id}/person {phone} ; participant's own request: POST /api/z/{id}/datareq. Table: seat, participant, data_request. | G-03, G-06, G-12 |
 | 3 | When | corporate-tambola/apps/edge/src/worker.ts | On a participant's request; the promise on the request screen is within 7 days. | G-08, G-06, G-12 |
 | 4 | Why | corporate-home/privacy.html | Participants' access right. | G-05, G-06, G-12 |
-| 5 | How | corporate-tambola/apps/web/public/zc.js | Human types the number on screen. The AI never receives it. Requests arrive by e-mail; a list inside the console is [TO BE CREATED]. | G-02, G-04, G-06, G-12 |
+| 5 | How | corporate-tambola/apps/web/public/zc.js | Human types the number on screen. The AI never receives it. | G-02, G-04, G-06, G-12 |
 | 6 | Inputs needed | corporate-tambola/apps/web/public/zc.js | Mobile number (human only). ID-only games hold no mobile number: identify by ticket or ID in the console list. | G-05, G-06, G-12 |
 | 7 | Output if successful | corporate-tambola/apps/edge/migrations/0023_data_request.sql | Ticket, name and role shown. | G-07, G-09, G-06, G-12 |
 | 8 | Success parameter | corporate-tambola/apps/edge/src/worker.ts | Record shown or not-found. | G-03, G-06, G-12 |
@@ -1918,9 +1918,9 @@ Choose ONE option to continue:
 
 ### S10.2 - Delete one person's data (final gate) [TO BE CREATED]
 
-Role: Organizer / Host. Games: Housie and Bingo have the button. Lucky Draw: route exists, no button.
+Role: Organizer / Host. The human uses the organizer screen.
 
-Missing piece: Lucky Draw delete-one button: [TO BE CREATED] in corporate-luckydraw/apps/web/public/zc.js.
+Open items: [TO BE CREATED] operator support for this step in corporate-luckydraw.
 
 | # | Field | Filepath | Instructions | Guardrails |
 |---|---|---|---|---|
@@ -1962,9 +1962,9 @@ Choose ONE option to continue:
 
 ### S10.3 - Delete all participant data now (final gate) [TO BE CREATED]
 
-Role: Organizer / Host. Games: Housie and Bingo have the button. Lucky Draw: route exists (corporate-luckydraw/apps/edge/src/worker.ts), no button.
+Role: Organizer / Host. The human uses the organizer screen.
 
-Missing piece: Lucky Draw delete-all button: [TO BE CREATED] in corporate-luckydraw/apps/web/public/zc.js.
+Open items: [TO BE CREATED] operator support for this step in corporate-luckydraw.
 
 | # | Field | Filepath | Instructions | Guardrails |
 |---|---|---|---|---|
@@ -2137,6 +2137,6 @@ Choose ONE option to continue:
 
 1. Operator flow file and card runner (all steps).
 2. `ai_operator_log` table, route and panel (G-09, S7.5).
-3. Lucky Draw organizer screens for: AI work link, retire helper, reuse list, announcement, prizes handed over, activity panels, cancel, move date, delete draft, one-person lookup and deletion, delete all participant data. The server routes named in each sub-step already exist.
+3. Lucky Draw organizer screens for: AI work link, retire helper, reuse list, announcement, prizes handed over, activity panels, cancel, move date, delete draft. The server routes named in each sub-step already exist.
 4. Bingo screens: delete draft, What changed panel. Bingo and Lucky Draw change-list route.
-5. An organizer list of participant data requests, and lookup by ID for ID-only games.
+5. Lookup by ID for ID-only games.
