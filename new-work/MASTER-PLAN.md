@@ -43,7 +43,7 @@ The tracking/SEO audit and the playbooks are not in these counts.
 **1. Setup**
 - 1.1 One master plan (this file, PR 598). [IN PROGRESS]
 - 1.2 Owner accepts the three action-plan pull requests (592, 593, 594). [BLOCKED]
-- 1.3 Logo: Vastu Draw (PR 81), Rajat Sir (PR 57), DPDP, TownHall Records. Done when audited, checks green and live. [IN PROGRESS]
+- 1.3 Logo: Vastu Draw (PR 81), Rajat Sir (PR 57), DPDP, TownHall Records. Done when audited, checks green and live. [DONE] All five live 30 December; not tested on a real phone.
 
 **2. Usability audit** [DONE]
 - 2.1 DPDP (PR 582). [DONE]
