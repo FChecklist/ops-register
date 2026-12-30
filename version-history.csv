@@ -686,3 +686,4 @@ luckydraw.corporatetambola.com,1.7.19,2026-12-29,measurement script and its endp
 housie.corporatetambola.com,1.17.41,2026-12-29,Narrower access to participant details,owner ruling of 29 Dec 2026,FChecklist/corporate-tambola#120 (b645fefa0e09),265f1393,releases.csv
 bingo.corporatetambola.com,1.13.6,2026-12-29,Narrower access to participant details,owner ruling of 29 Dec 2026,FChecklist/corporate-bingo#76 (d064e24441e2),6e135057,releases.csv
 luckydraw.corporatetambola.com,1.7.20,2026-12-29,Narrower access to participant details,owner ruling of 29 Dec 2026,FChecklist/corporate-luckydraw#58 (539066992bdb),b1e9808e,releases.csv
+"home.townhall-records.com (and hoa., rwa., strata.)",0.8.5,2026-12-29,PR 62 merged into fix/townhall-085 so the release branch matches the live site,A later deploy must not undo the approved wording,townhall-records 0323330 (same files as deployed 3cdc741),8748ee84,releases.csv
