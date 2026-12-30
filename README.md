@@ -213,6 +213,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | operations/DECISION_REGISTER.md | CANONICAL (new, register) | Owner decisions and recommended-option choices, with sources |
 | operations/INCIDENT_REGISTER.md | CANONICAL (new, register) | Incidents: secrets, personal data, live breaks, mistakes |
 | operations/RISK_REGISTER.md | CANONICAL (new, register) | Risks, owners and mitigations |
+| operations/playbooks/AI-OPERATOR-RAJATSIR.md | SPEC (30 Dec 2026) | AI operator playbook for Rajat Sir (startup.rajatsir.com), role college incubation cell admin: locked sub-steps, options, chat cards; missing parts marked TO BE CREATED |
 | templates/PROJECT_CONSTITUTION_TEMPLATE.md | CANONICAL (new, template) | Template: project constitution, sections A to P |
 | templates/PRODUCT_RULES_TEMPLATE.md | CANONICAL (new, template) | Template: one product rule (PROD, AUTH, PAY, USER, E2E, SEC, DATA, NOTIF ids) |
 | templates/AUTHENTICATION_RULES_TEMPLATE.md | CANONICAL (new, template) | Template: 20 login lifecycle items (draft list) |
