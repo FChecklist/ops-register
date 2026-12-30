@@ -210,3 +210,6 @@ console.townhall-records.com,site,voter-list,0.27.7,2026-12-29,https://console.t
 voterlist.townhall-records.com,site,voter-list,0.27.7,2026-12-29,https://voterlist.townhall-records.com/version.json (read 2026-12-29),releases.csv; version-history.csv,29 Dec: same deploys as voter-list.townhall-records.com
 home./hoa./strata./rwa./apex/www townhall-records.com (townhall-site),site Townhall,townhall-records,0.8.5,2026-12-29,/version.json,releases.csv; version-history.csv,"29 Dec: privacy wording PR 64, deploy f9d97ccd, rollback 8748ee84; version number not changed"
 aoa-rwa.pages.dev,app Townhall,townhall-records,0.4.1,2026-12-29,/version.json,CHANGELOG.md,"29 Dec: PR 65 live, deploy f8d0021b, rollback 8ff233aa; version number not changed"
+housie.corporatetambola.com,site,corporate-tambola,1.17.42,2026-12-30,/version.json,releases.csv; version-history.csv,Live and checked 30 Dec 2026 at commit d1b2fe991ab3; see releases.csv
+bingo.corporatetambola.com,site,corporate-bingo,1.13.7,2026-12-30,/version.json,releases.csv; version-history.csv,Live and checked 30 Dec 2026 at commit 0c0ba7151d39; see releases.csv
+luckydraw.corporatetambola.com,site,corporate-luckydraw,1.7.21,2026-12-30,/version.json,releases.csv; version-history.csv,Live and checked 30 Dec 2026 at commit ebcc524ec0c0; see releases.csv
