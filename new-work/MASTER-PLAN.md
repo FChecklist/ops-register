@@ -129,6 +129,12 @@ Each sub-step is one choice. Confirmations and anything that sends or publishes 
 - 11.3 Where a mobile number is required, say so before the button is pressed (found on Lucky Draw Check and publish). [NOT STARTED]
 - 11.4 List every mobile number box in all five products, build one shared design, then apply it in the order DPDP, Games, TownHall, Rajat Sir, Vastu Draw, each with its audit. Numbers already saved must keep working. [NOT STARTED]
 
+**12. Faults from the owner's signed-in walk, 30 December** (owner: "it is complicated") [NOT STARTED]
+- 12.1 Say what is required before the button is pressed. [NOT STARTED]
+- 12.2 Show that a button is working, and do not redraw it under the click. [NOT STARTED]
+- 12.3 When sign-in has run out, say so and offer one button to sign in again; a reload must not sign the organiser out. [NOT STARTED]
+- 12.4 Lucky Draw wording after the draw ("winners appear in a few seconds", "1 entries", "1 winners"); Housie "More tools" button covers a heading. [NOT STARTED]
+
 ## 5. Gantt chart
 
 Dates are planning estimates, not measured. They will be re-set after the first fix wave. They assume the weekly AI limit resets on 31 December at 07:30 IST and that owner answers arrive the same day.
