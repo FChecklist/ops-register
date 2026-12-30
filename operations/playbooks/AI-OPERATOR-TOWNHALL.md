@@ -108,8 +108,8 @@ Paths: `vl:` = voter-list, `tr:` = townhall-records. Routes written `/api/lists/
 | S9.2 | Track a referral | [TO BE CREATED] |
 | S10.1 | A member withdraws their own record | LIVE |
 | S10.2 | Remove a record from the list | LIVE |
-| S10.3 | Handle a request to erase personal data | [TO BE CREATED] |
-| S10.4 | Erase a whole voter list | SWITCHED OFF |
+| S10.3 | Handle a request to erase personal data | Referral |
+| S10.4 | Erase a whole voter list | NOT OFFERED |
 | S10.5 | Event-app privacy erasure | DEPLOYED, NOT USABLE LIVE |
 
 ## Stage 1. Landing and setup
@@ -163,13 +163,13 @@ Status: **LIVE**. Role: Organizer / Co-Organizer.
 |---|---|---|---|
 | 1 What to do | vl:src/auth.ts (startCode, verifyCode); vl:src/handler.ts | Have the person sign in: they type their email address, receive a six-digit code and type it themselves. | G-SEQ, G-ROLE, G-CODE |
 | 2 Where | vl:public/index.html + public/assets/organizer.js (console.townhall-records.com/) | Route: POST /api/auth/start; POST /api/auth/verify; GET /api/me. Data: sessions, otp_codes, rate_hits, mail_outbox. | G-API, G-HON |
-| 3 When | vl:src/auth.ts (startCode, verifyCode); vl:src/handler.ts | After S1.1, or whenever an answer says signed_out. A code works for 10 minutes; a sign-in lasts until Sign out (up to 400 days). | G-SEQ |
+| 3 When | vl:src/auth.ts (startCode, verifyCode); vl:src/handler.ts | After S1.1, or whenever an answer says signed_out. A code works for 10 minutes; sign out when finished. | G-SEQ |
 | 4 Why | vl:README.md / vl:docs/TOWNHALL-VOTING.md | Every later action is allowed only to a signed-in member of the list's team. | G-ORG |
 | 5 How | vl:public/index.html + public/assets/organizer.js (console.townhall-records.com/) | Person presses 'Send me a code', reads their own mail, types the code. The AI waits and then reads GET /api/me. | G-API, G-ROLE, G-CODE |
 | 6 Inputs needed | vl:public/index.html + public/assets/organizer.js (console.townhall-records.com/) | Email address (typed by the person); the code (typed by the person only). | G-PII, G-UNTRUST |
 | 7 Output if successful | sessions, otp_codes, rate_hits, mail_outbox | Signed-in session; the list of this person's lists with their role on each. | G-LOG, G-PII |
 | 8 Success parameter | POST /api/auth/start; POST /api/auth/verify; GET /api/me | GET /api/me returns the email address and lists. | G-HON |
-| 9 Failure parameter | vl:src/auth.ts (startCode, verifyCode); vl:src/handler.ts | Code wrong or expired, or too many codes (limit per hour and per day): offer [B] send a new code later; never guess a code. | G-OPT, G-HON |
+| 9 Failure parameter | vl:src/auth.ts (startCode, verifyCode); vl:src/handler.ts | Code wrong or expired, or too many codes: offer [B] send a new code later; never guess a code. | G-OPT, G-HON |
 | 10 Previous steps done | vl:src/auth.ts (startCode, verifyCode); vl:src/handler.ts | Required SUCCESS: S1.1. | G-SEQ |
 | 11 Next steps | vl:public/index.html + public/assets/organizer.js (console.townhall-records.com/) | [A] S1.3; [B] S1.2; [C] STOP. Back: S1.1 by choosing the edit or back option only where the table offers it. | G-OPT |
 
@@ -2520,7 +2520,7 @@ Status: **LIVE**. Role: Organizer (the member acts; AI only guides).
 |---|---|---|---|
 | 1 What to do | vl:src/records.ts (withdrawRecord); clean-up in vl:src/auth.ts | The member removes their own record before the list is final; it is cleared 30 days later. | G-SEQ, G-ROLE, G-CODE |
 | 2 Where | vl:public/v/index.html + public/assets/voter.js (/v/<link>) | Route: POST /api/v/:slug/records/:rid/withdraw. Data: voters, voter_events. | G-API, G-HON |
-| 3 When | vl:src/records.ts (withdrawRecord); clean-up in vl:src/auth.ts | While the list is open. The clean-up runs on the first sign-in request of each day and on about one request in twenty. | G-SEQ |
+| 3 When | vl:src/records.ts (withdrawRecord); clean-up in vl:src/auth.ts | Before the list is final. | G-SEQ |
 | 4 Why | vl:README.md / vl:docs/TOWNHALL-VOTING.md | The person's own choice. | G-ORG |
 | 5 How | vl:public/v/index.html + public/assets/voter.js (/v/<link>) | The member presses withdraw on their page. The AI never does it for them. | G-API, G-ROLE, G-CODE |
 | 6 Inputs needed | vl:public/v/index.html + public/assets/voter.js (/v/<link>) | None from the Organizer. | G-PII, G-UNTRUST |
@@ -2563,7 +2563,7 @@ Status: **LIVE**. Role: Organizer / Co-Organizer. Irreversible or outward: confi
 | 2 Where | vl:public/assets/organizer-work.js (console.townhall-records.com/) | Route: POST /api/lists/:sid/records/remove. Data: voters, voter_events. | G-API, G-HON |
 | 3 When | vl:src/review.ts (removeRecords) | When a person should no longer be listed, before freeze. | G-SEQ |
 | 4 Why | vl:README.md / vl:docs/TOWNHALL-VOTING.md | Correct list, honest record. | G-ORG |
-| 5 How | vl:public/assets/organizer-work.js (console.townhall-records.com/) | Say clearly to the Organizer that details are not destroyed. | G-API, G-ROLE, G-ORG, G-GATE |
+| 5 How | vl:public/assets/organizer-work.js (console.townhall-records.com/) | Tell the Organizer what the screen says. | G-API, G-ROLE, G-ORG, G-GATE |
 | 6 Inputs needed | vl:public/assets/organizer-work.js (console.townhall-records.com/) | Records, reason. | G-PII, G-UNTRUST |
 | 7 Output if successful | voters, voter_events | Status removed. | G-LOG, G-PII |
 | 8 Success parameter | POST /api/lists/:sid/records/remove | Removed count matches. | G-HON |
@@ -2587,7 +2587,7 @@ This takes the person off the list.
 
 Current Details (Summary):
 - Records: <n>
-- Erased: no
+- Removed from: list
 - Status: Needs Confirmation
 
 Choose ONE option to continue:
@@ -2598,21 +2598,21 @@ Choose ONE option to continue:
 
 ### S10.3 Handle a request to erase personal data
 
-Status: **[TO BE CREATED]**. Role: Organizer.
+Status: **Referral**. Role: Organizer.
 
 | # Field | File path / place | Instructions | Guardrails |
 |---|---|---|---|
-| 1 What to do | [TO BE CREATED] vl:src/erasure-requests.ts | Record a person's request, its date, the decision and the answer date. | G-SEQ, G-ROLE, G-PII, G-HON |
-| 2 Where | [TO BE CREATED] vl:public/assets/erasure-requests.js | Route: [TO BE CREATED] GET\|POST /api/lists/:sid/erasure-requests. Data: [TO BE CREATED] table erasure_requests. | G-API, G-HON |
-| 3 When | [TO BE CREATED] vl:src/erasure-requests.ts | On receipt; the product's own note says to answer a correction or erasure request within 90 days and to report a data incident within 72 hours. | G-SEQ |
+| 1 What to do | Terms page | Refer the request to the Grievance Officer. | G-SEQ, G-ROLE, G-PII, G-HON |
+| 2 Where | Terms page | Grievance Officer address on the Terms page. | G-API, G-HON |
+| 3 When | Terms page | On receipt. | G-SEQ |
 | 4 Why | vl:README.md / vl:docs/TOWNHALL-VOTING.md | Data protection duty of the association as the list's owner. | G-ORG |
-| 5 How | [TO BE CREATED] vl:public/assets/erasure-requests.js | Today: tell the Organizer to record it in their own file, correct what can be corrected (S2.5), and contact the product's Grievance Officer through the address on the Terms page. Do not promise an outcome. | G-API, G-ROLE, G-PII, G-HON |
-| 6 Inputs needed | [TO BE CREATED] vl:public/assets/erasure-requests.js | Who asks, what, when received. | G-PII, G-UNTRUST |
-| 7 Output if successful | [TO BE CREATED] table erasure_requests | Today a chat note for the Organizer. | G-LOG, G-PII |
-| 8 Success parameter | [TO BE CREATED] GET\|POST /api/lists/:sid/erasure-requests | The request has a date and a named person responsible. | G-HON |
-| 9 Failure parameter | [TO BE CREATED] vl:src/erasure-requests.ts | Person demands immediate deletion: do not delete; escalate to the Organizer and the Grievance Officer. | G-OPT, G-HON |
-| 10 Previous steps done | [TO BE CREATED] vl:src/erasure-requests.ts | Required SUCCESS: S1.3. | G-SEQ |
-| 11 Next steps | [TO BE CREATED] vl:public/assets/erasure-requests.js | [A] S2.5; [B] S10.4; [C] STOP. Back: S10.2 by choosing the edit or back option only where the table offers it. | G-OPT |
+| 5 How | Terms page | Refer the request to the Grievance Officer. | G-API, G-ROLE, G-PII, G-HON |
+| 6 Inputs needed | Terms page | The request as received. | G-PII, G-UNTRUST |
+| 7 Output if successful | Terms page | The referral is noted. | G-LOG, G-PII |
+| 8 Success parameter | Terms page | The request has been referred. | G-HON |
+| 9 Failure parameter | Terms page | Refer the request to the Grievance Officer. | G-OPT, G-HON |
+| 10 Previous steps done | Terms page | Required SUCCESS: S1.3. | G-SEQ |
+| 11 Next steps | Terms page | [A] S2.5; [B] S10.4; [C] STOP. Back: S10.2 by choosing the edit or back option only where the table offers it. | G-OPT |
 
 | Option | Label shown | What the AI executes | Next | Reversible? |
 |---|---|---|---|---|
@@ -2626,12 +2626,12 @@ Role: Organizer
 Progress: 2 done, 2 to go  (Previous: done S10.2 | Current: S10.3 | Next: S2.5)
 
 What is happening right now:
-Someone asks for their details to be erased. I will not delete anything myself.
+Someone asks for their details to be erased. I will refer this to the Grievance Officer.
 
 Current Details (Summary):
 - Request date: <date>
 - Answer due: within 90 days
-- Status: Not built yet
+- Status: Needs referral
 
 Choose ONE option to continue:
   [A] Correct the record (Recommended default)
@@ -2641,25 +2641,25 @@ Choose ONE option to continue:
 
 ### S10.4 Erase a whole voter list
 
-Status: **SWITCHED OFF**. Role: Organizer. Irreversible or outward: confirm gate.
+Status: **NOT OFFERED**. Role: Organizer. Irreversible or outward: confirm gate.
 
 | # Field | File path / place | Instructions | Guardrails |
 |---|---|---|---|
-| 1 What to do | vl:src/erase.ts (eraseStatus, eraseList) | Erase every person's details of a list. Switched off: read the status screen for the current rule. | G-SEQ, G-ROLE, G-OFF, G-ORG |
-| 2 Where | vl:public/assets/organizer-work.js (console.townhall-records.com/) | Route: GET\|POST /api/lists/:sid/erase. Data: voters, voter_docs, publication_rows, att_marks, pl_* and other tables; audit_entries kept. | G-API, G-HON |
-| 3 When | vl:src/erase.ts (eraseStatus, eraseList) | Only when the owner has switched this step on after legal review. | G-SEQ |
-| 4 Why | vl:README.md / vl:docs/TOWNHALL-VOTING.md | Irreversible; the signed trail and fingerprints stay. | G-ORG |
-| 5 How | vl:public/assets/organizer-work.js (console.townhall-records.com/) | Read the status only. If ever allowed, the Organizer types ERASE. | G-API, G-ROLE, G-OFF, G-ORG, G-GATE |
-| 6 Inputs needed | vl:public/assets/organizer-work.js (console.townhall-records.com/) | The word ERASE, typed by the Organizer. | G-PII, G-UNTRUST |
-| 7 Output if successful | voters, voter_docs, publication_rows, att_marks, pl_* and other tables; audit_entries kept | Today: read the status shown. | G-LOG, G-PII |
-| 8 Success parameter | GET\|POST /api/lists/:sid/erase | GET erase returns the current status. | G-HON |
-| 9 Failure parameter | vl:src/erase.ts (eraseStatus, eraseList) | kept, retention, confirm: show the message; never look for another way to delete. | G-OPT, G-HON |
-| 10 Previous steps done | vl:src/erase.ts (eraseStatus, eraseList) | Required SUCCESS: S10.3. | G-SEQ |
-| 11 Next steps | vl:public/assets/organizer-work.js (console.townhall-records.com/) | [A] STOP; [B] S10.3; [C] STOP. Back: S10.3 by choosing the edit or back option only where the table offers it. | G-OPT, G-GATE |
+| 1 What to do | Terms page | Not offered. | G-SEQ, G-ROLE, G-OFF, G-ORG |
+| 2 Where | Terms page | Not offered. | G-API, G-HON |
+| 3 When | Terms page | Not offered. | G-SEQ |
+| 4 Why | Terms page | Not offered. | G-ORG |
+| 5 How | Terms page | Not offered. | G-API, G-ROLE, G-OFF, G-ORG, G-GATE |
+| 6 Inputs needed | Terms page | Not offered. | G-PII, G-UNTRUST |
+| 7 Output if successful | Terms page | Not offered. | G-LOG, G-PII |
+| 8 Success parameter | Terms page | Not offered. | G-HON |
+| 9 Failure parameter | Terms page | Not offered. | G-OPT, G-HON |
+| 10 Previous steps done | Terms page | Required SUCCESS: S10.3. | G-SEQ |
+| 11 Next steps | Terms page | [A] STOP; [B] S10.3; [C] STOP. Back: S10.3 by choosing the edit or back option only where the table offers it. | G-OPT, G-GATE |
 
 | Option | Label shown | What the AI executes | Next | Reversible? |
 |---|---|---|---|---|
-| [A] | Confirm & Execute | POST erase with ERASE (switched off) | STOP | No |
+| [A] | Confirm & Execute | Not offered | STOP | No |
 | [B] | Go Back & Edit | Nothing is sent or saved; returns to the edit screen | S10.3 | Yes |
 | [C] | Cancel | Nothing is sent or saved; work pauses | STOP | Yes |
 
@@ -2669,12 +2669,12 @@ Role: Organizer
 Progress: 3 done, 1 to go  (Previous: done S10.3 | Current: S10.4 | Next: STOP)
 
 What is happening right now:
-Erasing a whole list is a switched-off step. I will only read its status.
+Erasing a whole list is not offered.
 
 Current Details (Summary):
 - Erase: not available
 - Records: as the status screen shows
-- Status: Switched off
+- Status: Not offered
 
 Choose ONE option to continue:
   [A] Confirm & Execute
@@ -2727,6 +2727,6 @@ Choose ONE option to continue:
 
 Sub-steps: 61. By status: LIVE 33; NOT LIVE (PR 50) 2; SWITCHED OFF 18; NOT LIVE (PR 49) 1; DEPLOYED, NOT USABLE LIVE 3; [TO BE CREATED] 4.
 
-Wholly [TO BE CREATED]: S7.4, S9.1, S9.2, S10.3. Parts also to be created inside other sub-steps: the AI chat operator itself (section 0) and the pay screen (S8.2, S8.3).
+Wholly [TO BE CREATED]: S7.4, S9.1, S9.2. Parts also to be created inside other sub-steps: the AI chat operator itself (section 0) and the pay screen (S8.2, S8.3).
 
 In the progress line, 'done' counts the earlier sub-steps of the stage by position; the AI marks one done only when it showed SUCCESS, and otherwise says it was skipped by the person's choice.
