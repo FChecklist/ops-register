@@ -637,3 +637,4 @@ rajatsir-site PR 54,1.7.8,"independent audit session, 29 Dec 2026 (not the autho
 "rajatsir-site PR 55 (merged, not live)",1.7.9,"independent audit session, 29 Dec 2026 (not the author of the code)",PASS on head da828f1,2026-12-29,private report (not published): RAJATSIR-PR55-AUDIT.md
 REG-S1331 live legal text checked against code,unverified,"read-only review session, 29 Dec 2026",REVIEW done (no pass/fail); findings kept private,2026-12-29,private report (not published): REG-S1331-REVIEW.md
 Townhall owner process specification against code,unverified,"read-only check session, 29 Dec 2026",CHECK done: not all rules are built,2026-12-29,private report (not published): TOWNHALL-SPEC-GAP.md
+Vastu Draw human usability audit,1.5.0,"read-only audit session, 30 Dec 2026","Not Ready (usability, not a code audit)",2026-12-30,audit-reports/2026-12-30/USABILITY-VASTUDRAW.md
