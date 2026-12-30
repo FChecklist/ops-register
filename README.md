@@ -371,4 +371,5 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
-| operations/plans/NEW-WORK-2026-12-30.md | CANONICAL PLAN | "New work": step-wise plan and Gantt chart for the 30 Dec audits and action plans, with earlier pending work |
+| new-work/MASTER-PLAN.md | CANONICAL PLAN | "New work": the one master plan, with numbered steps, status, release order and Gantt chart (30 Dec audits, action plans, Audit 4, earlier pending work) |
+| operations/plans/AUDIT-4-SINGLE-PAGE-FLOW-2026-12-30.md | REVIEW | Audit 4: single-page numbered-step review of the five set-up flows, step maps and new items |
