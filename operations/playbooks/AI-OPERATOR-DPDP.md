@@ -56,9 +56,9 @@ This is a specification written from the code. Nothing was run, signed in to, or
 | S4.3 | Classify a line | Firm SPOC or Client SPOC | In code |
 | S4.4 | Take a line off the register | Firm SPOC or Client SPOC | In code |
 | S5.1 | Look at the jobs | Firm SPOC or Client SPOC or Staff | In code |
-| S5.2 | Give a job to a person | Firm SPOC or Client SPOC | In code |
-| S5.3 | Set or change a due date | Firm SPOC or Client SPOC | In code |
-| S5.4 | Mark a job 'does not apply' | Firm SPOC or Client SPOC | In code |
+| S5.2 | Give a job to a person | Client SPOC | In code |
+| S5.3 | Set or change a due date | Client SPOC | In code |
+| S5.4 | Mark a job 'does not apply' | Client SPOC or the assignee | In code |
 | S5.5 | Add a note | Firm SPOC or Client SPOC or Staff | In code |
 | S5.6 | Mark my job done | Staff (own jobs) | In code |
 | S5.7 | Answer a group job | Staff (own jobs) | In code |
@@ -992,7 +992,7 @@ Choose ONE option to continue:
 | 6 Inputs needed | `C/onepage/JobActions.tsx`, `A/App.tsx` | Job; person's e-mail. | G03 G09 |
 | 7 Output if successful | `RM/0605_dpdp_wo011_step3_owner_rpc.sql`, `RM/0666_dpdp_page_job_controls.sql` | Assignee saved; history line. | G05 G08 |
 | 8 Success parameter | `RM/0605_dpdp_wo011_step3_owner_rpc.sql`, `RM/0666_dpdp_page_job_controls.sql` | Row shows the person. | G11 |
-| 9 Failure parameter | `C/onepage/JobActions.tsx`, `A/App.tsx` | 'Only the owner can...': pass to the owner. | G10 G05 G13 |
+| 9 Failure parameter | `C/onepage/JobActions.tsx`, `A/App.tsx` | Only the organisation's owner may assign: a firm SPOC gets 'Only the owner can do this' and passes it to the client SPOC. | G10 G05 G13 |
 | 10 Previous steps done | PB | S5.1 | G01 |
 | 11 Next steps | PB | [A] Assign an existing member -> S5.1; [B] Add a new person -> S5.1; [C] Cancel -> S5.1 | G01 |
 
@@ -1004,7 +1004,7 @@ Choose ONE option to continue:
 
 ```text
 DPDP - Step 2 of 9 (part S5) - Give a job to a person
-Role: Firm SPOC or Client SPOC
+Role: Client SPOC
 Progress: 1 done, 7 to go  (Previous: S5.1 | Current: S5.2 | Next: S5.3)
 
 What is happening right now:
@@ -1034,7 +1034,7 @@ Choose ONE option to continue:
 | 6 Inputs needed | `C/onepage/JobActions.tsx` | Job; date. | G03 G09 |
 | 7 Output if successful | `RM/0666_dpdp_page_job_controls.sql` | Date saved. | G05 G08 |
 | 8 Success parameter | `RM/0666_dpdp_page_job_controls.sql` | Row shows the date. | G11 |
-| 9 Failure parameter | `C/onepage/JobActions.tsx` | Out-of-range date refused: pick another. | G10 |
+| 9 Failure parameter | `C/onepage/JobActions.tsx` | Owner only: a firm SPOC passes it to the client SPOC. Dates from 30 days back to 400 days ahead; otherwise refused. | G10 |
 | 10 Previous steps done | PB | S5.1 | G01 |
 | 11 Next steps | PB | [A] Save the date -> S5.1; [B] Choose another date -> S5.3; [C] Cancel -> S5.1 | G01 |
 
@@ -1046,7 +1046,7 @@ Choose ONE option to continue:
 
 ```text
 DPDP - Step 3 of 9 (part S5) - Set or change a due date
-Role: Firm SPOC or Client SPOC
+Role: Client SPOC
 Progress: 2 done, 6 to go  (Previous: S5.2 | Current: S5.3 | Next: S5.4)
 
 What is happening right now:
@@ -1076,7 +1076,7 @@ Choose ONE option to continue:
 | 6 Inputs needed | `C/onepage/JobActions.tsx` | Job; reason. | G03 G09 |
 | 7 Output if successful | `RM/0605_dpdp_wo011_step3_owner_rpc.sql` | Job greyed with reason. | G05 G08 |
 | 8 Success parameter | `RM/0605_dpdp_wo011_step3_owner_rpc.sql` | Row shows not applicable. | G11 |
-| 9 Failure parameter | `C/onepage/JobActions.tsx` | Refused for this role: pass to owner. | G10 G06 G07 G09 |
+| 9 Failure parameter | `C/onepage/JobActions.tsx` | 'Not your job': only the owner or the person holding it may do this. | G10 G06 G07 G09 |
 | 10 Previous steps done | PB | S5.1 | G01 |
 | 11 Next steps | PB | [A] Confirm and Execute -> S5.1; [B] Go Back and Edit -> S5.4; [C] Cancel -> S5.1 | G01 |
 
@@ -1088,7 +1088,7 @@ Choose ONE option to continue:
 
 ```text
 DPDP - Step 4 of 9 (part S5) - Mark a job 'does not apply'
-Role: Firm SPOC or Client SPOC
+Role: Client SPOC or the assignee
 Progress: 3 done, 5 to go  (Previous: S5.3 | Current: S5.4 | Next: S5.5)
 
 What is happening right now:
