@@ -5,7 +5,7 @@ Independent audit and drafts. Nothing was deployed, migrated, switched on or cha
 **Sources:** public GET requests to the live sites on 30 Dec; shallow clones of the product repos (default branch, 28-29 Dec heads); Cloudflare API reads. No database was queried, nobody signed in, no page speed was measured.
 
 ## 0. The one thing to know first
-The brief assumes "zero tracking". That is not so. A first-party visitor collector already exists (shared D1 database, private dashboard; canonical source is a local project, `test-sites/site-analytics`) and is bound in production for Bingo, Housie, Lucky Draw and DPDP. It already records page views, sections with dwell time, scroll depth, clicks, entry and exit, source and campaign, country and city, device, a shortened and hashed address, a bot flag, and rolls rows into daily totals after 365 days; it stores no visitor id or address when the browser sends Global Privacy Control or Do Not Track. Building a second pipeline would double the writes and split the numbers. **Recommended: extend it.**
+The brief assumes "zero tracking". That is not so. A first-party visitor collector already exists (private dashboard; canonical source is a local project, `test-sites/site-analytics`) and is bound in production for Bingo, Housie, Lucky Draw and DPDP. It already records page views, sections with dwell time, scroll depth, clicks, entry and exit, source and campaign, country and city, device, a shortened and hashed address, a bot flag, and rolls rows into daily totals after 365 days; it stores no visitor id or address when the browser sends Global Privacy Control or Do Not Track. Building a second pipeline would double the writes and split the numbers. **Recommended: extend it.**
 
 ## 1. Gap matrix
 "Source" = seen in code or configuration, not proven by a recorded test visit. Legal sync is not rated here (private).
@@ -38,7 +38,7 @@ D1 site-analytics: a_session, a_event -> (365 days) a_agg
    +--> private dashboard, queries (draft SQL 002), daily retention worker (draft)
 Cloudflare Web Analytics (owner step, separate, cookie-free)
 ```
-Cost: nil expected at current scale. Published free-plan limits to re-check before rollout: Workers 100,000 requests a day; D1 100,000 rows written and 5 million read a day, 5 GB. Estimate (not measured): one visit costs some tens of row writes including indexes, so roughly 1,000 to 2,000 visits a day fit, shared with the products' own D1 use. Size `ANALYTICS_DAILY_WRITES` to the plan in use.
+Cost: nil expected at current scale. Re-check usage against the current plan before rollout; the sizing notes are kept outside this repository.
 
 ## 3. Drafts in `tracking-seo/`
 | File | Use |
