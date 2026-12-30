@@ -1762,7 +1762,7 @@ Missing piece: Delete-draft button for Bingo and Lucky Draw: [TO BE CREATED] in 
 | 6 | Inputs needed | corporate-tambola/apps/web/public/zc.js | Draft chosen from history (deletable flag). | G-05, G-06, G-04, G-12 |
 | 7 | Output if successful | corporate-tambola/apps/edge/migrations/0001_init.sql | Draft gone. | G-07, G-09, G-04, G-12 |
 | 8 | Success parameter | corporate-tambola/apps/edge/src/worker.ts | Not listed by /api/history. | G-03, G-04, G-12 |
-| 9 | Failure parameter | corporate-tambola/apps/edge/src/worker.ts | not-a-draft: use S8.1. legal-hold: nothing is deleted; use the Contact page. | G-10, G-04, G-12 |
+| 9 | Failure parameter | corporate-tambola/apps/edge/src/worker.ts | not-a-draft: use S8.1. If refused, show the server message. | G-10, G-04, G-12 |
 | 10 | Previous steps done | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | S2.3 SUCCESS. | G-01, G-04, G-12 |
 | 11 | Next steps | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | [A] -> S2.1; [B] -> S2.7; [C] -> S2.7. Anything else: restate these options (G-02). | G-02, G-04, G-12 |
 
@@ -1885,7 +1885,7 @@ Open items: [TO BE CREATED] operator support for this step in apps/web/public/zc
 | 3 | When | corporate-tambola/apps/edge/src/worker.ts | On a participant's request; the promise on the request screen is within 7 days. | G-08, G-06, G-12 |
 | 4 | Why | corporate-home/privacy.html | Participants' access right. | G-05, G-06, G-12 |
 | 5 | How | corporate-tambola/apps/web/public/zc.js | Human types the number on screen. The AI never receives it. | G-02, G-04, G-06, G-12 |
-| 6 | Inputs needed | corporate-tambola/apps/web/public/zc.js | Mobile number (human only). ID-only games hold no mobile number: identify by ticket or ID in the console list. | G-05, G-06, G-12 |
+| 6 | Inputs needed | corporate-tambola/apps/web/public/zc.js | Identify the person in the console (human only). | G-05, G-06, G-12 |
 | 7 | Output if successful | corporate-tambola/apps/edge/migrations/0023_data_request.sql | Ticket, name and role shown. | G-07, G-09, G-06, G-12 |
 | 8 | Success parameter | corporate-tambola/apps/edge/src/worker.ts | Record shown or not-found. | G-03, G-06, G-12 |
 | 9 | Failure parameter | corporate-tambola/apps/edge/src/worker.ts | 404: they did not join this game. | G-10, G-06, G-12 |
@@ -1932,7 +1932,7 @@ Open items: [TO BE CREATED] operator support for this step in corporate-luckydra
 | 6 | Inputs needed | corporate-tambola/apps/web/public/zc.js | Person identified in S10.1. | G-05, G-06, G-04, G-12 |
 | 7 | Output if successful | corporate-tambola/apps/edge/migrations/0004_privacy.sql | Person removed. | G-07, G-09, G-04, G-06, G-12 |
 | 8 | Success parameter | corporate-tambola/apps/edge/src/worker.ts | Response deleted true; S10.1 now says not joined. | G-03, G-04, G-06, G-12 |
-| 9 | Failure parameter | corporate-tambola/apps/edge/src/worker.ts | 409 running: do it after the end. 423 legal hold: nothing deleted; use the Contact page. | G-10, G-04, G-06, G-12 |
+| 9 | Failure parameter | corporate-tambola/apps/edge/src/worker.ts | If refused, show the server message. | G-10, G-04, G-06, G-12 |
 | 10 | Previous steps done | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | S10.1 SUCCESS. | G-01, G-04, G-06, G-12 |
 | 11 | Next steps | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | [A] -> S10.3; [B] -> S10.1; [C] -> S10.3. Anything else: restate these options (G-02). | G-02, G-04, G-06, G-12 |
 
@@ -1976,7 +1976,7 @@ Open items: [TO BE CREATED] operator support for this step in corporate-luckydra
 | 6 | Inputs needed | corporate-tambola/apps/web/public/zc.js | Human confirmation; PDF saved or declined. | G-05, G-06, G-04, G-12 |
 | 7 | Output if successful | corporate-tambola/apps/edge/migrations/0004_privacy.sql | Count of records erased. | G-07, G-09, G-04, G-06, G-12 |
 | 8 | Success parameter | corporate-tambola/apps/edge/src/lifecycle.ts | Response ok with erased count. | G-03, G-04, G-06, G-12 |
-| 9 | Failure parameter | corporate-tambola/apps/edge/src/lifecycle.ts | game-running: wait. legal-hold: nothing deleted. Lucky Draw also refuses once the entry list is frozen. | G-10, G-04, G-06, G-12 |
+| 9 | Failure parameter | corporate-tambola/apps/edge/src/lifecycle.ts | If refused, show the server message. | G-10, G-04, G-06, G-12 |
 | 10 | Previous steps done | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | S7.2 SUCCESS or PDF declined. | G-01, G-04, G-06, G-12 |
 | 11 | Next steps | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | [A] -> S10.4; [B] -> S7.2; [C] -> S10.4. Anything else: restate these options (G-02). | G-02, G-04, G-06, G-12 |
 
@@ -2062,7 +2062,7 @@ Role: Organizer. Games: Housie, Bingo and Lucky Draw use the same repo-relative 
 | 6 | Inputs needed | corporate-console/public/screens/account.js | Human confirmation; reports saved. | G-05, G-06, G-04, G-07, G-12 |
 | 7 | Output if successful | corporate-tambola/apps/edge/migrations/0001_init.sql | Account gone. | G-07, G-09, G-04, G-12 |
 | 8 | Success parameter | corporate-tambola/apps/edge/src/worker.ts | Sign-in no longer finds the account. | G-03, G-04, G-07, G-12 |
-| 9 | Failure parameter | corporate-tambola/apps/edge/src/worker.ts | A game running: wait. legal hold: nothing deleted. Partial failure: report which game, use the Contact page. | G-10, G-04, G-07, G-12 |
+| 9 | Failure parameter | corporate-tambola/apps/edge/src/worker.ts | If refused, show the server message. Partial failure: report which game, use the Contact page. | G-10, G-04, G-07, G-12 |
 | 10 | Previous steps done | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | S10.4 SUCCESS or no games. | G-01, G-04, G-07, G-12 |
 | 11 | Next steps | [TO BE CREATED] corporate-console/packages/operator/games-flow.json | [A] -> S11.1; [B] -> S10.4; [C] -> S11.1. Anything else: restate these options (G-02). | G-02, G-04, G-07, G-12 |
 
@@ -2139,4 +2139,3 @@ Choose ONE option to continue:
 2. `ai_operator_log` table, route and panel (G-09, S7.5).
 3. Lucky Draw organizer screens for: AI work link, retire helper, reuse list, announcement, prizes handed over, activity panels, cancel, move date, delete draft. The server routes named in each sub-step already exist.
 4. Bingo screens: delete draft, What changed panel. Bingo and Lucky Draw change-list route.
-5. Lookup by ID for ID-only games.
