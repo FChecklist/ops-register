@@ -123,6 +123,12 @@ Each sub-step is one choice. Confirmations and anything that sends or publishes 
 
 **10. Final end-to-end check**, including signed-in screens the audits did not test. [NOT STARTED]
 
+**11. Mobile number field, one format in every product** (owner, 30 December) [NOT STARTED]
+- 11.1 Two boxes: a country code list, then the mobile number. [NOT STARTED]
+- 11.2 The country code is pre-selected from the visitor's country (worked out from their internet address; the address is not stored). The visitor can change it. If the country is unknown, India (+91). [NOT STARTED]
+- 11.3 Where a mobile number is required, say so before the button is pressed (found on Lucky Draw Check and publish). [NOT STARTED]
+- 11.4 List every mobile number box in all five products, build one shared design, then apply it in the order DPDP, Games, TownHall, Rajat Sir, Vastu Draw, each with its audit. Numbers already saved must keep working. [NOT STARTED]
+
 ## 5. Gantt chart
 
 Dates are planning estimates, not measured. They will be re-set after the first fix wave. They assume the weekly AI limit resets on 31 December at 07:30 IST and that owner answers arrive the same day.
