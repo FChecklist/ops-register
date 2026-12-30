@@ -1,0 +1,23 @@
+REG-S1393 journey test, re-run 29 Dec 2026 (IST)
+Repository: FChecklist/corporate-game-core, main, commit 5d0add3c2d9d7dbfa30545b0629983222efca0f4 (copied with git archive)
+Machine: partner laptop (Windows, 4 processors), bun 1.4.4
+Command, one per shard: bun tools/journey/run.ts --seed 1 --from <from> --to <to> --out out/s<n>.json
+
+shard 0: range [0, 2010000) mode exhaustive journeys 2010000 violations 0 stoppedBy finished seconds 771
+  JOURNEYS: 2010000 VIOLATIONS: 0 (range [0, 2010000) of [0, 2010000), finished, 2607 journeys/s, pairwise 100.0%)
+shard 1: range [2010000, 4020000) mode exhaustive journeys 2010000 violations 0 stoppedBy finished seconds 774
+  JOURNEYS: 2010000 VIOLATIONS: 0 (range [2010000, 4020000) of [2010000, 4020000), finished, 2597 journeys/s, pairwise 100.0%)
+shard 2: range [4020000, 6030000) mode exhaustive journeys 2010000 violations 0 stoppedBy finished seconds 769
+  JOURNEYS: 2010000 VIOLATIONS: 0 (range [4020000, 6030000) of [4020000, 6030000), finished, 2614 journeys/s, pairwise 100.0%)
+shard 3: range [6030000, 8040000) mode exhaustive journeys 2010000 violations 0 stoppedBy finished seconds 771
+  JOURNEYS: 2010000 VIOLATIONS: 0 (range [6030000, 8040000) of [6030000, 8040000), finished, 2608 journeys/s, pairwise 100.0%)
+
+TOTAL: 8040000 journeys, 0 violations
+
+aggregate.ts over the four summaries:
+files: 4  seed/mode: 1/exhaustive
+JOURNEYS: 8040000 VIOLATIONS: 0   of the space 7,223,692,492,800 (1.11e-4 %), 0.86 machine-hours
+pairwise coverage: 100.00 % of 4018 dimension-value pairs
+catalog cells hit: 92/92
+violations by invariant: none
+outcomes: blocked:unpaid-publish=1339994 cap:over-cap-refused=744435 delete:never-published=5359993 delete:organizer=1340022 delete:timer=1339985 elim:finished=1042200 event:game_completed=2680007 event:game_created=8040000 event:game_published=2680007 event:game_started=2680007 event:payment_failed=2680006 event:payment_link_copied=2679987 event:payment_page_opened=1339995 event:payment_page_reached=6700000 event:payment_started=5360008 event:payment_succeeded=4020008 event:signup_started=8040000 event:size_chosen=8040000 event:viewed=8040000 game:bingo=1339974 game:luck=1340014 game:luckydraw=1340016 game:snakes=1340013 game:tambola=1340013 game:tictactoe=1339970 mail:delivered=2144009 mail:held-then-deleted=535998 not-modelled:tambola-claims=446620
