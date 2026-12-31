@@ -371,6 +371,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-30/USABILITY-VASTUDRAW.md | AUDIT REPORT (30 Dec 2026) | Human usability and adoption audit of Vastu Draw 1.5.0 (read-only, made-up test plan): verdict Not Ready, five scores, taps to publish, P0 to P2 fixes; private findings exist and are not published |
 | audit-reports/2026-12-30/USABILITY-GAMES.md | AUDIT REPORT (30 Dec 2026) | Read-only human usability and adoption audit of Games (home, console, Housie, Bingo, Lucky Draw), including data deletion and proof; verdict Not Ready; private findings exist outside this repository |
 | audit-reports/2026-12-31/AUDIT-PRS-GAMES-VASTU-HOME-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of seven open PRs (Lucky Draw 62, 64, 65; Housie 126, 127; Vastu Draw 83; Games home 64): one PASS, six FAIL, with reasons and required-check status |
+| audit-reports/2026-12-31/AUDIT-PRS-REFUND-AND-OLD-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of the refund-sentence pull requests and older open pull requests: verdicts, merge order |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
