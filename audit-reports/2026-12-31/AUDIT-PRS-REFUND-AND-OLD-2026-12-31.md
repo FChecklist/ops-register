@@ -73,3 +73,21 @@ These replace the verdicts above for the same pull requests. Checks had finished
 - **itservices-site 35, effective date.** Fixed: the refund page reads Version 3.2 and Terms Version 1.2, both effective 31 December 2026, and a test checks them. If the deploy is on a later day, change the date. The Shipping page is unchanged.
 - **itservices-site 35, section 2.5.** "You are e-mailed before it lapses." is still there and still has no backing code that was found for IT Services orders or Moneypenny credits (IT Services site, Moneypenny and console sources searched; only a game's own held credit has reminders). Remove the sentence or add the reminder before deploy. It is live already, so merging does not make it worse.
 - **townhall-records 61** was not re-audited and stays FAIL.
+
+## Privacy sentence on the country-code lookup (31 Dec 2026)
+
+Sentence checked: the browser may ask Cloudflare which country its address is in, to pre-select the code beside a mobile number box; "this service does not store or log the answer, and the code can be changed." Read-only, from the code; not tried in a browser.
+
+| Pull request | Head | CI | Verdict |
+|---|---|---|---|
+| corporate-home 66 | 2863d56 | required green; information-only outside-links job fails | PASS |
+| voter-list 57 (after 55) | d4b6533 | green | PASS, with one condition |
+| townhall-records 72 (after 70) | d2eafb3 | green | **FAIL** |
+| rajatsir-site 60 (after 59) | c36e56a | master-compare and mutation skipped, test green | PASS |
+
+- **townhall-records 72: the app stores the answer on the visitor's device.** The app's service worker (`apps/api/public/sw.js`, registered on every app page) saves a copy of every successful same-origin GET whose path does not start with `/api/` (only `/release.json` is also left out). The lookup address `/cdn-cgi/trace` is such a request, so once the worker controls the page the whole answer, which includes the network address and browser type as well as the country, is written to the browser's cache storage and kept. Nothing is sent to the server, but "does not store" is not true. Fix: add `/cdn-cgi/` to the paths the worker skips and change the cache name so old copies are removed; or reword the sentence. The fix belongs in the same release as the phone field (70).
+- **voter-list 57.** True to the code; no service worker. The Terms text changes but the version label stays as on its base (`terms-2026-12-29-2`), and confirmations record that label. 56 introduces `terms-2026-12-31-1` without this sentence. Release 56 and 57 together, or give 57 a new version label. No text conflict between 56 and 57.
+- **rajatsir-site 60.** True to the code: the guess is not saved; only a code the visitor picks is kept in the form draft on the device. No statement on the notice contradicts it. Version date moved to 2026-12-31.
+- **corporate-home 66.** Lucky Draw does the lookup today, and its service worker keeps only listed files, so nothing is saved. Housie and Bingo pages currently pre-select from the device's time zone or the game's setting; their open phone-field pull requests add the lookup. "May ask" covers both. No statement on the terms or privacy page contradicts it; the visit and security records of country come from the server's own reading, not from this lookup.
+- **All four:** in the three stacked ones the base branch has moved since the branch was cut; GitHub shows them mergeable. The sentence is only true of TownHall, Voter List and Rajat Sir once the phone-field pull request under it is released.
+- **Order:** corporate-home 66 any time; 55 then 57; 59 then 60; 69, 70, then 72 after its fix.
