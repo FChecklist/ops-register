@@ -91,3 +91,13 @@ Sentence checked: the browser may ask Cloudflare which country its address is in
 - **corporate-home 66.** Lucky Draw does the lookup today, and its service worker keeps only listed files, so nothing is saved. Housie and Bingo pages currently pre-select from the device's time zone or the game's setting; their open phone-field pull requests add the lookup. "May ask" covers both. No statement on the terms or privacy page contradicts it; the visit and security records of country come from the server's own reading, not from this lookup.
 - **All four:** in the three stacked ones the base branch has moved since the branch was cut; GitHub shows them mergeable. The sentence is only true of TownHall, Voter List and Rajat Sir once the phone-field pull request under it is released.
 - **Order:** corporate-home 66 any time; 55 then 57; 59 then 60; 69, 70, then 72 after its fix.
+
+## Re-audit of the privacy sentence (31 Dec 2026)
+
+| Pull request | Head | CI | Verdict |
+|---|---|---|---|
+| townhall-records 72 | bf9d13b | green | PASS |
+| voter-list 57 | 4769913 | green | PASS, with one condition |
+
+- **townhall-records 72.** The service worker now leaves every `/cdn-cgi/` address to the network and never saves it. The cache name is `townhall-shell-v2`, so the new worker deletes the old cache, with any saved lookup answer, when it takes over on the visitor's next visit. A new test covers both and ran in CI. Release it together with the phone field (70). This closes the earlier FAIL.
+- **voter-list 57.** The page and `src/records.ts` both read `terms-2026-12-31-1`, which closes the earlier point that new text kept the old label. But 56 uses the same label for a different text: 56 has the new refund sentence without the privacy sentence, 57 the privacy sentence with the old refund line. The two merge without conflict and the combined page holds both sentences. Condition: release 56 and 57 together. If they are released at different times, the second needs its own label (for example `terms-2026-12-31-2`), or confirmations cannot show which text was accepted.
