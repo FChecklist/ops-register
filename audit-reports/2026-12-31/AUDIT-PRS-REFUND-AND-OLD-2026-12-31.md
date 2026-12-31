@@ -29,7 +29,7 @@ Read-only. No merge, deploy, live write, e-mail, payment or product-repo change.
 4. **Major condition (58).** The app price (US$59 / US$69) differs from the live website (bundles at US$67 / US$97). Deploy the app price and the website price together, and update the payment service's price records to the same amounts. The app cannot yet sell the US$10 / US$20 further-event prices. 58 has no conflict with anything newer on its base: the diff is price changes only.
 5. **Minor (63).** The new Terms clause says that in very small votes the totals can show how a home voted. Several app screens still say nobody can see how a flat voted. These screens were already there; align them in a follow-up. Version 2026-12-29.1 and consent recording work: the server requires the current version at the points where it asks for consent, and earlier acceptances stay recorded with their version.
 6. **Minor to Major (35).**
-   - The refund page becomes version 3.2 but still says "Effective 29 October 2026"; Terms section 5 changes while its version line stays 3.0. Set both at deploy.
+   - The refund page becomes version 3.2 but still says "Effective 29 October 2026"; Terms section 5 changes while its version line and date stay as before (Version 1.1; an earlier copy of this report said 3.0, which is the Shipping page's number). Fixed at 155dc4d, see the re-audit below.
    - Section 2.5, which this pull request rewrites, still says "You are e-mailed before it lapses". No such reminder was found for IT Services or Moneypenny (games that keep their own credit do send one). This sentence was there before; confirm or remove it.
    - Older games credit held inside a game (not through the console) counts 365 days from the payment, not from cancellation.
 7. **Minor (72). The conflict resolution brought back a removed paragraph.** `KNOWLEDGE.md` on master no longer has the "Version 1.13.1" paragraph (replaced on 29 Dec). "Both kept" puts it back above 1.13.7, so the "read this first" file starts with 1.13.1 as if current. Delete that one paragraph; keep the central theme line.
@@ -57,3 +57,19 @@ Read-only. No merge, deploy, live write, e-mail, payment or product-repo change.
 ## Not checked
 
 Local tests or builds, signed-in flows, payment settings held in hosting dashboards, real phones.
+
+## Re-audit, later on 31 Dec 2026
+
+These replace the verdicts above for the same pull requests. Checks had finished on each head.
+
+| Pull request | Head | CI | Verdict |
+|---|---|---|---|
+| corporate-bingo 72 | 4c93eb4 | green | PASS. The only change from master is the central theme line; the "1.13.1" paragraph is gone (finding 7 closed) |
+| townhall-records 73 (new, into `fix/townhall-085`) | 64ec005 | green | PASS |
+| itservices-site 35 | 155dc4d | required jobs green; base-proof and mutation jobs skipped | PASS, with one condition before deploy |
+
+- **townhall-records 73.** The base is the line the live website (0.8.6) came from. Compared with the live Terms pages, apart from the host's e-mail masking and script line, the only difference is the new sentence in clause 10. The generator `scripts/make-site.ts` carries the same words. No other refund wording on the website says otherwise. It closes finding 1 for the refund sentence. Before release, give the website a new version number (`site/version.json` still reads 0.8.6). Finding 3 (no step returns credits yet) still applies.
+- **townhall-records 71** is no longer needed for the live website. Its base branch still must not be used to deploy the website.
+- **itservices-site 35, effective date.** Fixed: the refund page reads Version 3.2 and Terms Version 1.2, both effective 31 December 2026, and a test checks them. If the deploy is on a later day, change the date. The Shipping page is unchanged.
+- **itservices-site 35, section 2.5.** "You are e-mailed before it lapses." is still there and still has no backing code that was found for IT Services orders or Moneypenny credits (IT Services site, Moneypenny and console sources searched; only a game's own held credit has reminders). Remove the sentence or add the reminder before deploy. It is live already, so merging does not make it worse.
+- **townhall-records 61** was not re-audited and stays FAIL.
