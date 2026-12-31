@@ -6,6 +6,7 @@ The auditor did not build these changes. Nothing was changed, merged or deployed
 |---|---|---|---|
 | townhall-records 74 | 2c95342222d57f08d78e0a67fde769bddb972f73 | townhall-items-2026-11-02 | **FAIL** |
 | townhall-records 74 (re-audit, see the end) | d603b70289ee46a8cfeae3b7f6ef4d961686bf90 | townhall-items-2026-11-02 | **PASS** |
+| townhall-records 75 (see the end) | 9cef02b00cb48df70739df97b14b570c9d7c0ce1 | townhall-items-2026-11-02 | **PASS** (minor points) |
 | rajatsir-site 61 | 94be207d0266d41c215bf44e70577439ca7f88f5 | master | **PASS** (minor points) |
 
 ## TownHall PR 74: FAIL
@@ -66,3 +67,29 @@ What the owner should know:
 CI at this head: both `suite` runs succeeded. Local (Windows, Bun 1.3.14): typecheck clean; 1493 tests passed, 1 failed (the embedded verifier bundle comparison, because the local Bun names minified variables differently from CI's 1.4.4; the PR text reports the same). No secret found in the change.
 
 Not verified: no live site, hosted D1, real Turnstile or real mail.
+
+## townhall-records PR 75 at 9cef02b00cb48df70739df97b14b570c9d7c0ce1 (base `townhall-items-2026-11-02`): PASS
+
+Same auditor; nothing was changed, merged or deployed in the product repository. The change makes the check-in code try counter a single database step.
+
+Checked with the whole request handler running on a local Cloudflare D1 (Miniflare, the repository's migrations):
+
+| Case | Result |
+|---|---|
+| 25 wrong codes at once, voter side | 5 counted, 20 refused, one lock entry |
+| 40 wrong codes at once, officer side | 5 counted, 35 refused |
+| Both sides send the right code together | one completion, one attendance row, one voter session |
+| The completing side sends twice | one completion; the second is told to retry; one attendance entry |
+| Two phones open the link at once | one accepted, one refused |
+
+Limits are unchanged. Only wrong codes use up a try. The two overlapping-request tests fail against the base handler and pass at this head. No secret found in the diff.
+
+**Combined with PR 74 (d603b70):** merges cleanly (only `CHANGELOG.md` was touched by both). On the merged tree: typecheck clean; 1496 tests passed, 1 failed (the same verifier bundle comparison, from the local Bun version). Both `suite` runs at head 9cef02b succeeded.
+
+Minor, not blocking (`apps/api/src/handler.ts`, `hsTry` and the voter confirm route):
+1. When four wrong codes have been used and the right code is sent twice at once, the second answer says there were too many wrong codes, although the check-in is not closed.
+2. From reading the code, not reproduced: a wrong code that overlaps a right one on the same side can be recorded as a lock although one try remains afterwards.
+
+Simulation script at PR 74 head d603b70 (`scripts/sim-engine.ts`), finished after the note above: the passcode lifecycle property passed (40,000 cases, 0 failures). Its masking property reports many failures; neither PR changes the masking code, and the cause was not examined.
+
+Not verified: no live site, hosted D1, real phones or real Turnstile. The simulation script was not run on the PR 75 head.
