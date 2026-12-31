@@ -396,3 +396,4 @@ townhall-records.com,"CI, step 11 mobile field (voter-list PR 55, townhall-recor
 rajatsir.com,"CI, step 11 mobile field (PR 59)",1,2026-12-31,rajatsir-site 7df1ef2,PASS after one fix; not audited,GitHub checks on PR 59
 vastu-draw.pages.dev,"CI, VD-02 to VD-04 (PR 84)",1,2026-12-31,vastu-draw 054c284,PASS: test and e2e green after two fixes; not tried on a phone; not audited,GitHub checks on PR 84
 housie.corporatetambola.com,"CI, step 11 mobile field (PR 129)",1,2026-12-31,corporate-tambola aa380a74,PASS after two fixes: each-file and typecheck green; not tried on a phone; not audited,GitHub checks on PR 129
+project-1526 tracker,read-only live and code check (session other than the builder),27,2026-12-31,home 6bdb772; console 54159ce; housie d1b2fe9; bingo 0c0ba71; luckydraw ebcc524; voter-list e54d88b,"PASS for the rows set AUDITED today: public GETs and code reading only; nothing signed in, written or paid",project-1526/PHASE1-1526-TRACKER.csv
