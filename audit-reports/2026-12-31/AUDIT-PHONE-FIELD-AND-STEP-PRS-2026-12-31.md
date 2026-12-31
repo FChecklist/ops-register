@@ -69,3 +69,34 @@ The signed-out message now covers both 401 and 403, confirms with `whoami` first
 | vastu 84 | 83: failed today at `0641e2f`; its head is now `edfc488` (two newer commits, not audited here). 84 was branched from `0641e2f`; a trial merge with `edfc488` is clean | none found |
 
 Any rebase or fix moves the head, so the new head needs its own verdict.
+
+## Second pass: new heads, 31 Dec 2026
+
+Only what changed since the heads above was read (plus trial merges and GitHub checks). The new `phonefield.js` is the same in Housie, Bingo, Voter List and Townhall apart from the list of box ids; it was run in Node against a stand-in page. No build, browser or phone run. These verdicts replace the ones above for these pull requests.
+
+| Pull request | New head | Checks | Verdict |
+|---|---|---|---|
+| corporate-tambola 129 | `2d440b3279562b75b81cb8c6d02f70b133bd36d8` | 2 green | **PASS** |
+| corporate-bingo 83 | `6f7f4a607931a07032b91cb3b4e6882aaac96d61` | 3 green | **PASS** |
+| voter-list 55 | `b7e36d26b8248d28a6eac6fe7a65820e1075766c` | 1 green | **PASS** |
+| townhall-records 70 | `b60ba9173d5bfccef3b33695c3d4e3908cd489e4` | 2 green | **PASS** |
+| rajatsir-site 59 | `5a3f87941829c5d0fcea958dc5de5c766c44ff78` | 1 green, 2 skipped (optional) | **PASS** |
+| vastu-draw 84 | `aa9291326782f33806acbece9b65bcc498ef0445` | 4 green | **PASS on code.** Release needs a privacy sentence approved by the owner |
+
+**Fixed**
+- Only input boxes get the country list, so the Housie home page heading is left alone.
+- The list beside a player's number now has an id that the every-second redraw waits for (Housie and Bingo).
+- A saved number without a code shows "No code (as saved)" and stays without one when edited, unless the person picks a country.
+- A code typed without `+` is no longer doubled for the United Arab Emirates and Singapore; the leading 0 is kept where it is part of the number (Cote d'Ivoire and others).
+- Townhall start page keeps the number with its country over a refresh.
+- Vastu Draw: the "Start again" question now says the job stays in My clients; nothing is kept on Cancel; if the job cannot be kept, nothing is cleared; an older drawing file is saved beside a newer job, not over it; resize no longer cuts a side longer than 60 ft.
+
+**Still open**
+- **vastu-draw 84, privacy page:** `privacy.html` says it explains what is stored and for how long, but does not mention the jobs of several clients (with photos) kept in My clients, or the plan file kept for a reload. Only its date changed. The pull request flags this for the owner or a lawyer. Do not release before that sentence is in. The release also needs a version number above 1.5.2 so the offline copy refreshes.
+- Voter List, "Add a person": a new number still gets the country of the editor's internet address, not the list's country. This follows step 11.2.
+- A number typed but never saved and restored after a refresh (Voter List draft) shows "No code (as saved)" and is sent as typed. What is shown matches what is sent.
+
+**Merge order now**
+- corporate-tambola 129 now contains `master` (1.17.43) and merges cleanly with it. 128 does not: it still conflicts with `master` in `zsw.js`, and 129's base is 128's branch. Merging 129 into that branch, or rebasing 128, moves 128's head, which then needs its own verdict. 123 still needs a verdict first. 122 and 124 still conflict.
+- vastu-draw 83 is merged; 84 is now based on `main` and contains it.
+- The other dependencies in the first table stand: voter-list 53 and 54, townhall-records 69, and rajatsir-site 58 (head `ef219c5`).
