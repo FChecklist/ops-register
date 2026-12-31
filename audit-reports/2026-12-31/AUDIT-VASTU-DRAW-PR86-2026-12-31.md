@@ -148,3 +148,20 @@ The message to the auditor mentions limits stated by the builder; none are writt
 - Where shapes overlap, stairs and lift win, then the smaller shape. Redrawing a room clearly larger to correct its name renames only the extra part; redrawing the same outline renames it.
 - After a reload a wrong room, stairs or open area cannot be undone; on step 4 "Undo" then removes the newest door, window or gate instead.
 - Not tried on a real phone.
+
+## Delta audit at head `6415eedcd35fa15fd4f541ecf611204b19ca41e6` (31 Dec 2026)
+
+Change since `0f8e742`: walls changed outside the step screens end that floor's tracing. Method as above; probe `vastu-draw-pr86-probe-5.js`, which runs the real `planChanged` of `app.js` after each change. CI: unit 238 passed, 0 failed; both e2e runs 309 passed, 7 skipped, first attempt. No local browser run.
+
+### Verdict: PASS (the earlier PASS still holds; E1 is fixed)
+
+- **Normal flow:** 4,000 floors and 41,957 random actions (open areas, stairs, rooms, doors, delete door, Undo, reload, back and skip, corners again). Tracing never ended unexpectedly. Also not ended: corners changed after a room, then another room.
+- **By code reading:** the ending happens only after a change of corners or walls saved through `commit`. Floor switch, add and remove floor, Undo, Redo, opening a saved file, renaming rooms, sizes, items and doors do not end it. A new picture starts a new record.
+- **Hand edits:** outer wall moved (450 sq ft stays counted), a wall drawn after a reload, and a wall deleted each end the tracing with no "Open area" inside the house. The builder's tests also check that Undo brings the tracing back.
+- **Earlier probes:** all earlier cases give the same results, the random shape runs again show no violation, and `engine.js` and `compass.js` are unchanged.
+
+### Minor, not blocking (code reading)
+
+- The "tracing has ended" message can be replaced at once by another message from the same edit ("Wall deleted with ... doors or windows", "Two walls now cross"), so it may not be seen.
+- After a reload there is no Undo, so the ending is then permanent. The drawing and its names are kept.
+- If all walls are deleted by hand, "Draw it myself" does not start the step screens again for that floor; a new picture or "Start again" does.
