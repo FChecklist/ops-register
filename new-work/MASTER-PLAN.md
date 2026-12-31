@@ -78,12 +78,12 @@ The tracking/SEO audit and the playbooks are not in these counts.
 **6. Fixes** (all P0, then all P1, then P2; inside each, in the decided product order)
 - 6.1 P0 fixes, 20 points.
   - 6.1.1 DPDP, 6 points.
-    - 6.1.1.1 DP-01: "Become a partner firm" on the home page opens the Sales Partner (commission) page, not the firm page. [IN PROGRESS]
-    - 6.1.1.2 DP-02: After "Add a client" the form just closes. The firm is not told that no invitation has gone, or what to do next. [IN PROGRESS]
-    - 6.1.1.3 DP-03: The invitation e-mail to a client is never sent, although the firm page says "Invite the owner by email". [IN PROGRESS]
-    - 6.1.1.4 DP-04: A client can be added without an owner e-mail. Nobody can then enter for that client, and there is no later way to add one. [IN PROGRESS]
-    - 6.1.1.5 DP-05: The firm guide says "give every job to the right person", but only the client's owner can do that; a client set up by its firm never gets the one-screen "Who looks after what?". [IN PROGRESS]
-    - 6.1.1.6 DP-33: P0 [IN PROGRESS]
+    - 6.1.1.1 DP-01: "Become a partner firm" on the home page opens the Sales Partner (commission) page, not the firm page. [DONE] live in 0.6.3 (PR 117); signed-in screens not tried live
+    - 6.1.1.2 DP-02: After "Add a client" the form just closes. The firm is not told that no invitation has gone, or what to do next. [DONE] live in 0.6.3 (PR 117); signed-in screens not tried live
+    - 6.1.1.3 DP-03: The invitation e-mail to a client is never sent, although the firm page says "Invite the owner by email". [BLOCKED] built and switched off; owner approves the wording, then migration 0810 and PR 119
+    - 6.1.1.4 DP-04: A client can be added without an owner e-mail. Nobody can then enter for that client, and there is no later way to add one. [DONE] live in 0.6.3 (PR 117); signed-in screens not tried live
+    - 6.1.1.5 DP-05: The firm guide says "give every job to the right person", but only the client's owner can do that; a client set up by its firm never gets the one-screen "Who looks after what?". [DONE] live in 0.6.3 (PR 117); signed-in screens not tried live
+    - 6.1.1.6 DP-33: P0 [DONE] live in 0.6.3 (PR 117); signed-in screens not tried live
   - 6.1.2 Games, 2 points.
     - 6.1.2.1 G-01: HR cannot download proof that participant data was deleted (Audit 1, Audit 4). [IN PROGRESS]
     - 6.1.2.2 G-02: A saved Housie draft, reopened or refreshed on the new screens, shows default or blank answers; saving again can overwrite what was saved. Answers not yet saved are lost on refresh (Audit … [IN PROGRESS]
@@ -99,32 +99,32 @@ The tracking/SEO audit and the playbooks are not in these counts.
     - 6.1.4.3 RS-03: A college cannot send an invitation on the site; the e-mail link may do nothing on a lab computer [NOT STARTED]
   - 6.1.5 Vastu Draw, 4 points.
     - 6.1.5.1 VD-01: "Confirm North" works with no reading and no direction chosen; the report then prints zones from a preset North [IN PROGRESS] vastu-draw PR 83, not audited.
-    - 6.1.5.2 VD-02: One client at a time: "New drawing" or "Start again" removes the last job unless a file was saved [NOT STARTED]
-    - 6.1.5.3 VD-03: Items cannot be resized or rotated by finger; the handles look like resize handles but move [NOT STARTED]
-    - 6.1.5.4 VD-04: Back, reload or the phone Back button can lose upload-step progress or leave the app [NOT STARTED]
+    - 6.1.5.2 VD-02: One client at a time: "New drawing" or "Start again" removes the last job unless a file was saved [IN PROGRESS] vastu-draw PR 84 (stacked on 83), CI green, not audited, not deployed.
+    - 6.1.5.3 VD-03: Items cannot be resized or rotated by finger; the handles look like resize handles but move [IN PROGRESS] vastu-draw PR 84 (stacked on 83), CI green, not audited, not deployed. Not tried on a real phone.
+    - 6.1.5.4 VD-04: Back, reload or the phone Back button can lose upload-step progress or leave the app [IN PROGRESS] vastu-draw PR 84 (stacked on 83), CI green, not audited, not deployed. Partly: answers inside the plan reader are not kept after a reload.
 - 6.2 P1 fixes, 74 points.
   - 6.2.1 DPDP, 21 points.
-    - 6.2.1.1 DP-06: On a phone the set-up screen and the owner's job page keep a wide fixed left column, so boxes are tiny. [NOT STARTED]
-    - 6.2.1.2 DP-07: Three different "free" messages: firm page, sign-up screen and sign-in screen. [NOT STARTED]
-    - 6.2.1.3 DP-08: The firm's own set-up screen comes before it can add its first client. [NOT STARTED]
-    - 6.2.1.4 DP-09: Set-up entries are lost on refresh, and the second set-up step has no Back button. [NOT STARTED]
-    - 6.2.1.5 DP-10: No clear "done, now do this" after saving. [NOT STARTED]
-    - 6.2.1.6 DP-11: "Last email" and "Next email" always show a dash and "Emails sent so far" may stay at zero. [NOT STARTED]
-    - 6.2.1.7 DP-12: A firm cannot add or change a client's owner later, or send a fresh invitation after it expires. [NOT STARTED]
-    - 6.2.1.8 DP-13: The firm pages promise a "certificate", but no certificate exists. [NOT STARTED]
-    - 6.2.1.9 DP-14: The firm page is titled "My CA clients" and says "No client has named you yet"; it repeats the same counts twice. [NOT STARTED]
-    - 6.2.1.10 DP-15: The actual jobs are far down the owner's page; several sets of step names; "controls" and "jobs" are mixed. [NOT STARTED]
-    - 6.2.1.11 DP-16: The button "Save and send the first emails" does not send at once. [NOT STARTED]
-    - 6.2.1.12 DP-17: The invited client owner sees the heading "Waiting for approval". [NOT STARTED]
-    - 6.2.1.13 DP-18: A "Payment test" link shows in public footers and looks unfinished. [NOT STARTED]
-    - 6.2.1.14 DP-34: P1 [NOT STARTED]
-    - 6.2.1.15 DP-35: P1 [NOT STARTED]
-    - 6.2.1.16 DP-36: P1 [NOT STARTED]
-    - 6.2.1.17 DP-37: P1 [NOT STARTED]
-    - 6.2.1.18 DP-38: P1 [NOT STARTED]
-    - 6.2.1.19 DP-39: P1 [NOT STARTED]
-    - 6.2.1.20 A4-DP-01: Sign-up, first client and set-up are not one numbered journey. [NOT STARTED]
-    - 6.2.1.21 A4-DP-02: No automatic move to the next card and finished cards do not stay visible. [NOT STARTED]
+    - 6.2.1.1 DP-06: On a phone the set-up screen and the owner's job page keep a wide fixed left column, so boxes are tiny. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.2 DP-07: Three different "free" messages: firm page, sign-up screen and sign-in screen. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.3 DP-08: The firm's own set-up screen comes before it can add its first client. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.4 DP-09: Set-up entries are lost on refresh, and the second set-up step has no Back button. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.5 DP-10: No clear "done, now do this" after saving. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.6 DP-11: "Last email" and "Next email" always show a dash and "Emails sent so far" may stay at zero. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.7 DP-12: A firm cannot add or change a client's owner later, or send a fresh invitation after it expires. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.8 DP-13: The firm pages promise a "certificate", but no certificate exists. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.9 DP-14: The firm page is titled "My CA clients" and says "No client has named you yet"; it repeats the same counts twice. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.10 DP-15: The actual jobs are far down the owner's page; several sets of step names; "controls" and "jobs" are mixed. [IN PROGRESS] jobs moved to the top (live 0.7.0); folding panels and one wording ("controls" or "jobs") not done
+    - 6.2.1.11 DP-16: The button "Save and send the first emails" does not send at once. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.12 DP-17: The invited client owner sees the heading "Waiting for approval". [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.13 DP-18: A "Payment test" link shows in public footers and looks unfinished. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.14 DP-34: P1 [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.15 DP-35: P1 [IN PROGRESS] set-up screen live 0.7.0; the give-a-job panel is in PR 123, not merged
+    - 6.2.1.16 DP-36: P1 [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.17 DP-37: P1 [IN PROGRESS] job cards live 0.7.0; header menu in PR 123, not merged
+    - 6.2.1.18 DP-38: P1 [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.19 DP-39: P1 [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.2.1.20 A4-DP-01: Sign-up, first client and set-up are not one numbered journey. [IN PROGRESS] PR 127, not merged
+    - 6.2.1.21 A4-DP-02: No automatic move to the next card and finished cards do not stay visible. [IN PROGRESS] PR 127, not merged
   - 6.2.2 Games, 13 points.
     - 6.2.2.1 G-03: Organiser screens differ by game, by free or paid, and by time of day; the buyer is offered "previous screens". [NOT STARTED]
     - 6.2.2.2 G-04: Housie public pages and guide say "mobile number", "paste or upload", and a step number that the product no longer shows. Seen live on 30 Dec. [NOT STARTED]
@@ -184,22 +184,22 @@ The tracking/SEO audit and the playbooks are not in these counts.
     - 6.2.5.12 A4-VD-01: An answered step does not lead on to the next one. [NOT STARTED]
 - 6.3 P2 fixes, 45 points.
   - 6.3.1 DPDP, 16 points.
-    - 6.3.1.1 DP-19: Clients and contacts are added one by one; the same e-mail is typed again. [NOT STARTED]
-    - 6.3.1.2 DP-20: A firm cannot give jobs for a client itself. [NOT STARTED]
-    - 6.3.1.3 DP-21: No numbered, downloadable invoice. [NOT STARTED]
-    - 6.3.1.4 DP-22: Weekly e-mail shows long notes before the person's jobs; a CA partner can get one e-mail per client. [NOT STARTED]
-    - 6.3.1.5 DP-23: The report pack has no one-tap PDF. [NOT STARTED]
-    - 6.3.1.6 DP-24: No sign-off certificate (playbook item). [NOT STARTED]
-    - 6.3.1.7 DP-25: Public share link does not share; no prompt to share after a success. [NOT STARTED]
-    - 6.3.1.8 DP-26: Home page is very long on a phone, has unlabelled colour dots and unrelated footer links. [NOT STARTED]
-    - 6.3.1.9 DP-27: Sign-in screen mentions owners and compliance leads, not CA / CS firms. [NOT STARTED]
-    - 6.3.1.10 DP-28: No ready weekly summary for the client contact (playbook item). [NOT STARTED]
-    - 6.3.1.11 DP-29: Playbook items not built: operator approval log and weekly operator start. [NOT STARTED]
-    - 6.3.1.12 DP-30: A firm cannot close its own account in the app (playbook item). [NOT STARTED]
-    - 6.3.1.13 DP-31: Search and answer-engine listing can be better (long title and description; no FAQ, breadcrumb or how-to data). [NOT STARTED]
-    - 6.3.1.14 DP-32: The change log says 0.6.2 is not released; the live version file says it is. [NOT STARTED]
-    - 6.3.1.15 A4-DP-03: Account type is chosen with buttons, so it cannot show a recommended answer or a selected state. [NOT STARTED]
-    - 6.3.1.16 A4-DP-04: Optional detail boxes sit in the middle of sign-up, before the terms tick. [NOT STARTED]
+    - 6.3.1.1 DP-19: Clients and contacts are added one by one; the same e-mail is typed again. [IN PROGRESS] pick list live 0.7.0; sheet import in PR 124, not merged
+    - 6.3.1.2 DP-20: A firm cannot give jobs for a client itself. [IN PROGRESS] PR 125, not merged; owner says yes to migration 0813
+    - 6.3.1.3 DP-21: No numbered, downloadable invoice. [BLOCKED] needs the owner: seller name, address and number series for the invoice
+    - 6.3.1.4 DP-22: Weekly e-mail shows long notes before the person's jobs; a CA partner can get one e-mail per client. [IN PROGRESS] jobs-first order in PR 126, switched off; one combined e-mail for a CA not built
+    - 6.3.1.5 DP-23: The report pack has no one-tap PDF. [IN PROGRESS] PR 123, not merged
+    - 6.3.1.6 DP-24: No sign-off certificate (playbook item). [DONE] not built, as recommended (the report pack stays)
+    - 6.3.1.7 DP-25: Public share link does not share; no prompt to share after a success. [IN PROGRESS] prompt live 0.7.0; public share link in PR 123, not merged
+    - 6.3.1.8 DP-26: Home page is very long on a phone, has unlabelled colour dots and unrelated footer links. [BLOCKED] approved home page text; needs the owner to ask for a draft change
+    - 6.3.1.9 DP-27: Sign-in screen mentions owners and compliance leads, not CA / CS firms. [DONE] live in 0.7.0 (PRs 118, 120); signed-in screens not tried live
+    - 6.3.1.10 DP-28: No ready weekly summary for the client contact (playbook item). [IN PROGRESS] copy-and-send weekly summary in PR 123, not merged
+    - 6.3.1.11 DP-29: Playbook items not built: operator approval log and weekly operator start. [BLOCKED] later, as recommended
+    - 6.3.1.12 DP-30: A firm cannot close its own account in the app (playbook item). [BLOCKED] later, as recommended
+    - 6.3.1.13 DP-31: Search and answer-engine listing can be better (long title and description; no FAQ, breadcrumb or how-to data). [BLOCKED] owner reads the drafted FAQ text (PR 588)
+    - 6.3.1.14 DP-32: The change log says 0.6.2 is not released; the live version file says it is. [IN PROGRESS] app change log done; root change log in PR 128, not merged
+    - 6.3.1.15 A4-DP-03: Account type is chosen with buttons, so it cannot show a recommended answer or a selected state. [DONE] does not arise on the live site: only the firm account is offered (organisation door hidden)
+    - 6.3.1.16 A4-DP-04: Optional detail boxes sit in the middle of sign-up, before the terms tick. [IN PROGRESS] PR 123, not merged
   - 6.3.2 Games, 11 points.
     - 6.3.2.1 G-13: AI operator playbook: the operator runtime and approval log do not exist yet (14 of 47 sub-steps have a missing part). [NOT STARTED]
     - 6.3.2.2 G-14: Lucky Draw and Bingo lack several organiser controls Housie has (AI link, retire Host, reuse list, message, handed-over, cancel, move date, delete draft, activity view). [NOT STARTED]
@@ -273,16 +273,16 @@ Each sub-step is one choice. Confirmations and anything that sends or publishes 
 - 10.4 Rajat Sir. [NOT STARTED]
 - 10.5 Vastu Draw. [NOT STARTED]
 
-**11. Mobile number field, one format in every product** (owner, 30 December) [NOT STARTED]
-- 11.1 Two boxes: a country code list, then the mobile number. [IN PROGRESS] Lucky Draw: PR 65. Housie join page already has it.
-- 11.2 The country code is pre-selected from the visitor's country (worked out from their internet address; the address is not stored). The visitor can change it. If the country is unknown, India (+91). [IN PROGRESS] Lucky Draw: PR 65.
+**11. Mobile number field, one format in every product** (owner, 30 December) [IN PROGRESS]
+- 11.1 Two boxes: a country code list, then the mobile number. [IN PROGRESS] Lucky Draw: PR 65. Housie join page already has it. 31 Dec: Housie PR 129, Bingo PR 83, TownHall voter-list PR 55 and townhall-records PR 70, Rajat Sir PR 59. Built, not audited, not deployed.
+- 11.2 The country code is pre-selected from the visitor's country (worked out from their internet address; the address is not stored). The visitor can change it. If the country is unknown, India (+91). [IN PROGRESS] Lucky Draw: PR 65. Same pull requests on 31 December. Owner or lawyer to say whether Privacy needs a sentence about the country look-up.
 - 11.3 Where a mobile number is required, say so before the button is pressed (found on Lucky Draw Check and publish). [NOT STARTED]
-- 11.4 List every mobile number box in all five products, build one shared design, then apply it in the order DPDP, Games, TownHall, Rajat Sir, Vastu Draw, each with its audit. Numbers already saved must keep working. [IN PROGRESS] Shared file phonefield.js (PR 65). DPDP has no mobile-number box. Left: Housie, Bingo, TownHall, Rajat Sir; Vastu Draw has none.
+- 11.4 List every mobile number box in all five products, build one shared design, then apply it in the order DPDP, Games, TownHall, Rajat Sir, Vastu Draw, each with its audit. Numbers already saved must keep working. [IN PROGRESS] Shared file phonefield.js (PR 65). DPDP has no mobile-number box. Left: Housie, Bingo, TownHall, Rajat Sir; Vastu Draw has none. 31 Dec: Games, TownHall and Rajat Sir built (PRs above). Boxes that fix a pasted list row, or also take a ticket or card number, are left as they were. The Lucky Draw shared file needs the same saved-number and short-number rules before the copies match. Also (DPDP): : the "Phone" boxes at sign-up and in the profile are done in PR 129, not merged. Left: Housie, Bingo, TownHall, Rajat Sir; Vastu Draw has none.
 
-**12. Faults from the owner's signed-in walk, 30 December** (owner: "it is complicated") [NOT STARTED]
-- 12.1 Say what is required before the button is pressed. [NOT STARTED]
-- 12.2 Show that a button is working, and do not redraw it under the click. [NOT STARTED]
-- 12.3 When sign-in has run out, say so and offer one button to sign in again; a reload must not sign the organiser out. [NOT STARTED]
+**12. Faults from the owner's signed-in walk, 30 December** (owner: "it is complicated") [IN PROGRESS]
+- 12.1 Say what is required before the button is pressed. [IN PROGRESS] Mobile number at Publish: Lucky Draw PR 62, Housie PR 128, Bingo PR 82. Not audited.
+- 12.2 Show that a button is working, and do not redraw it under the click. [IN PROGRESS] Lucky Draw PR 62, Housie PR 128, Bingo PR 82. Not audited.
+- 12.3 When sign-in has run out, say so and offer one button to sign in again; a reload must not sign the organiser out. [IN PROGRESS] Lucky Draw PR 62, Housie PR 128, Bingo PR 82. A sign-out on reload was not reproduced. Not audited, not tried on a phone.
 - 12.4 Lucky Draw wording after the draw ("winners appear in a few seconds", "1 entries", "1 winners"); Housie "More tools" button covers a heading. [IN PROGRESS] Lucky Draw PR 64 (stacked on 62); Housie button PR 126.
 
 **13. Phase 1: every open and unfinished point, merged in on 30 December** [NOT STARTED]
