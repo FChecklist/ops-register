@@ -63,3 +63,11 @@ Based on the default branch after PR 65. Diff read (2 files); `each-file` and `t
 This fixes note 2 under corporate-luckydraw 65 above. A local Brazilian number in area code 55 is now kept whole, a number typed with country code 55 is still not given it twice, a saved number reads back the same, and the server accepts the result. No other country's result changes, because the new length condition is already true for every other dialling code. A new test covers the three cases.
 
 Not blocking (by code reading): the service worker file is unchanged, so a returning visitor can get the old script once before the saved copy refreshes. Note 1 under 65 (countries with very short numbers) is unchanged.
+
+## Follow-up: corporate-luckydraw 67 at new head `2cd8f41` - PASS
+
+Diff read (2 files); `each-file` and `typecheck` pass (no check is reported as required). Not run locally.
+
+The Brazil fix is kept. A country code typed without "+" is now also recognised from 10 digits (for example 65 and 8 digits for Singapore), and only when what is left is a whole number for that country. A national mobile number that merely begins like its own country code still gets the code added. New tests cover both.
+
+Not blocking (by code reading): for Germany and the United Kingdom, an 11-digit number that already starts with the country code but has fewer than 10 digits after it (a landline, not a mobile) now gets the code a second time, where the earlier head did not. The box asks for a mobile number.
