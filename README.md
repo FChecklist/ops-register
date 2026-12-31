@@ -377,6 +377,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-31/AUDIT-PHONE-FIELD-AND-STEP-PRS-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of the mobile-number field and step pull requests (Housie 128, 129; Bingo 82, 83; Voter List 55; Townhall 70; Rajat Sir 59; Vastu Draw 84): verdict per exact head, findings and merge order; second pass on the new heads at the end |
 | audit-reports/2026-12-31/AUDIT-PRS-REFUND-AND-OLD-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of the refund-sentence pull requests and older open pull requests: verdicts, merge order |
 | audit-reports/2026-12-31/AUDIT-BLOCKING-PRS-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of corporate-tambola 123, voter-list 53 and 54, townhall-records 69 and rajatsir-site 58: verdict per head, live comparison, merge order |
+| audit-reports/2026-12-31/AUDIT-GAMES-MINOR-FIX-PRS-134-86-71-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of the three games minor-fix PRs (tambola 134, bingo 86, luckydraw 71): all PASS |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
