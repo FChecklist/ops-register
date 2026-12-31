@@ -60,3 +60,34 @@ With a drawing open, tapping "First floor" adds a floor at once (`pickFloor` -> 
 ## Suggested tests to add with the fixes
 
 U-shaped house with a verandah across the mouth; overlapping open areas; stairs inside a room; reload on the corners step then Undo; a picture with inner lines traced to the rooms step; names read from a plan still present after the corners step.
+
+## Re-audit at head `ad0d5b2be6f711096970ce5c3e70b9c82f6a84fc` (31 Dec 2026)
+
+Method as above; probe `vastu-draw-pr86-probe-reaudit.js`. CI green: e2e 309 passed, 7 skipped; unit 219 passed, 0 failed.
+
+### Verdict: FAIL (one blocker, which the first audit missed)
+
+**R1 (Critical) A garden or verandah drawn all round the house takes the house out of the count.** At step 4, slide round a shape that encloses the house, such as a narrow garden on all sides, or a verandah on three sides drawn as one box. The app names the house itself "Verandah" as well as the ring. Probe: counted area 300 sq ft becomes none, and there is no centre. No message is shown. If rooms are then traced, only the roomed parts are counted. The same shape was also wrong at `b12dd14` (the house was named and only the ring counted); the first audit did not test it. Fix tried in a scratch copy and confirmed by the probe: in `addSpace`, for open areas choose only spaces whose spot is outside the outer wall (`roofed || !E.inside(s.q, outline())` in the `mine` filter).
+
+### Should fix
+
+- R2 (Medium) Stairs can still lose their name. Draw a "Hall" round the stairs, then rooms that leave less of the hall than the stairs' own size: the stair square is renamed "Hall" and "Stairs" is gone. The step that gives a room its old name back can pick the stairs. Fix confirmed in the scratch copy: add `(fixedName(o.name) || !fixedName(s.f.name))` to that search.
+
+### The first audit's findings
+
+| Finding | Result at `ad0d5b2` |
+|---|---|
+| F1 courtyard and overlapping open areas counted | Fixed (probe: both stay 300 sq ft) |
+| F2 room drawn round stairs takes their name | Fixed for that case; see R2 |
+| F3 picture blurred on later steps | Fixed (code and CI screenshot of rooms on a picture) |
+| F4 wrong corner cannot be removed | Fixed (probe: Undo removes a corner with no history) |
+| F5 room names from the plan lost | Fixed (probe: kept and offered when the room is traced) |
+| F6 one tap adds an empty floor | Fixed (asks first; a bare floor is not left behind; code reading) |
+| M1 closing side not squared | Fixed (probe: 150 sq ft) |
+| M2 no delete, stacked doors | Fixed (probe: one door after two taps; delete works after reload) |
+| M3 step numbers go backwards | Fixed (CI). A few texts still say the old numbers, for example "Move objects (step 4)" |
+| M4 whole-wall map out of sight | Fixed (CI screenshot at 360 px) |
+| M5 upper floor with no door locks steps | Fixed (code reading) |
+| DXF without units | Fixed (code reading) |
+
+Minor, new: on step 4 the Delete buttons for doors, windows and gates push below the visible panel at 360 px (scrolling reaches them).
