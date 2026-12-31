@@ -99,9 +99,9 @@ The tracking/SEO audit and the playbooks are not in these counts.
     - 6.1.4.3 RS-03: A college cannot send an invitation on the site; the e-mail link may do nothing on a lab computer [NOT STARTED]
   - 6.1.5 Vastu Draw, 4 points.
     - 6.1.5.1 VD-01: "Confirm North" works with no reading and no direction chosen; the report then prints zones from a preset North [IN PROGRESS] vastu-draw PR 83, not audited.
-    - 6.1.5.2 VD-02: One client at a time: "New drawing" or "Start again" removes the last job unless a file was saved [NOT STARTED]
-    - 6.1.5.3 VD-03: Items cannot be resized or rotated by finger; the handles look like resize handles but move [NOT STARTED]
-    - 6.1.5.4 VD-04: Back, reload or the phone Back button can lose upload-step progress or leave the app [NOT STARTED]
+    - 6.1.5.2 VD-02: One client at a time: "New drawing" or "Start again" removes the last job unless a file was saved [IN PROGRESS] vastu-draw PR 84 (stacked on 83), CI green, not audited, not deployed.
+    - 6.1.5.3 VD-03: Items cannot be resized or rotated by finger; the handles look like resize handles but move [IN PROGRESS] vastu-draw PR 84 (stacked on 83), CI green, not audited, not deployed. Not tried on a real phone.
+    - 6.1.5.4 VD-04: Back, reload or the phone Back button can lose upload-step progress or leave the app [IN PROGRESS] vastu-draw PR 84 (stacked on 83), CI green, not audited, not deployed. Partly: answers inside the plan reader are not kept after a reload.
 - 6.2 P1 fixes, 74 points.
   - 6.2.1 DPDP, 21 points.
     - 6.2.1.1 DP-06: On a phone the set-up screen and the owner's job page keep a wide fixed left column, so boxes are tiny. [NOT STARTED]
@@ -273,16 +273,16 @@ Each sub-step is one choice. Confirmations and anything that sends or publishes 
 - 10.4 Rajat Sir. [NOT STARTED]
 - 10.5 Vastu Draw. [NOT STARTED]
 
-**11. Mobile number field, one format in every product** (owner, 30 December) [NOT STARTED]
-- 11.1 Two boxes: a country code list, then the mobile number. [IN PROGRESS] Lucky Draw: PR 65. Housie join page already has it.
-- 11.2 The country code is pre-selected from the visitor's country (worked out from their internet address; the address is not stored). The visitor can change it. If the country is unknown, India (+91). [IN PROGRESS] Lucky Draw: PR 65.
+**11. Mobile number field, one format in every product** (owner, 30 December) [IN PROGRESS]
+- 11.1 Two boxes: a country code list, then the mobile number. [IN PROGRESS] Lucky Draw: PR 65. Housie join page already has it. 31 Dec: Housie PR 129, Bingo PR 83, TownHall voter-list PR 55 and townhall-records PR 70, Rajat Sir PR 59. Built, not audited, not deployed.
+- 11.2 The country code is pre-selected from the visitor's country (worked out from their internet address; the address is not stored). The visitor can change it. If the country is unknown, India (+91). [IN PROGRESS] Lucky Draw: PR 65. Same pull requests on 31 December. Owner or lawyer to say whether Privacy needs a sentence about the country look-up.
 - 11.3 Where a mobile number is required, say so before the button is pressed (found on Lucky Draw Check and publish). [NOT STARTED]
-- 11.4 List every mobile number box in all five products, build one shared design, then apply it in the order DPDP, Games, TownHall, Rajat Sir, Vastu Draw, each with its audit. Numbers already saved must keep working. [IN PROGRESS] Shared file phonefield.js (PR 65). DPDP has no mobile-number box. Left: Housie, Bingo, TownHall, Rajat Sir; Vastu Draw has none.
+- 11.4 List every mobile number box in all five products, build one shared design, then apply it in the order DPDP, Games, TownHall, Rajat Sir, Vastu Draw, each with its audit. Numbers already saved must keep working. [IN PROGRESS] Shared file phonefield.js (PR 65). DPDP has no mobile-number box. Left: Housie, Bingo, TownHall, Rajat Sir; Vastu Draw has none. 31 Dec: Games, TownHall and Rajat Sir built (PRs above). Boxes that fix a pasted list row, or also take a ticket or card number, are left as they were. The Lucky Draw shared file needs the same saved-number and short-number rules before the copies match.
 
-**12. Faults from the owner's signed-in walk, 30 December** (owner: "it is complicated") [NOT STARTED]
-- 12.1 Say what is required before the button is pressed. [NOT STARTED]
-- 12.2 Show that a button is working, and do not redraw it under the click. [NOT STARTED]
-- 12.3 When sign-in has run out, say so and offer one button to sign in again; a reload must not sign the organiser out. [NOT STARTED]
+**12. Faults from the owner's signed-in walk, 30 December** (owner: "it is complicated") [IN PROGRESS]
+- 12.1 Say what is required before the button is pressed. [IN PROGRESS] Mobile number at Publish: Lucky Draw PR 62, Housie PR 128, Bingo PR 82. Not audited.
+- 12.2 Show that a button is working, and do not redraw it under the click. [IN PROGRESS] Lucky Draw PR 62, Housie PR 128, Bingo PR 82. Not audited.
+- 12.3 When sign-in has run out, say so and offer one button to sign in again; a reload must not sign the organiser out. [IN PROGRESS] Lucky Draw PR 62, Housie PR 128, Bingo PR 82. A sign-out on reload was not reproduced. Not audited, not tried on a phone.
 - 12.4 Lucky Draw wording after the draw ("winners appear in a few seconds", "1 entries", "1 winners"); Housie "More tools" button covers a heading. [IN PROGRESS] Lucky Draw PR 64 (stacked on 62); Housie button PR 126.
 
 **13. Phase 1: every open and unfinished point, merged in on 30 December** [NOT STARTED]
