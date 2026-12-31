@@ -1,4 +1,5 @@
 // Audit probe: runs the real engine.js and flow.js of PR head in Node with screen stubs. No browser.
+// In this file the labels R1 to R3 and Q1 to Q3 are probe cases; they are not the finding numbers of the report (Q1, Q2 = finding R1; P5 = finding R2).
 const fs=require("fs"),vm=require("vm"),path=require("path");
 const H=process.argv[2];
 const E=require(path.join(H,"engine.js"));
@@ -36,3 +37,5 @@ c=make();[P(0,0),P(400,0),P(400,300),P(0,300)].forEach(q=>c.Flow.tap(q));c.D.pla
 c=house();show("Q1 before",c);stage(c,"open");path_(c,rect(-30,-30,430,330));keep(c);show("Q1 narrow garden drawn round the whole house",c);
 c=house();stage(c,"open");path_(c,rect(-60,0,460,360));keep(c);show("Q2 verandah round three sides, drawn as one box",c);
 c=house();stage(c,"stairs");path_(c,[P(40,40),P(200,200)]);keep(c);show("Q3 stairs",c);room(c,"Living room",0,0,400,300);show("Q3 living room round the stairs",c);room(c,"Dining",250,0,400,300);show("Q3 then dining at the right",c);room(c,"Study",0,220,250,300);show("Q3 then study at the bottom",c);
+// Finding R2 of the re-audit: the stairs name after rooms take most of a hall drawn round them.
+c=house();stage(c,"stairs");path_(c,[P(20,20),P(200,200)]);keep(c);room(c,"Hall",0,0,400,300);room(c,"Dining",200,0,400,300);room(c,"Study",0,220,200,300);show("P5 stairs after hall, dining, study",c);
