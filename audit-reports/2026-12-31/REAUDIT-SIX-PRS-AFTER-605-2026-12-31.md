@@ -41,3 +41,17 @@ Fixed: readings typed while "plan" or "set by hand" is chosen no longer move Nor
 
 ## For the owner
 Nothing needs a decision. Vastu Draw 83 needs a small fix before merge. The other five are clear from this audit; merge and deploy still need the owner.
+
+## Follow-up: vastu-draw 83 at `edfc488` - PASS (replaces the FAIL above for this PR)
+
+Delta `0641e2f...edfc488` and the surrounding code read; `test` and `e2e` pass (no check is reported as required). Not run locally.
+
+- Blocker 1 fixed: the compass value is applied again when step 6 opens and on "Confirm North", and moving or removing the main door on the confirming floor ends the confirmation. A new browser test covers readings first, door second.
+- Blocker 2 fixed: "North is set from door" shows only when the compass is chosen. Tested.
+- Also fixed: typing a reading on a floor with no main door no longer clears the confirmation.
+
+The builder's two leftovers, both judged **not blocking**:
+1. Switching from compass to "plan" or "set by hand" keeps the compass number. It takes a deliberate change of source and a new press of "Confirm North" on a number shown on screen, and the report also prints the compass readings. Worth fixing later, mainly for "plan", where the arrow value from the import is not restored.
+2. Arrow keys on the North choices lose focus. The choice is still made and the choices can be reached again with Tab. An accessibility fix for later.
+
+Also not blocking (by code reading): with North confirmed from the compass, changing readings or the correction while on another floor that has no main door leaves it confirmed until step 6 is opened again on the confirming floor.
