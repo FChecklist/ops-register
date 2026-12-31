@@ -451,3 +451,5 @@ townhall-records PR 72,"independent read-only audit (diff, code, CI)",3,2026-12-
 rajatsir-site PR 60,"independent read-only audit (diff, code, CI)",3,2026-12-31,rajatsir-site c36e56a,PASS: privacy sentence matches the code,audit-reports/2026-12-31/AUDIT-PRS-REFUND-AND-OLD-2026-12-31.md
 townhall-records PR 72,"independent read-only re-audit (diff, code, CI)",3,2026-12-31,townhall-records bf9d13b,PASS on re-audit: service worker skips /cdn-cgi/ and drops the old cache,audit-reports/2026-12-31/AUDIT-PRS-REFUND-AND-OLD-2026-12-31.md
 voter-list PR 57,"independent read-only re-audit (diff, code, CI)",2,2026-12-31,voter-list 4769913,PASS with condition: same Terms label as PR 56 for a different text; release together,audit-reports/2026-12-31/AUDIT-PRS-REFUND-AND-OLD-2026-12-31.md
+vastu-draw.pages.dev,GitHub CI on stamp PR 85 (test and e2e),4,2026-12-31,eca634a,PASS: test and e2e green,GitHub checks on vastu-draw PR 85
+vastu-draw.pages.dev,"live check after deploy: check_live.py, byte comparison of 52 files, page status codes (no browser)",1,2026-12-31,f4a446c,"PASS: live 1.5.2; 0 files differ; /, /privacy, /terms, /sample 200",releases.csv
