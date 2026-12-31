@@ -5,6 +5,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | File | Class | Purpose (read when) |
 |---|---|---|
 | README.md | CANONICAL | this index |
+| audit-reports/2026-12-31/AUDIT-DPDP-PR133-2026-12-31.md | SNAPSHOT | Independent audit of veridian-dpdp PR 133: verdict and release order |
 | project-1526/README.md | CANONICAL | 1526 points completion project (Phase 1): plan, rules, counts, parked points |
 | project-1526/PHASE1-1526-TRACKER.csv | CANONICAL | One row per point of the 1526 points project: status, wave, executor, evidence |
 | project-1526/PHASE1-OPEN-CLASSIFIED-2026-12-26.csv | SNAPSHOT | Open Phase 1 points on 26 Dec, classed: agent / owner / outside party / looks done, with counts per product |
