@@ -14,6 +14,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | project-1526/RECON-2026-12-25/P01-MARKETING.md | SNAPSHOT | Daily marketing status, 18-25 Dec |
 | project-1526/DPDP-100/DPDP-100-STATUS-2026-12-27.csv | SNAPSHOT | DPDP 100 steps classed on 27 Dec: done / partly / needs owner |
 | audit-reports/PHASE1-WAVE2-2026-12-23/row-batches/row-batches-A-B1-B2-C-verdicts-2026-12-23.csv | CANONICAL | Independent read-only audit of 271 tracker rows (cloud batch A 58, re-read batches B1 64 and B2 63, never-run batch C 86) against the merged default branches of 23 Dec: 27 PASS, 95 FAIL, 149 NOT_VERIFIABLE; 20 rows moved to AUDITED |
+| NOT-RELEASED-2026-12-30.md | SNAPSHOT | Work of 30 Dec 2026 that is not merged or deployed (open pull requests, audit verdicts, owner decisions) |
 | HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
 | plans/P10-VDRW-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 10 (Vastu Draw) audit and 100-step commercial release plan |
 | plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 11 (Jyotish / Lal Kitab) audit and 100-step commercial release plan |
