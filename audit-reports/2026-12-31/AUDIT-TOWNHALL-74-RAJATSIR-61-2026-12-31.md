@@ -5,6 +5,7 @@ The auditor did not build these changes. Nothing was changed, merged or deployed
 | PR | Exact head | Base | Verdict |
 |---|---|---|---|
 | townhall-records 74 | 2c95342222d57f08d78e0a67fde769bddb972f73 | townhall-items-2026-11-02 | **FAIL** |
+| townhall-records 74 (re-audit, see the end) | d603b70289ee46a8cfeae3b7f6ef4d961686bf90 | townhall-items-2026-11-02 | **PASS** |
 | rajatsir-site 61 | 94be207d0266d41c215bf44e70577439ca7f88f5 | master | **PASS** (minor points) |
 
 ## TownHall PR 74: FAIL
@@ -42,3 +43,26 @@ CI at the exact head: `ci / test` succeeded; `master-compare` and `mutation` ski
 ## Not verified
 
 No live site, real Cloudflare D1, real Turnstile or real mail was used. The TownHall full suite, typecheck and mutation script were not rerun locally (CI is relied on). The Rajat Sir browser test and mutation script were not run locally.
+
+## Re-audit: townhall-records PR 74 at d603b70289ee46a8cfeae3b7f6ef4d961686bf90: PASS
+
+This replaces the FAIL above, which was for head 2c95342. Same auditor; nothing was changed, merged or deployed in the product repository.
+
+| Claim | Result |
+|---|---|
+| Each try is counted in one database step before the digits are compared | Holds (`apps/api/src/core.ts:218-223`, `packages/engine/src/passcode.ts:88-90`) |
+| A code is used by only one request | Holds (`core.ts:224-226`, `passcode.ts:91`) |
+| Old lock limit and per-address limit restored | Holds: `apps/api/src/handler.ts` no longer differs from the base |
+| Signed record says what was locked, once | Holds (`passcode.ts:90`; test at `apps/api/test/security.test.ts`) |
+| Security wording corrected | Holds (`docs/SECURITY.md:10`) |
+| Tests added | Holds; the two per-phone tests went with the feature they tested |
+
+SQL checked on a local Cloudflare D1 (Miniflare, the repository's own `D1PasscodeStore` and table definition): 100 wrong codes sent together got exactly 5 tries and one lock event; after the lock time the next 100 again got 5; 30 correct codes sent together opened once; the 5th try with the right code succeeded; counters were stored as integers. In the update, the right-hand expressions read the old row, and the bound values are in the right order.
+
+What the owner should know:
+1. **The lock-out item (P2-TWN-02) is not fixed.** As before this PR, anyone who knows a flat number can lock that flat's code for 15 minutes, and can do it again. The security note and the PR text say so. The desk can give a new code. It needs a decision.
+2. **Minor, older than this PR:** giving a new code writes back a whole old row for the previous code (`passcode.ts:52`); the previous code is being cancelled at that moment, so no extra try or use results.
+
+CI at this head: both `suite` runs succeeded. Local (Windows, Bun 1.3.14): typecheck clean; 1493 tests passed, 1 failed (the embedded verifier bundle comparison, because the local Bun names minified variables differently from CI's 1.4.4; the PR text reports the same). No secret found in the change.
+
+Not verified: no live site, hosted D1, real Turnstile or real mail.
