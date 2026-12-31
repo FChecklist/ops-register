@@ -14,6 +14,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | project-1526/RECON-2026-12-25/P01-MARKETING.md | SNAPSHOT | Daily marketing status, 18-25 Dec |
 | project-1526/DPDP-100/DPDP-100-STATUS-2026-12-27.csv | SNAPSHOT | DPDP 100 steps classed on 27 Dec: done / partly / needs owner |
 | audit-reports/PHASE1-WAVE2-2026-12-23/row-batches/row-batches-A-B1-B2-C-verdicts-2026-12-23.csv | CANONICAL | Independent read-only audit of 271 tracker rows (cloud batch A 58, re-read batches B1 64 and B2 63, never-run batch C 86) against the merged default branches of 23 Dec: 27 PASS, 95 FAIL, 149 NOT_VERIFIABLE; 20 rows moved to AUDITED |
+| NOT-RELEASED-2026-12-30.md | SNAPSHOT | Work of 30 Dec 2026 that is not merged or deployed (open pull requests, audit verdicts, owner decisions) |
 | HANDOUT-P10-P11-2026-12-10.md | CANONICAL | Priority 10 (VDRW) and 11 (LALKITAB) audit, status, and 100-step plans, 10 Dec 2026 |
 | plans/P10-VDRW-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 10 (Vastu Draw) audit and 100-step commercial release plan |
 | plans/P11-LALKTB-commercial-release-plan-2026-12-10.md | CANONICAL | Priority 11 (Jyotish / Lal Kitab) audit and 100-step commercial release plan |
@@ -51,6 +52,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-20/DPDP-REV-1-firm-customer-publicpage.md | AUDIT REPORT (20 Dec 2026) | Read-only DPDP review: firm registration, customers, multi-customer, customer self-service, public policy page; Critical open invite link |
 | audit-reports/2026-12-20/DPDP-REV-2-mail-replies-timers.md | AUDIT REPORT (20 Dec 2026) | Read-only DPDP review: Monday email (06:00 IST, not deployed), replies, all scheduled processes |
 | audit-reports/2026-12-21/PHASE1-INDEP-SONNET-2026-12-21-REDACTED.md | AUDIT REPORT (21 Dec 2026, public redacted copy) | Phase 1 independent audit, first pass (Sonnet, read-only, public repositories): verdicts and counts; security, payment and personal-data detail withheld |
+| audit-reports/2026-12-30/AUDIT-NEWWORK-P0-PRS-117-52-58-2026-12-30.md | AUDIT REPORT (30 Dec 2026) | Independent read-only audit of the P0 pull requests veridian-dpdp 117, voter-list 52 and rajatsir-site 58: verdict per exact head commit and findings |
 | audit-reports/2026-12-30/USABILITY-DPDP.md | AUDIT REPORT (30 Dec 2026) | DPDP first-time-user usability and adoption audit for a CA / CS firm buyer: verdict, scores, action plan; public version |
 | audit-reports/2026-12-30/USABILITY-TOWNHALL.md | AUDIT REPORT (30 Dec 2026) | Townhall human usability and adoption audit (read-only): verdict Not Ready, five scores, P0 to P2 plan; private findings kept outside this repository |
 | portfolio/P1CHAIN-REPLIES-ANALYSIS-2026-12-20.md | STATE NOTE (20 Dec 2026) | PM analysis of the first four AI replies on the Phase 1 payment chain: what was checked, where they agree, new items N1 to N7 |
@@ -371,3 +373,6 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
+| new-work/MASTER-PLAN.md | CANONICAL PLAN | "New work": the one master plan, with numbered steps, status, release order and Gantt chart (30 Dec audits, action plans, Audit 4, earlier pending work) |
+| `new-work/WAITING-FOR-OWNER.md` | The points of the new-work plan that wait for the owner, same numbers |
+| operations/plans/AUDIT-4-SINGLE-PAGE-FLOW-2026-12-30.md | REVIEW | Audit 4: single-page numbered-step review of the five set-up flows, step maps and new items |
