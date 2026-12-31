@@ -120,3 +120,31 @@ The stairs-in-hall case (R2) and the old step numbers in the stage message are f
 - **Live 1.5.2 does the same.** `compass.js` and `engine.js` are identical on `main` and at this head, the deployed `compass.js` matches, and the probe gets the same refusal from the live code for a verandah drawn with plain walls. PR 86 did not introduce it, but its step 4 asks every user to trace verandahs, so it will be met far more often.
 - **Does it block?** Not this merge by itself: North can still be set from the plan's arrow or by hand. It should be fixed before this flow is released. The message advises marking another door; a user whose readings were taken at the real main door and who follows it would get a wrong North.
 - **Fix tried in the scratch copy:** skip left-out spaces in `inHouse` (`r.some(f => !skip(f) && ...)`; the probe copy used `!D.leaveOut[f.name]`). The door is then accepted for a verandah and for a garden all round. A verandah that the user has ticked to count would still be refused.
+
+## Fourth audit at head `0f8e742028f63be77fb75503777ede3349953287` (31 Dec 2026), judged fresh
+
+Method as above; probes `vastu-draw-pr86-probe-4.js` and `-probe-fuzz.js`, and the earlier probe cases run again. CI: unit 234 passed, 0 failed; both e2e runs 309 passed, 7 skipped, first attempt. No local browser run, not tried on a phone.
+
+### Verdict: PASS (no blocker found), with one item to fix before release
+
+Names are now worked out from the record of the traced shapes and the outer wall.
+
+- Every earlier failing case (courtyard, overlapping open areas, garden all round with rooms, stairs or a second open area after it, stairs in a hall) now gives the right count and names.
+- Random run: 11,000 floors of up to six rectangles on rectangle, L and U outlines. No case where the counted area or centre differed from the outer wall's, an outside space was not open, an inside space got an open name, or stairs lost their name.
+- Undo restores the record with the drawing; delete and reload behave as before; a damaged record only drops the step flow.
+- Old saved drawings have no flow record. For them only the drawing order and name position of a space lying inside or all round another changed (CI golden master passes). DXF handling is unchanged since the last audit.
+
+### Compass change
+By construction no door accepted before can give a different North: the new rule runs only when both sides of the main door are closed spaces, which was refused before. When exactly one side is closed, the old code path is unchanged. A main door onto a verandah or garden is now accepted, including one drawn with plain walls (probe).
+
+### Fix before release (does not block the merge)
+
+**E1 (Medium) Edit plan during tracing leaves the recorded outer wall behind.** `D.flow.outer` is not updated when walls are moved in "Edit plan", and names are now judged against it. Probe: outer wall dragged out by 10 ft (house 450 sq ft), then one more room traced: the old part of the house is named "Open area" and the count drops to 225. The path is narrow (by code reading: reload or go back to step 1 in the middle of tracing, open another step, move an outer wall, return and trace again) and the space is visibly labelled. Fix: end the step flow (or take the new outline) when the outer wall is edited outside it.
+
+### Limits that do not block
+The message to the auditor mentions limits stated by the builder; none are written in the PR text, commit messages, comments, README or tests, so these are the ones found here.
+
+- A verandah or garden that the user has ticked to be counted is still refused by the compass; North can be set by hand or from the plan arrow.
+- Where shapes overlap, stairs and lift win, then the smaller shape. Redrawing a room clearly larger to correct its name renames only the extra part; redrawing the same outline renames it.
+- After a reload a wrong room, stairs or open area cannot be undone; on step 4 "Undo" then removes the newest door, window or gate instead.
+- Not tried on a real phone.
