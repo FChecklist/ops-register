@@ -91,3 +91,32 @@ Method as above; probe `vastu-draw-pr86-probe-reaudit.js`. CI green: e2e 309 pas
 | DXF without units | Fixed (code reading) |
 
 Minor, new: on step 4 the Delete buttons for doors, windows and gates push below the visible panel at 360 px (scrolling reaches them).
+
+## Third audit at head `f09483e01ef82cec1e6c958c73a580221d900a4e` (31 Dec 2026)
+
+Method as above; probe `vastu-draw-pr86-probe-3.js`. CI: unit 222 passed, 0 failed. e2e 309 passed on one run; the other failed once (308 passed, 1 failed: `guided.spec.js` "step 2: the explanation and the confirm button are both in sight" at 360x740) and passed when run again, so that test is flaky.
+
+### Verdict: FAIL (one blocker)
+
+**T1 (Critical) Rooms traced after a garden all round are named after the garden.** The two reported cases are fixed at the moment the open area is added. The next step breaks: on the same house, add one room and the rest of the house is named "Verandah".
+
+| Steps after a garden drawn all round a 300 sq ft house | Counted |
+|---|---|
+| nothing more | 300 |
+| one room (75 sq ft) | 75 |
+| a second room | 150 |
+| stairs instead of rooms | 25 |
+| a second open area | none |
+
+No message is shown. Cause: when a shape is added, each space that had a name gets it back in a part of its old outline that lies outside the new shape. The garden's outline encloses the house, so the house qualifies. The new tests check only the state right after the open area.
+
+Fix tried in a scratch copy: remember for each named space whether it lay inside the outer wall, and give its name back only to a space on the same side (`E.inside(s.q, outline()) === o.house`). With it every case above counts 300 sq ft, the earlier probe cases are unchanged and `flow.test.js` passes (11 of 11). Add a test that traces a room, stairs and a second open area after a garden all round.
+
+The stairs-in-hall case (R2) and the old step numbers in the stage message are fixed.
+
+### Compass: main door onto a verandah (builder's observation)
+
+- **Real.** With the main door on a wall that has a traced verandah or garden outside, compass North is refused: "The main door is not on an outside wall. Mark the outside door as main (step 3)." `doorInward` in `compass.js` counts every closed space as house, the open ones included.
+- **Live 1.5.2 does the same.** `compass.js` and `engine.js` are identical on `main` and at this head, the deployed `compass.js` matches, and the probe gets the same refusal from the live code for a verandah drawn with plain walls. PR 86 did not introduce it, but its step 4 asks every user to trace verandahs, so it will be met far more often.
+- **Does it block?** Not this merge by itself: North can still be set from the plan's arrow or by hand. It should be fixed before this flow is released. The message advises marking another door; a user whose readings were taken at the real main door and who follows it would get a wrong North.
+- **Fix tried in the scratch copy:** skip left-out spaces in `inHouse` (`r.some(f => !skip(f) && ...)`; the probe copy used `!D.leaveOut[f.name]`). The door is then accepted for a verandah and for a garden all round. A verandah that the user has ticked to count would still be refused.
