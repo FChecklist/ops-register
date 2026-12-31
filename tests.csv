@@ -379,3 +379,5 @@ luckydraw.corporatetambola.com,"CI after audit 605 fixes (PRs 62, 64, 65)",2378,
 vastu-draw.pages.dev,"CI after audit 605 fix (PR 83)",4,2026-12-31,vastu-draw 0641e2f,PASS: test and e2e green; re-audit pending,GitHub checks on PR 83
 home.corporatetambola.com,"CI after audit 605 fix (PR 64)",10,2026-12-31,corporate-home fc3a233,PASS: required jobs green; the information-only outside-links job fails as before,GitHub checks on PR 64
 dpdp.veridian-aios.com,live smoke after release,8,2026-12-31,e624c86ac11e6be93c7a18811a91ad494734a377,PASS: 8 public paths answer 200 with no Payment test link; price sentence on firm and sign-in pages; app code holds the new screens; health route 200; no console errors at 390 px; signed-in flows not tested,none saved
+vastu-draw.pages.dev,GitHub CI on stamp PR 85 (test and e2e),4,2026-12-31,eca634a,PASS: test and e2e green,GitHub checks on vastu-draw PR 85
+vastu-draw.pages.dev,"live check after deploy: check_live.py, byte comparison of 52 files, page status codes (no browser)",1,2026-12-31,f4a446c,"PASS: live 1.5.2; 0 files differ; /, /privacy, /terms, /sample 200",releases.csv
