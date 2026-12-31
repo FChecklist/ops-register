@@ -381,3 +381,4 @@ home.corporatetambola.com,"CI after audit 605 fix (PR 64)",10,2026-12-31,corpora
 housie.corporatetambola.com,"CI after audit 605 fix (PR 126)",2,2026-12-31,corporate-tambola 9e404fd,PASS: each-file and typecheck green; not tried on a phone; re-audit pending,GitHub checks on PR 126
 vastu-draw.pages.dev,"CI after re-audit 607 fix (PR 83)",4,2026-12-31,vastu-draw edfc488,"PASS: test and e2e green (one unrelated step 2 layout test failed once on 69147ec and passed on rerun); re-audit pending",GitHub checks on PR 83
 luckydraw.corporatetambola.com,"CI, Brazil area code 55 (PR 67)",1,2026-12-31,corporate-luckydraw e529721,PASS: each-file and typecheck green; audit pending,GitHub checks on PR 67
+home.corporatetambola.com,"CI, privacy sentence PRs (corporate-home 66, voter-list 57, townhall-records 72, rajatsir-site 60)",4,2026-12-31,2863d56; d4b6533; d2eafb3; c36e56a,"see the pull requests; wording not yet seen by the owner",GitHub checks
