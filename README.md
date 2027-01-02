@@ -383,6 +383,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-31/P1-MINOR-ALL-triage-2026-12-31.csv | AUDIT REPORT (31 Dec 2026) | One verdict per minor finding of the 21 Dec independent audit, checked on the default branches (ids only; detail stays in the private reports) |
 | audit-reports/2026-12-31/P1-OPEN-POINTS-check-2026-12-31.csv | AUDIT REPORT (31 Dec 2026) | Read-only check of the open tracker points that need an audit or could not be code-checked |
 | audit-reports/2026-12-31/AUDIT-GAMES-MINOR-FIX-PRS-134-86-71-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of the three games minor-fix PRs (tambola 134, bingo 86, luckydraw 71): all PASS |
+| audit-reports/2026-12-31/AUDIT-SMALL-PRS-FIVE-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of vastu-draw 88, corporate-game-core 8, moneypenny 43, itservices-site 37 and sumeet-vastu 25: all PASS at the audited heads |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
