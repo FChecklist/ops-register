@@ -197,6 +197,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P10/RELEASE_NOTES.md | CANONICAL (new) | P10 release notes: pointer to repo notes and releases.csv rows |
 | projects/P10/BLOCKERS.md | CANONICAL (new) | P10 blockers and owner items |
 | projects/P10/NEXT_ACTIONS.md | CANONICAL (new) | P10 next actions in order |
+| operations/playbooks/AI-OPERATOR-VASTUDRAW.md | CANONICAL (new, 30 Dec 2026) | AI operator playbook for Vastu Draw (VDRW): 46 numbered sub-steps with 11 fields, locked options and chat screens (specification only, nothing built) |
 | projects/P11/PROJECT_PROFILE.md | CANONICAL (new) | P11 profile: identity, repos, live URL, database, login, payments, scope |
 | projects/P11/CURRENT_STATUS.md | CANONICAL (new) | P11 status: what is live, built, open or blocked, with evidence |
 | projects/P11/VERSION_HISTORY.md | CANONICAL (new) | P11 version history: pointer to version-history.csv rows (no copy) |
