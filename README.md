@@ -383,3 +383,5 @@ Update rule: change a CANONICAL file in place (git keeps history). New dated sna
 | new-work/MASTER-PLAN.md | CANONICAL PLAN | "New work": the one master plan, with numbered steps, status, release order and Gantt chart (30 Dec audits, action plans, Audit 4, earlier pending work) |
 | `new-work/WAITING-FOR-OWNER.md` | The points of the new-work plan that wait for the owner, same numbers |
 | operations/plans/AUDIT-4-SINGLE-PAGE-FLOW-2026-12-30.md | REVIEW | Audit 4: single-page numbered-step review of the five set-up flows, step maps and new items |
+| ai-prompts/CHATGPT-AUDIT-PROMPT-2027-01-02.md | PROMPT (2 Jan 2027) | Prompt for an outside AI audit of the products, SEO/AEO/GEO and daily marketing, with repo and file paths. |
+| ai-prompts/CHATGPT-PROMPT-2-2027-01-02.md | PROMPT (2 Jan 2027) | Second-round prompt after the first outside review: corrected facts and the missing deliverables. |
