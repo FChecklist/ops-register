@@ -25,8 +25,12 @@ Round 2. Your direction is accepted: launch, sell, measure. But your first answe
 - Games: India is the main market. Treat the USA as second.
 - Claude Code tasks must be changes, not reading lists: repo, branch, files, exact change, how to test it, and which product's revenue it unblocks. Order them by revenue impact. Skip anything that does not help someone find, try or pay for a product.
 
-## Open decision
-I have not decided whether Lucifer Tech is a separate US HOA consulting business or part of TownHall. Give the case for each in five lines, with your recommendation.
+## Decided: Lucifer Tech
+Lucifer Tech is a separate business from TownHall Records. Its market is the USA, focused on Florida.
+- Do the market work for Florida: which associations (HOA and condominium), which rules apply to them now, who decides on a purchase, and where they can be reached. Cite a source for each figure and rule.
+- Give its offer, price in US$, first customer journey, first e-mail and 15-second video script for Florida.
+- The current site (lucifertech.com, repo lucifer-site) speaks of all 50 states. List every line to change for a Florida focus, and every claim on it that has no evidence.
+- Keep it clearly apart from TownHall: different offer, different sender, different pages. Say how to avoid the two selling against each other.
 
 ## Rules
 - Mark every statement VERIFIED (file path and line, or URL) or NOT VERIFIED. No percentage without the method behind it.
