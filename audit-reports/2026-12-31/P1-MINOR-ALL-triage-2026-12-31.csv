@@ -1,0 +1,181 @@
+finding_id,audit_pass,repo,checked_head,verdict,open_work,note
+CON-10,first,corporate-console,54159ced,NOT_APPLICABLE,,Pull request description text only
+CON-11,first,corporate-console,54159ced,FIXED,,
+CON-12,first,corporate-console,54159ced,STILL_OPEN,owner,"The scheduled report tick still fails (public Actions history, 31 Dec)"
+CON-13,first,corporate-console,54159ced,STILL_OPEN,docs,Settings list and wrangler.toml still disagree
+CON-14,first,corporate-console,54159ced,FIXED,,
+CON-15,first,corporate-console,54159ced,FIXED,,
+CON-18,first,corporate-console,54159ced,FIXED,,
+CON-19,first,corporate-console,54159ced,FIXED,,
+CON-20,first,corporate-console,54159ced,FIXED,,
+CON-16,first,corporate-console,54159ced,STILL_OPEN,code,
+CON-17,first,corporate-console,54159ced,STILL_OPEN,code,
+MNP-02,first,moneypenny,5eba4457,NOT_CHECKED,,Needs a read of live tenant rows
+MNP-05,first,moneypenny,5eba4457,FIXED,,
+MNP-07,first,moneypenny,5eba4457,FIXED,,
+MNP-08,first,moneypenny,5eba4457,FIXED,,
+MNP-13,first,moneypenny,5eba4457,FIXED,,
+MNP-06,first,moneypenny,5eba4457,STILL_OPEN,code,
+MNP-12,first,moneypenny,5eba4457,STILL_OPEN,owner,
+ITS-03,first,itservices-site,850f156a,FIXED,,
+ITS-04,first,itservices-site,850f156a,FIXED,,
+ITS-05,first,itservices-site,850f156a,FIXED,,
+ITS-06,first,itservices-site,850f156a,FIXED,,
+ITS-07,first,itservices-site,850f156a,FIXED,,
+ITS-16,first,itservices-site,850f156a,FIXED,,
+ITS-19,first,itservices-site,850f156a,FIXED,,
+ITS-08,first,itservices-site,850f156a,STILL_OPEN,code,
+ITS-10,first,itservices-site,850f156a,STILL_OPEN,code,
+ITS-13,first,itservices-site,850f156a,STILL_OPEN,code,
+ITS-09,first,itservices-site,850f156a,STILL_OPEN,owner,
+ITS-11,first,itservices-site,850f156a,STILL_OPEN,owner,
+ITS-12,first,itservices-site,850f156a,STILL_OPEN,owner,
+ITS-20,first,itservices-site,850f156a,NOT_CHECKED,,Line citations in history text were not re-counted
+HSE-08,first,corporate-tambola,d9740d4e,NOT_CHECKED,,Part of the behaviour changed; error paths need a test run
+HSE-09,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-10,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-11,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-12,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-13,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-16,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-17,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-18,first,corporate-tambola,d9740d4e,STILL_OPEN,code,
+HSE-14,first,corporate-tambola,d9740d4e,STILL_OPEN,docs,Release or knowledge text still out of date
+HSE-20,first,corporate-tambola,d9740d4e,STILL_OPEN,docs,Release or knowledge text still out of date
+HSE-15,first,corporate-tambola,d9740d4e,NOT_APPLICABLE,,The item the finding describes has expired or the text is no longer in the tree
+HSE-19,first,corporate-tambola,d9740d4e,NOT_APPLICABLE,,The item the finding describes has expired or the text is no longer in the tree
+HSE-21,first,corporate-tambola,d9740d4e,FIXED,,
+BNG-07,first,corporate-bingo,0c0ba715,STILL_OPEN,code,
+BNG-08,first,corporate-bingo,0c0ba715,STILL_OPEN,code,
+BNG-11,first,corporate-bingo,0c0ba715,STILL_OPEN,code,
+BNG-12,first,corporate-bingo,0c0ba715,STILL_OPEN,code,
+BNG-13,first,corporate-bingo,0c0ba715,STILL_OPEN,code,
+BNG-14,first,corporate-bingo,0c0ba715,STILL_OPEN,code,
+BNG-15,first,corporate-bingo,0c0ba715,STILL_OPEN,code,
+BNG-09,first,corporate-bingo,0c0ba715,STILL_OPEN,docs,Hand-typed release time and an unverified commit remain
+BNG-10,first,corporate-bingo,0c0ba715,FIXED,,
+HOM-04,first,corporate-home,7bf920ee,FIXED,,
+HOM-05,first,corporate-home,7bf920ee,FIXED,,
+HOM-06,first,corporate-home,7bf920ee,FIXED,,
+LKD-09,first,corporate-luckydraw,49b92328,STILL_OPEN,code,
+LKD-10,first,corporate-luckydraw,49b92328,STILL_OPEN,code,
+LKD-13,first,corporate-luckydraw,49b92328,STILL_OPEN,code,
+LKD-15,first,corporate-luckydraw,49b92328,STILL_OPEN,code,
+LKD-16,first,corporate-luckydraw,49b92328,STILL_OPEN,code,
+LKD-17,first,corporate-luckydraw,49b92328,STILL_OPEN,code,
+LKD-11,first,corporate-luckydraw,49b92328,FIXED,,
+LKD-18,first,corporate-luckydraw,49b92328,FIXED,,
+LKD-12,first,corporate-luckydraw,49b92328,NOT_CHECKED,,Payer wording across many pages not re-read
+LKD-14,first,corporate-luckydraw,49b92328,NOT_CHECKED,,Needs a test run
+LKD-19,first,corporate-luckydraw,49b92328,NOT_APPLICABLE,,The workflow header matches the default branch
+GCR-05,first,corporate-game-core,5d0add3c,STILL_OPEN,code,
+TWN-12,first,townhall-records,54bfc915,FIXED,,
+TWN-13,first,townhall-records,54bfc915,FIXED,,
+TWN-14,first,townhall-records,54bfc915,FIXED,,
+TWN-15,first,townhall-records,54bfc915,FIXED,,
+TWN-16,first,townhall-records,54bfc915,FIXED,,
+TWN-20,first,townhall-records,54bfc915,FIXED,,
+TWN-17,first,townhall-records,54bfc915,STILL_OPEN,docs,Deploy or version text does not match
+TWN-19,first,townhall-records,54bfc915,STILL_OPEN,docs,Deploy or version text does not match
+TWN-18,first,townhall-records,54bfc915,STILL_OPEN,owner,A site setting is still empty in the repository
+TWN-21,first,townhall-records,54bfc915,STILL_OPEN,code,
+VTR-04,first,voter-list,e54d88be,FIXED,,
+VTR-06,first,voter-list,e54d88be,STILL_OPEN,code,Live version.json still says it is not deployed
+DPD-07,first,veridian-dpdp,32682eda,FIXED,,
+DPD-16,first,veridian-dpdp,32682eda,FIXED,,
+DPD-17,first,veridian-dpdp,32682eda,FIXED,,
+DPD-18,first,veridian-dpdp,32682eda,FIXED,,
+DPD-19,first,veridian-dpdp,32682eda,FIXED,,
+DPD-22,first,veridian-dpdp,32682eda,FIXED,,
+DPD-08,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-09,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-10,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-11,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-12,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-13,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-15,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-20,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-21,first,veridian-dpdp,32682eda,STILL_OPEN,code,
+DPD-14,first,veridian-dpdp,32682eda,STILL_OPEN,owner,
+PRJ-05,first,projexa,c21435e7,STILL_OPEN,code,
+PRJ-06,first,projexa,c21435e7,STILL_OPEN,code,
+PRJ-07,first,projexa,c21435e7,STILL_OPEN,code,
+PRJ-08,first,projexa,c21435e7,STILL_OPEN,code,
+PRJ-09,first,projexa,c21435e7,STILL_OPEN,code,
+PRJ-11,first,projexa,c21435e7,STILL_OPEN,code,
+PRJ-10,first,projexa,c21435e7,FIXED,,
+PRJ-12,first,projexa,c21435e7,STILL_OPEN,owner,Price wording decision
+CTK-03,first,compliance-tracker,f7a89af4,STILL_OPEN,code,
+CTK-05,first,compliance-tracker,f7a89af4,STILL_OPEN,code,
+CTK-06,first,compliance-tracker,f7a89af4,STILL_OPEN,code,
+CTK-04,first,compliance-tracker,f7a89af4,STILL_OPEN,owner,
+RJS-09,first,rajatsir-site,a33a9346,FIXED,,
+RJS-11,first,rajatsir-site,a33a9346,FIXED,,
+RJS-13,first,rajatsir-site,a33a9346,FIXED,,
+RJS-16,first,rajatsir-site,a33a9346,FIXED,,
+RJS-12,first,rajatsir-site,a33a9346,STILL_OPEN,code,
+RJS-14,first,rajatsir-site,a33a9346,STILL_OPEN,code,
+RJS-15,first,rajatsir-site,a33a9346,STILL_OPEN,code,
+RJS-17,first,rajatsir-site,a33a9346,STILL_OPEN,code,Build workflow: partly tightened
+RJS-10,first,rajatsir-site,a33a9346,STILL_OPEN,owner,
+RJS-18,first,rajatsir-site,a33a9346,STILL_OPEN,owner,
+SCS-06,first,startup-coach-site,d4209b4e,NOT_APPLICABLE,,Server functions are no longer in the default branch
+VDR-02,first,vastu-draw,f4a446c9,STILL_OPEN,code,
+VDR-11,first,vastu-draw,f4a446c9,STILL_OPEN,code,
+VDR-12,first,vastu-draw,f4a446c9,STILL_OPEN,code,
+VDR-13,first,vastu-draw,f4a446c9,STILL_OPEN,code,
+VDR-03,first,vastu-draw,f4a446c9,STILL_OPEN,docs,"Comment, register, readme or licence text"
+VDR-04,first,vastu-draw,f4a446c9,STILL_OPEN,docs,"Comment, register, readme or licence text"
+VDR-08,first,vastu-draw,f4a446c9,STILL_OPEN,docs,"Comment, register, readme or licence text"
+VDR-09,first,vastu-draw,f4a446c9,STILL_OPEN,docs,"Comment, register, readme or licence text"
+VDR-10,first,vastu-draw,f4a446c9,STILL_OPEN,docs,"Comment, register, readme or licence text"
+VDR-05,first,vastu-draw,f4a446c9,STILL_OPEN,owner,
+SUM-02,first,sumeet-vastu,166b833c,FIXED,,
+SUM-03,first,sumeet-vastu,166b833c,FIXED,,
+SUM-05,first,sumeet-vastu,166b833c,FIXED,,
+SUM-07,first,sumeet-vastu,166b833c,FIXED,,
+SUM-04,first,sumeet-vastu,166b833c,STILL_OPEN,docs,Change log sections are still doubled
+SUM-06,first,sumeet-vastu,166b833c,STILL_OPEN,code,Build or CI
+SUM-12,first,sumeet-vastu,166b833c,STILL_OPEN,code,Build or CI
+REG-02,first,ops-register,551605df,STILL_OPEN,records,Verdict rows without a saved report are still in audits.csv
+P2-PRJ-06,second,projexa,c21435e7,FIXED,,
+P2-PRJ-07,second,projexa,c21435e7,FIXED,,
+P2-PRJ-09,second,projexa,c21435e7,FIXED,,
+P2-PRJ-08,second,projexa,c21435e7,STILL_OPEN,code,
+P2-PRJ-10,second,projexa,c21435e7,STILL_OPEN,owner,
+P2-CTK-09,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-10,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-11,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-13,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-15,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-16,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-18,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-19,second,compliance-tracker,f7a89af4,STILL_OPEN,code,
+P2-CTK-12,second,compliance-tracker,f7a89af4,FIXED,,
+P2-CTK-14,second,compliance-tracker,f7a89af4,FIXED,,
+P2-CTK-17,second,compliance-tracker,f7a89af4,FIXED,,
+P2-DPD-01,second,veridian-dpdp,32682eda,STILL_OPEN,code,
+P2-DPD-02,second,veridian-dpdp,32682eda,STILL_OPEN,code,
+P2-DPD-05,second,veridian-dpdp,32682eda,STILL_OPEN,code,
+P2-DPD-06,second,veridian-dpdp,32682eda,STILL_OPEN,code,
+P2-DPD-08,second,veridian-dpdp,32682eda,STILL_OPEN,docs,Migration headers still name old rollback files
+P2-DPD-03,second,veridian-dpdp,32682eda,FIXED,,
+P2-DPD-04,second,veridian-dpdp,32682eda,FIXED,,
+P2-DPD-07,second,veridian-dpdp,32682eda,FIXED,,
+P2-TWN-01,second,townhall-records,54bfc915,FIXED,,
+P2-TWN-04,second,townhall-records,54bfc915,FIXED,,
+P2-TWN-05,second,townhall-records,54bfc915,FIXED,,
+P2-TWN-02,second,townhall-records,54bfc915,STILL_OPEN,code,
+P2-TWN-03,second,townhall-records,54bfc915,STILL_OPEN,code,
+P2-RJS-01,second,rajatsir-site,a33a9346,FIXED,,
+P2-RJS-02,second,rajatsir-site,a33a9346,STILL_OPEN,code,
+P2-SCS-02,second,startup-coach-site,d4209b4e,NOT_APPLICABLE,,Server functions are no longer in the default branch
+P2-SCS-03,second,startup-coach-site,d4209b4e,NOT_APPLICABLE,,Server functions are no longer in the default branch
+P2-SCS-04,second,startup-coach-site,d4209b4e,NOT_APPLICABLE,,Server functions are no longer in the default branch
+P2-VDR-01,second,vastu-draw,f4a446c9,STILL_OPEN,code,
+P2-GCR-01,second,corporate-game-core,5d0add3c,FIXED,,
+P2-GCR-02,second,corporate-game-core,5d0add3c,STILL_OPEN,code,
+P2-03,second-money (extra),corporate-luckydraw,49b92328,STILL_OPEN,owner,
+P2-04,second-money (extra),corporate-luckydraw,49b92328,STILL_OPEN,owner,
+P2-05,second-money (extra),corporate-luckydraw,49b92328,FIXED,,
+P2-06,second-money (extra),corporate-console,54159ced,STILL_OPEN,docs,One sentence of the pay-step document
