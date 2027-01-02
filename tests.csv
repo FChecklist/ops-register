@@ -482,3 +482,6 @@ aoa-rwa.pages.dev,live check after release,9,2027-01-02,fb6c977e3b7eccf3a4d8562d
 moneypenny.corporatetambola.com,live check after release,5,2027-01-02,c0a916c7e97806d77951062bd020aa912398eb95,"PASS: version file or page check and HTTP checks on the live site; no sign-in, e-mail or payment",releases.csv
 bingo.corporatetambola.com,live check after release,5,2027-01-02,7f28d309303f7f038d263b8decba7156e2bedf86,"PASS: version file or page check and HTTP checks on the live site; no sign-in, e-mail or payment",releases.csv
 housie.corporatetambola.com,live check after release,6,2027-01-02,ead1626cb776b9d6af11a8acef8a70a2797b17ac,"PASS: version file or page check and HTTP checks on the live site; no sign-in, e-mail or payment",releases.csv
+voterlist.townhall-records.com,live check after release,6,2027-01-02,9d5572650f017e11651879494c2533ed02a54aee,PASS: version 0.27.8 and HTTP checks; anonymous API 401; no sign-in or e-mail,releases.csv
+voter-list.townhall-records.com,live check after release,6,2027-01-02,9d5572650f017e11651879494c2533ed02a54aee,PASS: version 0.27.8 and HTTP checks; anonymous API 401; no sign-in or e-mail,releases.csv
+console.townhall-records.com,live check after release,6,2027-01-02,9d5572650f017e11651879494c2533ed02a54aee,PASS: version 0.27.8 and HTTP checks; anonymous API 401; no sign-in or e-mail,releases.csv
