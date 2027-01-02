@@ -389,6 +389,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
+| new-work/ONE-PLAN-2027-01-02.md | CANONICAL PLAN | The single working plan of 2 Jan 2027: totals and IDs by bucket and product, order of work, release waits, owner questions, live test sittings, commercial gates, LAUNCH points (point wording stays in MASTER-PLAN.md) |
 | new-work/MASTER-PLAN.md | CANONICAL PLAN | "New work": the one master plan, with numbered steps, status, release order and Gantt chart (30 Dec audits, action plans, Audit 4, earlier pending work) |
 | `new-work/WAITING-FOR-OWNER.md` | The points of the new-work plan that wait for the owner, same numbers |
 | new-work/OPEN-PR-INVENTORY-2027-01-02.md | SNAPSHOT | Every open pull request on 2 Jan 2027, classed: audited PASS on the current head (with report, merge state, order), FAIL or on hold, not audited, superseded, records only |
