@@ -64,6 +64,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | projects/P13/12-ZONE-DEFINITION-2026-12-18.md | REQUIREMENT (owner input, 18 Dec 2026) | 12-zone chakra table read from the owner's image; one edge question open (image file: projects/P13/12-zone-chakra-owner-image-2026-12-18.png) |
 | project-1526/SMOKE-MATRIX-S1168.csv | CANONICAL | Smoke matrix cases (product x journey x device x market x state x role, live); PASS_RECORDED only from earlier records |
 | tools/smoke-matrix.py | TOOL | Rebuilds project-1526/SMOKE-MATRIX-S1168.csv |
+| operations/playbooks/AI-OPERATOR-TOWNHALL.md | CANONICAL SPEC | TownHall Records AI operator playbook (30 Dec 2026): organizer / co-organizer sub-steps with options, guardrails and chat templates; specification only, nothing built |
 | GATES.md | CANONICAL | YES/NO gates + routes: read at the start of EVERY session |
 | NOW.md | CANONICAL | live state, what is running, next |
 | BOSS-PROMPT.md | CANONICAL | role, owner rulings |
