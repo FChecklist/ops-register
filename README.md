@@ -391,4 +391,5 @@ Where the OLD material is (do not copy it here; link to it): marketing-ledger/pl
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
 | new-work/MASTER-PLAN.md | CANONICAL PLAN | "New work": the one master plan, with numbered steps, status, release order and Gantt chart (30 Dec audits, action plans, Audit 4, earlier pending work) |
 | `new-work/WAITING-FOR-OWNER.md` | The points of the new-work plan that wait for the owner, same numbers |
+| new-work/OPEN-PR-INVENTORY-2027-01-02.md | SNAPSHOT | Every open pull request on 2 Jan 2027, classed: audited PASS on the current head (with report, merge state, order), FAIL or on hold, not audited, superseded, records only |
 | operations/plans/AUDIT-4-SINGLE-PAGE-FLOW-2026-12-30.md | REVIEW | Audit 4: single-page numbered-step review of the five set-up flows, step maps and new items |
