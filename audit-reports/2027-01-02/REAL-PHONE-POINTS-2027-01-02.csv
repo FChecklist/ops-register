@@ -1,0 +1,54 @@
+point_id,result,detail
+10.2,FAIL,Bingo players cannot join; Housie organiser has no visible way to let a waiting player in
+P1-G4,NOT TESTED,Needs the partner laptop and the 48 replica cases
+S0030,NOT TESTABLE,Console sign-in needs an e-mail code
+S0185,NOT TESTED,Owner report table not opened
+S0484,NOT TESTED,Appearance review skipped (owner priority: journeys)
+S0487,NOT TESTED,No full sweep of every screen state
+S0488,FAIL,"Bingo join error says ""Go there: the mobile number box"" but the join screen has no mobile box"
+S0489,NOT TESTED,Double-click safety not tried
+S0521,NOT TESTED,Recording and consent behaviour not checked
+S0549,NOT TESTED,"Played 1 ticket, not 3; sign-in walk not possible"
+S0572,PASS,"Created, published, joined, drawn, result shown (existing signed-in session; sign-in itself not tested)"
+S0581,FAIL,Create and publish worked for three games; Bingo play blocked at join. Sign-in code not tested
+S0592,FAIL,Phone width fine (360); Bingo join and Housie approval break the free path
+S0948,PASS,Console opened the Housie organiser screen first try; see finding 5 on the free size
+S0988,PASS,Same walk as S0572; sign-in itself not tested
+S1210,NOT TESTED,Copied game not published
+S1231,FAIL,Only one of the four ways played; Bingo blocked
+S1232,NOT TESTED,Occasion combinations not audited
+S1257,NOT TESTED,Number timing not measured
+S1304,FAIL,The seven-step wizard reached from the console offers no free size (finding 5)
+S1308,NOT TESTED,"Observed only: Housie with no claims ran 90 numbers, about 18 minutes"
+S1349,NOT TESTED,PDF not opened
+S1391,NOT TESTED,100-scenario runs not in scope
+S1407,NOT TESTED,Payment and timing cases not in scope
+S1449,NOT TESTED,Rule and wording parity not reviewed
+S1674,FAIL,"1 ticket, game starts itself, numbers by themselves: played to the end only after using the hidden approval button"
+S1675,NOT TESTED,3 tickets not played
+S1676,NOT TESTED,Mode not played
+S1677,NOT TESTED,Mode not played
+S1678,NOT TESTED,Mode not played
+S1679,NOT TESTED,Mode not played
+S1680,NOT TESTED,Mode not played
+S1681,NOT TESTED,Mode not played
+S1684,NOT TESTED,Host calling from a phone not played
+S1686,NOT TESTED,Host calling from a phone not played
+S1691,NOT TESTED,Claim time option not set
+S1692,NOT TESTED,No brand break set
+S1693,NOT TESTED,No brand break set; Bingo join blocked
+S1698,NOT TESTED,Host and co-host views not opened
+S1699,NOT TESTABLE,Needs 100 players and an e-mail inbox
+S1702,NOT TESTED,Bingo join blocked
+S1703,PASS,"Free draw of 10: published from the phone, phone and laptop joined, drawn about a minute after the set time"
+S1706,PASS,"Same link on the phone and on a second device (a laptop browser, not a second phone)"
+S1707,FAIL,Both the phone and the laptop were refused at join
+S1708,NOT TESTABLE,Other apps must not be opened on the owner phone
+S1710,PASS,Late joiner was told earlier numbers do not count. The 90-second delay itself was not timed
+S1712,NOT TESTED,Setting not used
+S1718,PASS,"Housie, Bingo and Lucky Draw each published from the phone (mobile number is required)"
+S1733,FAIL,Only Lucky Draw completed a clean journey
+10.4,PASS,startup.rajatsir.com loads at phone width. Load check only (owner priority)
+RS-15,NOT TESTABLE,Needs a real booking and an e-mail inbox
+10.5,PASS,Vastu Draw: sample drawing through all 10 steps to the report
+VD-15,PASS,"Tried on a real phone with the sample drawing; own photo, PDF, print and download not tried"
