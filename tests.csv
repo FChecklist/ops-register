@@ -475,3 +475,4 @@ sumeet-vastu.pages.dev,post-release live check,1,2027-01-02,cd0536b,"PASS: CI gr
 home.corporatetambola.com,post-release live check,1,2027-01-02,eca8114c7baf,"PASS: Required checks green (outside-links check informational); live version.json, pages 200",releases.csv
 projects.projexa-ai.com,post-release live check,1,2027-01-02,66833672b1f0,PASS: CI green on head; pages 200; no contact message sent; not tried signed in,releases.csv
 vastu-draw.pages.dev,post-release live check,1,2027-01-02,aad212856c85,PASS: CI green on head; check_live.py OK; version 1.8.2; auth health ok. Sign-in code not tried on a phone,releases.csv
+housie.corporatetambola.com,post-release live check,1,2027-01-02,14ae7416705c,"PASS: CI green on head; live version.json, CSS rule, pages 200; not tried on a phone",releases.csv
