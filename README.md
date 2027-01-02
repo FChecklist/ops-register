@@ -5,6 +5,7 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | File | Class | Purpose (read when) |
 |---|---|---|
 | README.md | CANONICAL | this index |
+| audit-reports/2026-12-31/AUDIT-DPDP-PR133-2026-12-31.md | SNAPSHOT | Independent audit of veridian-dpdp PR 133: verdict and release order |
 | project-1526/README.md | CANONICAL | 1526 points completion project (Phase 1): plan, rules, counts, parked points |
 | project-1526/PHASE1-1526-TRACKER.csv | CANONICAL | One row per point of the 1526 points project: status, wave, executor, evidence |
 | project-1526/PHASE1-OPEN-CLASSIFIED-2026-12-26.csv | SNAPSHOT | Open Phase 1 points on 26 Dec, classed: agent / owner / outside party / looks done, with counts per product |
@@ -57,6 +58,9 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-30/USABILITY-TOWNHALL.md | AUDIT REPORT (30 Dec 2026) | Townhall human usability and adoption audit (read-only): verdict Not Ready, five scores, P0 to P2 plan; private findings kept outside this repository |
 | audit-reports/2026-12-31/AUDIT-PRS-DPDP-123-129-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of veridian-dpdp PRs 123 to 130: all PASS at the last audited heads (PR 129 failed at 6cfa7cd, passed at 65c51ba) |
 | audit-reports/2026-12-31/AUDIT-VASTU-DRAW-PR86-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of vastu-draw PR 86: FAIL at b12dd14, re-audit FAIL at ad0d5b2, third FAIL at f09483e, fourth PASS at 0f8e742, delta PASS at 6415eed (with probes vastu-draw-pr86-probe*.js) |
+| audit-reports/2026-12-31/AUDIT-DEAD-CHECKOUT-REMOVAL-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of the dead-checkout removal (Housie 132, Lucky Draw 69, Bingo 85, Moneypenny 41): four PASS at the audited heads |
+| audit-reports/2026-12-31/AUDIT-TOWNHALL-74-RAJATSIR-61-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit: townhall-records PR 74 FAIL at 2c95342, re-audit PASS at d603b70; PR 75 PASS at 9cef02b; rajatsir-site PR 61 PASS at 94be207 |
+| audit-reports/2026-12-31/AUDIT-PROJEXA-PR538-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of projexa PR #538: migration 0033 alone PASS, PR PASS; addendum on PR #539 (public summary; detail held privately) |
 | portfolio/P1CHAIN-REPLIES-ANALYSIS-2026-12-20.md | STATE NOTE (20 Dec 2026) | PM analysis of the first four AI replies on the Phase 1 payment chain: what was checked, where they agree, new items N1 to N7 |
 | ai-prompts/DPDP/ (GEMINI-DPDP-REVIEW-PROMPT.md, DPDP-BRD.md, DPDP-BRD-GAP.md) | AI PROMPT: Gemini review of DPDP product against the BRD; BRD text; PM gap report (21 Dec 2026) |
 | ai-prompts/GEMINI-GAMES-BRD-TRD-REVIEW-PROMPT.md | AI PROMPT: Gemini review of the games BRD and TRD (home, console, bingo, housie, lucky draw, MoneyPenny credits, IT Services); public repos only, no secrets | 21 Dec 2026 |
@@ -377,9 +381,15 @@ THE RULE AGAINST TOO MANY FILES: only the files marked CANONICAL are kept curren
 | audit-reports/2026-12-31/AUDIT-PHONE-FIELD-AND-STEP-PRS-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of the mobile-number field and step pull requests (Housie 128, 129; Bingo 82, 83; Voter List 55; Townhall 70; Rajat Sir 59; Vastu Draw 84): verdict per exact head, findings and merge order; second pass on the new heads at the end |
 | audit-reports/2026-12-31/AUDIT-PRS-REFUND-AND-OLD-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of the refund-sentence pull requests and older open pull requests: verdicts, merge order |
 | audit-reports/2026-12-31/AUDIT-BLOCKING-PRS-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent read-only audit of corporate-tambola 123, voter-list 53 and 54, townhall-records 69 and rajatsir-site 58: verdict per head, live comparison, merge order |
+| audit-reports/2026-12-31/P1-MINOR-ALL-triage-2026-12-31.csv | AUDIT REPORT (31 Dec 2026) | One verdict per minor finding of the 21 Dec independent audit, checked on the default branches (ids only; detail stays in the private reports) |
+| audit-reports/2026-12-31/P1-OPEN-POINTS-check-2026-12-31.csv | AUDIT REPORT (31 Dec 2026) | Read-only check of the open tracker points that need an audit or could not be code-checked |
+| audit-reports/2026-12-31/AUDIT-GAMES-MINOR-FIX-PRS-134-86-71-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of the three games minor-fix PRs (tambola 134, bingo 86, luckydraw 71): all PASS |
+| audit-reports/2026-12-31/AUDIT-SMALL-PRS-FIVE-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of vastu-draw 88, corporate-game-core 8, moneypenny 43, itservices-site 37 and sumeet-vastu 25: all PASS at the audited heads |
+| audit-reports/2026-12-31/AUDIT-PROJEXA-PR537-2026-12-31.md | AUDIT REPORT (31 Dec 2026) | Independent audit of projexa PR 537 (minor audit fixes, migrations 0030-0032): PASS with release order |
 
 Where the OLD material is (do not copy it here; link to it): marketing-ledger/plans, marketing-ledger/boss (audits, deploys, specs), memory folder. If you need a fact, grep these, do not write another summary.
 Update rule: change a CANONICAL file in place (git keeps history). New dated snapshots only for state notes. Never push to branch `main`.
 | new-work/MASTER-PLAN.md | CANONICAL PLAN | "New work": the one master plan, with numbered steps, status, release order and Gantt chart (30 Dec audits, action plans, Audit 4, earlier pending work) |
 | `new-work/WAITING-FOR-OWNER.md` | The points of the new-work plan that wait for the owner, same numbers |
+| new-work/OPEN-PR-INVENTORY-2027-01-02.md | SNAPSHOT | Every open pull request on 2 Jan 2027, classed: audited PASS on the current head (with report, merge state, order), FAIL or on hold, not audited, superseded, records only |
 | operations/plans/AUDIT-4-SINGLE-PAGE-FLOW-2026-12-30.md | REVIEW | Audit 4: single-page numbered-step review of the five set-up flows, step maps and new items |

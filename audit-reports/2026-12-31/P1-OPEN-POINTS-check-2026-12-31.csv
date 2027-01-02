@@ -1,0 +1,91 @@
+point_id,product,needs_before,verdict,what_is_missing,who
+REG-S0030,testing,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0179,razorpay,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0180,razorpay,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0181,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0438,claims,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0455,rules,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0484,rules,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0487,rules,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0488,rules,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0508,rules,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0516,rules,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0518,rules,LIVE_TEST,NOT_PASS,Code read: the three-option chat is not built,"owner decides, then builder"
+REG-S0521,rules,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0523,rules,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0549,ticket,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0563,bingo,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0572,luckydraw,,NOT_CHECKED,Needs an owner-signed-in console run by an independent checker,owner signs in; independent session watches
+REG-S0581,console,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0591,home,AUDIT,NOT_CHECKED,99-rule review across several products was not done,a dedicated audit session
+REG-S0607,moneypenny,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0617,itservices,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S0643,rules,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0940,housie,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S0948,luckydraw,,NOT_CHECKED,Needs an owner-signed-in console run by an independent checker,owner signs in; independent session watches
+REG-S0988,luckydraw,,NOT_CHECKED,Needs an owner-signed-in console run by an independent checker,owner signs in; independent session watches
+REG-S1010,moneypenny,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1011,moneypenny,LIVE_TEST,PARTLY,Live versions read; rollback ids and some hosts not read,PM with platform access
+REG-S1151,housie,AUDIT,PASS,Documents merged at the audited heads,none
+REG-S1165,console,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1166,moneypenny,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1168,moneypenny,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1169,moneypenny,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1177,razorpay,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1202,console,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1210,console,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1211,console,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1221,moneypenny,LIVE_TEST,NOT_PASS,Scheduler runs only a few times a day,builder: move to a timer that fires on time
+REG-S1231,rules,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1236,console,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1257,sneha,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1293,bingo,AUDIT,PARTLY,Bingo Host pause is in code; other parts not checked,PM / owner (Snakes and Luck are not offered)
+REG-S1304,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1308,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1331,home,AUDIT,NOT_CHECKED,Every-sentence legal review was not done,a dedicated audit session; owner for legal wording
+REG-S1349,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1355,home,AUDIT,NOT_CHECKED,Wording pass over every sentence was not done,a dedicated audit session
+REG-S1378,housie,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1379,breaks,AUDIT,NOT_CHECKED,Test standard across all products was not verified,a dedicated audit session with test runs
+REG-S1382,housie,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1383,housie,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1391,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1397,housie,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1407,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1449,bingo,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1508,home,OWNER,NOT_PASS,E-mail obfuscation still served on three game hosts,owner (Cloudflare switch)
+REG-S1670,modes,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1671,modes,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1672,modes,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1673,modes,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1674,ticket,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1675,ticket,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1676,ticket,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1677,ticket,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1678,ticket,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1679,ticket,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1680,ticket,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1681,ticket,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1684,modes,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1686,modes,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1691,claims,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1692,breaks,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1693,breaks,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1697,claims,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1698,bingo,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1699,bingo,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1701,razorpay,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1702,card,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1703,luckydraw,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1704,luckydraw,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+REG-S1706,unique-link,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1707,unique-link,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1708,unique-link,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1710,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1712,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1713,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1715,housie,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1718,console,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+REG-S1720,moneypenny,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
+P1-G10,Payments,LIVE_TEST,NOT_CHECKED,"Needs a live game, device or signed-in run",PM live test (owner signs in where needed)
+P1-MKTG,Marketing,OWNER,NOT_CHECKED,"Needs an owner action, decision, payment or sign-in",owner
