@@ -640,3 +640,22 @@ Townhall owner process specification against code,unverified,"read-only check se
 startup.rajatsir.com usability and adoption audit,1.7.9,"independent audit session, 30 Dec 2026 (read-only, not the author of the code)",Not Ready for an incubation-cell buyer (P0 items in report),2026-12-30,audit-reports/2026-12-30/USABILITY-RAJATSIR.md
 Vastu Draw human usability audit,1.5.0,"read-only audit session, 30 Dec 2026","Not Ready (usability, not a code audit)",2026-12-30,audit-reports/2026-12-30/USABILITY-VASTUDRAW.md
 games (home, console, housie, bingo, luckydraw),usability audit: home 2.6.26 console 0.5.19 housie 1.17.41 bingo 1.13.6 luckydraw 1.7.20,independent read-only session (Sonnet),NOT READY,2026-12-30,audit-reports/2026-12-30/USABILITY-GAMES.md
+veridian-dpdp PR 115 (migration 0809),head 047fa03,"independent audit session, 2 Jan 2027",PASS,2027-01-02,"private report, kept on the owner laptop (not published)"
+veridian-dpdp PR 137 and PR 138,"heads 2fbc063, 6b53d81","independent audit session, 2 Jan 2027",PASS both (138 re-audited on 6b53d81),2027-01-02,"private report, kept on the owner laptop (not published)"
+veridian-dpdp PR 140,head 310d9c7,"independent audit session, 2 Jan 2027",PASS (one minor condition),2027-01-02,"private report, kept on the owner laptop (not published)"
+"corporate-tambola PRs 136-142, 144",exact heads in the private report,"independent audit session, 2 Jan 2027","PASS 136, 137, 138, 139 (conditional on 123), 141, 142, 144; FAIL 140 at head 3d182b7 (later audit of the merged head: unverified)",2027-01-02,"private report, kept on the owner laptop (not published)"
+corporate-bingo PRs 88-92,exact heads in the private report,"independent audit session, 2 Jan 2027",PASS,2027-01-02,"private report, kept on the owner laptop (not published)"
+"corporate-bingo PR 94; corporate-luckydraw PRs 74, 75","heads f3d884e, 470f592, 9ce4a70","independent audit session, 2 Jan 2027",PASS (PR 74 had failed at an earlier head),2027-01-02,"private report, kept on the owner laptop (not published)"
+lucifer-site PR 5,head f801bdc,"independent audit session, 2 Jan 2027",PASS,2027-01-02,"private report, kept on the owner laptop (not published)"
+vastu-draw PR 89,head e5b4a38,"independent audit session, 2 Jan 2027",PASS (minor notes),2027-01-02,"private report, kept on the owner laptop (not published)"
+vastu-draw PR 90,head d36d8d5,"independent audit session, 2 Jan 2027",PASS,2027-01-02,"private report, kept on the owner laptop (not published)"
+vastu-draw PR 92,head 7843de1,"independent audit session, 2 Jan 2027",PASS (version bump needed before deploy),2027-01-02,"private report, kept on the owner laptop (not published)"
+vastu-draw PR 93,head 7d4b4f6,"independent audit session, 2 Jan 2027","PASS on 7d4b4f6 (first head 809d0b1 FAIL, then eb888e6 PASS)",2027-01-02,"private report, kept on the owner laptop (not published)"
+rajatsir-site PR 62,head c265d4b,"independent audit session, 2 Jan 2027",PASS (minor notes),2027-01-02,"private report, kept on the owner laptop (not published)"
+rajatsir-site PR 64,head c03468a,"independent audit session, 2 Jan 2027",PASS (one wording point for the owner),2027-01-02,"private report, kept on the owner laptop (not published)"
+"voter-list PRs 52, 53, 54, 58","heads 54fdd0b, 4536dca, 064629b, d806358","independent audit session, 2 Jan 2027",PASS (58 had failed at two earlier heads),2027-01-02,"private report, kept on the owner laptop (not published)"
+"voter-list PRs 55, 57","heads c0395bf, 960bd76","independent audit session, 2 Jan 2027",FAIL (not released),2027-01-02,"private report, kept on the owner laptop (not published)"
+daily-marketing-activities PR 8,head 8411540,"independent audit session, 2 Jan 2027",PASS,2027-01-02,"private report, kept on the owner laptop (not published)"
+daily-marketing-activities PR 7,head 3dbe3ff,"independent audit session, 2 Jan 2027",FAIL (also failed at 0736701),2027-01-02,"private report, kept on the owner laptop (not published)"
+corporate-home PR 69,head 568a994,"independent audit session, 2 Jan 2027",PASS (counting not to be switched on),2027-01-02,"private report, kept on the owner laptop (not published)"
+marketing-ledger PR 87,head acdfea7,"independent audit session, 2 Jan 2027",PASS (failed at 9898c04),2027-01-02,"private report, kept on the owner laptop (not published)"
