@@ -485,3 +485,6 @@ housie.corporatetambola.com,live check after release,6,2027-01-02,ead1626cb776b9
 voterlist.townhall-records.com,live check after release,6,2027-01-02,9d5572650f017e11651879494c2533ed02a54aee,PASS: version 0.27.8 and HTTP checks; anonymous API 401; no sign-in or e-mail,releases.csv
 voter-list.townhall-records.com,live check after release,6,2027-01-02,9d5572650f017e11651879494c2533ed02a54aee,PASS: version 0.27.8 and HTTP checks; anonymous API 401; no sign-in or e-mail,releases.csv
 console.townhall-records.com,live check after release,6,2027-01-02,9d5572650f017e11651879494c2533ed02a54aee,PASS: version 0.27.8 and HTTP checks; anonymous API 401; no sign-in or e-mail,releases.csv
+housie.corporatetambola.com,live check after release,7,2027-01-02,c2507d02cb5b172750cc29c2cf3c1db76ec74908,PASS: version file and HTTP checks on the live site; no sign-in or e-mail,releases.csv
+bingo.corporatetambola.com,live check after release,7,2027-01-02,baca9e72c13bbc3d538d0cc3670b8ccf9c6fb418,PASS: version file and HTTP checks on the live site; no sign-in or e-mail,releases.csv
+luckydraw.corporatetambola.com,live check after release,7,2027-01-02,6b7e314476e9deab8219d4cb95a1056ee88c7bf3,PASS: version file and HTTP checks on the live site; no sign-in or e-mail,releases.csv
